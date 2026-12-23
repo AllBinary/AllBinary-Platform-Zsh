@@ -33,7 +33,7 @@ AbeClientLicense__initFields() {
 functions -M AbeClientLicense__initFields 1 1
 AbeClientLicense__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69283=0 l_stringUtil=0 l_licenseTypeString=0
+    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69283=0 jrl_N69283=0 l_stringUtil=0 l_licenseTypeString=0
     (( l_hashtable = p_hashtable ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -78,7 +78,9 @@ AbeClientLicense__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69283 = 1 ))
+    (( jrl_N69283 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69283) ))
         if (( (!jfirst_N69283) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -91,6 +93,7 @@ AbeClientLicense__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69283) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -188,7 +191,7 @@ AbeClientLicense__m_isValid_0() {
 functions -M AbeClientLicense__m_isValid_0 1 1
 AbeClientLicense__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N71172=0 l_nextServerString=0
+    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N71172=0 jrl_N71172=0 l_nextServerString=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -240,7 +243,9 @@ AbeClientLicense__m_toString_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71172 = 1 ))
+    (( jrl_N71172 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71172) ))
         if (( (!jfirst_N71172) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -265,6 +270,7 @@ AbeClientLicense__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71172) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

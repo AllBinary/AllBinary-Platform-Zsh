@@ -25,7 +25,7 @@ functions -M UpTrackballInputToGameKeyEventAction__sget_instance 0 0
 UpTrackballInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpTrackballInputToGameKeyEventAction__clinit() ))
-    (( UpTrackballInputToGameKeyEventAction__sv_instance = v ))
+    (( UpTrackballInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpTrackballInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ UpTrackballInputToGameKeyEventAction__clinit() {
     fi
     (( UpTrackballInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( UpTrackballInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( UpTrackballInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M UpTrackballInputToGameKeyEventAction__clinit 0 0

@@ -74,7 +74,7 @@ StaticPathGenerator__m_init_2__pOI__xAny_int() {
 functions -M StaticPathGenerator__m_init_2__pOI__xAny_int 3 3
 StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionFactory=${2/#$jMIN/$jMINX} p_pathList=${3/#$jMIN/$jMINX}
-    local -i l_geographicMapCellPositionFactory=0 l_pathList=0 l_list=0 l_size=0 l_basicGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71634=0
+    local -i l_geographicMapCellPositionFactory=0 l_pathList=0 l_list=0 l_size=0 l_basicGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71634=0 jrl_N71634=0 lk_basicGeographicMapCellPosition=0 lk_geographicMapCellPosition=0
     (( l_geographicMapCellPositionFactory = p_geographicMapCellPositionFactory ))
     (( l_pathList = p_pathList ))
     (( l_list = BasicArrayListD__new_0() ))
@@ -89,7 +89,9 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
     (( l_geographicMapCellPosition = 0 ))
     (( l_index = 0 ))
     (( jfirst_N71634 = 1 ))
+    (( jrl_N71634 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71634) ))
         if (( (!jfirst_N71634) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -97,11 +99,13 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_basicGeographicMapCellPosition = jm_get_1__hI__xint(l_pathList, l_index) ))
+        (( l_basicGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_pathList, l_index), jrl_N71634, jrl_N71634, l_basicGeographicMapCellPosition, lk_basicGeographicMapCellPosition) ))
+        (( lk_basicGeographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_getAt_2__hII__xint_int(l_geographicMapCellPositionFactory, jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition)) ))
+        (( l_geographicMapCellPosition = jr_lkeep(jm_getAt_2__hII__xint_int(l_geographicMapCellPositionFactory, jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition)), jrl_N71634, jrl_N71634, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+        (( lk_geographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,6 +114,7 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71634) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,7 +124,7 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
 functions -M StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList 3 3
 StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_geographicMapCellHistory=${3/#$jMIN/$jMINX} p_pathFindingInfo=${4/#$jMIN/$jMINX} p_totalPaths=${5/#$jMIN/$jMINX}
-    local -i l_geographicMapInterface=0 l_geographicMapCellHistory=0 l_pathFindingInfo=0 l_totalPaths=0 l_commonStrings=0 l_pathCacheFactory=0 l_mapIdInteger=0 l_list=0 l_smallIntegerSingletonFactory=0 l_geographicMapCellPositionFactory=0 l_id=0 l_basicList=0 l_size=0 l_pathList=0 l_index=0 jfirst_N72727=0 l_e=0
+    local -i l_geographicMapInterface=0 l_geographicMapCellHistory=0 l_pathFindingInfo=0 l_totalPaths=0 l_commonStrings=0 l_pathCacheFactory=0 l_mapIdInteger=0 l_list=0 l_smallIntegerSingletonFactory=0 l_geographicMapCellPositionFactory=0 l_id=0 l_basicList=0 l_size=0 l_pathList=0 l_index=0 jfirst_N72727=0 jrl_N72727=0 lk_pathList=0 l_e=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_geographicMapCellHistory = p_geographicMapCellHistory ))
     (( l_pathFindingInfo = p_pathFindingInfo ))
@@ -169,7 +174,9 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
             (( l_pathList = 0 ))
             (( l_index = 0 ))
             (( jfirst_N72727 = 1 ))
+            (( jrl_N72727 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N72727) ))
                 if (( (!jfirst_N72727) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -177,7 +184,8 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                (( l_pathList = jr_keep(jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI__xint(l_basicList, l_index)), l_pathList) ))
+                (( l_pathList = jr_lkeep(jr_keep(jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI__xint(l_basicList, l_index)), l_pathList), jrl_N72727, jrl_N72727, l_pathList, lk_pathList) ))
+                (( lk_pathList = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -186,6 +194,7 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N72727) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -26,7 +26,7 @@ functions -M LayerCaptionResources__sget_instance 0 0
 LayerCaptionResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerCaptionResources__clinit() ))
-    (( LayerCaptionResources__sv_instance = v ))
+    (( LayerCaptionResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerCaptionResources__sset_instance 1 1
@@ -36,7 +36,7 @@ LayerCaptionResources__clinit() {
     fi
     (( LayerCaptionResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( LayerCaptionResources__sv_instance = LayerCaptionResources__new_0() ))
+    (( LayerCaptionResources__sv_instance = jr_p0(LayerCaptionResources__new_0()) ))
     (( 0 )); return
 }
 functions -M LayerCaptionResources__clinit 0 0

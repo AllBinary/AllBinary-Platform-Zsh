@@ -26,7 +26,7 @@ functions -M AbFileSystem__sget_instance 0 0
 AbFileSystem__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbFileSystem__clinit() ))
-    (( AbFileSystem__sv_instance = v ))
+    (( AbFileSystem__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbFileSystem__sset_instance 1 1
@@ -36,7 +36,7 @@ AbFileSystem__clinit() {
     fi
     (( AbFileSystem__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbFileSystem__sv_instance = AbFileSystem__new_0() ))
+    (( AbFileSystem__sv_instance = jr_p0(AbFileSystem__new_0()) ))
     (( 0 )); return
 }
 functions -M AbFileSystem__clinit 0 0

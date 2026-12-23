@@ -26,7 +26,7 @@ functions -M RaceTrackAdjacentDropCellPositionGenerator__sget_SINGLETON 0 0
 RaceTrackAdjacentDropCellPositionGenerator__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackAdjacentDropCellPositionGenerator__clinit() ))
-    (( RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = v ))
+    (( RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackAdjacentDropCellPositionGenerator__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ RaceTrackAdjacentDropCellPositionGenerator__clinit() {
     fi
     (( RaceTrackAdjacentDropCellPositionGenerator__sinit = 1 ))
     (( RaceTrackDropCellPositionGenerator__clinit() ))
-    (( RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = RaceTrackAdjacentDropCellPositionGenerator__new_0() ))
+    (( RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = jr_p0(RaceTrackAdjacentDropCellPositionGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M RaceTrackAdjacentDropCellPositionGenerator__clinit 0 0
@@ -65,6 +65,12 @@ RaceTrackAdjacentDropCellPositionGenerator__initFields() {
     (( 0 )); return
 }
 functions -M RaceTrackAdjacentDropCellPositionGenerator__initFields 1 1
+RaceTrackAdjacentDropCellPositionGenerator__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( RaceTrackAdjacentDropCellPositionGenerator__oset_surroundingCellPositions(this, 0) ))
+    (( 0 )); return
+}
+functions -M RaceTrackAdjacentDropCellPositionGenerator__odrop 1 1
 RaceTrackAdjacentDropCellPositionGenerator__s_getInstance_0() {
     (( RaceTrackAdjacentDropCellPositionGenerator__clinit() ))
     (( RaceTrackAdjacentDropCellPositionGenerator__sget_SINGLETON() )); return
@@ -94,7 +100,7 @@ RaceTrackAdjacentDropCellPositionGenerator__new_0() {
 functions -M RaceTrackAdjacentDropCellPositionGenerator__new_0 0 0
 RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_column=${2/#$jMIN/$jMINX} p_row=${3/#$jMIN/$jMINX}
-    local -i l_column=0 l_row=0 l_nonRoadGeographicMapCellPosition=0 l_geographicMapCellPositionFactory=0 l_baseRaceTrackGeographicMap=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellPosition=0 l_raceTrackGeographicMapCellType=0 l_index=0 jfirst_N75693=0
+    local -i l_column=0 l_row=0 l_nonRoadGeographicMapCellPosition=0 l_geographicMapCellPositionFactory=0 l_baseRaceTrackGeographicMap=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellPosition=0 l_raceTrackGeographicMapCellType=0 l_index=0 jfirst_N75694=0 jrl_N75694=0 lk_geographicMapCellPosition=0 lk_raceTrackGeographicMapCellType=0 lk_nonRoadGeographicMapCellPosition=0
     (( l_column = p_column ))
     (( l_row = p_row ))
     (( l_nonRoadGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() ))
@@ -126,27 +132,33 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
     (( l_geographicMapCellPosition = 0 ))
     (( l_raceTrackGeographicMapCellType = 0 ))
     (( l_index = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this)) ))
-    (( jfirst_N75693 = 1 ))
+    (( jfirst_N75694 = 1 ))
+    (( jrl_N75694 = jr_rdepth() ))
     while true; do
-        (( jfirst_N75693 = 0 ))
+        (( jr_rnext(jrl_N75694) ))
+        (( jfirst_N75694 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jr_aget(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), l_index) ))
+        (( l_geographicMapCellPosition = jr_lkeep(jr_aget(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), l_index), jrl_N75694, jrl_N75694, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+        (( lk_geographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition) ))
+        (( l_raceTrackGeographicMapCellType = jr_lkeep(jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition), jrl_N75694, jrl_N75694, l_raceTrackGeographicMapCellType, lk_raceTrackGeographicMapCellType) ))
+        (( lk_raceTrackGeographicMapCellType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jnot(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) && (jexc == 0)) )); then
-            (( l_nonRoadGeographicMapCellPosition = l_geographicMapCellPosition ))
+            (( l_nonRoadGeographicMapCellPosition = jr_lkeep(l_geographicMapCellPosition, jrl_N75694, jrl_N75694, l_nonRoadGeographicMapCellPosition, lk_nonRoadGeographicMapCellPosition) ))
+            (( lk_nonRoadGeographicMapCellPosition = jr_lktag ))
             break
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75694) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +184,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayer
 functions -M RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
 RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_randomGeographicMapCellPosition=0 l_dropCellPositionHistory=0 l_direction=0 l_objectCanBeNull=0 l_point=0 l_x=0 l_y=0 l_z=0 l_layerInterface=0 l_baseRaceTrackGeographicMap=0 l_list=0 l_geographicMapCellType=0 l_index2=0 jfirst_N77719=0
+    local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_randomGeographicMapCellPosition=0 l_dropCellPositionHistory=0 l_direction=0 l_objectCanBeNull=0 l_point=0 l_x=0 l_y=0 l_z=0 l_layerInterface=0 l_baseRaceTrackGeographicMap=0 l_list=0 l_geographicMapCellType=0 l_index2=0 jfirst_N77720=0 jrl_N77720=0 lk_geographicMapCellType=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_index = p_index ))
     (( l_geographicMapCellPosition = jm_get_1__hI__xint(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index) ))
@@ -243,22 +255,27 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManage
         fi
         (( l_geographicMapCellType = 0 ))
         (( l_index2 = jm_size_0(l_list) ))
-        (( jfirst_N77719 = 1 ))
+        (( jfirst_N77720 = 1 ))
+        (( jrl_N77720 = jr_rdepth() ))
         while true; do
-            (( jfirst_N77719 = 0 ))
+            (( jr_rnext(jrl_N77720) ))
+            (( jfirst_N77720 = 0 ))
             if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI__xint(l_list, l_index2)) ))
+            (( l_geographicMapCellType = jr_lkeep(jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI__xint(l_list, l_index2)), jrl_N77720, jrl_N77720, l_geographicMapCellType, lk_geographicMapCellType) ))
+            (( lk_geographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jm_isPath_1__hO__xGeographicMapCellType(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this), l_geographicMapCellType)) && (jexc == 0)) )); then
+                (( jr_rpopTo(jrl_N77720) ))
                 (( 0 )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77720) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

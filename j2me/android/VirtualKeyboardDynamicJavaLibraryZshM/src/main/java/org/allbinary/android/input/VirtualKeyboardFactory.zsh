@@ -25,7 +25,7 @@ functions -M VirtualKeyboardFactory__sget_virtualKeyboard 0 0
 VirtualKeyboardFactory__sset_virtualKeyboard() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VirtualKeyboardFactory__clinit() ))
-    (( VirtualKeyboardFactory__sv_virtualKeyboard = v ))
+    (( VirtualKeyboardFactory__sv_virtualKeyboard = jr_p0(v) ))
     (( v )); return
 }
 functions -M VirtualKeyboardFactory__sset_virtualKeyboard 1 1
@@ -35,7 +35,7 @@ VirtualKeyboardFactory__clinit() {
     fi
     (( VirtualKeyboardFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( VirtualKeyboardFactory__sv_virtualKeyboard = VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD() ))
+    (( VirtualKeyboardFactory__sv_virtualKeyboard = jr_p0(VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD()) ))
     (( 0 )); return
 }
 functions -M VirtualKeyboardFactory__clinit 0 0

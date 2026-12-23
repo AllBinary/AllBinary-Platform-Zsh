@@ -25,7 +25,7 @@ functions -M TextureAttributePointerVBOOpenGLProcessor__sget_instance 0 0
 TextureAttributePointerVBOOpenGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TextureAttributePointerVBOOpenGLProcessor__clinit() ))
-    (( TextureAttributePointerVBOOpenGLProcessor__sv_instance = v ))
+    (( TextureAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TextureAttributePointerVBOOpenGLProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ TextureAttributePointerVBOOpenGLProcessor__clinit() {
     fi
     (( TextureAttributePointerVBOOpenGLProcessor__sinit = 1 ))
     (( ObjectThreedOpenGLProcessor__clinit() ))
-    (( TextureAttributePointerVBOOpenGLProcessor__sv_instance = TextureAttributePointerVBOOpenGLProcessor__new_0() ))
+    (( TextureAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(TextureAttributePointerVBOOpenGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M TextureAttributePointerVBOOpenGLProcessor__clinit 0 0

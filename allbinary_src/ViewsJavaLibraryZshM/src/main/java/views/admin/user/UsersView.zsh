@@ -61,7 +61,7 @@ UsersView__new_1() {
 functions -M UsersView__new_1 1 1
 UsersView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_usersNode=0 l_size=0 l_index=0 jfirst_N73452=0 l_userInterface=0 l_node=0 l_e=0
+    local -i l_document=0 l_usersNode=0 l_size=0 l_index=0 jfirst_N73452=0 jrl_N73452=0 l_userInterface=0 l_node=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_usersNode = jm_createElement_1__hS(l_document, UsersData__sget_NAME()) ))
@@ -74,7 +74,9 @@ UsersView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N73452 = 1 ))
+        (( jrl_N73452 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73452) ))
             if (( (!jfirst_N73452) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -102,6 +104,7 @@ UsersView__m_toXmlNode_1__pO__xDocument() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N73452) ))
         if (( (jexc != 0) )); then
             break
         fi

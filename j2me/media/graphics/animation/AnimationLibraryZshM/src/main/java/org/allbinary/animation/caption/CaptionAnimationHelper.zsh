@@ -43,6 +43,12 @@ CaptionAnimationHelper__initFields() {
     (( 0 )); return
 }
 functions -M CaptionAnimationHelper__initFields 1 1
+CaptionAnimationHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CaptionAnimationHelper__oset_timeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M CaptionAnimationHelper__odrop 1 1
 CaptionAnimationHelper__init_5() {
     local -i this=${1/#$jMIN/$jMINX} p_captionAnimation=${2/#$jMIN/$jMINX} p_captionDx=${3/#$jMIN/$jMINX} p_captionDy=${4/#$jMIN/$jMINX} p_dx=${5/#$jMIN/$jMINX} p_dy=${6/#$jMIN/$jMINX}
     local -i l_captionAnimation=0 l_captionDx=0 l_captionDy=0 l_dx=0 l_dy=0
@@ -87,7 +93,7 @@ CaptionAnimationHelper__m_isShowing_0() {
 functions -M CaptionAnimationHelper__m_isShowing_0 1 1
 CaptionAnimationHelper__m_tick_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL__xlong(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(CaptionAnimationHelper__uget_timeHelper(this)) + jm_isTime_1__hL__xlong(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -112,7 +118,7 @@ CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor() {
         (( 0 )); return
     fi
     (( CaptionAnimationHelper__uset_animation(this, CaptionAnimationHelper__uget_captionAnimation(this)) ))
-    (( jm_setStartTimeTNT_0(CaptionAnimationHelper__uget_timeHelper(this)) ))
+    (( jr_opop(jr_opush(CaptionAnimationHelper__uget_timeHelper(this)) + jm_setStartTimeTNT_0(CaptionAnimationHelper__uget_timeHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

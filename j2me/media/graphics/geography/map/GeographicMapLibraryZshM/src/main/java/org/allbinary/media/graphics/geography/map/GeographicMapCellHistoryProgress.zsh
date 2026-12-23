@@ -79,7 +79,7 @@ GeographicMapCellHistoryProgress__m_init_0() {
 functions -M GeographicMapCellHistoryProgress__m_init_0 1 1
 GeographicMapCellHistoryProgress__m_isAnyProgress_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isProgressing=0 l_size=0 l_currentTotalVisited=0 l_totalVisited=0 l_index=0 jfirst_N67544=0
+    local -i l_isProgressing=0 l_size=0 l_currentTotalVisited=0 l_totalVisited=0 l_index=0 jfirst_N67544=0 jrl_N67544=0
     (( l_isProgressing = 0 ))
     (( l_size = jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this)) ))
     if (( (jexc != 0) )); then
@@ -89,7 +89,9 @@ GeographicMapCellHistoryProgress__m_isAnyProgress_0() {
     (( l_totalVisited = 0 ))
     (( l_index = 0 ))
     (( jfirst_N67544 = 1 ))
+    (( jrl_N67544 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67544) ))
         if (( (!jfirst_N67544) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -113,6 +115,7 @@ GeographicMapCellHistoryProgress__m_isAnyProgress_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67544) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

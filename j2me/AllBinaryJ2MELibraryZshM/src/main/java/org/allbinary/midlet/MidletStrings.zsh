@@ -26,7 +26,7 @@ functions -M MidletStrings__sget_instance 0 0
 MidletStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MidletStrings__clinit() ))
-    (( MidletStrings__sv_instance = v ))
+    (( MidletStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MidletStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ MidletStrings__clinit() {
     fi
     (( MidletStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( MidletStrings__sv_instance = MidletStrings__new_0() ))
+    (( MidletStrings__sv_instance = jr_p0(MidletStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M MidletStrings__clinit 0 0

@@ -25,7 +25,7 @@ functions -M ItemIndexPaintable__sget_instance 0 0
 ItemIndexPaintable__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ItemIndexPaintable__clinit() ))
-    (( ItemIndexPaintable__sv_instance = v ))
+    (( ItemIndexPaintable__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ItemIndexPaintable__sset_instance 1 1
@@ -35,7 +35,7 @@ ItemIndexPaintable__clinit() {
     fi
     (( ItemIndexPaintable__sinit = 1 ))
     (( Object__clinit() ))
-    (( ItemIndexPaintable__sv_instance = ItemIndexPaintable__new_0() ))
+    (( ItemIndexPaintable__sv_instance = jr_p0(ItemIndexPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M ItemIndexPaintable__clinit 0 0

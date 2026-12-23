@@ -26,7 +26,7 @@ functions -M TimedFireAI__sget_TIME 0 0
 TimedFireAI__sset_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimedFireAI__clinit() ))
-    (( TimedFireAI__sv_TIME = v ))
+    (( TimedFireAI__sv_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimedFireAI__sset_TIME 1 1
@@ -36,7 +36,7 @@ TimedFireAI__clinit() {
     fi
     (( TimedFireAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( TimedFireAI__sv_TIME = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
+    (( TimedFireAI__sv_TIME = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1)) ))
     (( 0 )); return
 }
 functions -M TimedFireAI__clinit 0 0

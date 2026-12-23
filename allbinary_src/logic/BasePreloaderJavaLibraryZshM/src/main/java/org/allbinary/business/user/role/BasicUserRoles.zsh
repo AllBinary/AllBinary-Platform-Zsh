@@ -26,7 +26,7 @@ functions -M BasicUserRoles__sget_instance 0 0
 BasicUserRoles__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicUserRoles__clinit() ))
-    (( BasicUserRoles__sv_instance = v ))
+    (( BasicUserRoles__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicUserRoles__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicUserRoles__clinit() {
     fi
     (( BasicUserRoles__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicUserRoles__sv_instance = BasicUserRoles__new_0() ))
+    (( BasicUserRoles__sv_instance = jr_p0(BasicUserRoles__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicUserRoles__clinit 0 0
@@ -77,7 +77,7 @@ BasicUserRoles__s_getInstance_0() {
 functions -M BasicUserRoles__s_getInstance_0 0 0
 BasicUserRoles__m_getRole_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_role=${2/#$jMIN/$jMINX}
-    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N66710=0 l_userRole=0
+    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N66710=0 jrl_N66710=0 l_userRole=0
     (( l_role = p_role ))
     (( l_roleVector = jm_getAll_0(this) ))
     if (( (jexc != 0) )); then
@@ -89,7 +89,9 @@ BasicUserRoles__m_getRole_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66710 = 1 ))
+    (( jrl_N66710 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66710) ))
         if (( (!jfirst_N66710) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -102,11 +104,12 @@ BasicUserRoles__m_getRole_1__pS() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) && (jexc == 0)) )); then
-            (( l_userRole )); return
+            (( jr_rret(l_userRole, jrl_N66710) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66710) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

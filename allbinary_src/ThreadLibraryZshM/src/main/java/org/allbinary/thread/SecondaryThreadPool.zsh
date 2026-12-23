@@ -25,7 +25,7 @@ functions -M SecondaryThreadPool__sget_instance 0 0
 SecondaryThreadPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SecondaryThreadPool__clinit() ))
-    (( SecondaryThreadPool__sv_instance = v ))
+    (( SecondaryThreadPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SecondaryThreadPool__sset_instance 1 1
@@ -35,7 +35,7 @@ SecondaryThreadPool__clinit() {
     fi
     (( SecondaryThreadPool__sinit = 1 ))
     (( ThreadPool__clinit() ))
-    (( SecondaryThreadPool__sv_instance = SecondaryThreadPool__new_3(jr_str(jr_lit(jls_14cfa054eace267f)), 1, ThreadPool__sget_NORMAL_PRIORITY()) ))
+    (( SecondaryThreadPool__sv_instance = jr_p0(SecondaryThreadPool__new_3(jr_str(jr_lit(jls_14cfa054eace267f)), 1, ThreadPool__sget_NORMAL_PRIORITY())) ))
     (( 0 )); return
 }
 functions -M SecondaryThreadPool__clinit 0 0

@@ -31,6 +31,12 @@ AffiliateUser__initFields() {
     (( 0 )); return
 }
 functions -M AffiliateUser__initFields 1 1
+AffiliateUser__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AffiliateUser__oset_affiliateSales(this, 0) ))
+    (( 0 )); return
+}
+functions -M AffiliateUser__odrop 1 1
 AffiliateUser__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( User__init_0(this) ))
@@ -38,7 +44,7 @@ AffiliateUser__init_0() {
         (( 0 )); return
     fi
     (( AffiliateUser__initFields(this) ))
-    (( AffiliateUser__uset_affiliateSales(this, AffiliateSales__new_0()) ))
+    (( AffiliateUser__oset_affiliateSales(this, AffiliateSales__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,7 +71,7 @@ AffiliateUser__init_1() {
         (( 0 )); return
     fi
     (( AffiliateUser__initFields(this) ))
-    (( AffiliateUser__uset_affiliateSales(this, AffiliateSales__new_0()) ))
+    (( AffiliateUser__oset_affiliateSales(this, AffiliateSales__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +118,7 @@ AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
 functions -M AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface 2 2
 AffiliateUser__m_isSessionValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_isValid_0(AffiliateUser__uget_affiliateSales(this)) )); return
+    (( jr_opop(jr_opush(AffiliateUser__uget_affiliateSales(this)) + jm_isValid_0(AffiliateUser__uget_affiliateSales(this))) )); return
     (( 0 )); return
 }
 functions -M AffiliateUser__m_isSessionValid_0 1 1

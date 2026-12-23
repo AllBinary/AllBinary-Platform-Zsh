@@ -25,7 +25,7 @@ functions -M URLGLOBALS__sget_urlGlobalsInterface 0 0
 URLGLOBALS__sset_urlGlobalsInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( URLGLOBALS__clinit() ))
-    (( URLGLOBALS__sv_urlGlobalsInterface = v ))
+    (( URLGLOBALS__sv_urlGlobalsInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M URLGLOBALS__sset_urlGlobalsInterface 1 1
@@ -35,7 +35,7 @@ URLGLOBALS__clinit() {
     fi
     (( URLGLOBALS__sinit = 1 ))
     (( Object__clinit() ))
-    (( URLGLOBALS__sv_urlGlobalsInterface = AppUrlGlobals__sget_NULL_APP_URL_GLOBALS() ))
+    (( URLGLOBALS__sv_urlGlobalsInterface = jr_p0(AppUrlGlobals__sget_NULL_APP_URL_GLOBALS()) ))
     (( 0 )); return
 }
 functions -M URLGLOBALS__clinit 0 0

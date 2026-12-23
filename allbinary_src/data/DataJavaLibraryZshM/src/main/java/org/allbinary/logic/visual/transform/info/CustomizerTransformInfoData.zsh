@@ -25,7 +25,7 @@ functions -M CustomizerTransformInfoData__sget_NAME 0 0
 CustomizerTransformInfoData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CustomizerTransformInfoData__clinit() ))
-    (( CustomizerTransformInfoData__sv_NAME = v ))
+    (( CustomizerTransformInfoData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M CustomizerTransformInfoData__sset_NAME 1 1
@@ -35,7 +35,7 @@ CustomizerTransformInfoData__clinit() {
     fi
     (( CustomizerTransformInfoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( CustomizerTransformInfoData__sv_NAME = jr_str(jr_lit(jls_44b1dff768ef17c1)) ))
+    (( CustomizerTransformInfoData__sv_NAME = jr_p0(jr_str(jr_lit(jls_44b1dff768ef17c1))) ))
     (( 0 )); return
 }
 functions -M CustomizerTransformInfoData__clinit 0 0

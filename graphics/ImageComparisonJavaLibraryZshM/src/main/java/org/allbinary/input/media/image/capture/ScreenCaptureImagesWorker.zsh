@@ -104,7 +104,7 @@ ScreenCaptureImagesWorker__m_setThread_1__pO__xThread() {
 functions -M ScreenCaptureImagesWorker__m_setThread_1__pO__xThread 2 2
 ScreenCaptureImagesWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_timeHelper=0 l_bufferedImage=0 l_frame=0 l_capturedImageEvent=0 l_e=0
+    local -i l_timeHelper=0 jrl_N70638=0 l_bufferedImage=0 l_frame=0 l_capturedImageEvent=0 l_e=0
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
@@ -118,7 +118,9 @@ ScreenCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N70638 = jr_rdepth() ))
         while (( (jt(ScreenCaptureImagesWorker__u_isRunning_0(this)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N70638) ))
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break
@@ -153,6 +155,7 @@ ScreenCaptureImagesWorker__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70638) ))
         if (( (jexc != 0) )); then
             break
         fi

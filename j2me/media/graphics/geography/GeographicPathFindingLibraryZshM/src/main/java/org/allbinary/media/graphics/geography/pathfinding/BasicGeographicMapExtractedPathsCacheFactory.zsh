@@ -12,7 +12,7 @@ functions -M BasicGeographicMapExtractedPathsCacheFactory__sget_instance 0 0
 BasicGeographicMapExtractedPathsCacheFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGeographicMapExtractedPathsCacheFactory__clinit() ))
-    (( BasicGeographicMapExtractedPathsCacheFactory__sv_instance = v ))
+    (( BasicGeographicMapExtractedPathsCacheFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGeographicMapExtractedPathsCacheFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ BasicGeographicMapExtractedPathsCacheFactory__clinit() {
     fi
     (( BasicGeographicMapExtractedPathsCacheFactory__sinit = 1 ))
     (( BaseBasicArrayListCache__clinit() ))
-    (( BasicGeographicMapExtractedPathsCacheFactory__sv_instance = BasicGeographicMapExtractedPathsCacheFactory__new_0() ))
+    (( BasicGeographicMapExtractedPathsCacheFactory__sv_instance = jr_p0(BasicGeographicMapExtractedPathsCacheFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicGeographicMapExtractedPathsCacheFactory__clinit 0 0
@@ -60,13 +60,15 @@ BasicGeographicMapExtractedPathsCacheFactory__new_0() {
 functions -M BasicGeographicMapExtractedPathsCacheFactory__new_0 0 0
 BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_maxConcurrentPaths=${2/#$jMIN/$jMINX} p_maxPaths=${3/#$jMIN/$jMINX}
-    local -i l_maxConcurrentPaths=0 l_maxPaths=0 l_index=0 jfirst_N66653=0
+    local -i l_maxConcurrentPaths=0 l_maxPaths=0 l_index=0 jfirst_N66653=0 jrl_N66653=0
     (( l_maxConcurrentPaths = p_maxConcurrentPaths ))
     (( l_maxPaths = p_maxPaths ))
     if (( jt(jb((l_maxConcurrentPaths != BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this)))) )); then
         (( l_index = l_maxConcurrentPaths ))
         (( jfirst_N66653 = 1 ))
+        (( jrl_N66653 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66653) ))
             if (( (!jfirst_N66653) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -79,6 +81,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66653) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -102,11 +105,13 @@ BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0() {
 functions -M BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 1 1
 BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N67120=0
+    local -i l_list=0 l_index=0 jfirst_N67120=0 jrl_N67120=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
     (( jfirst_N67120 = 1 ))
+    (( jrl_N67120 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67120) ))
         if (( (!jfirst_N67120) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -119,6 +124,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList()
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67120) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

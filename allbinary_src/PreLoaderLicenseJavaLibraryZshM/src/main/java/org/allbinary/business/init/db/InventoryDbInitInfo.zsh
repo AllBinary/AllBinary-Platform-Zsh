@@ -25,7 +25,7 @@ functions -M InventoryDbInitInfo__sget_INITFILE 0 0
 InventoryDbInitInfo__sset_INITFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventoryDbInitInfo__clinit() ))
-    (( InventoryDbInitInfo__sv_INITFILE = v ))
+    (( InventoryDbInitInfo__sv_INITFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventoryDbInitInfo__sset_INITFILE 1 1
@@ -35,7 +35,7 @@ InventoryDbInitInfo__clinit() {
     fi
     (( InventoryDbInitInfo__sinit = 1 ))
     (( DbInitInfo__clinit() ))
-    (( InventoryDbInitInfo__sv_INITFILE = jr_str(jr_lit(jls_1933d473a0883339)) ))
+    (( InventoryDbInitInfo__sv_INITFILE = jr_p0(jr_str(jr_lit(jls_1933d473a0883339))) ))
     (( 0 )); return
 }
 functions -M InventoryDbInitInfo__clinit 0 0

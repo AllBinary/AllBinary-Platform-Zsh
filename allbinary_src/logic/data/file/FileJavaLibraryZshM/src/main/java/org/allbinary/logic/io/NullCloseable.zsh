@@ -25,7 +25,7 @@ functions -M NullCloseable__sget_NULL_CLOSEABLE 0 0
 NullCloseable__sset_NULL_CLOSEABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullCloseable__clinit() ))
-    (( NullCloseable__sv_NULL_CLOSEABLE = v ))
+    (( NullCloseable__sv_NULL_CLOSEABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullCloseable__sset_NULL_CLOSEABLE 1 1
@@ -35,7 +35,7 @@ NullCloseable__clinit() {
     fi
     (( NullCloseable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullCloseable__sv_NULL_CLOSEABLE = NullCloseable__new_0() ))
+    (( NullCloseable__sv_NULL_CLOSEABLE = jr_p0(NullCloseable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullCloseable__clinit 0 0

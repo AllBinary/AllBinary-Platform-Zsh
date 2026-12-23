@@ -26,7 +26,7 @@ functions -M ImageArrayRotationUtil__sget_instance 0 0
 ImageArrayRotationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageArrayRotationUtil__clinit() ))
-    (( ImageArrayRotationUtil__sv_instance = v ))
+    (( ImageArrayRotationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageArrayRotationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageArrayRotationUtil__clinit() {
     fi
     (( ImageArrayRotationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageArrayRotationUtil__sv_instance = ImageArrayRotationUtil__new_0() ))
+    (( ImageArrayRotationUtil__sv_instance = jr_p0(ImageArrayRotationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageArrayRotationUtil__clinit 0 0
@@ -85,7 +85,7 @@ ImageArrayRotationUtil__s_getInstance_0() {
 functions -M ImageArrayRotationUtil__s_getInstance_0 0 0
 ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX} p_input=${3/#$jMIN/$jMINX} p_visitor=${4/#$jMIN/$jMINX}
-    local -i l_imageProcessorInput=0 l_input=0 l_visitor=0 l_totalAngle=0 l_generatedBufferedImage=0 l_bufferedImageArray=0 l_index=0 jfirst_N68542=0
+    local -i l_imageProcessorInput=0 l_input=0 l_visitor=0 l_totalAngle=0 l_generatedBufferedImage=0 l_bufferedImageArray=0 l_index=0 jfirst_N68542=0 jrl_N68542=0 lk_generatedBufferedImage=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
     (( l_input = p_input ))
     (( l_visitor = p_visitor ))
@@ -117,7 +117,9 @@ ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProc
     fi
     (( l_index = 0 ))
     (( jfirst_N68542 = 1 ))
+    (( jrl_N68542 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68542) ))
         if (( (!jfirst_N68542) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -129,7 +131,8 @@ ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProc
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_generatedBufferedImage = jm_getRotatedImage_2__hOI__xImage_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle)) ))
+        (( l_generatedBufferedImage = jr_lkeep(jm_getRotatedImage_2__hOI__xImage_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle)), jrl_N68542, jrl_N68542, l_generatedBufferedImage, lk_generatedBufferedImage) ))
+        (( lk_generatedBufferedImage = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,6 +141,7 @@ ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProc
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68542) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M GenericProfileActionScriptConditionData__sget_NAME 0 0
 GenericProfileActionScriptConditionData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptConditionData__clinit() ))
-    (( GenericProfileActionScriptConditionData__sv_NAME = v ))
+    (( GenericProfileActionScriptConditionData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptConditionData__sset_NAME 1 1
@@ -35,7 +35,7 @@ GenericProfileActionScriptConditionData__clinit() {
     fi
     (( GenericProfileActionScriptConditionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_c1aa87f6b5cf9ba4)) ))
+    (( GenericProfileActionScriptConditionData__sv_NAME = jr_p0(jr_str(jr_lit(jls_c1aa87f6b5cf9ba4))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionScriptConditionData__clinit 0 0

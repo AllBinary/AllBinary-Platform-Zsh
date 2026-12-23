@@ -62,7 +62,7 @@ StatesView__new_0() {
 functions -M StatesView__new_0 0 0
 StatesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_statesFile=0 l_lineReader=0 l_option=0 l_e=0
+    local -i l_document=0 l_node=0 l_statesFile=0 l_lineReader=0 jrl_N71540=0 l_option=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, StreetAddressData__sget_STATES()) ))
@@ -77,7 +77,9 @@ StatesView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N71540 = jr_rdepth() ))
         while (( (jt(jm_hasNext_0(l_lineReader)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N71540) ))
             (( l_option = jm_next_0(l_lineReader) ))
             if (( (jexc != 0) )); then
                 break
@@ -87,6 +89,7 @@ StatesView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71540) ))
         if (( (jexc != 0) )); then
             break
         fi

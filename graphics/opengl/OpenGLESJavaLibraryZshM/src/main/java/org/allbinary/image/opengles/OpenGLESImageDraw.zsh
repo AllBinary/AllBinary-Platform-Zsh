@@ -25,7 +25,7 @@ functions -M OpenGLESImageDraw__sget_instance 0 0
 OpenGLESImageDraw__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImageDraw__clinit() ))
-    (( OpenGLESImageDraw__sv_instance = v ))
+    (( OpenGLESImageDraw__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImageDraw__sset_instance 1 1
@@ -35,7 +35,7 @@ OpenGLESImageDraw__clinit() {
     fi
     (( OpenGLESImageDraw__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImageDraw__sv_instance = OpenGLESImageDraw__new_0() ))
+    (( OpenGLESImageDraw__sv_instance = jr_p0(OpenGLESImageDraw__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESImageDraw__clinit 0 0

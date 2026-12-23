@@ -26,7 +26,7 @@ functions -M GameLimitedCommandTextItemArrayFactory__sget_instance 0 0
 GameLimitedCommandTextItemArrayFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameLimitedCommandTextItemArrayFactory__clinit() ))
-    (( GameLimitedCommandTextItemArrayFactory__sv_instance = v ))
+    (( GameLimitedCommandTextItemArrayFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameLimitedCommandTextItemArrayFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameLimitedCommandTextItemArrayFactory__clinit() {
     fi
     (( GameLimitedCommandTextItemArrayFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameLimitedCommandTextItemArrayFactory__sv_instance = GameLimitedCommandTextItemArrayFactory__new_0() ))
+    (( GameLimitedCommandTextItemArrayFactory__sv_instance = jr_p0(GameLimitedCommandTextItemArrayFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameLimitedCommandTextItemArrayFactory__clinit 0 0

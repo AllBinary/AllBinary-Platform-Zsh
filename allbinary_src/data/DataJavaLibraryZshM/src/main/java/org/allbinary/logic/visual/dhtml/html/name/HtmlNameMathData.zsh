@@ -26,7 +26,7 @@ functions -M HtmlNameMathData__sget_instance 0 0
 HtmlNameMathData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HtmlNameMathData__clinit() ))
-    (( HtmlNameMathData__sv_instance = v ))
+    (( HtmlNameMathData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HtmlNameMathData__sset_instance 1 1
@@ -36,7 +36,7 @@ HtmlNameMathData__clinit() {
     fi
     (( HtmlNameMathData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HtmlNameMathData__sv_instance = HtmlNameMathData__new_0() ))
+    (( HtmlNameMathData__sv_instance = jr_p0(HtmlNameMathData__new_0()) ))
     (( 0 )); return
 }
 functions -M HtmlNameMathData__clinit 0 0

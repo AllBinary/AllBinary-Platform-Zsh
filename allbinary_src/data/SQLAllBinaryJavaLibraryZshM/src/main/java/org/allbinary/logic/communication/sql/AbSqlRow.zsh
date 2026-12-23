@@ -131,7 +131,7 @@ AbSqlRow__m_getValue_1__pS() {
 functions -M AbSqlRow__m_getValue_1__pS 2 2
 AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_updatedKeyValuePairs=${4/#$jMIN/$jMINX}
-    local -i l_key=0 l_value=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N72785=0 l_columnName=0 l_columnValue=0 l_sqlStatement=0 l_e=0
+    local -i l_key=0 l_value=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N72785=0 jrl_N72785=0 l_columnName=0 l_columnValue=0 l_sqlStatement=0 l_e=0
     (( l_key = p_key ))
     (( l_value = p_value ))
     (( l_updatedKeyValuePairs = p_updatedKeyValuePairs ))
@@ -162,7 +162,9 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
         fi
         (( l_i = 0 ))
         (( jfirst_N72785 = 1 ))
+        (( jrl_N72785 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72785) ))
             if (( (!jfirst_N72785) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -216,6 +218,7 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N72785) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -277,7 +280,7 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
 functions -M AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap 4 4
 AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_whereKeyValuePairs=${2/#$jMIN/$jMINX} p_updatedKeyValuePairs=${3/#$jMIN/$jMINX}
-    local -i l_whereKeyValuePairs=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N74687=0 l_columnName=0 l_columnValue=0 l_set=0 l_keyArray2=0 l_size2=0 jfirst_N75838=0 l_key=0 l_value=0 l_sqlStatement=0 l_e=0
+    local -i l_whereKeyValuePairs=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N74687=0 jrl_N74687=0 l_columnName=0 l_columnValue=0 l_set=0 l_keyArray2=0 l_size2=0 jfirst_N75838=0 jrl_N75838=0 l_key=0 l_value=0 l_sqlStatement=0 l_e=0
     (( l_whereKeyValuePairs = p_whereKeyValuePairs ))
     (( l_updatedKeyValuePairs = p_updatedKeyValuePairs ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -307,7 +310,9 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
         fi
         (( l_i = 0 ))
         (( jfirst_N74687 = 1 ))
+        (( jrl_N74687 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74687) ))
             if (( (!jfirst_N74687) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -369,6 +374,7 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N74687) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -390,7 +396,9 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
         fi
         (( l_i = 0 ))
         (( jfirst_N75838 = 1 ))
+        (( jrl_N75838 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75838) ))
             if (( (!jfirst_N75838) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -429,6 +437,7 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N75838) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -552,7 +561,7 @@ AbSqlRow__m_deleteWhere_2__pSS() {
 functions -M AbSqlRow__m_deleteWhere_2__pSS 3 3
 AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_keysAndValues=${2/#$jMIN/$jMINX}
-    local -i l_keysAndValues=0 l_stringBuffer=0 l_set=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N78354=0 l_key=0 l_value=0 l_sqlStatement=0 l_e=0
+    local -i l_keysAndValues=0 l_stringBuffer=0 l_set=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N78354=0 jrl_N78354=0 l_key=0 l_value=0 l_sqlStatement=0 l_e=0
     (( l_keysAndValues = p_keysAndValues ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -589,7 +598,9 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
         fi
         (( l_i = 0 ))
         (( jfirst_N78354 = 1 ))
+        (( jrl_N78354 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78354) ))
             if (( (!jfirst_N78354) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -628,6 +639,7 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N78354) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -669,7 +681,7 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
 functions -M AbSqlRow__m_deleteWhere_1__pO__xHashMap 2 2
 AbSqlRow__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
-    local -i l_values=0 l_stringBuffer=0 l_i=0 jfirst_N79628=0 l_value=0 l_sqlStatement=0 l_e=0
+    local -i l_values=0 l_stringBuffer=0 l_i=0 jfirst_N79628=0 jrl_N79628=0 l_value=0 l_sqlStatement=0 l_e=0
     (( l_values = p_values ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -690,7 +702,9 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
     while true; do
         (( l_i = 0 ))
         (( jfirst_N79628 = 1 ))
+        (( jrl_N79628 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79628) ))
             if (( (!jfirst_N79628) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -715,6 +729,7 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79628) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -772,7 +787,7 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
 functions -M AbSqlRow__m_insert_1__pO__xBasicArrayList 2 2
 AbSqlRow__m_getRow_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_keysAndValues=${2/#$jMIN/$jMINX}
-    local -i l_keysAndValues=0 l_stringBuffer=0 l_result=0 l_set=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N81258=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_columnCount=0 jfirst_N82273=0 l_columnName=0 l_field=0 l_e=0
+    local -i l_keysAndValues=0 l_stringBuffer=0 l_result=0 l_set=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N81258=0 jrl_N81258=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 jrl_N82170=0 lk_result=0 l_columnCount=0 jfirst_N82273=0 jrl_N82273=0 l_columnName=0 l_field=0 l_e=0
     (( l_keysAndValues = p_keysAndValues ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -806,7 +821,9 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
         fi
         (( l_index = 0 ))
         (( jfirst_N81258 = 1 ))
+        (( jrl_N81258 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N81258) ))
             if (( (!jfirst_N81258) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -845,6 +862,7 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N81258) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -868,8 +886,11 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N82170 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
+            (( jr_rnext(jrl_N82170) ))
+            (( l_result = jr_lkeep(jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result), jrl_N82170, jrl_N82170, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -879,7 +900,9 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
             fi
             (( l_index = 1 ))
             (( jfirst_N82273 = 1 ))
+            (( jrl_N82273 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N82273) ))
                 if (( (!jfirst_N82273) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -900,6 +923,7 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N82273) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -911,8 +935,9 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_result )); return
+            (( jr_rret(l_result, jrl_N82170) )); return
         done
+        (( jr_rpopTo(jrl_N82170) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -956,7 +981,7 @@ AbSqlRow__m_getRows_1__pO__xHashMap() {
 functions -M AbSqlRow__m_getRows_1__pO__xHashMap 2 2
 AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
     local -i this=${1/#$jMIN/$jMINX} p_keysAndValues=${2/#$jMIN/$jMINX} p_more=${3/#$jMIN/$jMINX}
-    local -i l_keysAndValues=0 l_more=0 l_stringBuffer=0 l_rows=0 l_set=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N83695=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_result=0 l_columnCount=0 jfirst_N84770=0 l_columnName=0 l_field=0 l_resultAsString=0 l_e=0
+    local -i l_keysAndValues=0 l_more=0 l_stringBuffer=0 l_rows=0 l_set=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N83695=0 jrl_N83695=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 jrl_N84645=0 l_result=0 l_columnCount=0 jfirst_N84770=0 jrl_N84770=0 l_columnName=0 l_field=0 l_resultAsString=0 l_e=0
     (( l_keysAndValues = p_keysAndValues ))
     (( l_more = p_more ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -994,7 +1019,9 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
         fi
         (( l_index = 0 ))
         (( jfirst_N83695 = 1 ))
+        (( jrl_N83695 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N83695) ))
             if (( (!jfirst_N83695) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -1033,6 +1060,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N83695) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1060,7 +1088,9 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N84645 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N84645) ))
             (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -1071,7 +1101,9 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
             fi
             (( l_index = 1 ))
             (( jfirst_N84770 = 1 ))
+            (( jrl_N84770 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N84770) ))
                 if (( (!jfirst_N84770) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -1092,6 +1124,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N84770) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1112,6 +1145,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N84645) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1139,7 +1173,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
 functions -M AbSqlRow__m_getRows_2__pOS__xHashMap_String 3 3
 AbSqlRow__m_getAllRows_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_rows=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_result=0 l_columnCount=0 l_index=0 jfirst_N86291=0 l_columnName=0 l_field=0 l_e=0
+    local -i l_stringBuffer=0 l_rows=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 jrl_N86173=0 l_result=0 l_columnCount=0 l_index=0 jfirst_N86291=0 jrl_N86291=0 l_columnName=0 l_field=0 l_e=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1177,7 +1211,9 @@ AbSqlRow__m_getAllRows_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N86173 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N86173) ))
             (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -1188,7 +1224,9 @@ AbSqlRow__m_getAllRows_0() {
             fi
             (( l_index = 1 ))
             (( jfirst_N86291 = 1 ))
+            (( jrl_N86291 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N86291) ))
                 if (( (!jfirst_N86291) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -1209,6 +1247,7 @@ AbSqlRow__m_getAllRows_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N86291) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1225,6 +1264,7 @@ AbSqlRow__m_getAllRows_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N86173) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1252,7 +1292,7 @@ AbSqlRow__m_getAllRows_0() {
 functions -M AbSqlRow__m_getAllRows_0 1 1
 AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_whereKeyValuePairs=${2/#$jMIN/$jMINX} p_betweenColumn=${3/#$jMIN/$jMINX} p_smallest=${4/#$jMIN/$jMINX} p_largest=${5/#$jMIN/$jMINX}
-    local -i l_whereKeyValuePairs=0 l_betweenColumn=0 l_smallest=0 l_largest=0 l_stringBuffer=0 l_rows=0 l_set=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N87530=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_result=0 l_columnNames=0 l_columnCount=0 l_columnName=0 l_field=0 jfirst_N89033=0 l_e=0
+    local -i l_whereKeyValuePairs=0 l_betweenColumn=0 l_smallest=0 l_largest=0 l_stringBuffer=0 l_rows=0 l_set=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N87530=0 jrl_N87530=0 lk_key=0 lk_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_result=0 l_columnNames=0 l_columnCount=0 l_columnName=0 l_field=0 jrl_N88902=0 lk_result=0 lk_columnNames=0 jfirst_N89033=0 jrl_N89033=0 lk_columnName=0 lk_field=0 l_e=0
     (( l_whereKeyValuePairs = p_whereKeyValuePairs ))
     (( l_betweenColumn = p_betweenColumn ))
     (( l_smallest = p_smallest ))
@@ -1294,7 +1334,9 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
         fi
         (( l_index = 0 ))
         (( jfirst_N87530 = 1 ))
+        (( jrl_N87530 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N87530) ))
             if (( (!jfirst_N87530) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -1302,11 +1344,13 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_key = jr_keep(jr_aget(l_keyArray, l_index), l_key) ))
+            (( l_key = jr_lkeep(jr_keep(jr_aget(l_keyArray, l_index), l_key), jrl_N87530, jrl_N87530, l_key, lk_key) ))
+            (( lk_key = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jr_keep(jm_get_1__hS(l_whereKeyValuePairs, l_key), l_value) ))
+            (( l_value = jr_lkeep(jr_keep(jm_get_1__hS(l_whereKeyValuePairs, l_key), l_value), jrl_N87530, jrl_N87530, l_value, lk_value) ))
+            (( lk_value = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1331,6 +1375,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N87530) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1395,12 +1440,16 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
         (( l_columnCount = 0 ))
         (( l_columnName = 0 ))
         (( l_field = 0 ))
+        (( jrl_N88902 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
+            (( jr_rnext(jrl_N88902) ))
+            (( l_result = jr_lkeep(jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result), jrl_N88902, jrl_N88902, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnNames = jr_keep(BasicArrayListD__new_0(), l_columnNames) ))
+            (( l_columnNames = jr_lkeep(jr_keep(BasicArrayListD__new_0(), l_columnNames), jrl_N88902, jrl_N88902, l_columnNames, lk_columnNames) ))
+            (( lk_columnNames = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1410,7 +1459,9 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             fi
             (( l_index = 1 ))
             (( jfirst_N89033 = 1 ))
+            (( jrl_N89033 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N89033) ))
                 if (( (!jfirst_N89033) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -1418,11 +1469,13 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
                 if (( (!jt(jb((l_index <= l_columnCount)))) )); then
                     break
                 fi
-                (( l_columnName = jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName) ))
+                (( l_columnName = jr_lkeep(jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName), jrl_N88902, jrl_N89033, l_columnName, lk_columnName) ))
+                (( lk_columnName = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field) ))
+                (( l_field = jr_lkeep(jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field), jrl_N88902, jrl_N89033, l_field, lk_field) ))
+                (( lk_field = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1431,6 +1484,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N89033) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1447,6 +1501,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N88902) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1474,7 +1529,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
 functions -M AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String 5 5
 AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_betweenColumn=${2/#$jMIN/$jMINX} p_smallest=${3/#$jMIN/$jMINX} p_largest=${4/#$jMIN/$jMINX}
-    local -i l_betweenColumn=0 l_smallest=0 l_largest=0 l_stringBuffer=0 l_rows=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_columnName=0 l_field=0 l_result=0 l_columnNames=0 l_columnCount=0 l_index=0 jfirst_N91145=0 l_e=0
+    local -i l_betweenColumn=0 l_smallest=0 l_largest=0 l_stringBuffer=0 l_rows=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_columnName=0 l_field=0 l_result=0 l_columnNames=0 l_columnCount=0 jrl_N91014=0 lk_result=0 lk_columnNames=0 l_index=0 jfirst_N91145=0 jrl_N91145=0 lk_columnName=0 lk_field=0 l_e=0
     (( l_betweenColumn = p_betweenColumn ))
     (( l_smallest = p_smallest ))
     (( l_largest = p_largest ))
@@ -1560,12 +1615,16 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
         (( l_result = 0 ))
         (( l_columnNames = 0 ))
         (( l_columnCount = 0 ))
+        (( jrl_N91014 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
+            (( jr_rnext(jrl_N91014) ))
+            (( l_result = jr_lkeep(jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result), jrl_N91014, jrl_N91014, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnNames = jr_keep(BasicArrayListD__new_0(), l_columnNames) ))
+            (( l_columnNames = jr_lkeep(jr_keep(BasicArrayListD__new_0(), l_columnNames), jrl_N91014, jrl_N91014, l_columnNames, lk_columnNames) ))
+            (( lk_columnNames = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1575,7 +1634,9 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
             fi
             (( l_index = 1 ))
             (( jfirst_N91145 = 1 ))
+            (( jrl_N91145 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N91145) ))
                 if (( (!jfirst_N91145) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -1583,11 +1644,13 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
                 if (( (!jt(jb((l_index <= l_columnCount)))) )); then
                     break
                 fi
-                (( l_columnName = jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName) ))
+                (( l_columnName = jr_lkeep(jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName), jrl_N91014, jrl_N91145, l_columnName, lk_columnName) ))
+                (( lk_columnName = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field) ))
+                (( l_field = jr_lkeep(jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field), jrl_N91014, jrl_N91145, l_field, lk_field) ))
+                (( lk_field = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1596,6 +1659,7 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N91145) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1612,6 +1676,7 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N91014) ))
         if (( (jexc != 0) )); then
             break
         fi

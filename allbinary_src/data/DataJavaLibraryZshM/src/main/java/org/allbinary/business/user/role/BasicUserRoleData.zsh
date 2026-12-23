@@ -25,7 +25,7 @@ functions -M BasicUserRoleData__sget_NAME 0 0
 BasicUserRoleData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicUserRoleData__clinit() ))
-    (( BasicUserRoleData__sv_NAME = v ))
+    (( BasicUserRoleData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicUserRoleData__sset_NAME 1 1
@@ -35,7 +35,7 @@ BasicUserRoleData__clinit() {
     fi
     (( BasicUserRoleData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicUserRoleData__sv_NAME = jr_str(jr_lit(jls_5590dcbbed06c8b8)) ))
+    (( BasicUserRoleData__sv_NAME = jr_p0(jr_str(jr_lit(jls_5590dcbbed06c8b8))) ))
     (( 0 )); return
 }
 functions -M BasicUserRoleData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M DisplayInfoSingleton__sget_SINGLETON 0 0
 DisplayInfoSingleton__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInfoSingleton__clinit() ))
-    (( DisplayInfoSingleton__sv_SINGLETON = v ))
+    (( DisplayInfoSingleton__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInfoSingleton__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ DisplayInfoSingleton__clinit() {
     fi
     (( DisplayInfoSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( DisplayInfoSingleton__sv_SINGLETON = DisplayInfoSingleton__new_0() ))
+    (( DisplayInfoSingleton__sv_SINGLETON = jr_p0(DisplayInfoSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M DisplayInfoSingleton__clinit 0 0
@@ -173,6 +173,12 @@ DisplayInfoSingleton__initFields() {
     (( 0 )); return
 }
 functions -M DisplayInfoSingleton__initFields 1 1
+DisplayInfoSingleton__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DisplayInfoSingleton__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M DisplayInfoSingleton__odrop 1 1
 DisplayInfoSingleton__s_getInstance_0() {
     (( DisplayInfoSingleton__clinit() ))
     (( DisplayInfoSingleton__sget_SINGLETON() )); return
@@ -181,7 +187,7 @@ DisplayInfoSingleton__s_getInstance_0() {
 functions -M DisplayInfoSingleton__s_getInstance_0 0 0
 DisplayInfoSingleton__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N79091=0
+    local -i l_size=0 l_index=0 jfirst_N79092=0 jrl_N79092=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -192,12 +198,14 @@ DisplayInfoSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79091 = 1 ))
+    (( jfirst_N79092 = 1 ))
+    (( jrl_N79092 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N79091) )); then
+        (( jr_rnext(jrl_N79092) ))
+        if (( (!jfirst_N79092) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79091 = 0 ))
+        (( jfirst_N79092 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -214,6 +222,7 @@ DisplayInfoSingleton__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79092) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -488,7 +497,7 @@ DisplayInfoSingleton__m_add_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(DisplayInfoSingleton__uget_list(this), l_reason) ))
+    (( jr_opop(jr_opush(DisplayInfoSingleton__uget_list(this)) + jm_add_1__hO__xAny(DisplayInfoSingleton__uget_list(this), l_reason)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -499,7 +508,7 @@ DisplayInfoSingleton__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        if (( (jt(jb((jm_size_0(DisplayInfoSingleton__uget_list(this)) > 0))) && (jexc == 0)) )); then
+        if (( (jt(jb((jr_opop(jr_opush(DisplayInfoSingleton__uget_list(this)) + jm_size_0(DisplayInfoSingleton__uget_list(this))) > 0))) && (jexc == 0)) )); then
             (( jm_processForced_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -507,7 +516,7 @@ DisplayInfoSingleton__m_process_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_clear_0(DisplayInfoSingleton__uget_list(this)) ))
+        (( jr_opop(jr_opush(DisplayInfoSingleton__uget_list(this)) + jm_clear_0(DisplayInfoSingleton__uget_list(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

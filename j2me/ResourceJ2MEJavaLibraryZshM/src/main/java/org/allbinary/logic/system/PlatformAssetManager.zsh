@@ -25,7 +25,7 @@ functions -M PlatformAssetManager__sget_instance 0 0
 PlatformAssetManager__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformAssetManager__clinit() ))
-    (( PlatformAssetManager__sv_instance = v ))
+    (( PlatformAssetManager__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformAssetManager__sset_instance 1 1
@@ -35,7 +35,7 @@ PlatformAssetManager__clinit() {
     fi
     (( PlatformAssetManager__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformAssetManager__sv_instance = PlatformAssetManager__new_0() ))
+    (( PlatformAssetManager__sv_instance = jr_p0(PlatformAssetManager__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformAssetManager__clinit 0 0

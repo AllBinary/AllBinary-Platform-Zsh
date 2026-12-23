@@ -43,6 +43,12 @@ BasketRequestHelper__initFields() {
     (( 0 )); return
 }
 functions -M BasketRequestHelper__initFields 1 1
+BasketRequestHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasketRequestHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M BasketRequestHelper__odrop 1 1
 BasketRequestHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_propertiesHashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_propertiesHashMap=0 l_pageContext=0 l_storeName=0
@@ -74,7 +80,7 @@ BasketRequestHelper__init_2() {
             (( 0 )); return
         fi
     fi
-    (( BasketRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_propertiesHashMap, l_pageContext)) ))
+    (( BasketRequestHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_propertiesHashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +121,7 @@ BasketRequestHelper__m_addItemToBasket_0() {
     local -i l_basket=0 l_e=0
     while true; do
         if (( jt(jb((jt(jb((BasketRequestHelper__uget_id(this) != 0))) && jt(jb((BasketRequestHelper__uget_num(this) != 0)))))) )); then
-            (( l_basket = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this))) ))
+            (( l_basket = jm_getBasket_0(jr_opop(jr_opush(BasketRequestHelper__uget_weblisketSession(this)) + jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -164,7 +170,7 @@ BasketRequestHelper__m_removeItemFromBasket_0() {
     local -i l_basket=0 l_e=0
     while true; do
         if (( jt(jb((BasketRequestHelper__uget_id(this) != 0))) )); then
-            (( l_basket = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this))) ))
+            (( l_basket = jm_getBasket_0(jr_opop(jr_opush(BasketRequestHelper__uget_weblisketSession(this)) + jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -207,7 +213,7 @@ BasketRequestHelper__m_adjustBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_basket=0 l_e=0
     while true; do
-        (( l_basket = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this))) ))
+        (( l_basket = jm_getBasket_0(jr_opop(jr_opush(BasketRequestHelper__uget_weblisketSession(this)) + jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi

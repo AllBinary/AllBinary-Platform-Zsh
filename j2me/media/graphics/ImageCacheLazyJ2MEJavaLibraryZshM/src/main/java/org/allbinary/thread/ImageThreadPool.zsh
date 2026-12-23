@@ -26,7 +26,7 @@ functions -M ImageThreadPool__sget_instance 0 0
 ImageThreadPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageThreadPool__clinit() ))
-    (( ImageThreadPool__sv_instance = v ))
+    (( ImageThreadPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageThreadPool__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageThreadPool__clinit() {
     fi
     (( ImageThreadPool__sinit = 1 ))
     (( ThreadPool__clinit() ))
-    (( ImageThreadPool__sv_instance = ImageThreadPool__new_3(jr_str(jr_lit(jls_58dba1839d4a8f0f)), 1, ThreadPool__sget_NORMAL_PRIORITY()) ))
+    (( ImageThreadPool__sv_instance = jr_p0(ImageThreadPool__new_3(jr_str(jr_lit(jls_58dba1839d4a8f0f)), 1, ThreadPool__sget_NORMAL_PRIORITY())) ))
     (( 0 )); return
 }
 functions -M ImageThreadPool__clinit 0 0

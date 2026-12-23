@@ -25,7 +25,7 @@ functions -M ImageCreationUtil__sget_instance 0 0
 ImageCreationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCreationUtil__clinit() ))
-    (( ImageCreationUtil__sv_instance = v ))
+    (( ImageCreationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCreationUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageCreationUtil__clinit() {
     fi
     (( ImageCreationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageCreationUtil__sv_instance = ImageCreationUtil__new_0() ))
+    (( ImageCreationUtil__sv_instance = jr_p0(ImageCreationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCreationUtil__clinit 0 0

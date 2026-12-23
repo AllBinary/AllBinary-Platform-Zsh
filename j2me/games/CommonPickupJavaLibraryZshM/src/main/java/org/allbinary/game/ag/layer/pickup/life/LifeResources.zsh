@@ -26,7 +26,7 @@ functions -M LifeResources__sget_SINGLETON 0 0
 LifeResources__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LifeResources__clinit() ))
-    (( LifeResources__sv_SINGLETON = v ))
+    (( LifeResources__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M LifeResources__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ LifeResources__clinit() {
     fi
     (( LifeResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( LifeResources__sv_SINGLETON = LifeResources__new_0() ))
+    (( LifeResources__sv_SINGLETON = jr_p0(LifeResources__new_0()) ))
     (( 0 )); return
 }
 functions -M LifeResources__clinit 0 0

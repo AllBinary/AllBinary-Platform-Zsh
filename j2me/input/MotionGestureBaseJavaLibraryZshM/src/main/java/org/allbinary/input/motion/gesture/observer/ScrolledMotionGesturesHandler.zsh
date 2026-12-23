@@ -25,7 +25,7 @@ functions -M ScrolledMotionGesturesHandler__sget_SINGLETON 0 0
 ScrolledMotionGesturesHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrolledMotionGesturesHandler__clinit() ))
-    (( ScrolledMotionGesturesHandler__sv_SINGLETON = v ))
+    (( ScrolledMotionGesturesHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrolledMotionGesturesHandler__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ ScrolledMotionGesturesHandler__clinit() {
     fi
     (( ScrolledMotionGesturesHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( ScrolledMotionGesturesHandler__sv_SINGLETON = ScrolledMotionGesturesHandler__new_0() ))
+    (( ScrolledMotionGesturesHandler__sv_SINGLETON = jr_p0(ScrolledMotionGesturesHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M ScrolledMotionGesturesHandler__clinit 0 0

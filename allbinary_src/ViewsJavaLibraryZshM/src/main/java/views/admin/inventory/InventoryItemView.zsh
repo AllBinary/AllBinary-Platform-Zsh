@@ -197,7 +197,7 @@ InventoryItemView__m_getFormData_0() {
 functions -M InventoryItemView__m_getFormData_0 1 1
 InventoryItemView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_downloadableItem=0 l_size=0 l_index=0 jfirst_N76891=0
+    local -i l_vector=0 l_downloadableItem=0 l_size=0 l_index=0 jfirst_N76891=0 jrl_N76891=0 lk_downloadableItem=0
     (( l_vector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -209,7 +209,9 @@ InventoryItemView__m_addDomNodeInterfaces_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76891 = 1 ))
+    (( jrl_N76891 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76891) ))
         if (( (!jfirst_N76891) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -217,7 +219,8 @@ InventoryItemView__m_addDomNodeInterfaces_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_downloadableItem = jm_get_1__hI__xint(InventoryItemView__uget_downloadableItemVector(this), l_index) ))
+        (( l_downloadableItem = jr_lkeep(jm_get_1__hI__xint(InventoryItemView__uget_downloadableItemVector(this), l_index), jrl_N76891, jrl_N76891, l_downloadableItem, lk_downloadableItem) ))
+        (( lk_downloadableItem = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -226,6 +229,7 @@ InventoryItemView__m_addDomNodeInterfaces_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76891) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -281,7 +285,7 @@ InventoryItemView__m_view_0() {
 functions -M InventoryItemView__m_view_0 1 1
 InventoryItemView__m_processImageFiles_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_fieldNameArray=0 l_size=0 l_index=0 jfirst_N77705=0 l_fieldName=0 l_storeFrontInterface=0 l_inventoryUploadMediaUtil=0 l_fileItem=0
+    local -i l_set=0 l_fieldNameArray=0 l_size=0 l_index=0 jfirst_N77705=0 jrl_N77705=0 l_fieldName=0 l_storeFrontInterface=0 l_inventoryUploadMediaUtil=0 l_fileItem=0
     (( l_set = jm_keySet_0(jm_getRequestHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -296,7 +300,9 @@ InventoryItemView__m_processImageFiles_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77705 = 1 ))
+    (( jrl_N77705 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77705) ))
         if (( (!jfirst_N77705) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -329,6 +335,7 @@ InventoryItemView__m_processImageFiles_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77705) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

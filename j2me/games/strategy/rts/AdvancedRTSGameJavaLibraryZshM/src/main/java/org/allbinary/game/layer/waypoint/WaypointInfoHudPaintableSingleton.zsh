@@ -25,7 +25,7 @@ functions -M WaypointInfoHudPaintableSingleton__sget_instance 0 0
 WaypointInfoHudPaintableSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WaypointInfoHudPaintableSingleton__clinit() ))
-    (( WaypointInfoHudPaintableSingleton__sv_instance = v ))
+    (( WaypointInfoHudPaintableSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WaypointInfoHudPaintableSingleton__sset_instance 1 1
@@ -35,7 +35,7 @@ WaypointInfoHudPaintableSingleton__clinit() {
     fi
     (( WaypointInfoHudPaintableSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( WaypointInfoHudPaintableSingleton__sv_instance = WaypointInfoHudPaintable__new_0() ))
+    (( WaypointInfoHudPaintableSingleton__sv_instance = jr_p0(WaypointInfoHudPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M WaypointInfoHudPaintableSingleton__clinit 0 0

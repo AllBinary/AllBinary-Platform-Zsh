@@ -25,7 +25,7 @@ functions -M EchoResponseTypeTwoData__sget_NAME 0 0
 EchoResponseTypeTwoData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EchoResponseTypeTwoData__clinit() ))
-    (( EchoResponseTypeTwoData__sv_NAME = v ))
+    (( EchoResponseTypeTwoData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M EchoResponseTypeTwoData__sset_NAME 1 1
@@ -35,7 +35,7 @@ EchoResponseTypeTwoData__clinit() {
     fi
     (( EchoResponseTypeTwoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( EchoResponseTypeTwoData__sv_NAME = jr_str(jr_lit(jls_5da2c613468a7dbb)) ))
+    (( EchoResponseTypeTwoData__sv_NAME = jr_p0(jr_str(jr_lit(jls_5da2c613468a7dbb))) ))
     (( 0 )); return
 }
 functions -M EchoResponseTypeTwoData__clinit 0 0

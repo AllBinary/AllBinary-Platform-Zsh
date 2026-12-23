@@ -26,7 +26,7 @@ functions -M SWTJOGLProcessor__sget_instance 0 0
 SWTJOGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SWTJOGLProcessor__clinit() ))
-    (( SWTJOGLProcessor__sv_instance = v ))
+    (( SWTJOGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SWTJOGLProcessor__sset_instance 1 1
@@ -36,7 +36,7 @@ SWTJOGLProcessor__clinit() {
     fi
     (( SWTJOGLProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( SWTJOGLProcessor__sv_instance = SWTJOGLProcessor__new_0() ))
+    (( SWTJOGLProcessor__sv_instance = jr_p0(SWTJOGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__clinit 0 0

@@ -26,7 +26,7 @@ functions -M InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME 0 0
 InputAutomationJFrame__sset_INPUTAUTOMATION_JFRAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationJFrame__clinit() ))
-    (( InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME = v ))
+    (( InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationJFrame__sset_INPUTAUTOMATION_JFRAME 1 1

@@ -26,7 +26,7 @@ functions -M ShaderUpdater__sget_instance 0 0
 ShaderUpdater__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShaderUpdater__clinit() ))
-    (( ShaderUpdater__sv_instance = v ))
+    (( ShaderUpdater__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShaderUpdater__sset_instance 1 1
@@ -36,7 +36,7 @@ ShaderUpdater__clinit() {
     fi
     (( ShaderUpdater__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShaderUpdater__sv_instance = ShaderUpdater__new_0() ))
+    (( ShaderUpdater__sv_instance = jr_p0(ShaderUpdater__new_0()) ))
     (( 0 )); return
 }
 functions -M ShaderUpdater__clinit 0 0

@@ -26,7 +26,7 @@ functions -M AllBinaryLayer__sget_NULL_ALLBINARY_LAYER 0 0
 AllBinaryLayer__sset_NULL_ALLBINARY_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryLayer__clinit() ))
-    (( AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = v ))
+    (( AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryLayer__sset_NULL_ALLBINARY_LAYER 1 1
@@ -39,7 +39,7 @@ functions -M AllBinaryLayer__sget_TYPE 0 0
 AllBinaryLayer__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryLayer__clinit() ))
-    (( AllBinaryLayer__sv_TYPE = v ))
+    (( AllBinaryLayer__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryLayer__sset_TYPE 1 1
@@ -49,8 +49,8 @@ AllBinaryLayer__clinit() {
     fi
     (( AllBinaryLayer__sinit = 1 ))
     (( Layer__clinit() ))
-    (( AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION()) ))
-    (( AllBinaryLayer__sv_TYPE = jr_str(jr_lit(jls_8fce18d83a9904b9)) ))
+    (( AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = jr_p0(AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION())) ))
+    (( AllBinaryLayer__sv_TYPE = jr_p0(jr_str(jr_lit(jls_8fce18d83a9904b9))) ))
     (( 0 )); return
 }
 functions -M AllBinaryLayer__clinit 0 0

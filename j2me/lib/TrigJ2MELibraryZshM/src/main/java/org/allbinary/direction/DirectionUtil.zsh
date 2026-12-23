@@ -26,7 +26,7 @@ functions -M DirectionUtil__sget_instance 0 0
 DirectionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DirectionUtil__clinit() ))
-    (( DirectionUtil__sv_instance = v ))
+    (( DirectionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DirectionUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ DirectionUtil__clinit() {
     fi
     (( DirectionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( DirectionUtil__sv_instance = DirectionUtil__new_0() ))
+    (( DirectionUtil__sv_instance = jr_p0(DirectionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M DirectionUtil__clinit 0 0
@@ -53,6 +53,13 @@ DirectionUtil__initFields() {
     (( 0 )); return
 }
 functions -M DirectionUtil__initFields 1 1
+DirectionUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DirectionUtil__oset_directionArray(this, 0) ))
+    (( DirectionUtil__oset_directionArray2(this, 0) ))
+    (( 0 )); return
+}
+functions -M DirectionUtil__odrop 1 1
 DirectionUtil__s_getInstance_0() {
     (( DirectionUtil__clinit() ))
     (( DirectionUtil__sget_instance() )); return

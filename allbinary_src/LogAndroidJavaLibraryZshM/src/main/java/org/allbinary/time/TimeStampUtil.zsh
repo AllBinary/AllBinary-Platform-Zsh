@@ -25,7 +25,7 @@ functions -M TimeStampUtil__sget_instance 0 0
 TimeStampUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeStampUtil__clinit() ))
-    (( TimeStampUtil__sv_instance = v ))
+    (( TimeStampUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeStampUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ TimeStampUtil__clinit() {
     fi
     (( TimeStampUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TimeStampUtil__sv_instance = TimeStampUtil__new_0() ))
+    (( TimeStampUtil__sv_instance = jr_p0(TimeStampUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TimeStampUtil__clinit 0 0

@@ -38,7 +38,7 @@ functions -M UserData__sget_NAME 0 0
 UserData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_NAME = v ))
+    (( UserData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_NAME 1 1
@@ -51,7 +51,7 @@ functions -M UserData__sget_USERNAME 0 0
 UserData__sset_USERNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_USERNAME = v ))
+    (( UserData__sv_USERNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_USERNAME 1 1
@@ -64,7 +64,7 @@ functions -M UserData__sget_PASSWORD 0 0
 UserData__sset_PASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_PASSWORD = v ))
+    (( UserData__sv_PASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_PASSWORD 1 1
@@ -77,7 +77,7 @@ functions -M UserData__sget_PREFIXNAME 0 0
 UserData__sset_PREFIXNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_PREFIXNAME = v ))
+    (( UserData__sv_PREFIXNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_PREFIXNAME 1 1
@@ -90,7 +90,7 @@ functions -M UserData__sget_FIRSTNAME 0 0
 UserData__sset_FIRSTNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_FIRSTNAME = v ))
+    (( UserData__sv_FIRSTNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_FIRSTNAME 1 1
@@ -103,7 +103,7 @@ functions -M UserData__sget_LASTNAME 0 0
 UserData__sset_LASTNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_LASTNAME = v ))
+    (( UserData__sv_LASTNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_LASTNAME 1 1
@@ -116,7 +116,7 @@ functions -M UserData__sget_MIDDLENAME 0 0
 UserData__sset_MIDDLENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_MIDDLENAME = v ))
+    (( UserData__sv_MIDDLENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_MIDDLENAME 1 1
@@ -129,7 +129,7 @@ functions -M UserData__sget_SUFFIXNAME 0 0
 UserData__sset_SUFFIXNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_SUFFIXNAME = v ))
+    (( UserData__sv_SUFFIXNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_SUFFIXNAME 1 1
@@ -142,7 +142,7 @@ functions -M UserData__sget_COMPANY 0 0
 UserData__sset_COMPANY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_COMPANY = v ))
+    (( UserData__sv_COMPANY = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_COMPANY 1 1
@@ -155,7 +155,7 @@ functions -M UserData__sget_POSITIONATCOMPANY 0 0
 UserData__sset_POSITIONATCOMPANY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_POSITIONATCOMPANY = v ))
+    (( UserData__sv_POSITIONATCOMPANY = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_POSITIONATCOMPANY 1 1
@@ -168,7 +168,7 @@ functions -M UserData__sget_MAINEMAIL 0 0
 UserData__sset_MAINEMAIL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_MAINEMAIL = v ))
+    (( UserData__sv_MAINEMAIL = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_MAINEMAIL 1 1
@@ -181,7 +181,7 @@ functions -M UserData__sget_SECONDARYEMAIL 0 0
 UserData__sset_SECONDARYEMAIL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_SECONDARYEMAIL = v ))
+    (( UserData__sv_SECONDARYEMAIL = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_SECONDARYEMAIL 1 1
@@ -194,7 +194,7 @@ functions -M UserData__sget_HOMEPHONE 0 0
 UserData__sset_HOMEPHONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_HOMEPHONE = v ))
+    (( UserData__sv_HOMEPHONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_HOMEPHONE 1 1
@@ -207,7 +207,7 @@ functions -M UserData__sget_CELLPHONE 0 0
 UserData__sset_CELLPHONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_CELLPHONE = v ))
+    (( UserData__sv_CELLPHONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_CELLPHONE 1 1
@@ -220,7 +220,7 @@ functions -M UserData__sget_WORKPHONE 0 0
 UserData__sset_WORKPHONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_WORKPHONE = v ))
+    (( UserData__sv_WORKPHONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_WORKPHONE 1 1
@@ -233,7 +233,7 @@ functions -M UserData__sget_OTHERCONTACT 0 0
 UserData__sset_OTHERCONTACT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_OTHERCONTACT = v ))
+    (( UserData__sv_OTHERCONTACT = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_OTHERCONTACT 1 1
@@ -246,7 +246,7 @@ functions -M UserData__sget_ELECTRONICDEVICE 0 0
 UserData__sset_ELECTRONICDEVICE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_ELECTRONICDEVICE = v ))
+    (( UserData__sv_ELECTRONICDEVICE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_ELECTRONICDEVICE 1 1
@@ -259,7 +259,7 @@ functions -M UserData__sget_FAX 0 0
 UserData__sset_FAX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_FAX = v ))
+    (( UserData__sv_FAX = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_FAX 1 1
@@ -272,7 +272,7 @@ functions -M UserData__sget_SECRET 0 0
 UserData__sset_SECRET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_SECRET = v ))
+    (( UserData__sv_SECRET = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_SECRET 1 1
@@ -285,7 +285,7 @@ functions -M UserData__sget_PERMISSIONS 0 0
 UserData__sset_PERMISSIONS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_PERMISSIONS = v ))
+    (( UserData__sv_PERMISSIONS = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_PERMISSIONS 1 1
@@ -298,7 +298,7 @@ functions -M UserData__sget_CONFIGURATION 0 0
 UserData__sset_CONFIGURATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserData__clinit() ))
-    (( UserData__sv_CONFIGURATION = v ))
+    (( UserData__sv_CONFIGURATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserData__sset_CONFIGURATION 1 1
@@ -309,27 +309,27 @@ UserData__clinit() {
     (( UserData__sinit = 1 ))
     (( Object__clinit() ))
     (( UserData__sv_MAXLEN = 250 ))
-    (( UserData__sv_NAME = jr_str(jr_lit(jls_23ebc886703398b5)) ))
-    (( UserData__sv_USERNAME = jr_str(jr_lit(jls_6df791c755189bc4)) ))
-    (( UserData__sv_PASSWORD = jr_str(jr_lit(jls_98c1063bca2bd300)) ))
-    (( UserData__sv_PREFIXNAME = jr_str(jr_lit(jls_22adc35c195972a6)) ))
-    (( UserData__sv_FIRSTNAME = jr_str(jr_lit(jls_9e6a198529844350)) ))
-    (( UserData__sv_LASTNAME = jr_str(jr_lit(jls_1fe667db112a5f90)) ))
-    (( UserData__sv_MIDDLENAME = jr_str(jr_lit(jls_37ab05088183d319)) ))
-    (( UserData__sv_SUFFIXNAME = jr_str(jr_lit(jls_8c32d9c6c3b14e11)) ))
-    (( UserData__sv_COMPANY = jr_str(jr_lit(jls_dec21b047c61b1b8)) ))
-    (( UserData__sv_POSITIONATCOMPANY = jr_str(jr_lit(jls_bc9ca3d2c1126e1c)) ))
-    (( UserData__sv_MAINEMAIL = jr_str(jr_lit(jls_d438a436f20a602c)) ))
-    (( UserData__sv_SECONDARYEMAIL = jr_str(jr_lit(jls_c0922c3a3a90e1ab)) ))
-    (( UserData__sv_HOMEPHONE = jr_str(jr_lit(jls_699f87e8972fa3d5)) ))
-    (( UserData__sv_CELLPHONE = jr_str(jr_lit(jls_14033514ce646b3a)) ))
-    (( UserData__sv_WORKPHONE = jr_str(jr_lit(jls_99304b4cf7b5f039)) ))
-    (( UserData__sv_OTHERCONTACT = jr_str(jr_lit(jls_5051f5bc6dbfa6f1)) ))
-    (( UserData__sv_ELECTRONICDEVICE = jr_str(jr_lit(jls_3fb27aa19ec5e6f7)) ))
-    (( UserData__sv_FAX = jr_str(jr_lit(jls_3f7a27d76edf5fae)) ))
-    (( UserData__sv_SECRET = jr_str(jr_lit(jls_d27a4bccaa386516)) ))
-    (( UserData__sv_PERMISSIONS = jr_str(jr_lit(jls_a9ad9fe5eccb4d3a)) ))
-    (( UserData__sv_CONFIGURATION = jr_str(jr_lit(jls_b33299f5db68f9bd)) ))
+    (( UserData__sv_NAME = jr_p0(jr_str(jr_lit(jls_23ebc886703398b5))) ))
+    (( UserData__sv_USERNAME = jr_p0(jr_str(jr_lit(jls_6df791c755189bc4))) ))
+    (( UserData__sv_PASSWORD = jr_p0(jr_str(jr_lit(jls_98c1063bca2bd300))) ))
+    (( UserData__sv_PREFIXNAME = jr_p0(jr_str(jr_lit(jls_22adc35c195972a6))) ))
+    (( UserData__sv_FIRSTNAME = jr_p0(jr_str(jr_lit(jls_9e6a198529844350))) ))
+    (( UserData__sv_LASTNAME = jr_p0(jr_str(jr_lit(jls_1fe667db112a5f90))) ))
+    (( UserData__sv_MIDDLENAME = jr_p0(jr_str(jr_lit(jls_37ab05088183d319))) ))
+    (( UserData__sv_SUFFIXNAME = jr_p0(jr_str(jr_lit(jls_8c32d9c6c3b14e11))) ))
+    (( UserData__sv_COMPANY = jr_p0(jr_str(jr_lit(jls_dec21b047c61b1b8))) ))
+    (( UserData__sv_POSITIONATCOMPANY = jr_p0(jr_str(jr_lit(jls_bc9ca3d2c1126e1c))) ))
+    (( UserData__sv_MAINEMAIL = jr_p0(jr_str(jr_lit(jls_d438a436f20a602c))) ))
+    (( UserData__sv_SECONDARYEMAIL = jr_p0(jr_str(jr_lit(jls_c0922c3a3a90e1ab))) ))
+    (( UserData__sv_HOMEPHONE = jr_p0(jr_str(jr_lit(jls_699f87e8972fa3d5))) ))
+    (( UserData__sv_CELLPHONE = jr_p0(jr_str(jr_lit(jls_14033514ce646b3a))) ))
+    (( UserData__sv_WORKPHONE = jr_p0(jr_str(jr_lit(jls_99304b4cf7b5f039))) ))
+    (( UserData__sv_OTHERCONTACT = jr_p0(jr_str(jr_lit(jls_5051f5bc6dbfa6f1))) ))
+    (( UserData__sv_ELECTRONICDEVICE = jr_p0(jr_str(jr_lit(jls_3fb27aa19ec5e6f7))) ))
+    (( UserData__sv_FAX = jr_p0(jr_str(jr_lit(jls_3f7a27d76edf5fae))) ))
+    (( UserData__sv_SECRET = jr_p0(jr_str(jr_lit(jls_d27a4bccaa386516))) ))
+    (( UserData__sv_PERMISSIONS = jr_p0(jr_str(jr_lit(jls_a9ad9fe5eccb4d3a))) ))
+    (( UserData__sv_CONFIGURATION = jr_p0(jr_str(jr_lit(jls_b33299f5db68f9bd))) ))
     (( 0 )); return
 }
 functions -M UserData__clinit 0 0

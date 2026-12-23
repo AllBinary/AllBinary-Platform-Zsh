@@ -26,7 +26,7 @@ functions -M FileExtensionData__sget_instance 0 0
 FileExtensionData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileExtensionData__clinit() ))
-    (( FileExtensionData__sv_instance = v ))
+    (( FileExtensionData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileExtensionData__sset_instance 1 1
@@ -36,7 +36,7 @@ FileExtensionData__clinit() {
     fi
     (( FileExtensionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileExtensionData__sv_instance = FileExtensionData__new_0() ))
+    (( FileExtensionData__sv_instance = jr_p0(FileExtensionData__new_0()) ))
     (( 0 )); return
 }
 functions -M FileExtensionData__clinit 0 0

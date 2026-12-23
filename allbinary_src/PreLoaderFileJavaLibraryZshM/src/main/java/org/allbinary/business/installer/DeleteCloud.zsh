@@ -58,7 +58,7 @@ DeleteCloud__new_0() {
 functions -M DeleteCloud__new_0 0 0
 DeleteCloud__m_delete_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_prePath=${2/#$jMIN/$jMINX} p_current=${3/#$jMIN/$jMINX} p_total=${4/#$jMIN/$jMINX}
-    local -i l_prePath=0 l_current=0 l_total=0 l_stringBuffer=0 l_path=0 l_file=0 l_fileBasicArrayList=0 l_size=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N70476=0 l_e=0
+    local -i l_prePath=0 l_current=0 l_total=0 l_stringBuffer=0 l_path=0 l_file=0 l_fileBasicArrayList=0 l_size=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N70476=0 jrl_N70476=0 lk_nextFile=0 l_e=0
     (( l_prePath = p_prePath ))
     (( l_current = p_current ))
     (( l_total = p_total ))
@@ -144,7 +144,9 @@ DeleteCloud__m_delete_3__pSII() {
             (( l_nextFile = 0 ))
             (( l_index = l_start ))
             (( jfirst_N70476 = 1 ))
+            (( jrl_N70476 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N70476) ))
                 if (( (!jfirst_N70476) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -152,7 +154,8 @@ DeleteCloud__m_delete_3__pSII() {
                 if (( (!jt(jb((l_index < l_end)))) )); then
                     break
                 fi
-                (( l_nextFile = jr_keep(jm_get_1__hI__xint(l_fileBasicArrayList, l_index), l_nextFile) ))
+                (( l_nextFile = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_fileBasicArrayList, l_index), l_nextFile), jrl_N70476, jrl_N70476, l_nextFile, lk_nextFile) ))
+                (( lk_nextFile = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -175,6 +178,7 @@ DeleteCloud__m_delete_3__pSII() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N70476) ))
             if (( (jexc != 0) )); then
                 break
             fi

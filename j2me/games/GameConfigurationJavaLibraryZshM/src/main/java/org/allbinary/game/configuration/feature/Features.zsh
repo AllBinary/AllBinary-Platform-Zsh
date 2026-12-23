@@ -26,7 +26,7 @@ functions -M Features__sget_SINGLETON 0 0
 Features__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Features__clinit() ))
-    (( Features__sv_SINGLETON = v ))
+    (( Features__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M Features__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ Features__clinit() {
     fi
     (( Features__sinit = 1 ))
     (( Object__clinit() ))
-    (( Features__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( Features__sv_SINGLETON = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M Features__clinit 0 0
@@ -53,6 +53,13 @@ Features__initFields() {
     (( 0 )); return
 }
 functions -M Features__initFields 1 1
+Features__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Features__oset_list(this, 0) ))
+    (( Features__oset_defaultList(this, 0) ))
+    (( 0 )); return
+}
+functions -M Features__odrop 1 1
 Features__s_getInstance_0() {
     (( Features__clinit() ))
     if (( (jt(jb((Features__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -74,11 +81,11 @@ Features__init_0() {
         (( 0 )); return
     fi
     (( Features__initFields(this) ))
-    (( Features__uset_list(this, BasicArrayListD__new_0()) ))
+    (( Features__oset_list(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Features__uset_defaultList(this, BasicArrayListD__new_0()) ))
+    (( Features__oset_defaultList(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,8 +115,8 @@ Features__m_addDefault_1__pO__xFeature() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_contains_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature) ))
+    if (( (jt(jnot(jr_opop(jr_opush(Features__uget_defaultList(this)) + jm_contains_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(Features__uget_defaultList(this)) + jm_add_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -123,12 +130,12 @@ Features__m_add_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jr_opop(jr_opush(Features__uget_list(this)) + jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature)))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(Features__uget_list(this), l_gameFeature) ))
+        (( jr_opop(jr_opush(Features__uget_list(this)) + jm_add_1__hO__xAny(Features__uget_list(this), l_gameFeature)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,7 +161,7 @@ Features__m_removeDefault_1__pO__xFeature() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature) ))
+    (( jr_opop(jr_opush(Features__uget_defaultList(this)) + jm_remove_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,12 +172,12 @@ Features__m_remove_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    if (( (jt(jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature)) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(Features__uget_list(this)) + jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hO__xAny(Features__uget_list(this), l_gameFeature) ))
+        (( jr_opop(jr_opush(Features__uget_list(this)) + jm_remove_1__hO__xAny(Features__uget_list(this), l_gameFeature)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -293,7 +300,7 @@ Features__m_isDefault_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    (( jm_contains_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature) )); return
+    (( jr_opop(jr_opush(Features__uget_defaultList(this)) + jm_contains_1__hO__xAny(Features__uget_defaultList(this), l_gameFeature)) )); return
     (( 0 )); return
 }
 functions -M Features__m_isDefault_1__pO__xFeature 2 2
@@ -301,7 +308,7 @@ Features__m_isFeature_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    (( jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature) )); return
+    (( jr_opop(jr_opush(Features__uget_list(this)) + jm_contains_1__hO__xAny(Features__uget_list(this), l_gameFeature)) )); return
     (( 0 )); return
 }
 functions -M Features__m_isFeature_1__pO__xFeature 2 2

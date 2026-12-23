@@ -26,7 +26,7 @@ functions -M PaymentProcessorInterfaceFactory__sget_instance 0 0
 PaymentProcessorInterfaceFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentProcessorInterfaceFactory__clinit() ))
-    (( PaymentProcessorInterfaceFactory__sv_instance = v ))
+    (( PaymentProcessorInterfaceFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentProcessorInterfaceFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PaymentProcessorInterfaceFactory__clinit() {
     fi
     (( PaymentProcessorInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentProcessorInterfaceFactory__sv_instance = PaymentProcessorInterfaceFactory__new_0() ))
+    (( PaymentProcessorInterfaceFactory__sv_instance = jr_p0(PaymentProcessorInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PaymentProcessorInterfaceFactory__clinit 0 0

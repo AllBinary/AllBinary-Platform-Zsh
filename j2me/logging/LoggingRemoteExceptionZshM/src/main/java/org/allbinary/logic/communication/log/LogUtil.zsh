@@ -26,7 +26,7 @@ functions -M LogUtil__sget_instance 0 0
 LogUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogUtil__clinit() ))
-    (( LogUtil__sv_instance = v ))
+    (( LogUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ LogUtil__clinit() {
     fi
     (( LogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogUtil__sv_instance = LogUtil__new_0() ))
+    (( LogUtil__sv_instance = jr_p0(LogUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LogUtil__clinit 0 0
@@ -61,6 +61,12 @@ LogUtil__initFields() {
     (( 0 )); return
 }
 functions -M LogUtil__initFields 1 1
+LogUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LogUtil__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M LogUtil__odrop 1 1
 LogUtil__s_getInstance_0() {
     (( LogUtil__clinit() ))
     (( LogUtil__sget_instance() )); return
@@ -154,7 +160,7 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jb((jt(LogUtil__uget_isFirstException(this)) || jt(jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this)))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(LogUtil__uget_isFirstException(this)) || jt(jr_opop(jr_opush(LogUtil__uget_timeDelayHelper(this)) + jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this))))))) && (jexc == 0)) )); then
             (( l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return

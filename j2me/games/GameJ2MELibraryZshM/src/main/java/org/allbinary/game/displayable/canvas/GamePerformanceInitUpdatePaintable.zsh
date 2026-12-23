@@ -106,7 +106,7 @@ GamePerformanceInitUpdatePaintable__m_update_0() {
 functions -M GamePerformanceInitUpdatePaintable__m_update_0 1 1
 GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_charArray=0 l_charArray2=0 l_size2=0 l_size3=0 l_size=0 l_index=0 jfirst_N71426=0
+    local -i l_graphics=0 l_charArray=0 l_charArray2=0 l_size2=0 l_size3=0 l_size=0 l_index=0 jfirst_N71426=0 jrl_N71426=0 lk_charArray=0 lk_charArray2=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -126,7 +126,9 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
     fi
     (( l_index = l_size ))
     (( jfirst_N71426 = 1 ))
+    (( jrl_N71426 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71426) ))
         if (( (!jfirst_N71426) )); then
             (( l_index = ji((l_index - 2)) ))
         fi
@@ -134,11 +136,13 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index) ))
+        (( l_charArray = jr_lkeep(jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index), jrl_N71426, jrl_N71426, l_charArray, lk_charArray) ))
+        (( lk_charArray = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_charArray2 = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), ji((l_index + 1))) ))
+        (( l_charArray2 = jr_lkeep(jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), ji((l_index + 1))), jrl_N71426, jrl_N71426, l_charArray2, lk_charArray2) ))
+        (( lk_charArray2 = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,6 +163,7 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71426) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

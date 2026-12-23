@@ -26,7 +26,7 @@ functions -M PathUtil__sget_instance 0 0
 PathUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathUtil__clinit() ))
-    (( PathUtil__sv_instance = v ))
+    (( PathUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PathUtil__clinit() {
     fi
     (( PathUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathUtil__sv_instance = PathUtil__new_0() ))
+    (( PathUtil__sv_instance = jr_p0(PathUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PathUtil__clinit 0 0

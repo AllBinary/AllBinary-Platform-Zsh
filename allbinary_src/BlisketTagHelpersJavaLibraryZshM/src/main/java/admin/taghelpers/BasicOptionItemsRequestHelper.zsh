@@ -39,6 +39,13 @@ BasicOptionItemsRequestHelper__initFields() {
     (( 0 )); return
 }
 functions -M BasicOptionItemsRequestHelper__initFields 1 1
+BasicOptionItemsRequestHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasicOptionItemsRequestHelper__oset_optionItem(this, 0) ))
+    (( BasicOptionItemsRequestHelper__oset_optionValue(this, 0) ))
+    (( 0 )); return
+}
+functions -M BasicOptionItemsRequestHelper__odrop 1 1
 BasicOptionItemsRequestHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -74,11 +81,11 @@ BasicOptionItemsRequestHelper__new_2() {
 functions -M BasicOptionItemsRequestHelper__new_2 2 2
 BasicOptionItemsRequestHelper__m_getFormData_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( BasicOptionItemsRequestHelper__uset_optionItem(this, BasicArrayListD__new_0()) ))
+    (( BasicOptionItemsRequestHelper__oset_optionItem(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicOptionItemsRequestHelper__uset_optionValue(this, BasicArrayListD__new_0()) ))
+    (( BasicOptionItemsRequestHelper__oset_optionValue(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,75 +105,75 @@ BasicOptionItemsRequestHelper__m_getFormData_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionItem(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE())) ))
+    (( jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_add_1__hO__xAny(BasicOptionItemsRequestHelper__uget_optionValue(this), jm_getParameter_1__hS(BasicOptionItemsRequestHelper__uget_request(this), BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -192,75 +199,75 @@ BasicOptionItemsRequestHelper__m_getHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 0)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 0)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 1)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 1)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 2)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 2)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 3)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 3)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 4)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 4)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 5)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 5)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 6)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 6)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 7)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 7)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 8)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), 8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 8)) ))
+    (( jm_put_2__hSO__xString_Object(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), 8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -282,7 +289,7 @@ BasicOptionItemsRequestHelper__m_getHashMap_0() {
 functions -M BasicOptionItemsRequestHelper__m_getHashMap_0 1 1
 BasicOptionItemsRequestHelper__m_insert_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_calendar=0 l_time=0 l_values=0 l_size=0 l_index=0 jfirst_N75954=0 l_success=0 l_e=0 l_error=0
+    local -i l_calendar=0 l_time=0 l_values=0 l_size=0 l_index=0 jfirst_N75994=0 jrl_N75994=0 l_success=0 l_e=0 l_error=0
     while true; do
         (( l_calendar = Calendar__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -300,29 +307,32 @@ BasicOptionItemsRequestHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_size = jm_size_0(BasicOptionItemsRequestHelper__uget_optionValue(this)) ))
+        (( l_size = jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_size_0(BasicOptionItemsRequestHelper__uget_optionValue(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75954 = 1 ))
+        (( jfirst_N75994 = 1 ))
+        (( jrl_N75994 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N75954) )); then
+            (( jr_rnext(jrl_N75994) ))
+            if (( (!jfirst_N75994) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75954 = 0 ))
+            (( jfirst_N75994 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_add_1__hO__xAny(l_values, jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index)) ))
+            (( jm_add_1__hO__xAny(l_values, jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionValue(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xAny(l_values, jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index)) ))
+            (( jm_add_1__hO__xAny(l_values, jr_opop(jr_opush(BasicOptionItemsRequestHelper__uget_optionItem(this)) + jm_get_1__hI__xint(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75994) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -26,7 +26,7 @@ functions -M ImageComparisonResultCacheSingleton__sget_cacheInterface 0 0
 ImageComparisonResultCacheSingleton__sset_cacheInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageComparisonResultCacheSingleton__clinit() ))
-    (( ImageComparisonResultCacheSingleton__sv_cacheInterface = v ))
+    (( ImageComparisonResultCacheSingleton__sv_cacheInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageComparisonResultCacheSingleton__sset_cacheInterface 1 1
@@ -37,7 +37,7 @@ ImageComparisonResultCacheSingleton__clinit() {
     fi
     (( ImageComparisonResultCacheSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageComparisonResultCacheSingleton__sv_cacheInterface = 0 ))
+    (( ImageComparisonResultCacheSingleton__sv_cacheInterface = jr_p0(0) ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return

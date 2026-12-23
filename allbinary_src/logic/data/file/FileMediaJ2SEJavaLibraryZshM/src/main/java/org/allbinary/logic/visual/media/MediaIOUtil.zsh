@@ -11,7 +11,7 @@ functions -M MediaIOUtil__sget_instance 0 0
 MediaIOUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaIOUtil__clinit() ))
-    (( MediaIOUtil__sv_instance = v ))
+    (( MediaIOUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaIOUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ MediaIOUtil__clinit() {
     fi
     (( MediaIOUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaIOUtil__sv_instance = MediaIOUtil__new_0() ))
+    (( MediaIOUtil__sv_instance = jr_p0(MediaIOUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MediaIOUtil__clinit 0 0

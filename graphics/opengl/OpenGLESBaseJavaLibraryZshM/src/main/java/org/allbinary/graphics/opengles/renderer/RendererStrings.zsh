@@ -26,7 +26,7 @@ functions -M RendererStrings__sget_instance 0 0
 RendererStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RendererStrings__clinit() ))
-    (( RendererStrings__sv_instance = v ))
+    (( RendererStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RendererStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ RendererStrings__clinit() {
     fi
     (( RendererStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( RendererStrings__sv_instance = RendererStrings__new_0() ))
+    (( RendererStrings__sv_instance = jr_p0(RendererStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M RendererStrings__clinit 0 0

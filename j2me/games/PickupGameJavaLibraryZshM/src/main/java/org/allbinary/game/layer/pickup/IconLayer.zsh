@@ -26,7 +26,7 @@ functions -M IconLayer__sget_NULL_ICON_LAYER 0 0
 IconLayer__sset_NULL_ICON_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( IconLayer__clinit() ))
-    (( IconLayer__sv_NULL_ICON_LAYER = v ))
+    (( IconLayer__sv_NULL_ICON_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M IconLayer__sset_NULL_ICON_LAYER 1 1
@@ -36,7 +36,7 @@ IconLayer__clinit() {
     fi
     (( IconLayer__sinit = 1 ))
     (( AllBinaryLayer__clinit() ))
-    (( IconLayer__sv_NULL_ICON_LAYER = IconLayer__new_3(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0) ))
+    (( IconLayer__sv_NULL_ICON_LAYER = jr_p0(IconLayer__new_3(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0)) ))
     (( 0 )); return
 }
 functions -M IconLayer__clinit 0 0

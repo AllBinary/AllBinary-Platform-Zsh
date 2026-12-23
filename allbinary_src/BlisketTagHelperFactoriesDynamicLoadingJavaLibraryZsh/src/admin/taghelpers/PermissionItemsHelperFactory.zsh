@@ -25,7 +25,7 @@ functions -M PermissionItemsHelperFactory__sget_CLASSNAME 0 0
 PermissionItemsHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemsHelperFactory__clinit() ))
-    (( PermissionItemsHelperFactory__sv_CLASSNAME = v ))
+    (( PermissionItemsHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemsHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M PermissionItemsHelperFactory__sget_FACTORYNAME 0 0
 PermissionItemsHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemsHelperFactory__clinit() ))
-    (( PermissionItemsHelperFactory__sv_FACTORYNAME = v ))
+    (( PermissionItemsHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemsHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ PermissionItemsHelperFactory__clinit() {
     fi
     (( PermissionItemsHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PermissionItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_3b3ab841b67e3abb)) ))
-    (( PermissionItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_125df7c89a83d0bd)) ))
+    (( PermissionItemsHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_3b3ab841b67e3abb))) ))
+    (( PermissionItemsHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_125df7c89a83d0bd))) ))
     (( 0 )); return
 }
 functions -M PermissionItemsHelperFactory__clinit 0 0

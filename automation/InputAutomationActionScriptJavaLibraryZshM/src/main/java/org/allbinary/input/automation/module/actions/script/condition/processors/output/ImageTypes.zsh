@@ -58,7 +58,7 @@ ImageTypes__new_0() {
 functions -M ImageTypes__new_0 0 0
 ImageTypes__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N69833=0 l_childNode=0 l_nextImageTypeString=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N69833=0 jrl_N69833=0 l_childNode=0 l_nextImageTypeString=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -71,7 +71,9 @@ ImageTypes__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69833 = 1 ))
+    (( jrl_N69833 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69833) ))
         if (( (!jfirst_N69833) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -101,6 +103,7 @@ ImageTypes__init_1() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N69833) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,7 +124,7 @@ ImageTypes__new_1() {
 functions -M ImageTypes__new_1 1 1
 ImageTypes__s_valueOf_1__pA() {
     local -i p_anyType=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N70325=0 l_imageType=0
+    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N70325=0 jrl_N70325=0 l_imageType=0
     (( ImageTypes__clinit() ))
     (( l_anyType = p_anyType ))
     (( l_imageTypes = ImageTypes__new_0() ))
@@ -130,7 +133,9 @@ ImageTypes__s_valueOf_1__pA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70325 = 1 ))
+    (( jrl_N70325 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70325) ))
         if (( (!jfirst_N70325) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -147,6 +152,7 @@ ImageTypes__s_valueOf_1__pA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70325) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -162,7 +168,7 @@ ImageTypes__m_getVector_0() {
 functions -M ImageTypes__m_getVector_0 1 1
 ImageTypes__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N70822=0 l_imageType=0
+    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N70822=0 jrl_N70822=0 l_imageType=0
     (( l_document = p_document ))
     (( l_newNode = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES()) ))
     if (( (jexc != 0) )); then
@@ -174,7 +180,9 @@ ImageTypes__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70822 = 1 ))
+    (( jrl_N70822 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70822) ))
         if (( (!jfirst_N70822) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -191,6 +199,7 @@ ImageTypes__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70822) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -200,7 +209,7 @@ ImageTypes__m_toXmlNode_1__pO__xDocument() {
 functions -M ImageTypes__m_toXmlNode_1__pO__xDocument 2 2
 ImageTypes__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71306=0 l_imageType=0
+    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71306=0 jrl_N71306=0 l_imageType=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -215,7 +224,9 @@ ImageTypes__m_toString_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71306 = 1 ))
+    (( jrl_N71306 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71306) ))
         if (( (!jfirst_N71306) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -238,6 +249,7 @@ ImageTypes__m_toString_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71306) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

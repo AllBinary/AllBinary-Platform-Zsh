@@ -25,7 +25,7 @@ functions -M SimulatedBuildingPropertiesFactory__sget_instanceC 0 0
 SimulatedBuildingPropertiesFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SimulatedBuildingPropertiesFactory__clinit() ))
-    (( SimulatedBuildingPropertiesFactory__sv_instanceC = v ))
+    (( SimulatedBuildingPropertiesFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M SimulatedBuildingPropertiesFactory__sset_instanceC 1 1
@@ -35,7 +35,7 @@ SimulatedBuildingPropertiesFactory__clinit() {
     fi
     (( SimulatedBuildingPropertiesFactory__sinit = 1 ))
     (( BuildingPropertiesFactory__clinit() ))
-    (( SimulatedBuildingPropertiesFactory__sv_instanceC = SimulatedBuildingPropertiesFactory__new_0() ))
+    (( SimulatedBuildingPropertiesFactory__sv_instanceC = jr_p0(SimulatedBuildingPropertiesFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SimulatedBuildingPropertiesFactory__clinit 0 0

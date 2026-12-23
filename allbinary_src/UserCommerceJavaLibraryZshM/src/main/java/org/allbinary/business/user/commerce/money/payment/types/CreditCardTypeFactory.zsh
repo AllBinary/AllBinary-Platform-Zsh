@@ -26,7 +26,7 @@ functions -M CreditCardTypeFactory__sget_instance 0 0
 CreditCardTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CreditCardTypeFactory__clinit() ))
-    (( CreditCardTypeFactory__sv_instance = v ))
+    (( CreditCardTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CreditCardTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CreditCardTypeFactory__clinit() {
     fi
     (( CreditCardTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CreditCardTypeFactory__sv_instance = CreditCardTypeFactory__new_0() ))
+    (( CreditCardTypeFactory__sv_instance = jr_p0(CreditCardTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CreditCardTypeFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M EntryData__sget_instance 0 0
 EntryData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EntryData__clinit() ))
-    (( EntryData__sv_instance = v ))
+    (( EntryData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EntryData__sset_instance 1 1
@@ -36,7 +36,7 @@ EntryData__clinit() {
     fi
     (( EntryData__sinit = 1 ))
     (( Object__clinit() ))
-    (( EntryData__sv_instance = EntryData__new_0() ))
+    (( EntryData__sv_instance = jr_p0(EntryData__new_0()) ))
     (( 0 )); return
 }
 functions -M EntryData__clinit 0 0

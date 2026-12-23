@@ -26,7 +26,7 @@ functions -M TenderTypeFactory__sget_instance 0 0
 TenderTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TenderTypeFactory__clinit() ))
-    (( TenderTypeFactory__sv_instance = v ))
+    (( TenderTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TenderTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TenderTypeFactory__clinit() {
     fi
     (( TenderTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TenderTypeFactory__sv_instance = TenderTypeFactory__new_0() ))
+    (( TenderTypeFactory__sv_instance = jr_p0(TenderTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TenderTypeFactory__clinit 0 0

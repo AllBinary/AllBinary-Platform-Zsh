@@ -26,7 +26,7 @@ functions -M HighScoreNamePersistanceSingleton__sget_SINGLETON 0 0
 HighScoreNamePersistanceSingleton__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HighScoreNamePersistanceSingleton__clinit() ))
-    (( HighScoreNamePersistanceSingleton__sv_SINGLETON = v ))
+    (( HighScoreNamePersistanceSingleton__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M HighScoreNamePersistanceSingleton__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ HighScoreNamePersistanceSingleton__clinit() {
     fi
     (( HighScoreNamePersistanceSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( HighScoreNamePersistanceSingleton__sv_SINGLETON = HighScoreNamePersistanceSingleton__new_0() ))
+    (( HighScoreNamePersistanceSingleton__sv_SINGLETON = jr_p0(HighScoreNamePersistanceSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M HighScoreNamePersistanceSingleton__clinit 0 0
@@ -110,7 +110,7 @@ HighScoreNamePersistanceSingleton__m_clear_0() {
 functions -M HighScoreNamePersistanceSingleton__m_clear_0 1 1
 HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_size=0 l_index=0 jfirst_N72832=0 l_integer=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_size=0 l_index=0 jfirst_N72832=0 jrl_N72832=0 l_integer=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_size = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)) ))
@@ -119,7 +119,9 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInte
     fi
     (( l_index = 0 ))
     (( jfirst_N72832 = 1 ))
+    (( jrl_N72832 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72832) ))
         if (( (!jfirst_N72832) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -136,6 +138,7 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInte
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72832) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -216,7 +219,7 @@ HighScoreNamePersistanceSingleton__m_getIds_0() {
 functions -M HighScoreNamePersistanceSingleton__m_getIds_0 1 1
 HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_recordStore=0 l_LOADING_ID=0 l_recordEnum=0 l_smallIntegerSingletonFactory=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_e=0 jsave_N73975=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_recordStore=0 l_LOADING_ID=0 l_recordEnum=0 l_smallIntegerSingletonFactory=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 jrl_N74671=0 l_id=0 lk_recordAsBytes=0 lk_byteArrayInputStream=0 lk_inputStream=0 jrl_N75033=0 l_e=0 jsave_N73975=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
@@ -238,7 +241,9 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
             (( l_recordAsBytes = 0 ))
             (( l_byteArrayInputStream = 0 ))
             (( l_inputStream = 0 ))
+            (( jrl_N74671 = jr_rdepth() ))
             while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N74671) ))
                 (( l_id = jm_nextRecordId_0(l_recordEnum) ))
                 if (( (jexc != 0) )); then
                     break
@@ -247,24 +252,30 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+                (( l_recordAsBytes = jr_lkeep(jr_keep(jm_getRecord_2__hOI__xAny_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes), jrl_N74671, jrl_N74671, l_recordAsBytes, lk_recordAsBytes) ))
+                (( lk_recordAsBytes = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
+                (( l_byteArrayInputStream = jr_lkeep(jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream), jrl_N74671, jrl_N74671, l_byteArrayInputStream, lk_byteArrayInputStream) ))
+                (( lk_byteArrayInputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
+                (( l_inputStream = jr_lkeep(jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream), jrl_N74671, jrl_N74671, l_inputStream, lk_inputStream) ))
+                (( lk_inputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+                (( jrl_N75033 = jr_rdepth() ))
                 while (( (jt(jb((jm_available_0(l_inputStream) > 0))) && (jexc == 0)) )); do
+                    (( jr_rnext(jrl_N75033) ))
                     (( HighScoreNamePersistanceSingleton__uset_name(this, jm_readUTF_0(l_inputStream)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 done
+                (( jr_rpopTo(jrl_N75033) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -273,6 +284,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N74671) ))
             if (( (jexc != 0) )); then
                 break
             fi

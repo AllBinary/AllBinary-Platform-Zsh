@@ -25,7 +25,7 @@ functions -M AffiliateSalesEntityFactory__sget_CLASSNAME 0 0
 AffiliateSalesEntityFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AffiliateSalesEntityFactory__clinit() ))
-    (( AffiliateSalesEntityFactory__sv_CLASSNAME = v ))
+    (( AffiliateSalesEntityFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AffiliateSalesEntityFactory__sset_CLASSNAME 1 1
@@ -35,7 +35,7 @@ AffiliateSalesEntityFactory__clinit() {
     fi
     (( AffiliateSalesEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AffiliateSalesEntityFactory__sv_CLASSNAME = jr_str(jr_lit(jls_6baad01e69edd7fa)) ))
+    (( AffiliateSalesEntityFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_6baad01e69edd7fa))) ))
     (( 0 )); return
 }
 functions -M AffiliateSalesEntityFactory__clinit 0 0

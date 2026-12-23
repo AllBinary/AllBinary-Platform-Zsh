@@ -26,7 +26,7 @@ functions -M InstallerInfo__sget_instance 0 0
 InstallerInfo__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InstallerInfo__clinit() ))
-    (( InstallerInfo__sv_instance = v ))
+    (( InstallerInfo__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InstallerInfo__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M InstallerInfo__sget_INITFILENAME 0 0
 InstallerInfo__sset_INITFILENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InstallerInfo__clinit() ))
-    (( InstallerInfo__sv_INITFILENAME = v ))
+    (( InstallerInfo__sv_INITFILENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InstallerInfo__sset_INITFILENAME 1 1
@@ -52,7 +52,7 @@ functions -M InstallerInfo__sget_PACKAGE 0 0
 InstallerInfo__sset_PACKAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InstallerInfo__clinit() ))
-    (( InstallerInfo__sv_PACKAGE = v ))
+    (( InstallerInfo__sv_PACKAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M InstallerInfo__sset_PACKAGE 1 1
@@ -65,7 +65,7 @@ functions -M InstallerInfo__sget_userName 0 0
 InstallerInfo__sset_userName() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InstallerInfo__clinit() ))
-    (( InstallerInfo__sv_userName = v ))
+    (( InstallerInfo__sv_userName = jr_p0(v) ))
     (( v )); return
 }
 functions -M InstallerInfo__sset_userName 1 1
@@ -78,7 +78,7 @@ functions -M InstallerInfo__sget_password 0 0
 InstallerInfo__sset_password() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InstallerInfo__clinit() ))
-    (( InstallerInfo__sv_password = v ))
+    (( InstallerInfo__sv_password = jr_p0(v) ))
     (( v )); return
 }
 functions -M InstallerInfo__sset_password 1 1
@@ -101,11 +101,11 @@ InstallerInfo__clinit() {
     fi
     (( InstallerInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( InstallerInfo__sv_instance = InstallerInfo__new_0() ))
-    (( InstallerInfo__sv_INITFILENAME = jr_str(jr_lit(jls_246112c0d04a25ef)) ))
-    (( InstallerInfo__sv_PACKAGE = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()) ))
-    (( InstallerInfo__sv_userName = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
-    (( InstallerInfo__sv_password = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
+    (( InstallerInfo__sv_instance = jr_p0(InstallerInfo__new_0()) ))
+    (( InstallerInfo__sv_INITFILENAME = jr_p0(jr_str(jr_lit(jls_246112c0d04a25ef))) ))
+    (( InstallerInfo__sv_PACKAGE = jr_p0(jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+    (( InstallerInfo__sv_userName = jr_p0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    (( InstallerInfo__sv_password = jr_p0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
     (( InstallerInfo__sv_hasRead = 0 ))
     (( 0 )); return
 }

@@ -25,7 +25,7 @@ functions -M HistoryDbInitInfo__sget_INITFILE 0 0
 HistoryDbInitInfo__sset_INITFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HistoryDbInitInfo__clinit() ))
-    (( HistoryDbInitInfo__sv_INITFILE = v ))
+    (( HistoryDbInitInfo__sv_INITFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M HistoryDbInitInfo__sset_INITFILE 1 1
@@ -35,7 +35,7 @@ HistoryDbInitInfo__clinit() {
     fi
     (( HistoryDbInitInfo__sinit = 1 ))
     (( DbInitInfo__clinit() ))
-    (( HistoryDbInitInfo__sv_INITFILE = jr_str(jr_lit(jls_38168d987da6dcc5)) ))
+    (( HistoryDbInitInfo__sv_INITFILE = jr_p0(jr_str(jr_lit(jls_38168d987da6dcc5))) ))
     (( 0 )); return
 }
 functions -M HistoryDbInitInfo__clinit 0 0

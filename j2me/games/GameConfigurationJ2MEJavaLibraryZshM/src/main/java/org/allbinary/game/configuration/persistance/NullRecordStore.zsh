@@ -25,7 +25,7 @@ functions -M NullRecordStore__sget_NULL_RECORD_STORE 0 0
 NullRecordStore__sset_NULL_RECORD_STORE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRecordStore__clinit() ))
-    (( NullRecordStore__sv_NULL_RECORD_STORE = v ))
+    (( NullRecordStore__sv_NULL_RECORD_STORE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRecordStore__sset_NULL_RECORD_STORE 1 1
@@ -35,7 +35,7 @@ NullRecordStore__clinit() {
     fi
     (( NullRecordStore__sinit = 1 ))
     (( RecordStore__clinit() ))
-    (( NullRecordStore__sv_NULL_RECORD_STORE = NullRecordStore__new_0() ))
+    (( NullRecordStore__sv_NULL_RECORD_STORE = jr_p0(NullRecordStore__new_0()) ))
     (( 0 )); return
 }
 functions -M NullRecordStore__clinit 0 0

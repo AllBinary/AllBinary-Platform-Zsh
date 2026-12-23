@@ -25,7 +25,7 @@ functions -M ProgressEndListener__sget_instance 0 0
 ProgressEndListener__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProgressEndListener__clinit() ))
-    (( ProgressEndListener__sv_instance = v ))
+    (( ProgressEndListener__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProgressEndListener__sset_instance 1 1
@@ -35,7 +35,7 @@ ProgressEndListener__clinit() {
     fi
     (( ProgressEndListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( ProgressEndListener__sv_instance = ProgressEndListener__new_0() ))
+    (( ProgressEndListener__sv_instance = jr_p0(ProgressEndListener__new_0()) ))
     (( 0 )); return
 }
 functions -M ProgressEndListener__clinit 0 0

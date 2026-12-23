@@ -25,7 +25,7 @@ functions -M GameYouWinSound__sget_soundInterface 0 0
 GameYouWinSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameYouWinSound__clinit() ))
-    (( GameYouWinSound__sv_soundInterface = v ))
+    (( GameYouWinSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameYouWinSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ GameYouWinSound__clinit() {
     fi
     (( GameYouWinSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0() ))
+    (( GameYouWinSound__sv_soundInterface = jr_p0(GameYouWinSound__new_0()) ))
     (( 0 )); return
 }
 functions -M GameYouWinSound__clinit 0 0

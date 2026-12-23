@@ -26,7 +26,7 @@ functions -M LicenseInitInfoUtil__sget_instance 0 0
 LicenseInitInfoUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseInitInfoUtil__clinit() ))
-    (( LicenseInitInfoUtil__sv_instance = v ))
+    (( LicenseInitInfoUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseInitInfoUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ LicenseInitInfoUtil__clinit() {
     fi
     (( LicenseInitInfoUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LicenseInitInfoUtil__sv_instance = LicenseInitInfoUtil__new_0() ))
+    (( LicenseInitInfoUtil__sv_instance = jr_p0(LicenseInitInfoUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LicenseInitInfoUtil__clinit 0 0
@@ -105,7 +105,7 @@ LicenseInitInfoUtil__m_setFilePath_1__pS() {
 functions -M LicenseInitInfoUtil__m_setFilePath_1__pS 2 2
 LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_initData=${2/#$jMIN/$jMINX}
-    local -i l_initData=0 l_tsUtil=0 l_dataOutputStream=0 l_licenseIdCrypted=0 l_numberOfLicenseServers=0 l_licenseServerCrypted=0 l_index=0 jfirst_N71763=0 l_e=0
+    local -i l_initData=0 l_tsUtil=0 l_dataOutputStream=0 l_licenseIdCrypted=0 l_numberOfLicenseServers=0 l_licenseServerCrypted=0 l_index=0 jfirst_N71763=0 jrl_N71763=0 lk_licenseServerCrypted=0 l_e=0
     (( l_initData = p_initData ))
     if (( (jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) && (jexc == 0)) )); then
         (( LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
@@ -143,7 +143,9 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
         (( l_licenseServerCrypted = 0 ))
         (( l_index = 0 ))
         (( jfirst_N71763 = 1 ))
+        (( jrl_N71763 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71763) ))
             if (( (!jfirst_N71763) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -151,7 +153,8 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
             if (( (!jt(jb((l_index < l_numberOfLicenseServers)))) )); then
                 break
             fi
-            (( l_licenseServerCrypted = jr_keep(jm_getByteArray_1__hS__xString(l_tsUtil, jm_encrypt_1__hS__xString(WeakCrypt__new_1(3), jm_getServer_1__hI__xint(l_initData, l_index))), l_licenseServerCrypted) ))
+            (( l_licenseServerCrypted = jr_lkeep(jr_keep(jm_getByteArray_1__hS__xString(l_tsUtil, jm_encrypt_1__hS__xString(WeakCrypt__new_1(3), jm_getServer_1__hI__xint(l_initData, l_index))), l_licenseServerCrypted), jrl_N71763, jrl_N71763, l_licenseServerCrypted, lk_licenseServerCrypted) ))
+            (( lk_licenseServerCrypted = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -160,6 +163,7 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71763) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -195,7 +199,7 @@ LicenseInitInfoUtil__m_read_0() {
 functions -M LicenseInitInfoUtil__m_read_0 1 1
 LicenseInitInfoUtil__m_readAgain_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_initializeCounter=${2/#$jMIN/$jMINX}
-    local -i l_initializeCounter=0 l_METHOD_NAME=0 l_fileStreamFactory=0 l_iFile=0 l_iData=0 l_initInfo=0 l_decodedByteArray=0 l_licenseIdDecoded=0 l_numberOfLicenseServers=0 l_NEXT_FILE=0 l_licenseServerDecoded=0 l_index=0 jfirst_N73389=0 l_e=0 l_e2=0
+    local -i l_initializeCounter=0 l_METHOD_NAME=0 l_fileStreamFactory=0 l_iFile=0 l_iData=0 l_initInfo=0 l_decodedByteArray=0 l_licenseIdDecoded=0 l_numberOfLicenseServers=0 l_NEXT_FILE=0 l_licenseServerDecoded=0 l_index=0 jfirst_N73389=0 jrl_N73389=0 lk_decodedByteArray=0 lk_licenseServerDecoded=0 l_e=0 l_e2=0
     (( l_initializeCounter = p_initializeCounter ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_68a525982e204dcf)) ))
     if (( (jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) && (jexc == 0)) )); then
@@ -251,7 +255,9 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
             (( l_licenseServerDecoded = 0 ))
             (( l_index = 0 ))
             (( jfirst_N73389 = 1 ))
+            (( jrl_N73389 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N73389) ))
                 if (( (!jfirst_N73389) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -259,11 +265,13 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
                 if (( (!jt(jb((l_index < l_numberOfLicenseServers)))) )); then
                     break
                 fi
-                (( l_decodedByteArray = jr_keep(DatabaseEncoder__s_decode_1__hS__xString(jm_readUTF_0(l_iData)), l_decodedByteArray) ))
+                (( l_decodedByteArray = jr_lkeep(jr_keep(DatabaseEncoder__s_decode_1__hS__xString(jm_readUTF_0(l_iData)), l_decodedByteArray), jrl_N73389, jrl_N73389, l_decodedByteArray, lk_decodedByteArray) ))
+                (( lk_decodedByteArray = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_licenseServerDecoded = jr_keep(jr_newString1(l_decodedByteArray), l_licenseServerDecoded) ))
+                (( l_licenseServerDecoded = jr_lkeep(jr_keep(jr_newString1(l_decodedByteArray), l_licenseServerDecoded), jrl_N73389, jrl_N73389, l_licenseServerDecoded, lk_licenseServerDecoded) ))
+                (( lk_licenseServerDecoded = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -276,6 +284,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N73389) ))
             if (( (jexc != 0) )); then
                 break
             fi

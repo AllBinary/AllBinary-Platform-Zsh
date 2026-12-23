@@ -25,7 +25,7 @@ functions -M ExplosionBasicSound__sget_soundInterface 0 0
 ExplosionBasicSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ExplosionBasicSound__clinit() ))
-    (( ExplosionBasicSound__sv_soundInterface = v ))
+    (( ExplosionBasicSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ExplosionBasicSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ ExplosionBasicSound__clinit() {
     fi
     (( ExplosionBasicSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( ExplosionBasicSound__sv_soundInterface = ExplosionBasicSound__new_0() ))
+    (( ExplosionBasicSound__sv_soundInterface = jr_p0(ExplosionBasicSound__new_0()) ))
     (( 0 )); return
 }
 functions -M ExplosionBasicSound__clinit 0 0

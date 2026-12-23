@@ -43,6 +43,12 @@ HttpComponentView__initFields() {
     (( 0 )); return
 }
 functions -M HttpComponentView__initFields 1 1
+HttpComponentView__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HttpComponentView__oset_domNodeInterfaceVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M HttpComponentView__odrop 1 1
 HttpComponentView__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0
@@ -60,7 +66,7 @@ HttpComponentView__init_1() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0()) ))
+    (( HttpComponentView__oset_domNodeInterfaceVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,7 +113,7 @@ HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_domNodeInterface=${2/#$jMIN/$jMINX}
     local -i l_domNodeInterface=0
     (( l_domNodeInterface = p_domNodeInterface ))
-    (( jm_add_1__hO__xAny(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface) ))
+    (( jr_opop(jr_opush(HttpComponentView__uget_domNodeInterfaceVector(this)) + jm_add_1__hO__xAny(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,23 +122,25 @@ HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface() {
 functions -M HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface 2 2
 HttpComponentView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N73668=0 l_domNodeInterface=0 jret_N73929=0 l_e=0
+    local -i l_size=0 l_index=0 jfirst_N73672=0 jrl_N73672=0 l_domNodeInterface=0 jret_N73934=0 l_e=0
     while true; do
-        (( l_size = jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this)) ))
+        (( l_size = jr_opop(jr_opush(HttpComponentView__uget_domNodeInterfaceVector(this)) + jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N73668 = 1 ))
+        (( jfirst_N73672 = 1 ))
+        (( jrl_N73672 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N73668) )); then
+            (( jr_rnext(jrl_N73672) ))
+            if (( (!jfirst_N73672) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73668 = 0 ))
+            (( jfirst_N73672 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_domNodeInterface = jm_get_1__hI__xint(HttpComponentView__uget_domNodeInterfaceVector(this), l_index) ))
+            (( l_domNodeInterface = jr_opop(jr_opush(HttpComponentView__uget_domNodeInterfaceVector(this)) + jm_get_1__hI__xint(HttpComponentView__uget_domNodeInterfaceVector(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -141,14 +149,15 @@ HttpComponentView__m_toXmlDoc_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73672) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73929 = jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) ))
+        (( jret_N73934 = jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73929 )); return
+        (( jret_N73934 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -25,7 +25,7 @@ functions -M GameInputProcessor__sget_instance 0 0
 GameInputProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputProcessor__clinit() ))
-    (( GameInputProcessor__sv_instance = v ))
+    (( GameInputProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ GameInputProcessor__clinit() {
     fi
     (( GameInputProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameInputProcessor__sv_instance = GameInputProcessor__new_0() ))
+    (( GameInputProcessor__sv_instance = jr_p0(GameInputProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M GameInputProcessor__clinit 0 0

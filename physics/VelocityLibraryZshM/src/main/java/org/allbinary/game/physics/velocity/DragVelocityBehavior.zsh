@@ -25,7 +25,7 @@ functions -M DragVelocityBehavior__sget_instance 0 0
 DragVelocityBehavior__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DragVelocityBehavior__clinit() ))
-    (( DragVelocityBehavior__sv_instance = v ))
+    (( DragVelocityBehavior__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DragVelocityBehavior__sset_instance 1 1
@@ -35,7 +35,7 @@ DragVelocityBehavior__clinit() {
     fi
     (( DragVelocityBehavior__sinit = 1 ))
     (( VelocityBehaviorBase__clinit() ))
-    (( DragVelocityBehavior__sv_instance = DragVelocityBehavior__new_0() ))
+    (( DragVelocityBehavior__sv_instance = jr_p0(DragVelocityBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M DragVelocityBehavior__clinit 0 0

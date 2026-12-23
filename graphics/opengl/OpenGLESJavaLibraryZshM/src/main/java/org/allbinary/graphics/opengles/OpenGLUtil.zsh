@@ -12,7 +12,7 @@ functions -M OpenGLUtil__sget_instance 0 0
 OpenGLUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLUtil__clinit() ))
-    (( OpenGLUtil__sv_instance = v ))
+    (( OpenGLUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ OpenGLUtil__clinit() {
     fi
     (( OpenGLUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLUtil__sv_instance = OpenGLUtil__new_0() ))
+    (( OpenGLUtil__sv_instance = jr_p0(OpenGLUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLUtil__clinit 0 0
@@ -79,6 +79,14 @@ OpenGLUtil__initFields() {
     (( 0 )); return
 }
 functions -M OpenGLUtil__initFields 1 1
+OpenGLUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( OpenGLUtil__oset_lockObject(this, 0) ))
+    (( OpenGLUtil__oset_anyType(this, 0) ))
+    (( OpenGLUtil__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M OpenGLUtil__odrop 1 1
 OpenGLUtil__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -211,7 +219,7 @@ OpenGLUtil__m_addImage_1__pO__xImage() {
         (( 0 )); return
     fi
     if (( jt(jb((l_encapsulateImage != l_image))) )); then
-        (( jm_add_1__hO__xAny(OpenGLUtil__uget_list(this), l_encapsulateImage) ))
+        (( jr_opop(jr_opush(OpenGLUtil__uget_list(this)) + jm_add_1__hO__xAny(OpenGLUtil__uget_list(this), l_encapsulateImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -223,7 +231,7 @@ OpenGLUtil__m_addImage_1__pO__xImage() {
 functions -M OpenGLUtil__m_addImage_1__pO__xImage 2 2
 OpenGLUtil__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(OpenGLUtil__uget_list(this)) ))
+    (( jr_opop(jr_opush(OpenGLUtil__uget_list(this)) + jm_clear_0(OpenGLUtil__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -251,23 +259,26 @@ OpenGLUtil__m_addRunnable_1__pO__xRunnable() {
 functions -M OpenGLUtil__m_addRunnable_1__pO__xRunnable 2 2
 OpenGLUtil__m_processRunnables_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N89229=0
+    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N89232=0 jrl_N89232=0 lk_runnable=0
     (( l_runnable = 0 ))
     (( l_size = jm_size_0(OpenGLUtil__uget_runnableList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N89229 = 1 ))
+    (( jfirst_N89232 = 1 ))
+    (( jrl_N89232 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N89229) )); then
+        (( jr_rnext(jrl_N89232) ))
+        if (( (!jfirst_N89232) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N89229 = 0 ))
+        (( jfirst_N89232 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_runnable = jm_get_1__hI__xint(OpenGLUtil__uget_runnableList(this), l_index) ))
+        (( l_runnable = jr_lkeep(jm_get_1__hI__xint(OpenGLUtil__uget_runnableList(this), l_index), jrl_N89232, jrl_N89232, l_runnable, lk_runnable) ))
+        (( lk_runnable = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -276,6 +287,7 @@ OpenGLUtil__m_processRunnables_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N89232) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -288,24 +300,27 @@ OpenGLUtil__m_processRunnables_0() {
 functions -M OpenGLUtil__m_processRunnables_0 1 1
 OpenGLUtil__m_set_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89577=0
+    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89581=0 jrl_N89581=0 lk_image=0
     (( l_gl = p_gl ))
-    (( l_size = jm_size_0(OpenGLUtil__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(OpenGLUtil__uget_list(this)) + jm_size_0(OpenGLUtil__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_image = 0 ))
     (( l_index2 = 0 ))
-    (( jfirst_N89577 = 1 ))
+    (( jfirst_N89581 = 1 ))
+    (( jrl_N89581 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N89577) )); then
+        (( jr_rnext(jrl_N89581) ))
+        if (( (!jfirst_N89581) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N89577 = 0 ))
+        (( jfirst_N89581 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
-        (( l_image = jm_get_1__hI__xint(OpenGLUtil__uget_list(this), l_index2) ))
+        (( l_image = jr_lkeep(jr_opop(jr_opush(OpenGLUtil__uget_list(this)) + jm_get_1__hI__xint(OpenGLUtil__uget_list(this), l_index2)), jrl_N89581, jrl_N89581, l_image, lk_image) ))
+        (( lk_image = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -314,6 +329,7 @@ OpenGLUtil__m_set_1__pO__xGL10() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N89581) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

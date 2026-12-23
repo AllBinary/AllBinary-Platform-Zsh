@@ -25,7 +25,7 @@ functions -M ModifierOpenGLESImageProcessor__sget_instanceC 0 0
 ModifierOpenGLESImageProcessor__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ModifierOpenGLESImageProcessor__clinit() ))
-    (( ModifierOpenGLESImageProcessor__sv_instanceC = v ))
+    (( ModifierOpenGLESImageProcessor__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M ModifierOpenGLESImageProcessor__sset_instanceC 1 1
@@ -35,7 +35,7 @@ ModifierOpenGLESImageProcessor__clinit() {
     fi
     (( ModifierOpenGLESImageProcessor__sinit = 1 ))
     (( OpenGLESImageProcessor__clinit() ))
-    (( ModifierOpenGLESImageProcessor__sv_instanceC = ModifierOpenGLESImageProcessor__new_0() ))
+    (( ModifierOpenGLESImageProcessor__sv_instanceC = jr_p0(ModifierOpenGLESImageProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M ModifierOpenGLESImageProcessor__clinit 0 0

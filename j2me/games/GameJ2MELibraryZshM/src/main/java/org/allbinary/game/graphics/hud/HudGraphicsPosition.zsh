@@ -26,7 +26,7 @@ functions -M HudGraphicsPosition__sget_NULL_HUD_GRAPHICS_POSITION 0 0
 HudGraphicsPosition__sset_NULL_HUD_GRAPHICS_POSITION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HudGraphicsPosition__clinit() ))
-    (( HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = v ))
+    (( HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = jr_p0(v) ))
     (( v )); return
 }
 functions -M HudGraphicsPosition__sset_NULL_HUD_GRAPHICS_POSITION 1 1
@@ -36,7 +36,7 @@ HudGraphicsPosition__clinit() {
     fi
     (( HudGraphicsPosition__sinit = 1 ))
     (( Object__clinit() ))
-    (( HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = HudGraphicsPosition__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 9) ))
+    (( HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = jr_p0(HudGraphicsPosition__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 9)) ))
     (( 0 )); return
 }
 functions -M HudGraphicsPosition__clinit 0 0

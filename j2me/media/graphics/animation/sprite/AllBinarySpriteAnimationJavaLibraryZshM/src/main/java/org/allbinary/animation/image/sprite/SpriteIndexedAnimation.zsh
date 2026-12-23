@@ -77,11 +77,13 @@ SpriteIndexedAnimation__m_getAnimationSize_0() {
 functions -M SpriteIndexedAnimation__m_getAnimationSize_0 1 1
 SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_index=0 jfirst_N73920=0
+    local -i l_basicColor=0 l_index=0 jfirst_N73920=0 jrl_N73920=0
     (( l_basicColor = p_basicColor ))
     (( l_index = 0 ))
     (( jfirst_N73920 = 1 ))
+    (( jrl_N73920 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73920) ))
         if (( (!jfirst_N73920) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -99,6 +101,7 @@ SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73920) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

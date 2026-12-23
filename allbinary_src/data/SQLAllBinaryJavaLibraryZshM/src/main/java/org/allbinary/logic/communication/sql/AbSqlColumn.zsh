@@ -81,7 +81,7 @@ AbSqlColumn__new_1() {
 functions -M AbSqlColumn__new_1 1 1
 AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_columnName=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX} p_value=${4/#$jMIN/$jMINX}
-    local -i l_columnName=0 l_key=0 l_value=0 l_stringBuffer=0 l_sqlStatement=0 l_largest=0 l_rset=0 l_intValue=0 l_largestAsString=0 l_e=0
+    local -i l_columnName=0 l_key=0 l_value=0 l_stringBuffer=0 l_sqlStatement=0 l_largest=0 l_rset=0 jrl_N71991=0 l_intValue=0 l_largestAsString=0 l_e=0
     (( l_columnName = p_columnName ))
     (( l_key = p_key ))
     (( l_value = p_value ))
@@ -135,7 +135,9 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N71991 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N71991) ))
             (( l_intValue = jm_getInt_1__hS(l_rset, l_columnName) ))
             if (( (jexc != 0) )); then
                 break
@@ -144,6 +146,7 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
                 (( l_largest = l_intValue ))
             fi
         done
+        (( jr_rpopTo(jrl_N71991) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -203,7 +206,7 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
 functions -M AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS 4 4
 AbSqlColumn__m_getColumn_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_columnName=${2/#$jMIN/$jMINX}
-    local -i l_columnName=0 l_column=0 l_stringBuffer=0 l_sqlStatement=0 l_rset=0 l_field=0 l_e=0
+    local -i l_columnName=0 l_column=0 l_stringBuffer=0 l_sqlStatement=0 l_rset=0 jrl_N73331=0 l_field=0 l_e=0
     (( l_columnName = p_columnName ))
     (( l_column = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -238,7 +241,9 @@ AbSqlColumn__m_getColumn_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N73331 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N73331) ))
             (( l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)) ))
             if (( (jexc != 0) )); then
                 break
@@ -248,6 +253,7 @@ AbSqlColumn__m_getColumn_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73331) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -303,7 +309,7 @@ AbSqlColumn__m_getColumn_1__pS() {
 functions -M AbSqlColumn__m_getColumn_1__pS 2 2
 AbSqlColumn__m_getColumnWhere_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_columnName=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX} p_value=${4/#$jMIN/$jMINX}
-    local -i l_columnName=0 l_key=0 l_value=0 l_stringBuffer=0 l_sqlStatement=0 l_column=0 l_rset=0 l_field=0 l_e=0
+    local -i l_columnName=0 l_key=0 l_value=0 l_stringBuffer=0 l_sqlStatement=0 l_column=0 l_rset=0 l_field=0 jrl_N74826=0 lk_field=0 l_e=0
     (( l_columnName = p_columnName ))
     (( l_key = p_key ))
     (( l_value = p_value ))
@@ -362,8 +368,11 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N74826 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_field = jr_keep(jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)), l_field) ))
+            (( jr_rnext(jrl_N74826) ))
+            (( l_field = jr_lkeep(jr_keep(jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)), l_field), jrl_N74826, jrl_N74826, l_field, lk_field) ))
+            (( lk_field = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -372,6 +381,7 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74826) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M RectangleFactory__sget_SINGLETON 0 0
 RectangleFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RectangleFactory__clinit() ))
-    (( RectangleFactory__sv_SINGLETON = v ))
+    (( RectangleFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RectangleFactory__sset_SINGLETON 1 1
@@ -38,7 +38,7 @@ functions -M RectangleFactory__sget_ARRAY_OF_ARRAYS 0 0
 RectangleFactory__sset_ARRAY_OF_ARRAYS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RectangleFactory__clinit() ))
-    (( RectangleFactory__sv_ARRAY_OF_ARRAYS = v ))
+    (( RectangleFactory__sv_ARRAY_OF_ARRAYS = jr_p0(v) ))
     (( v )); return
 }
 functions -M RectangleFactory__sset_ARRAY_OF_ARRAYS 1 1
@@ -48,8 +48,8 @@ RectangleFactory__clinit() {
     fi
     (( RectangleFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RectangleFactory__sv_SINGLETON = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0) ))
-    (( RectangleFactory__sv_ARRAY_OF_ARRAYS = jr_newArray2(0, 0) ))
+    (( RectangleFactory__sv_SINGLETON = jr_p0(Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0)) ))
+    (( RectangleFactory__sv_ARRAY_OF_ARRAYS = jr_p0(jr_newArray2(0, 0)) ))
     (( 0 )); return
 }
 functions -M RectangleFactory__clinit 0 0

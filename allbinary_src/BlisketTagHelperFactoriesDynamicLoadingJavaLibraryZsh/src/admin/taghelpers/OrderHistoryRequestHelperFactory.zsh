@@ -25,7 +25,7 @@ functions -M OrderHistoryRequestHelperFactory__sget_CLASSNAME 0 0
 OrderHistoryRequestHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryRequestHelperFactory__clinit() ))
-    (( OrderHistoryRequestHelperFactory__sv_CLASSNAME = v ))
+    (( OrderHistoryRequestHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryRequestHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M OrderHistoryRequestHelperFactory__sget_FACTORYNAME 0 0
 OrderHistoryRequestHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryRequestHelperFactory__clinit() ))
-    (( OrderHistoryRequestHelperFactory__sv_FACTORYNAME = v ))
+    (( OrderHistoryRequestHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryRequestHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ OrderHistoryRequestHelperFactory__clinit() {
     fi
     (( OrderHistoryRequestHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrderHistoryRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_2db948d1244e4dbe)) ))
-    (( OrderHistoryRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_1a60d56ad6f12952)) ))
+    (( OrderHistoryRequestHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_2db948d1244e4dbe))) ))
+    (( OrderHistoryRequestHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_1a60d56ad6f12952))) ))
     (( 0 )); return
 }
 functions -M OrderHistoryRequestHelperFactory__clinit 0 0

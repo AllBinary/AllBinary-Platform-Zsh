@@ -26,7 +26,7 @@ functions -M LinesGraphicItem__sget_RECT 0 0
 LinesGraphicItem__sset_RECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_RECT = v ))
+    (( LinesGraphicItem__sv_RECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_RECT 1 1
@@ -39,7 +39,7 @@ functions -M LinesGraphicItem__sget_ARC 0 0
 LinesGraphicItem__sset_ARC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_ARC = v ))
+    (( LinesGraphicItem__sv_ARC = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_ARC 1 1
@@ -52,7 +52,7 @@ functions -M LinesGraphicItem__sget_STRING 0 0
 LinesGraphicItem__sset_STRING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_STRING = v ))
+    (( LinesGraphicItem__sv_STRING = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_STRING 1 1
@@ -65,7 +65,7 @@ functions -M LinesGraphicItem__sget_CHAR 0 0
 LinesGraphicItem__sset_CHAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_CHAR = v ))
+    (( LinesGraphicItem__sv_CHAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_CHAR 1 1
@@ -78,7 +78,7 @@ functions -M LinesGraphicItem__sget_IMAGE 0 0
 LinesGraphicItem__sset_IMAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_IMAGE = v ))
+    (( LinesGraphicItem__sv_IMAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_IMAGE 1 1
@@ -104,7 +104,7 @@ functions -M LinesGraphicItem__sget_NAME 0 0
 LinesGraphicItem__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinesGraphicItem__clinit() ))
-    (( LinesGraphicItem__sv_NAME = v ))
+    (( LinesGraphicItem__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinesGraphicItem__sset_NAME 1 1
@@ -114,13 +114,13 @@ LinesGraphicItem__clinit() {
     fi
     (( LinesGraphicItem__sinit = 1 ))
     (( Object__clinit() ))
-    (( LinesGraphicItem__sv_RECT = jr_str(jr_lit(jls_eb0cb4542cb1c438)) ))
-    (( LinesGraphicItem__sv_ARC = jr_str(jr_lit(jls_23943f6be01e25c9)) ))
-    (( LinesGraphicItem__sv_STRING = jr_str(jr_lit(jls_345dde2f745febea)) ))
-    (( LinesGraphicItem__sv_CHAR = jr_str(jr_lit(jls_2b1767be81cf4e21)) ))
-    (( LinesGraphicItem__sv_IMAGE = jr_str(jr_lit(jls_c18d1f72f9794007)) ))
+    (( LinesGraphicItem__sv_RECT = jr_p0(jr_str(jr_lit(jls_eb0cb4542cb1c438))) ))
+    (( LinesGraphicItem__sv_ARC = jr_p0(jr_str(jr_lit(jls_23943f6be01e25c9))) ))
+    (( LinesGraphicItem__sv_STRING = jr_p0(jr_str(jr_lit(jls_345dde2f745febea))) ))
+    (( LinesGraphicItem__sv_CHAR = jr_p0(jr_str(jr_lit(jls_2b1767be81cf4e21))) ))
+    (( LinesGraphicItem__sv_IMAGE = jr_p0(jr_str(jr_lit(jls_c18d1f72f9794007))) ))
     (( LinesGraphicItem__sv_item = 0 ))
-    (( LinesGraphicItem__sv_NAME = jr_str(jr_lit(jls_0126fa82c2dcbb3b)) ))
+    (( LinesGraphicItem__sv_NAME = jr_p0(jr_str(jr_lit(jls_0126fa82c2dcbb3b))) ))
     (( 0 )); return
 }
 functions -M LinesGraphicItem__clinit 0 0
@@ -153,6 +153,12 @@ LinesGraphicItem__initFields() {
     (( 0 )); return
 }
 functions -M LinesGraphicItem__initFields 1 1
+LinesGraphicItem__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LinesGraphicItem__oset_pointTreeNodeVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M LinesGraphicItem__odrop 1 1
 LinesGraphicItem__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
@@ -200,7 +206,7 @@ LinesGraphicItem__new_0() {
 functions -M LinesGraphicItem__new_0 0 0
 LinesGraphicItem__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_linesNode=${2/#$jMIN/$jMINX}
-    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N79020=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
+    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N79021=0 jrl_N79021=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
     (( l_linesNode = p_linesNode ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -225,12 +231,14 @@ LinesGraphicItem__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79020 = 1 ))
+    (( jfirst_N79021 = 1 ))
+    (( jrl_N79021 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N79020) )); then
+        (( jr_rnext(jrl_N79021) ))
+        if (( (!jfirst_N79021) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79020 = 0 ))
+        (( jfirst_N79021 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfLines)))) )); then
             break
         fi
@@ -261,6 +269,7 @@ LinesGraphicItem__init_1() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N79021) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -296,7 +305,7 @@ LinesGraphicItem__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LinesGraphicItem__uset_pointTreeNodeVector(this, BasicArrayListD__new_0()) ))
+    (( LinesGraphicItem__oset_pointTreeNodeVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -337,14 +346,20 @@ LinesGraphicItem__m_translate_2__pII() {
 functions -M LinesGraphicItem__m_translate_2__pII 3 3
 LinesGraphicItem__m_setRotate_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_theta=${2/#$jMIN/$jMINX}
-    local -i l_theta=0
+    local -i l_theta=0 jrl_N80371=0 jrl_N80482=0
     (( l_theta = p_theta ))
+    (( jrl_N80371 = jr_rdepth() ))
     while (( jt(jb((jf(l_theta) > jf(jd((jf(jd(2.0)) * jf(Math__sget_PI()))))))) )); do
+        (( jr_rnext(jrl_N80371) ))
         (( l_theta = jd((jf(l_theta) - jf(jd((jf(jd(2.0)) * jf(Math__sget_PI())))))) ))
     done
+    (( jr_rpopTo(jrl_N80371) ))
+    (( jrl_N80482 = jr_rdepth() ))
     while (( jt(jb((jf(l_theta) < jf(jd(0.0))))) )); do
+        (( jr_rnext(jrl_N80482) ))
         (( l_theta = jd((jf(l_theta) + jf(jd((jf(jd(2.0)) * jf(Math__sget_PI())))))) ))
     done
+    (( jr_rpopTo(jrl_N80482) ))
     (( LinesGraphicItem__uset_theta(this, l_theta) ))
     (( 0 )); return
 }
@@ -455,11 +470,11 @@ LinesGraphicItem__m_addPoint_1__pO__xGPoint() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
+    (( jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
+    (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this))) - 1))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -479,16 +494,16 @@ LinesGraphicItem__m_removePoint_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_index = ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)) ))
+        (( l_index = ji((jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this))) - 1)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_index > 0))) )); then
-            (( jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index)) ))
+            (( jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_remove_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), Integer__s_valueOf_1__hI(l_index)) ))
+            (( jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_remove_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), Integer__s_valueOf_1__hI(l_index))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -520,19 +535,21 @@ LinesGraphicItem__m_activate_0() {
 functions -M LinesGraphicItem__m_activate_0 1 1
 LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N82928=0 l_point=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N82936=0 jrl_N82936=0 l_point=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82928 = 1 ))
+    (( jfirst_N82936 = 1 ))
+    (( jrl_N82936 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N82928) )); then
+        (( jr_rnext(jrl_N82936) ))
+        if (( (!jfirst_N82936) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82928 = 0 ))
+        (( jfirst_N82936 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -545,16 +562,17 @@ LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
+            (( jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
+            (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jr_opop(jr_opush(LinesGraphicItem__uget_pointTreeNodeVector(this)) + jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this))) - 1))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N82936) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -596,7 +614,7 @@ LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint() {
 functions -M LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint 2 2
 LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_canvasAngle=${3/#$jMIN/$jMINX} p_dimension=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
-    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N84602=0 l_secondPoint=0 l_e=0
+    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N84613=0 jrl_N84613=0 l_secondPoint=0 lk_firstPoint=0 l_e=0
     (( l_g = p_g ))
     (( l_canvasAngle = p_canvasAngle ))
     (( l_dimension = p_dimension ))
@@ -644,12 +662,14 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
             fi
         fi
         (( l_index = 1 ))
-        (( jfirst_N84602 = 1 ))
+        (( jfirst_N84613 = 1 ))
+        (( jrl_N84613 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N84602) )); then
+            (( jr_rnext(jrl_N84613) ))
+            if (( (!jfirst_N84613) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N84602 = 0 ))
+            (( jfirst_N84613 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -661,8 +681,10 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_firstPoint = l_secondPoint ))
+            (( l_firstPoint = jr_lkeep(l_secondPoint, jrl_N84613, jrl_N84613, l_firstPoint, lk_firstPoint) ))
+            (( lk_firstPoint = jr_lktag ))
         done
+        (( jr_rpopTo(jrl_N84613) ))
         if (( (jexc != 0) )); then
             break
         fi

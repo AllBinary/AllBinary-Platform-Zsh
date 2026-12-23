@@ -31,9 +31,15 @@ ImageHealthGraphic__initFields() {
     (( 0 )); return
 }
 functions -M ImageHealthGraphic__initFields 1 1
+ImageHealthGraphic__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageHealthGraphic__oset_image(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageHealthGraphic__odrop 1 1
 ImageHealthGraphic__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_healthInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
-    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71273=0 jfirst_N71474=0 l_index=0 jfirst_N71482=0
+    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71275=0 jrl_N71275=0 jfirst_N71476=0 jrl_N71476=0 l_index=0 jfirst_N71484=0 jrl_N71484=0
     (( l_animationInterface = p_animationInterface ))
     (( l_healthInterface = p_healthInterface ))
     (( l_location = p_location ))
@@ -43,7 +49,7 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( ImageHealthGraphic__initFields(this) ))
-    (( ImageHealthGraphic__uset_image(this, jr_newArray(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(this)))) ))
+    (( ImageHealthGraphic__oset_image(this, jr_newArray(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -52,12 +58,14 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71273 = 1 ))
+    (( jfirst_N71275 = 1 ))
+    (( jrl_N71275 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71273) )); then
+        (( jr_rnext(jrl_N71275) ))
+        if (( (!jfirst_N71275) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71273 = 0 ))
+        (( jfirst_N71275 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
@@ -66,26 +74,31 @@ ImageHealthGraphic__init_4() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71275) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71474 = 1 ))
+    (( jfirst_N71476 = 1 ))
+    (( jrl_N71476 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71474) )); then
+        (( jr_rnext(jrl_N71476) ))
+        if (( (!jfirst_N71476) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71474 = 0 ))
+        (( jfirst_N71476 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71482 = 1 ))
+        (( jfirst_N71484 = 1 ))
+        (( jrl_N71484 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N71482) )); then
+            (( jr_rnext(jrl_N71484) ))
+            if (( (!jfirst_N71484) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71482 = 0 ))
+            (( jfirst_N71484 = 0 ))
             if (( (!jt(jb((l_index < l_numOfHealth)))) )); then
                 break
             fi
@@ -94,10 +107,12 @@ ImageHealthGraphic__init_4() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71484) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71476) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

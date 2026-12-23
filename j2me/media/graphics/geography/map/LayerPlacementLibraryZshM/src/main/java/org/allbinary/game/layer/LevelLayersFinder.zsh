@@ -26,7 +26,7 @@ functions -M LevelLayersFinder__sget_instance 0 0
 LevelLayersFinder__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LevelLayersFinder__clinit() ))
-    (( LevelLayersFinder__sv_instance = v ))
+    (( LevelLayersFinder__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LevelLayersFinder__sset_instance 1 1
@@ -36,7 +36,7 @@ LevelLayersFinder__clinit() {
     fi
     (( LevelLayersFinder__sinit = 1 ))
     (( Object__clinit() ))
-    (( LevelLayersFinder__sv_instance = LevelLayersFinder__new_0() ))
+    (( LevelLayersFinder__sv_instance = jr_p0(LevelLayersFinder__new_0()) ))
     (( 0 )); return
 }
 functions -M LevelLayersFinder__clinit 0 0
@@ -77,7 +77,7 @@ LevelLayersFinder__s_getInstance_0() {
 functions -M LevelLayersFinder__s_getInstance_0 0 0
 LevelLayersFinder__m_get_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_smallIntegerSingletonFactory=0 l_list=0 l_enumeration=0 l_layerHashtableCanBeNull=0 l_integerCanBeNull=0 l_cachedIntegerCanBeNull=0
+    local -i l_hashtable=0 l_smallIntegerSingletonFactory=0 l_list=0 l_enumeration=0 l_layerHashtableCanBeNull=0 l_integerCanBeNull=0 l_cachedIntegerCanBeNull=0 jrl_N68811=0 lk_layerHashtableCanBeNull=0 lk_integerCanBeNull=0 lk_cachedIntegerCanBeNull=0
     (( l_hashtable = p_hashtable ))
     (( l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -94,16 +94,21 @@ LevelLayersFinder__m_get_1__pO__xABHashtable() {
     (( l_layerHashtableCanBeNull = 0 ))
     (( l_integerCanBeNull = 0 ))
     (( l_cachedIntegerCanBeNull = 0 ))
+    (( jrl_N68811 = jr_rdepth() ))
     while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-        (( l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) ))
+        (( jr_rnext(jrl_N68811) ))
+        (( l_layerHashtableCanBeNull = jr_lkeep(jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)), jrl_N68811, jrl_N68811, l_layerHashtableCanBeNull, lk_layerHashtableCanBeNull) ))
+        (( lk_layerHashtableCanBeNull = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID()) ))
+        (( l_integerCanBeNull = jr_lkeep(jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID()), jrl_N68811, jrl_N68811, l_integerCanBeNull, lk_integerCanBeNull) ))
+        (( lk_integerCanBeNull = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cachedIntegerCanBeNull = jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull)) ))
+        (( l_cachedIntegerCanBeNull = jr_lkeep(jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull)), jrl_N68811, jrl_N68811, l_cachedIntegerCanBeNull, lk_cachedIntegerCanBeNull) ))
+        (( lk_cachedIntegerCanBeNull = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,6 +121,7 @@ LevelLayersFinder__m_get_1__pO__xABHashtable() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68811) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

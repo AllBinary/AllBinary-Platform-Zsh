@@ -56,7 +56,7 @@ ValidationView__new_1() {
 functions -M ValidationView__new_1 1 1
 ValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_billingAddressesEntity=0 l_size=0 l_index=0 jfirst_N73443=0 l_streetAddress=0
+    local -i l_billingAddressesEntity=0 l_size=0 l_index=0 jfirst_N73443=0 jrl_N73443=0 l_streetAddress=0
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -74,7 +74,9 @@ ValidationView__m_isValid_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73443 = 1 ))
+    (( jrl_N73443 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73443) ))
         if (( (!jfirst_N73443) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -95,6 +97,7 @@ ValidationView__m_isValid_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73443) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

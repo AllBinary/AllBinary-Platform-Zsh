@@ -25,7 +25,7 @@ functions -M FtpConfigurationData__sget_NAME 0 0
 FtpConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FtpConfigurationData__clinit() ))
-    (( FtpConfigurationData__sv_NAME = v ))
+    (( FtpConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M FtpConfigurationData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M FtpConfigurationData__sget_SERVER 0 0
 FtpConfigurationData__sset_SERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FtpConfigurationData__clinit() ))
-    (( FtpConfigurationData__sv_SERVER = v ))
+    (( FtpConfigurationData__sv_SERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M FtpConfigurationData__sset_SERVER 1 1
@@ -51,7 +51,7 @@ functions -M FtpConfigurationData__sget_PATH 0 0
 FtpConfigurationData__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FtpConfigurationData__clinit() ))
-    (( FtpConfigurationData__sv_PATH = v ))
+    (( FtpConfigurationData__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M FtpConfigurationData__sset_PATH 1 1
@@ -64,7 +64,7 @@ functions -M FtpConfigurationData__sget_USERNAME 0 0
 FtpConfigurationData__sset_USERNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FtpConfigurationData__clinit() ))
-    (( FtpConfigurationData__sv_USERNAME = v ))
+    (( FtpConfigurationData__sv_USERNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M FtpConfigurationData__sset_USERNAME 1 1
@@ -77,7 +77,7 @@ functions -M FtpConfigurationData__sget_PASSWORD 0 0
 FtpConfigurationData__sset_PASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FtpConfigurationData__clinit() ))
-    (( FtpConfigurationData__sv_PASSWORD = v ))
+    (( FtpConfigurationData__sv_PASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M FtpConfigurationData__sset_PASSWORD 1 1
@@ -87,11 +87,11 @@ FtpConfigurationData__clinit() {
     fi
     (( FtpConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( FtpConfigurationData__sv_NAME = jr_str(jr_lit(jls_bdafec0570da05c4)) ))
-    (( FtpConfigurationData__sv_SERVER = jr_str(jr_lit(jls_84274411c72d203a)) ))
-    (( FtpConfigurationData__sv_PATH = jr_str(jr_lit(jls_3eee1d541ad12131)) ))
-    (( FtpConfigurationData__sv_USERNAME = jr_str(jr_lit(jls_12d58d385268741c)) ))
-    (( FtpConfigurationData__sv_PASSWORD = jr_str(jr_lit(jls_bf95b81f6b6f30f0)) ))
+    (( FtpConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_bdafec0570da05c4))) ))
+    (( FtpConfigurationData__sv_SERVER = jr_p0(jr_str(jr_lit(jls_84274411c72d203a))) ))
+    (( FtpConfigurationData__sv_PATH = jr_p0(jr_str(jr_lit(jls_3eee1d541ad12131))) ))
+    (( FtpConfigurationData__sv_USERNAME = jr_p0(jr_str(jr_lit(jls_12d58d385268741c))) ))
+    (( FtpConfigurationData__sv_PASSWORD = jr_p0(jr_str(jr_lit(jls_bf95b81f6b6f30f0))) ))
     (( 0 )); return
 }
 functions -M FtpConfigurationData__clinit 0 0

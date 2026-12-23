@@ -26,7 +26,7 @@ functions -M AndroidOperatingSystemFactory__sget_instance 0 0
 AndroidOperatingSystemFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidOperatingSystemFactory__clinit() ))
-    (( AndroidOperatingSystemFactory__sv_instance = v ))
+    (( AndroidOperatingSystemFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidOperatingSystemFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AndroidOperatingSystemFactory__clinit() {
     fi
     (( AndroidOperatingSystemFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidOperatingSystemFactory__sv_instance = AndroidOperatingSystemFactory__new_0() ))
+    (( AndroidOperatingSystemFactory__sv_instance = jr_p0(AndroidOperatingSystemFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AndroidOperatingSystemFactory__clinit 0 0

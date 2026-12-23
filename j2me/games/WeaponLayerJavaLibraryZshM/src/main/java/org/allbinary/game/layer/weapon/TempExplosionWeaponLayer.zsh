@@ -25,6 +25,12 @@ TempExplosionWeaponLayer__initFields() {
     (( 0 )); return
 }
 functions -M TempExplosionWeaponLayer__initFields 1 1
+TempExplosionWeaponLayer__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TempExplosionWeaponLayer__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M TempExplosionWeaponLayer__odrop 1 1
 TempExplosionWeaponLayer__init_6() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_movement=${3/#$jMIN/$jMINX} p_animationInterface=${4/#$jMIN/$jMINX} p_rectangle=${5/#$jMIN/$jMINX} p_viewPosition=${6/#$jMIN/$jMINX} p_timeDelay=${7/#$jMIN/$jMINX}
     local -i l_name=0 l_movement=0 l_animationInterface=0 l_rectangle=0 l_viewPosition=0 l_timeDelay=0
@@ -62,7 +68,7 @@ TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( (jt(jm_isTime_1__hL__xlong(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(TempExplosionWeaponLayer__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(jm_getCollidableInferface_0(this), this, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

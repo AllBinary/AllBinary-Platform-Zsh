@@ -26,7 +26,7 @@ functions -M NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY 0 0
 NullAnimationFactory__sset_NULL_NOT_FOR_USE_ANIMATION_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAnimationFactory__clinit() ))
-    (( NullAnimationFactory__sv_NULL_NOT_FOR_USE_ANIMATION_FACTORY = v ))
+    (( NullAnimationFactory__sv_NULL_NOT_FOR_USE_ANIMATION_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAnimationFactory__sset_NULL_NOT_FOR_USE_ANIMATION_FACTORY 1 1
@@ -39,7 +39,7 @@ functions -M NullAnimationFactory__sget_NULL_ANIMATION_FACTORY 0 0
 NullAnimationFactory__sset_NULL_ANIMATION_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAnimationFactory__clinit() ))
-    (( NullAnimationFactory__sv_NULL_ANIMATION_FACTORY = v ))
+    (( NullAnimationFactory__sv_NULL_ANIMATION_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAnimationFactory__sset_NULL_ANIMATION_FACTORY 1 1
@@ -49,8 +49,8 @@ NullAnimationFactory__clinit() {
     fi
     (( NullAnimationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAnimationFactory__sv_NULL_NOT_FOR_USE_ANIMATION_FACTORY = NullAnimationFactory__new_0() ))
-    (( NullAnimationFactory__sv_NULL_ANIMATION_FACTORY = NullAnimationFactory__new_0() ))
+    (( NullAnimationFactory__sv_NULL_NOT_FOR_USE_ANIMATION_FACTORY = jr_p0(NullAnimationFactory__new_0()) ))
+    (( NullAnimationFactory__sv_NULL_ANIMATION_FACTORY = jr_p0(NullAnimationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NullAnimationFactory__clinit 0 0

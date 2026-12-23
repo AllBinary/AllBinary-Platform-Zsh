@@ -26,7 +26,7 @@ functions -M StylesValidationFactory__sget_instance 0 0
 StylesValidationFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StylesValidationFactory__clinit() ))
-    (( StylesValidationFactory__sv_instance = v ))
+    (( StylesValidationFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StylesValidationFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StylesValidationFactory__clinit() {
     fi
     (( StylesValidationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StylesValidationFactory__sv_instance = StylesValidationFactory__new_0() ))
+    (( StylesValidationFactory__sv_instance = jr_p0(StylesValidationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StylesValidationFactory__clinit 0 0
@@ -78,7 +78,7 @@ StylesValidationFactory__new_0() {
 functions -M StylesValidationFactory__new_0 0 0
 StylesValidationFactory__m_getInstance_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_commonStrings=0 l_nodeList=0 l_index=0 jfirst_N71305=0 l_stylesNode=0 l_styleNodeList=0 l_styleNodesIndex=0 jfirst_N71640=0 l_styleNode=0 l_cssElementStyleNodeList=0
+    local -i l_document=0 l_commonStrings=0 l_nodeList=0 l_index=0 jfirst_N71305=0 jrl_N71305=0 l_stylesNode=0 l_styleNodeList=0 l_styleNodesIndex=0 jfirst_N71640=0 jrl_N71640=0 l_styleNode=0 l_cssElementStyleNodeList=0
     (( l_document = p_document ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -106,7 +106,9 @@ StylesValidationFactory__m_getInstance_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71305 = 1 ))
+    (( jrl_N71305 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71305) ))
         if (( (!jfirst_N71305) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -132,7 +134,9 @@ StylesValidationFactory__m_getInstance_1__pO__xDocument() {
         fi
         (( l_styleNodesIndex = 0 ))
         (( jfirst_N71640 = 1 ))
+        (( jrl_N71640 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71640) ))
             if (( (!jfirst_N71640) )); then
                 (( l_styleNodesIndex = ji((l_styleNodesIndex + 1)) ))
             fi
@@ -156,12 +160,14 @@ StylesValidationFactory__m_getInstance_1__pO__xDocument() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList) )); return
+            (( jr_rret(CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList), jrl_N71305) )); return
         done
+        (( jr_rpopTo(jrl_N71640) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71305) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

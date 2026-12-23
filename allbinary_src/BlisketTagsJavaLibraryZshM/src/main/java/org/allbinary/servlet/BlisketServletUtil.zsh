@@ -25,7 +25,7 @@ functions -M BlisketServletUtil__sget_instance 0 0
 BlisketServletUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BlisketServletUtil__clinit() ))
-    (( BlisketServletUtil__sv_instance = v ))
+    (( BlisketServletUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BlisketServletUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ BlisketServletUtil__clinit() {
     fi
     (( BlisketServletUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BlisketServletUtil__sv_instance = BlisketServletUtil__new_0() ))
+    (( BlisketServletUtil__sv_instance = jr_p0(BlisketServletUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BlisketServletUtil__clinit 0 0

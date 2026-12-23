@@ -26,7 +26,7 @@ functions -M Visitor__sget_instance 0 0
 Visitor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Visitor__clinit() ))
-    (( Visitor__sv_instance = v ))
+    (( Visitor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M Visitor__sset_instance 1 1
@@ -36,7 +36,7 @@ Visitor__clinit() {
     fi
     (( Visitor__sinit = 1 ))
     (( Object__clinit() ))
-    (( Visitor__sv_instance = Visitor__new_0() ))
+    (( Visitor__sv_instance = jr_p0(Visitor__new_0()) ))
     (( 0 )); return
 }
 functions -M Visitor__clinit 0 0

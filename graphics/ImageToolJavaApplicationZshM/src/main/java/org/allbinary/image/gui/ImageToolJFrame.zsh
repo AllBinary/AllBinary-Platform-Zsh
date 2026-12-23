@@ -26,7 +26,7 @@ functions -M ImageToolJFrame__sget_imageProcessorInputCompositeInterface 0 0
 ImageToolJFrame__sset_imageProcessorInputCompositeInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__clinit() ))
-    (( ImageToolJFrame__sv_imageProcessorInputCompositeInterface = v ))
+    (( ImageToolJFrame__sv_imageProcessorInputCompositeInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageToolJFrame__sset_imageProcessorInputCompositeInterface 1 1
@@ -602,7 +602,7 @@ ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent() {
 functions -M ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent 2 2
 ImageToolJFrame__m_onFiles_1__pA__xFileA() {
     local -i this=${1/#$jMIN/$jMINX} p_files=${2/#$jMIN/$jMINX}
-    local -i l_files=0 l_bufferedImageArray=0 l_index=0 jfirst_N82378=0 l_e=0
+    local -i l_files=0 l_bufferedImageArray=0 l_index=0 jfirst_N82378=0 jrl_N82378=0 l_e=0
     (( l_files = p_files ))
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_670eceefeaac07f9)), jr_strOfLong(jr_alen(l_files))), jr_str(jr_lit(jls_141ff13a7e027b3b))), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
@@ -619,7 +619,9 @@ ImageToolJFrame__m_onFiles_1__pA__xFileA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N82378 = 1 ))
+        (( jrl_N82378 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N82378) ))
             if (( (!jfirst_N82378) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -640,6 +642,7 @@ ImageToolJFrame__m_onFiles_1__pA__xFileA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N82378) ))
         if (( (jexc != 0) )); then
             break
         fi

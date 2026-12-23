@@ -26,7 +26,7 @@ functions -M StoreFront__sget_RESOURCES 0 0
 StoreFront__sset_RESOURCES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFront__clinit() ))
-    (( StoreFront__sv_RESOURCES = v ))
+    (( StoreFront__sv_RESOURCES = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFront__sset_RESOURCES 1 1
@@ -36,7 +36,7 @@ StoreFront__clinit() {
     fi
     (( StoreFront__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFront__sv_RESOURCES = jr_concat(jr_str(jr_lit(jls_a7d581845ba18fee)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( StoreFront__sv_RESOURCES = jr_p0(jr_concat(jr_str(jr_lit(jls_a7d581845ba18fee)), jgetf_SEPARATOR(AbPathData__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M StoreFront__clinit 0 0

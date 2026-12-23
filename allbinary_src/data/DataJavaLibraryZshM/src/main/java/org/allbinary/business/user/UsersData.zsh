@@ -25,7 +25,7 @@ functions -M UsersData__sget_NAME 0 0
 UsersData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UsersData__clinit() ))
-    (( UsersData__sv_NAME = v ))
+    (( UsersData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UsersData__sset_NAME 1 1
@@ -35,7 +35,7 @@ UsersData__clinit() {
     fi
     (( UsersData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UsersData__sv_NAME = jr_str(jr_lit(jls_52640263bbf72d2f)) ))
+    (( UsersData__sv_NAME = jr_p0(jr_str(jr_lit(jls_52640263bbf72d2f))) ))
     (( 0 )); return
 }
 functions -M UsersData__clinit 0 0

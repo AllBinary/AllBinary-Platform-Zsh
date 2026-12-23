@@ -26,7 +26,7 @@ functions -M RaceTrackGeographicMapCellTypeFactory__sget_instanceC 0 0
 RaceTrackGeographicMapCellTypeFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackGeographicMapCellTypeFactory__clinit() ))
-    (( RaceTrackGeographicMapCellTypeFactory__sv_instanceC = v ))
+    (( RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackGeographicMapCellTypeFactory__sset_instanceC 1 1
@@ -36,7 +36,7 @@ RaceTrackGeographicMapCellTypeFactory__clinit() {
     fi
     (( RaceTrackGeographicMapCellTypeFactory__sinit = 1 ))
     (( GeographicMapCellTypeFactory__clinit() ))
-    (( RaceTrackGeographicMapCellTypeFactory__sv_instanceC = RaceTrackGeographicMapCellTypeFactory__new_0() ))
+    (( RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_p0(RaceTrackGeographicMapCellTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M RaceTrackGeographicMapCellTypeFactory__clinit 0 0

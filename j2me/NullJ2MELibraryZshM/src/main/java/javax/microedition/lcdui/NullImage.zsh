@@ -25,7 +25,7 @@ functions -M NullImage__sget_NULL_IMAGE_ARRAY 0 0
 NullImage__sset_NULL_IMAGE_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullImage__clinit() ))
-    (( NullImage__sv_NULL_IMAGE_ARRAY = v ))
+    (( NullImage__sv_NULL_IMAGE_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullImage__sset_NULL_IMAGE_ARRAY 1 1
@@ -38,7 +38,7 @@ functions -M NullImage__sget_NULL_IMAGE 0 0
 NullImage__sset_NULL_IMAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullImage__clinit() ))
-    (( NullImage__sv_NULL_IMAGE = v ))
+    (( NullImage__sv_NULL_IMAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullImage__sset_NULL_IMAGE 1 1
@@ -48,8 +48,8 @@ NullImage__clinit() {
     fi
     (( NullImage__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullImage__sv_NULL_IMAGE_ARRAY = jr_newArray(0) ))
-    (( NullImage__sv_NULL_IMAGE = Image__new_0() ))
+    (( NullImage__sv_NULL_IMAGE_ARRAY = jr_p0(jr_newArray(0)) ))
+    (( NullImage__sv_NULL_IMAGE = jr_p0(Image__new_0()) ))
     (( 0 )); return
 }
 functions -M NullImage__clinit 0 0

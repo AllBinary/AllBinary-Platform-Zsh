@@ -26,7 +26,7 @@ functions -M MainFeatureFactory__sget_instance 0 0
 MainFeatureFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MainFeatureFactory__clinit() ))
-    (( MainFeatureFactory__sv_instance = v ))
+    (( MainFeatureFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MainFeatureFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ MainFeatureFactory__clinit() {
     fi
     (( MainFeatureFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MainFeatureFactory__sv_instance = MainFeatureFactory__new_0() ))
+    (( MainFeatureFactory__sv_instance = jr_p0(MainFeatureFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MainFeatureFactory__clinit 0 0

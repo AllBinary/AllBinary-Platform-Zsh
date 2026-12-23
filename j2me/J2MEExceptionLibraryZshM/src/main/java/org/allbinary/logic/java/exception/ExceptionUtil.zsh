@@ -26,7 +26,7 @@ functions -M ExceptionUtil__sget_instance 0 0
 ExceptionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ExceptionUtil__clinit() ))
-    (( ExceptionUtil__sv_instance = v ))
+    (( ExceptionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ExceptionUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ExceptionUtil__clinit() {
     fi
     (( ExceptionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ExceptionUtil__sv_instance = ExceptionUtil__new_0() ))
+    (( ExceptionUtil__sv_instance = jr_p0(ExceptionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ExceptionUtil__clinit 0 0

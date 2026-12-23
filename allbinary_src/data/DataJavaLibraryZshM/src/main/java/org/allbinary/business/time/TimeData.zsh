@@ -26,7 +26,7 @@ functions -M TimeData__sget_instance 0 0
 TimeData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeData__clinit() ))
-    (( TimeData__sv_instance = v ))
+    (( TimeData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeData__sset_instance 1 1
@@ -36,7 +36,7 @@ TimeData__clinit() {
     fi
     (( TimeData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TimeData__sv_instance = TimeData__new_0() ))
+    (( TimeData__sv_instance = jr_p0(TimeData__new_0()) ))
     (( 0 )); return
 }
 functions -M TimeData__clinit 0 0

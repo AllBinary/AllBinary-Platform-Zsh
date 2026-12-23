@@ -25,7 +25,7 @@ functions -M VertexAttributePointerVBOOpenGLProcessor__sget_instance 0 0
 VertexAttributePointerVBOOpenGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VertexAttributePointerVBOOpenGLProcessor__clinit() ))
-    (( VertexAttributePointerVBOOpenGLProcessor__sv_instance = v ))
+    (( VertexAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M VertexAttributePointerVBOOpenGLProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ VertexAttributePointerVBOOpenGLProcessor__clinit() {
     fi
     (( VertexAttributePointerVBOOpenGLProcessor__sinit = 1 ))
     (( ObjectThreedOpenGLProcessor__clinit() ))
-    (( VertexAttributePointerVBOOpenGLProcessor__sv_instance = VertexAttributePointerVBOOpenGLProcessor__new_0() ))
+    (( VertexAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(VertexAttributePointerVBOOpenGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M VertexAttributePointerVBOOpenGLProcessor__clinit 0 0

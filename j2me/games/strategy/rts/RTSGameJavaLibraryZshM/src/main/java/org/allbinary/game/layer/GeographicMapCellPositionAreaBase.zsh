@@ -25,7 +25,7 @@ functions -M GeographicMapCellPositionAreaBase__sget_NULL_GEOGRPAHIC_MAP_POSITIO
 GeographicMapCellPositionAreaBase__sset_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPositionAreaBase__clinit() ))
-    (( GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = v ))
+    (( GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellPositionAreaBase__sset_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE 1 1
@@ -35,7 +35,7 @@ GeographicMapCellPositionAreaBase__clinit() {
     fi
     (( GeographicMapCellPositionAreaBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = GeographicMapCellPositionAreaBase__new_0() ))
+    (( GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = jr_p0(GeographicMapCellPositionAreaBase__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellPositionAreaBase__clinit 0 0

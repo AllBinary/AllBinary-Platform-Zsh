@@ -26,7 +26,7 @@ functions -M TrueTypeFontUtil__sget_instance 0 0
 TrueTypeFontUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TrueTypeFontUtil__clinit() ))
-    (( TrueTypeFontUtil__sv_instance = v ))
+    (( TrueTypeFontUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TrueTypeFontUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ TrueTypeFontUtil__clinit() {
     fi
     (( TrueTypeFontUtil__sinit = 1 ))
     (( TrueTypeFontUtilBase__clinit() ))
-    (( TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0() ))
+    (( TrueTypeFontUtil__sv_instance = jr_p0(TrueTypeFontUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__clinit 0 0

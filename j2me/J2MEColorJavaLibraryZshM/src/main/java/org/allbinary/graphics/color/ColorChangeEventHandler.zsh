@@ -25,7 +25,7 @@ functions -M ColorChangeEventHandler__sget_eventHandler 0 0
 ColorChangeEventHandler__sset_eventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorChangeEventHandler__clinit() ))
-    (( ColorChangeEventHandler__sv_eventHandler = v ))
+    (( ColorChangeEventHandler__sv_eventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorChangeEventHandler__sset_eventHandler 1 1
@@ -35,7 +35,7 @@ ColorChangeEventHandler__clinit() {
     fi
     (( ColorChangeEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( ColorChangeEventHandler__sv_eventHandler = ColorChangeEventHandler__new_0() ))
+    (( ColorChangeEventHandler__sv_eventHandler = jr_p0(ColorChangeEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorChangeEventHandler__clinit 0 0

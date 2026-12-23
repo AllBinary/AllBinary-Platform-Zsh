@@ -25,7 +25,7 @@ functions -M AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor 0 0
 AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AccelerometerSensorFactory__clinit() ))
-    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v ))
+    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jr_p0(v) ))
     (( v )); return
 }
 functions -M AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor 1 1
@@ -35,7 +35,7 @@ AccelerometerSensorFactory__clinit() {
     fi
     (( AccelerometerSensorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR() ))
+    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jr_p0(AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR()) ))
     (( 0 )); return
 }
 functions -M AccelerometerSensorFactory__clinit 0 0

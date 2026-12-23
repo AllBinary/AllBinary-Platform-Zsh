@@ -133,7 +133,7 @@ AbBasicCrypt__m_init_0() {
 functions -M AbBasicCrypt__m_init_0 1 1
 AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_ivArray=0 l_encrypted=0 l_result=0 l_index=0 jfirst_N68001=0 jfirst_N68166=0 l_e=0
+    local -i l_array=0 l_ivArray=0 l_encrypted=0 l_result=0 l_index=0 jfirst_N68001=0 jrl_N68001=0 jfirst_N68166=0 jrl_N68166=0 l_e=0
     (( l_array = p_array ))
     while true; do
         (( jm_init_2__hIO__xint_SecretKey(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this)) ))
@@ -158,7 +158,9 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N68001 = 1 ))
+        (( jrl_N68001 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68001) ))
             if (( (!jfirst_N68001) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -171,12 +173,15 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68001) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
         (( jfirst_N68166 = 1 ))
+        (( jrl_N68166 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68166) ))
             if (( (!jfirst_N68166) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -189,6 +194,7 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68166) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,7 +218,7 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
 functions -M AbBasicCrypt__m_encrypt_1__pA__xbyteA 2 2
 AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_ivArray=0 l_index=0 jfirst_N68645=0 l_result=0 jfirst_N68964=0 l_decrypted=0 l_e=0
+    local -i l_array=0 l_ivArray=0 l_index=0 jfirst_N68645=0 jrl_N68645=0 l_result=0 jfirst_N68964=0 jrl_N68964=0 l_decrypted=0 l_e=0
     (( l_array = p_array ))
     while true; do
         (( jm_init_2__hIO__xint_SecretKey(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this)) ))
@@ -225,7 +231,9 @@ AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N68645 = 1 ))
+        (( jrl_N68645 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68645) ))
             if (( (!jfirst_N68645) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -238,6 +246,7 @@ AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68645) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -251,7 +260,9 @@ AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
         fi
         (( l_index = jr_alen(l_ivArray) ))
         (( jfirst_N68964 = 1 ))
+        (( jrl_N68964 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68964) ))
             if (( (!jfirst_N68964) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -264,6 +275,7 @@ AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68964) ))
         if (( (jexc != 0) )); then
             break
         fi

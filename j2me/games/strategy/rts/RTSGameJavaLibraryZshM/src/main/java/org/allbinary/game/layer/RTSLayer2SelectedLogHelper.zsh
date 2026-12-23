@@ -26,7 +26,7 @@ functions -M RTSLayer2SelectedLogHelper__sget_instanceC 0 0
 RTSLayer2SelectedLogHelper__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RTSLayer2SelectedLogHelper__clinit() ))
-    (( RTSLayer2SelectedLogHelper__sv_instanceC = v ))
+    (( RTSLayer2SelectedLogHelper__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M RTSLayer2SelectedLogHelper__sset_instanceC 1 1
@@ -36,7 +36,7 @@ RTSLayer2SelectedLogHelper__clinit() {
     fi
     (( RTSLayer2SelectedLogHelper__sinit = 1 ))
     (( RTSLayer2LogHelper__clinit() ))
-    (( RTSLayer2SelectedLogHelper__sv_instanceC = RTSLayer2SelectedLogHelper__new_0() ))
+    (( RTSLayer2SelectedLogHelper__sv_instanceC = jr_p0(RTSLayer2SelectedLogHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M RTSLayer2SelectedLogHelper__clinit 0 0

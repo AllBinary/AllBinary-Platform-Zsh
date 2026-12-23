@@ -26,7 +26,7 @@ functions -M ScaleProcessor__sget_instanceC 0 0
 ScaleProcessor__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScaleProcessor__clinit() ))
-    (( ScaleProcessor__sv_instanceC = v ))
+    (( ScaleProcessor__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScaleProcessor__sset_instanceC 1 1
@@ -36,7 +36,7 @@ ScaleProcessor__clinit() {
     fi
     (( ScaleProcessor__sinit = 1 ))
     (( ScaleBaseProcessor__clinit() ))
-    (( ScaleProcessor__sv_instanceC = ScaleProcessor__new_0() ))
+    (( ScaleProcessor__sv_instanceC = jr_p0(ScaleProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M ScaleProcessor__clinit 0 0

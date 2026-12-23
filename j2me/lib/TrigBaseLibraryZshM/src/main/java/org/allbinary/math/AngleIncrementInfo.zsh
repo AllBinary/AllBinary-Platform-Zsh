@@ -26,7 +26,7 @@ functions -M AngleIncrementInfo__sget_INCREMENT 0 0
 AngleIncrementInfo__sset_INCREMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AngleIncrementInfo__clinit() ))
-    (( AngleIncrementInfo__sv_INCREMENT = v ))
+    (( AngleIncrementInfo__sv_INCREMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AngleIncrementInfo__sset_INCREMENT 1 1
@@ -36,7 +36,7 @@ AngleIncrementInfo__clinit() {
     fi
     (( AngleIncrementInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( AngleIncrementInfo__sv_INCREMENT = jr_str(jr_lit(jls_71674ce23d8146f6)) ))
+    (( AngleIncrementInfo__sv_INCREMENT = jr_p0(jr_str(jr_lit(jls_71674ce23d8146f6))) ))
     (( 0 )); return
 }
 functions -M AngleIncrementInfo__clinit 0 0

@@ -25,7 +25,7 @@ functions -M EnumerationUtil__sget_instance 0 0
 EnumerationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EnumerationUtil__clinit() ))
-    (( EnumerationUtil__sv_instance = v ))
+    (( EnumerationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EnumerationUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ EnumerationUtil__clinit() {
     fi
     (( EnumerationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( EnumerationUtil__sv_instance = EnumerationUtil__new_0() ))
+    (( EnumerationUtil__sv_instance = jr_p0(EnumerationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M EnumerationUtil__clinit 0 0
@@ -88,18 +88,21 @@ EnumerationUtil__m_nextElement_1__pO__xEnumeration() {
 functions -M EnumerationUtil__m_nextElement_1__pO__xEnumeration 2 2
 EnumerationUtil__m_getAsArray_1__pO__xEnumeration() {
     local -i this=${1/#$jMIN/$jMINX} p_enumeration=${2/#$jMIN/$jMINX}
-    local -i l_enumeration=0 l_basicArrayList=0
+    local -i l_enumeration=0 l_basicArrayList=0 jrl_N66757=0
     (( l_enumeration = p_enumeration ))
     (( l_basicArrayList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N66757 = jr_rdepth() ))
     while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N66757) ))
         (( jm_add_1__hO__xAny(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66757) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

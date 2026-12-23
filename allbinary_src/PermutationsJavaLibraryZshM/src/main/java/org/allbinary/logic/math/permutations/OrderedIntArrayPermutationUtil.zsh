@@ -26,7 +26,7 @@ functions -M OrderedIntArrayPermutationUtil__sget_instance 0 0
 OrderedIntArrayPermutationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderedIntArrayPermutationUtil__clinit() ))
-    (( OrderedIntArrayPermutationUtil__sv_instance = v ))
+    (( OrderedIntArrayPermutationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderedIntArrayPermutationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OrderedIntArrayPermutationUtil__clinit() {
     fi
     (( OrderedIntArrayPermutationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrderedIntArrayPermutationUtil__sv_instance = OrderedIntArrayPermutationUtil__new_0() ))
+    (( OrderedIntArrayPermutationUtil__sv_instance = jr_p0(OrderedIntArrayPermutationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OrderedIntArrayPermutationUtil__clinit 0 0
@@ -82,23 +82,29 @@ OrderedIntArrayPermutationUtil__new_0() {
 functions -M OrderedIntArrayPermutationUtil__new_0 0 0
 OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX}
-    local -i l_data=0 l_length=0 l_i=0 l_j=0
+    local -i l_data=0 l_length=0 l_i=0 jrl_N66948=0 l_j=0 jrl_N67110=0 jrl_N67381=0
     (( l_data = p_data ))
     (( l_length = jr_alen(l_data) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = ji((l_length - 1)) ))
+    (( jrl_N66948 = jr_rdepth() ))
     while (( (jt(jb((jr_aget(l_data, ji((l_i - 1))) >= jr_aget(l_data, l_i)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N66948) ))
         (( l_i = ji((l_i - 1)) ))
     done
+    (( jr_rpopTo(jrl_N66948) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_j = l_length ))
+    (( jrl_N67110 = jr_rdepth() ))
     while (( (jt(jb((jr_aget(l_data, ji((l_j - 1))) <= jr_aget(l_data, ji((l_i - 1)))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N67110) ))
         (( l_j = ji((l_j - 1)) ))
     done
+    (( jr_rpopTo(jrl_N67110) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +114,9 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA() {
     fi
     (( l_i = ji((l_i + 1)) ))
     (( l_j = l_length ))
+    (( jrl_N67381 = jr_rdepth() ))
     while (( jt(jb((l_i < l_j))) )); do
+        (( jr_rnext(jrl_N67381) ))
         (( jm_swap_3__hAII__xintA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
         if (( (jexc != 0) )); then
             break
@@ -116,6 +124,7 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA() {
         (( l_i = ji((l_i + 1)) ))
         (( l_j = ji((l_j - 1)) ))
     done
+    (( jr_rpopTo(jrl_N67381) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,13 +154,15 @@ OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int() {
 functions -M OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int 4 4
 OrderedIntArrayPermutationUtil__m_factorial_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_dataLength=${2/#$jMIN/$jMINX}
-    local -i l_dataLength=0 l_temp=0 l_i=0 jfirst_N67881=0
+    local -i l_dataLength=0 l_temp=0 l_i=0 jfirst_N67881=0 jrl_N67881=0
     (( l_dataLength = p_dataLength ))
     (( l_temp = 1 ))
     if (( jt(jb((l_dataLength > 1))) )); then
         (( l_i = 1 ))
         (( jfirst_N67881 = 1 ))
+        (( jrl_N67881 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67881) ))
             if (( (!jfirst_N67881) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -161,6 +172,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI() {
             fi
             (( l_temp = jlmul(l_temp, l_i) ))
         done
+        (( jr_rpopTo(jrl_N67881) ))
     fi
     (( l_temp )); return
     (( 0 )); return
@@ -168,7 +180,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI() {
 functions -M OrderedIntArrayPermutationUtil__m_factorial_1__pI 2 2
 OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_visitor=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_visitor=0 l_iterations=0 l_count=0 jfirst_N68218=0
+    local -i l_data=0 l_visitor=0 l_iterations=0 l_count=0 jfirst_N68218=0 jrl_N68218=0
     (( l_data = p_data ))
     (( l_visitor = p_visitor ))
     (( l_iterations = jm_factorial_1__hI__xint(this, jr_alen(l_data)) ))
@@ -185,7 +197,9 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor() {
     fi
     (( l_count = 0 ))
     (( jfirst_N68218 = 1 ))
+    (( jrl_N68218 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68218) ))
         if (( (!jfirst_N68218) )); then
             (( l_count = jladd(l_count, 1) ))
         fi
@@ -202,6 +216,7 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68218) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -214,7 +229,7 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor() {
 functions -M OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor 3 3
 OrderedIntArrayPermutationUtil__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
-    local -i l_args=0 l_TOTAL=0 l_data=0 l_i=0 jfirst_N68604=0 l_permutationVisitor=0 l_ORIGINAL_DATA_LABEL=0
+    local -i l_args=0 l_TOTAL=0 l_data=0 l_i=0 jfirst_N68604=0 jrl_N68604=0 l_permutationVisitor=0 l_ORIGINAL_DATA_LABEL=0
     (( OrderedIntArrayPermutationUtil__clinit() ))
     (( l_args = p_args ))
     (( l_TOTAL = 3 ))
@@ -224,7 +239,9 @@ OrderedIntArrayPermutationUtil__s_main_1__pA() {
     fi
     (( l_i = 0 ))
     (( jfirst_N68604 = 1 ))
+    (( jrl_N68604 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68604) ))
         if (( (!jfirst_N68604) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -237,6 +254,7 @@ OrderedIntArrayPermutationUtil__s_main_1__pA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68604) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

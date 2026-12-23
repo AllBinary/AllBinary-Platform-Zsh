@@ -25,7 +25,7 @@ functions -M NoOperatingSystem__sget_NO_OPERATING_SYSTEM 0 0
 NoOperatingSystem__sset_NO_OPERATING_SYSTEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoOperatingSystem__clinit() ))
-    (( NoOperatingSystem__sv_NO_OPERATING_SYSTEM = v ))
+    (( NoOperatingSystem__sv_NO_OPERATING_SYSTEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoOperatingSystem__sset_NO_OPERATING_SYSTEM 1 1
@@ -35,7 +35,7 @@ NoOperatingSystem__clinit() {
     fi
     (( NoOperatingSystem__sinit = 1 ))
     (( GenericOperatingSystem__clinit() ))
-    (( NoOperatingSystem__sv_NO_OPERATING_SYSTEM = GenericOperatingSystem__new_0() ))
+    (( NoOperatingSystem__sv_NO_OPERATING_SYSTEM = jr_p0(GenericOperatingSystem__new_0()) ))
     (( 0 )); return
 }
 functions -M NoOperatingSystem__clinit 0 0

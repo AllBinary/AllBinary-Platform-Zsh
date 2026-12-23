@@ -25,7 +25,7 @@ functions -M ImageToRotationImageArrayUtil__sget_instance 0 0
 ImageToRotationImageArrayUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageToRotationImageArrayUtil__clinit() ))
-    (( ImageToRotationImageArrayUtil__sv_instance = v ))
+    (( ImageToRotationImageArrayUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageToRotationImageArrayUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageToRotationImageArrayUtil__clinit() {
     fi
     (( ImageToRotationImageArrayUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageToRotationImageArrayUtil__sv_instance = ImageToRotationImageArrayUtil__new_0() ))
+    (( ImageToRotationImageArrayUtil__sv_instance = jr_p0(ImageToRotationImageArrayUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageToRotationImageArrayUtil__clinit 0 0
@@ -73,7 +73,7 @@ ImageToRotationImageArrayUtil__new_0() {
 functions -M ImageToRotationImageArrayUtil__new_0 0 0
 ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_angleIncrement=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_image=0 l_angleIncrement=0 l_totalAngle=0 l_imageRotationUtil=0 l_totalFrames=0 l_imageArray=0 l_index=0 jfirst_N70916=0
+    local -i l_image=0 l_angleIncrement=0 l_totalAngle=0 l_imageRotationUtil=0 l_totalFrames=0 l_imageArray=0 l_index=0 jfirst_N70916=0 jrl_N70916=0
     (( l_image = p_image ))
     (( l_angleIncrement = p_angleIncrement ))
     (( l_totalAngle = p_totalAngle ))
@@ -95,7 +95,9 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int() {
     fi
     (( l_index = 1 ))
     (( jfirst_N70916 = 1 ))
+    (( jrl_N70916 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70916) ))
         if (( (!jfirst_N70916) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -108,6 +110,7 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70916) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

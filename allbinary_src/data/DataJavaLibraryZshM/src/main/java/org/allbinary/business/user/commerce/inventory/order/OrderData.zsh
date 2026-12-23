@@ -25,7 +25,7 @@ functions -M OrderData__sget_ORDERS 0 0
 OrderData__sset_ORDERS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_ORDERS = v ))
+    (( OrderData__sv_ORDERS = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_ORDERS 1 1
@@ -38,7 +38,7 @@ functions -M OrderData__sget_ORDER 0 0
 OrderData__sset_ORDER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_ORDER = v ))
+    (( OrderData__sv_ORDER = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_ORDER 1 1
@@ -51,7 +51,7 @@ functions -M OrderData__sget_ID 0 0
 OrderData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_ID = v ))
+    (( OrderData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_ID 1 1
@@ -64,7 +64,7 @@ functions -M OrderData__sget_CUSTOMERCOMMENT 0 0
 OrderData__sset_CUSTOMERCOMMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_CUSTOMERCOMMENT = v ))
+    (( OrderData__sv_CUSTOMERCOMMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_CUSTOMERCOMMENT 1 1
@@ -77,7 +77,7 @@ functions -M OrderData__sget_CUSTOMERCANCELCOMMENT 0 0
 OrderData__sset_CUSTOMERCANCELCOMMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_CUSTOMERCANCELCOMMENT = v ))
+    (( OrderData__sv_CUSTOMERCANCELCOMMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_CUSTOMERCANCELCOMMENT 1 1
@@ -90,7 +90,7 @@ functions -M OrderData__sget_STORECOMMENT 0 0
 OrderData__sset_STORECOMMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_STORECOMMENT = v ))
+    (( OrderData__sv_STORECOMMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_STORECOMMENT 1 1
@@ -103,7 +103,7 @@ functions -M OrderData__sget_STORECANCELCOMMENT 0 0
 OrderData__sset_STORECANCELCOMMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderData__clinit() ))
-    (( OrderData__sv_STORECANCELCOMMENT = v ))
+    (( OrderData__sv_STORECANCELCOMMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderData__sset_STORECANCELCOMMENT 1 1
@@ -113,13 +113,13 @@ OrderData__clinit() {
     fi
     (( OrderData__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrderData__sv_ORDERS = jr_str(jr_lit(jls_75bc1a985ff0fa9d)) ))
-    (( OrderData__sv_ORDER = jr_str(jr_lit(jls_3cd6f5afd4a3382b)) ))
-    (( OrderData__sv_ID = jr_str(jr_lit(jls_b96ffc7355026732)) ))
-    (( OrderData__sv_CUSTOMERCOMMENT = jr_str(jr_lit(jls_78c17e90ba050db1)) ))
-    (( OrderData__sv_CUSTOMERCANCELCOMMENT = jr_str(jr_lit(jls_e81e7ea420f6c956)) ))
-    (( OrderData__sv_STORECOMMENT = jr_str(jr_lit(jls_e9cbc505571e1ca5)) ))
-    (( OrderData__sv_STORECANCELCOMMENT = jr_str(jr_lit(jls_b7e15d033f0f282c)) ))
+    (( OrderData__sv_ORDERS = jr_p0(jr_str(jr_lit(jls_75bc1a985ff0fa9d))) ))
+    (( OrderData__sv_ORDER = jr_p0(jr_str(jr_lit(jls_3cd6f5afd4a3382b))) ))
+    (( OrderData__sv_ID = jr_p0(jr_str(jr_lit(jls_b96ffc7355026732))) ))
+    (( OrderData__sv_CUSTOMERCOMMENT = jr_p0(jr_str(jr_lit(jls_78c17e90ba050db1))) ))
+    (( OrderData__sv_CUSTOMERCANCELCOMMENT = jr_p0(jr_str(jr_lit(jls_e81e7ea420f6c956))) ))
+    (( OrderData__sv_STORECOMMENT = jr_p0(jr_str(jr_lit(jls_e9cbc505571e1ca5))) ))
+    (( OrderData__sv_STORECANCELCOMMENT = jr_p0(jr_str(jr_lit(jls_b7e15d033f0f282c))) ))
     (( 0 )); return
 }
 functions -M OrderData__clinit 0 0

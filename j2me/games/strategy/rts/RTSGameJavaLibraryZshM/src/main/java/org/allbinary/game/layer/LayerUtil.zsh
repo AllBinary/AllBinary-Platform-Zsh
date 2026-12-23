@@ -25,7 +25,7 @@ functions -M LayerUtil__sget_HASHTABLE 0 0
 LayerUtil__sset_HASHTABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerUtil__clinit() ))
-    (( LayerUtil__sv_HASHTABLE = v ))
+    (( LayerUtil__sv_HASHTABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerUtil__sset_HASHTABLE 1 1
@@ -35,7 +35,7 @@ LayerUtil__clinit() {
     fi
     (( LayerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LayerUtil__sv_HASHTABLE = jr_str(jr_lit(jls_cc449fb4d092f038)) ))
+    (( LayerUtil__sv_HASHTABLE = jr_p0(jr_str(jr_lit(jls_cc449fb4d092f038))) ))
     (( 0 )); return
 }
 functions -M LayerUtil__clinit 0 0

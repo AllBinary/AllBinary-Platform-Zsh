@@ -25,7 +25,7 @@ functions -M NoSound__sget_instance 0 0
 NoSound__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoSound__clinit() ))
-    (( NoSound__sv_instance = v ))
+    (( NoSound__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoSound__sset_instance 1 1
@@ -35,7 +35,7 @@ NoSound__clinit() {
     fi
     (( NoSound__sinit = 1 ))
     (( Sound__clinit() ))
-    (( NoSound__sv_instance = NoSound__new_0() ))
+    (( NoSound__sv_instance = jr_p0(NoSound__new_0()) ))
     (( 0 )); return
 }
 functions -M NoSound__clinit 0 0

@@ -26,7 +26,7 @@ functions -M TimeIntervalActionScriptCondition__sget_NAME 0 0
 TimeIntervalActionScriptCondition__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeIntervalActionScriptCondition__clinit() ))
-    (( TimeIntervalActionScriptCondition__sv_NAME = v ))
+    (( TimeIntervalActionScriptCondition__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeIntervalActionScriptCondition__sset_NAME 1 1
@@ -36,7 +36,7 @@ TimeIntervalActionScriptCondition__clinit() {
     fi
     (( TimeIntervalActionScriptCondition__sinit = 1 ))
     (( BasicProfileActionScriptCondition__clinit() ))
-    (( TimeIntervalActionScriptCondition__sv_NAME = jr_str(jr_lit(jls_c83670e45545a236)) ))
+    (( TimeIntervalActionScriptCondition__sv_NAME = jr_p0(jr_str(jr_lit(jls_c83670e45545a236))) ))
     (( 0 )); return
 }
 functions -M TimeIntervalActionScriptCondition__clinit 0 0
@@ -51,7 +51,7 @@ TimeIntervalActionScriptCondition__initFields() {
 functions -M TimeIntervalActionScriptCondition__initFields 1 1
 TimeIntervalActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71703=0 l_childNode=0 l_interval=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71703=0 jrl_N71703=0 l_childNode=0 l_interval=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, TimeIntervalActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
@@ -69,7 +69,9 @@ TimeIntervalActionScriptCondition__init_1() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71703 = 1 ))
+        (( jrl_N71703 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71703) ))
             if (( (!jfirst_N71703) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -99,6 +101,7 @@ TimeIntervalActionScriptCondition__init_1() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N71703) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

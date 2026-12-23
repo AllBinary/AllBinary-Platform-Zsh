@@ -26,7 +26,7 @@ functions -M GameConfigurationUtil__sget_instance 0 0
 GameConfigurationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationUtil__clinit() ))
-    (( GameConfigurationUtil__sv_instance = v ))
+    (( GameConfigurationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GameConfigurationUtil__clinit() {
     fi
     (( GameConfigurationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameConfigurationUtil__sv_instance = GameConfigurationUtil__new_0() ))
+    (( GameConfigurationUtil__sv_instance = jr_p0(GameConfigurationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GameConfigurationUtil__clinit 0 0
@@ -227,7 +227,7 @@ GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge() {
 functions -M GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge 2 2
 GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameOptionsForm=${2/#$jMIN/$jMINX} p_gameConfiguration=${3/#$jMIN/$jMINX}
-    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N81051=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
+    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N81051=0 jrl_N81051=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
     (( l_gameOptionsForm = p_gameOptionsForm ))
     (( l_gameConfiguration = p_gameConfiguration ))
     (( l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0() ))
@@ -265,7 +265,9 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
         fi
         (( l_index = 0 ))
         (( jfirst_N81051 = 1 ))
+        (( jrl_N81051 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N81051) ))
             if (( (!jfirst_N81051) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -318,6 +320,7 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N81051) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

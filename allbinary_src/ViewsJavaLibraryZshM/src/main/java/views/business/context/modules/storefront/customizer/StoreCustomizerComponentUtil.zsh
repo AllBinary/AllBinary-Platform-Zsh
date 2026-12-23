@@ -26,7 +26,7 @@ functions -M StoreCustomizerComponentUtil__sget_instance 0 0
 StoreCustomizerComponentUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreCustomizerComponentUtil__clinit() ))
-    (( StoreCustomizerComponentUtil__sv_instance = v ))
+    (( StoreCustomizerComponentUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreCustomizerComponentUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreCustomizerComponentUtil__clinit() {
     fi
     (( StoreCustomizerComponentUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreCustomizerComponentUtil__sv_instance = StoreCustomizerComponentUtil__new_0() ))
+    (( StoreCustomizerComponentUtil__sv_instance = jr_p0(StoreCustomizerComponentUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreCustomizerComponentUtil__clinit 0 0
@@ -78,7 +78,7 @@ StoreCustomizerComponentUtil__new_0() {
 functions -M StoreCustomizerComponentUtil__new_0 0 0
 StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70713=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70713=0 jrl_N70713=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -103,7 +103,9 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
     fi
     (( l_index = 0 ))
     (( jfirst_N70713 = 1 ))
+    (( jrl_N70713 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70713) ))
         if (( (!jfirst_N70713) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -132,6 +134,7 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70713) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +144,7 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
 functions -M StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
 StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_allViewsToBeModifiedVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71379=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71379=0 jrl_N71379=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_allViewsToBeModifiedVector = p_allViewsToBeModifiedVector ))
@@ -155,7 +158,9 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface
     fi
     (( l_index = 0 ))
     (( jfirst_N71379 = 1 ))
+    (( jrl_N71379 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71379) ))
         if (( (!jfirst_N71379) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -184,6 +189,7 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71379) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

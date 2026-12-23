@@ -26,7 +26,7 @@ functions -M SensorActionFactory__sget_instance 0 0
 SensorActionFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SensorActionFactory__clinit() ))
-    (( SensorActionFactory__sv_instance = v ))
+    (( SensorActionFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SensorActionFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SensorActionFactory__clinit() {
     fi
     (( SensorActionFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SensorActionFactory__sv_instance = SensorActionFactory__new_0() ))
+    (( SensorActionFactory__sv_instance = jr_p0(SensorActionFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SensorActionFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M GenericProfileActionScriptInputData__sget_NAME 0 0
 GenericProfileActionScriptInputData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptInputData__clinit() ))
-    (( GenericProfileActionScriptInputData__sv_NAME = v ))
+    (( GenericProfileActionScriptInputData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptInputData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M GenericProfileActionScriptInputData__sget_TYPE 0 0
 GenericProfileActionScriptInputData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptInputData__clinit() ))
-    (( GenericProfileActionScriptInputData__sv_TYPE = v ))
+    (( GenericProfileActionScriptInputData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptInputData__sset_TYPE 1 1
@@ -51,7 +51,7 @@ functions -M GenericProfileActionScriptInputData__sget_DELAY 0 0
 GenericProfileActionScriptInputData__sset_DELAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptInputData__clinit() ))
-    (( GenericProfileActionScriptInputData__sv_DELAY = v ))
+    (( GenericProfileActionScriptInputData__sv_DELAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptInputData__sset_DELAY 1 1
@@ -61,9 +61,9 @@ GenericProfileActionScriptInputData__clinit() {
     fi
     (( GenericProfileActionScriptInputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileActionScriptInputData__sv_NAME = jr_str(jr_lit(jls_6eee8519e9266a31)) ))
-    (( GenericProfileActionScriptInputData__sv_TYPE = jr_str(jr_lit(jls_d31965eeb2d40acd)) ))
-    (( GenericProfileActionScriptInputData__sv_DELAY = jr_str(jr_lit(jls_a70ffaaf7fcfcb02)) ))
+    (( GenericProfileActionScriptInputData__sv_NAME = jr_p0(jr_str(jr_lit(jls_6eee8519e9266a31))) ))
+    (( GenericProfileActionScriptInputData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_d31965eeb2d40acd))) ))
+    (( GenericProfileActionScriptInputData__sv_DELAY = jr_p0(jr_str(jr_lit(jls_a70ffaaf7fcfcb02))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionScriptInputData__clinit 0 0

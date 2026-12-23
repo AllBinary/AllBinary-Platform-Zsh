@@ -175,7 +175,7 @@ StoreThemeCategory__m_getTransformInfoInterface_0() {
 functions -M StoreThemeCategory__m_getTransformInfoInterface_0 1 1
 StoreThemeCategory__m_addThemes_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_themesNode=0 l_nodeList=0 l_index=0 jfirst_N72727=0 l_themeNode=0
+    local -i l_node=0 l_themesNode=0 l_nodeList=0 l_index=0 jfirst_N72727=0 jrl_N72727=0 l_themeNode=0
     (( l_node = p_node ))
     (( l_themesNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
@@ -187,7 +187,9 @@ StoreThemeCategory__m_addThemes_1__pO__xNode() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72727 = 1 ))
+    (( jrl_N72727 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72727) ))
         if (( (!jfirst_N72727) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -208,6 +210,7 @@ StoreThemeCategory__m_addThemes_1__pO__xNode() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72727) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

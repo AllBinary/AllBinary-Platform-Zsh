@@ -25,7 +25,7 @@ functions -M ValidatedViewHelperFactory__sget_CLASSNAME 0 0
 ValidatedViewHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ValidatedViewHelperFactory__clinit() ))
-    (( ValidatedViewHelperFactory__sv_CLASSNAME = v ))
+    (( ValidatedViewHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ValidatedViewHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M ValidatedViewHelperFactory__sget_FACTORYNAME 0 0
 ValidatedViewHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ValidatedViewHelperFactory__clinit() ))
-    (( ValidatedViewHelperFactory__sv_FACTORYNAME = v ))
+    (( ValidatedViewHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ValidatedViewHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ ValidatedViewHelperFactory__clinit() {
     fi
     (( ValidatedViewHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ValidatedViewHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_70c6ec828a77e3f0)) ))
-    (( ValidatedViewHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_37a0753802eef277)) ))
+    (( ValidatedViewHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_70c6ec828a77e3f0))) ))
+    (( ValidatedViewHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_37a0753802eef277))) ))
     (( 0 )); return
 }
 functions -M ValidatedViewHelperFactory__clinit 0 0

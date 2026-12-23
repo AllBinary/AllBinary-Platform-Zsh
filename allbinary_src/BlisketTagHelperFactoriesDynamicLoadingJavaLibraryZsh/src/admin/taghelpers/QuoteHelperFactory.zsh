@@ -25,7 +25,7 @@ functions -M QuoteHelperFactory__sget_CLASSNAME 0 0
 QuoteHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( QuoteHelperFactory__clinit() ))
-    (( QuoteHelperFactory__sv_CLASSNAME = v ))
+    (( QuoteHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M QuoteHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M QuoteHelperFactory__sget_FACTORYNAME 0 0
 QuoteHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( QuoteHelperFactory__clinit() ))
-    (( QuoteHelperFactory__sv_FACTORYNAME = v ))
+    (( QuoteHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M QuoteHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ QuoteHelperFactory__clinit() {
     fi
     (( QuoteHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( QuoteHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_62c3b51971247739)) ))
-    (( QuoteHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_74eb5a11d588e947)) ))
+    (( QuoteHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_62c3b51971247739))) ))
+    (( QuoteHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_74eb5a11d588e947))) ))
     (( 0 )); return
 }
 functions -M QuoteHelperFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M NullSpecialAnimationFactory__sget_NULL_SPECIAL_ANIMATION_FACTORY 0 
 NullSpecialAnimationFactory__sset_NULL_SPECIAL_ANIMATION_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullSpecialAnimationFactory__clinit() ))
-    (( NullSpecialAnimationFactory__sv_NULL_SPECIAL_ANIMATION_FACTORY = v ))
+    (( NullSpecialAnimationFactory__sv_NULL_SPECIAL_ANIMATION_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullSpecialAnimationFactory__sset_NULL_SPECIAL_ANIMATION_FACTORY 1 1
@@ -35,7 +35,7 @@ NullSpecialAnimationFactory__clinit() {
     fi
     (( NullSpecialAnimationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullSpecialAnimationFactory__sv_NULL_SPECIAL_ANIMATION_FACTORY = NullSpecialAnimationFactory__new_0() ))
+    (( NullSpecialAnimationFactory__sv_NULL_SPECIAL_ANIMATION_FACTORY = jr_p0(NullSpecialAnimationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NullSpecialAnimationFactory__clinit 0 0

@@ -78,12 +78,14 @@ PooledThread__new_1() {
 functions -M PooledThread__new_1 1 1
 PooledThread__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_task2=0 l_ex=0 l_logUtil=0 l_e=0
+    local -i jrl_N70007=0 l_task2=0 l_ex=0 l_logUtil=0 l_e=0
     (( jm_threadStarted_0(PooledThread__uget_threadPool(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N70007 = jr_rdepth() ))
     while (( jt(1) )); do
+        (( jr_rnext(jrl_N70007) ))
         (( l_task2 = jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this)) ))
         if (( (jexc != 0) )); then
             break
@@ -155,6 +157,7 @@ PooledThread__m_run_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70007) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

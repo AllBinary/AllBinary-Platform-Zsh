@@ -26,7 +26,7 @@ functions -M TableDataFactory__sget_instance 0 0
 TableDataFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TableDataFactory__clinit() ))
-    (( TableDataFactory__sv_instance = v ))
+    (( TableDataFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TableDataFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TableDataFactory__clinit() {
     fi
     (( TableDataFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TableDataFactory__sv_instance = TableDataFactory__new_0() ))
+    (( TableDataFactory__sv_instance = jr_p0(TableDataFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TableDataFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M NullInputMappingEventListener__sget_NULL_INPUT_MAPPING_EVENT_LISTEN
 NullInputMappingEventListener__sset_NULL_INPUT_MAPPING_EVENT_LISTENER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullInputMappingEventListener__clinit() ))
-    (( NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = v ))
+    (( NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullInputMappingEventListener__sset_NULL_INPUT_MAPPING_EVENT_LISTENER 1 1
@@ -35,7 +35,7 @@ NullInputMappingEventListener__clinit() {
     fi
     (( NullInputMappingEventListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = NullInputMappingEventListener__new_0() ))
+    (( NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = jr_p0(NullInputMappingEventListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NullInputMappingEventListener__clinit 0 0

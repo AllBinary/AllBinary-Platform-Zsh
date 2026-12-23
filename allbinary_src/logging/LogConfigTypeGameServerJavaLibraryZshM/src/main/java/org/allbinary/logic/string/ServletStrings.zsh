@@ -26,7 +26,7 @@ functions -M ServletStrings__sget_instance 0 0
 ServletStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ServletStrings__clinit() ))
-    (( ServletStrings__sv_instance = v ))
+    (( ServletStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ServletStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ ServletStrings__clinit() {
     fi
     (( ServletStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( ServletStrings__sv_instance = ServletStrings__new_0() ))
+    (( ServletStrings__sv_instance = jr_p0(ServletStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M ServletStrings__clinit 0 0

@@ -26,7 +26,7 @@ functions -M InputImageType__sget_hashMap 0 0
 InputImageType__sset_hashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputImageType__clinit() ))
-    (( InputImageType__sv_hashMap = v ))
+    (( InputImageType__sv_hashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputImageType__sset_hashMap 1 1
@@ -39,7 +39,7 @@ functions -M InputImageType__sget_TYPE_VECTOR 0 0
 InputImageType__sset_TYPE_VECTOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputImageType__clinit() ))
-    (( InputImageType__sv_TYPE_VECTOR = v ))
+    (( InputImageType__sv_TYPE_VECTOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputImageType__sset_TYPE_VECTOR 1 1
@@ -52,7 +52,7 @@ functions -M InputImageType__sget_CAPTURE 0 0
 InputImageType__sset_CAPTURE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputImageType__clinit() ))
-    (( InputImageType__sv_CAPTURE = v ))
+    (( InputImageType__sv_CAPTURE = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputImageType__sset_CAPTURE 1 1
@@ -65,7 +65,7 @@ functions -M InputImageType__sget_COMPARISON 0 0
 InputImageType__sset_COMPARISON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputImageType__clinit() ))
-    (( InputImageType__sv_COMPARISON = v ))
+    (( InputImageType__sv_COMPARISON = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputImageType__sset_COMPARISON 1 1
@@ -78,7 +78,7 @@ functions -M InputImageType__sget_MOTION 0 0
 InputImageType__sset_MOTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputImageType__clinit() ))
-    (( InputImageType__sv_MOTION = v ))
+    (( InputImageType__sv_MOTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputImageType__sset_MOTION 1 1
@@ -88,11 +88,11 @@ InputImageType__clinit() {
     fi
     (( InputImageType__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputImageType__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
-    (( InputImageType__sv_TYPE_VECTOR = BasicArrayListD__new_0() ))
-    (( InputImageType__sv_CAPTURE = InputImageType__new_2(jr_str(jr_lit(jls_275d6fa32cfa413c)), 0) ))
-    (( InputImageType__sv_COMPARISON = InputImageType__new_2(jr_str(jr_lit(jls_1fdba9291a6d77f0)), 1) ))
-    (( InputImageType__sv_MOTION = InputImageType__new_2(jr_str(jr_lit(jls_9da27af74116bd33)), 2) ))
+    (( InputImageType__sv_hashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
+    (( InputImageType__sv_TYPE_VECTOR = jr_p0(BasicArrayListD__new_0()) ))
+    (( InputImageType__sv_CAPTURE = jr_p0(InputImageType__new_2(jr_str(jr_lit(jls_275d6fa32cfa413c)), 0)) ))
+    (( InputImageType__sv_COMPARISON = jr_p0(InputImageType__new_2(jr_str(jr_lit(jls_1fdba9291a6d77f0)), 1)) ))
+    (( InputImageType__sv_MOTION = jr_p0(InputImageType__new_2(jr_str(jr_lit(jls_9da27af74116bd33)), 2)) ))
     (( 0 )); return
 }
 functions -M InputImageType__clinit 0 0

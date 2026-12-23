@@ -26,7 +26,7 @@ functions -M NullUtil__sget_instance 0 0
 NullUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullUtil__clinit() ))
-    (( NullUtil__sv_instance = v ))
+    (( NullUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ NullUtil__clinit() {
     fi
     (( NullUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullUtil__sv_instance = NullUtil__new_0() ))
+    (( NullUtil__sv_instance = jr_p0(NullUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M NullUtil__clinit 0 0

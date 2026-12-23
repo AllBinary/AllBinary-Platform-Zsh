@@ -26,7 +26,7 @@ functions -M StoreFrontsHelper__sget_CLASS 0 0
 StoreFrontsHelper__sset_CLASS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsHelper__clinit() ))
-    (( StoreFrontsHelper__sv_CLASS = v ))
+    (( StoreFrontsHelper__sv_CLASS = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsHelper__sset_CLASS 1 1
@@ -39,7 +39,7 @@ functions -M StoreFrontsHelper__sget_TEXT 0 0
 StoreFrontsHelper__sset_TEXT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsHelper__clinit() ))
-    (( StoreFrontsHelper__sv_TEXT = v ))
+    (( StoreFrontsHelper__sv_TEXT = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsHelper__sset_TEXT 1 1
@@ -49,8 +49,8 @@ StoreFrontsHelper__clinit() {
     fi
     (( StoreFrontsHelper__sinit = 1 ))
     (( BasicTable__clinit() ))
-    (( StoreFrontsHelper__sv_CLASS = jr_str(jr_lit(jls_9d84fef265e1f845)) ))
-    (( StoreFrontsHelper__sv_TEXT = jr_str(jr_lit(jls_a238cf967b73e6be)) ))
+    (( StoreFrontsHelper__sv_CLASS = jr_p0(jr_str(jr_lit(jls_9d84fef265e1f845))) ))
+    (( StoreFrontsHelper__sv_TEXT = jr_p0(jr_str(jr_lit(jls_a238cf967b73e6be))) ))
     (( 0 )); return
 }
 functions -M StoreFrontsHelper__clinit 0 0
@@ -256,7 +256,7 @@ StoreFrontsHelper__m_backup_0() {
 functions -M StoreFrontsHelper__m_backup_0 1 1
 StoreFrontsHelper__m_generateSelect_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_success=0 l_storeNamesVector=0 l_storeSelect=0 l_size=0 l_index=0 jfirst_N73405=0 l_storeName=0 l_e=0 l_error=0
+    local -i l_success=0 l_storeNamesVector=0 l_storeSelect=0 l_size=0 l_index=0 jfirst_N73405=0 jrl_N73405=0 l_storeName=0 l_e=0 l_error=0
     while true; do
         (( l_success = jgetf_SPACE(CommonSeps__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -280,7 +280,9 @@ StoreFrontsHelper__m_generateSelect_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N73405 = 1 ))
+        (( jrl_N73405 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73405) ))
             if (( (!jfirst_N73405) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -297,6 +299,7 @@ StoreFrontsHelper__m_generateSelect_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73405) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -26,7 +26,7 @@ functions -M LockedResources__sget_instance 0 0
 LockedResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LockedResources__clinit() ))
-    (( LockedResources__sv_instance = v ))
+    (( LockedResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LockedResources__sset_instance 1 1
@@ -36,7 +36,7 @@ LockedResources__clinit() {
     fi
     (( LockedResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( LockedResources__sv_instance = LockedResources__new_0() ))
+    (( LockedResources__sv_instance = jr_p0(LockedResources__new_0()) ))
     (( 0 )); return
 }
 functions -M LockedResources__clinit 0 0

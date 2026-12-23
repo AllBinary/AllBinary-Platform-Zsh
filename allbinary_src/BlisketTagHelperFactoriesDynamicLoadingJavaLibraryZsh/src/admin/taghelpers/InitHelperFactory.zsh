@@ -25,7 +25,7 @@ functions -M InitHelperFactory__sget_CLASSNAME 0 0
 InitHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitHelperFactory__clinit() ))
-    (( InitHelperFactory__sv_CLASSNAME = v ))
+    (( InitHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M InitHelperFactory__sget_FACTORYNAME 0 0
 InitHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitHelperFactory__clinit() ))
-    (( InitHelperFactory__sv_FACTORYNAME = v ))
+    (( InitHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ InitHelperFactory__clinit() {
     fi
     (( InitHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InitHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_e35fa5138216c9d7)) ))
-    (( InitHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_e79ca7fc9a48f9ad)) ))
+    (( InitHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_e35fa5138216c9d7))) ))
+    (( InitHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_e79ca7fc9a48f9ad))) ))
     (( 0 )); return
 }
 functions -M InitHelperFactory__clinit 0 0

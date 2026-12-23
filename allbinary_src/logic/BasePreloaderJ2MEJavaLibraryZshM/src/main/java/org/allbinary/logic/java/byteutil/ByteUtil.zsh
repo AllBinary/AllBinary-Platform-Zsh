@@ -25,7 +25,7 @@ functions -M ByteUtil__sget_instance 0 0
 ByteUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ByteUtil__clinit() ))
-    (( ByteUtil__sv_instance = v ))
+    (( ByteUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ByteUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ByteUtil__clinit() {
     fi
     (( ByteUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ByteUtil__sv_instance = ByteUtil__new_0() ))
+    (( ByteUtil__sv_instance = jr_p0(ByteUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ByteUtil__clinit 0 0
@@ -73,7 +73,7 @@ ByteUtil__new_0() {
 functions -M ByteUtil__new_0 0 0
 ByteUtil__m_xor_2__pAI__xbyteA_byte() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX} p_mask=${3/#$jMIN/$jMINX}
-    local -i l_array=0 l_mask=0 l_bytes=0 l_size=0 l_index=0 l_currentByte=0
+    local -i l_array=0 l_mask=0 l_bytes=0 l_size=0 l_index=0 l_currentByte=0 jrl_N65959=0
     (( l_array = p_array ))
     (( l_mask = p_mask ))
     (( l_bytes = jr_newArray(jr_alen(l_array)) ))
@@ -86,7 +86,9 @@ ByteUtil__m_xor_2__pAI__xbyteA_byte() {
     fi
     (( l_index = 0 ))
     (( l_currentByte = 0 ))
+    (( jrl_N65959 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N65959) ))
         (( l_currentByte = jr_aget(l_array, l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -97,6 +99,7 @@ ByteUtil__m_xor_2__pAI__xbyteA_byte() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N65959) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +109,7 @@ ByteUtil__m_xor_2__pAI__xbyteA_byte() {
 functions -M ByteUtil__m_xor_2__pAI__xbyteA_byte 3 3
 ByteUtil__m_not_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_bytes=0 l_size=0 l_index=0
+    local -i l_array=0 l_bytes=0 l_size=0 l_index=0 jrl_N66403=0
     (( l_array = p_array ))
     (( l_bytes = jr_newArray(jr_alen(l_array)) ))
     if (( (jexc != 0) )); then
@@ -117,13 +120,16 @@ ByteUtil__m_not_1__pA__xbyteA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
+    (( jrl_N66403 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N66403) ))
         (( jr_aset(l_bytes, l_index, jr_i8(((~jr_aget(l_array, l_index))))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N66403) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,7 +173,7 @@ ByteUtil__m_xorByte_2__pAI__xbyteA_int() {
 functions -M ByteUtil__m_xorByte_2__pAI__xbyteA_int 3 3
 ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_oldByteArray=${3/#$jMIN/$jMINX}
-    local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67330=0
+    local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67330=0 jrl_N67330=0
     (( l_newByteArray = p_newByteArray ))
     (( l_oldByteArray = p_oldByteArray ))
     if (( (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) && (jexc == 0)) )); then
@@ -183,7 +189,9 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67330 = 1 ))
+    (( jrl_N67330 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67330) ))
         if (( (!jfirst_N67330) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -192,11 +200,12 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
             break
         fi
         if (( (jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N67330) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67330) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -206,7 +215,7 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
 functions -M ByteUtil__m_compare_2__pAA__xbyteA_byteA 3 3
 ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_newSize=${3/#$jMIN/$jMINX} p_oldByteArray=${4/#$jMIN/$jMINX} p_stats=${5/#$jMIN/$jMINX}
-    local -i l_newByteArray=0 l_newSize=0 l_oldByteArray=0 l_stats=0 l_size=0 l_index=0 jfirst_N67918=0
+    local -i l_newByteArray=0 l_newSize=0 l_oldByteArray=0 l_stats=0 l_size=0 l_index=0 jfirst_N67918=0 jrl_N67918=0
     (( l_newByteArray = p_newByteArray ))
     (( l_newSize = p_newSize ))
     (( l_oldByteArray = p_oldByteArray ))
@@ -240,7 +249,9 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     (( l_size = l_newSize ))
     (( l_index = 0 ))
     (( jfirst_N67918 = 1 ))
+    (( jrl_N67918 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67918) ))
         if (( (!jfirst_N67918) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -249,7 +260,7 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
             break
         fi
         if (( (jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N67918) )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -258,6 +269,7 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67918) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

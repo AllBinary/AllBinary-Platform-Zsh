@@ -25,7 +25,7 @@ functions -M ParentInventoryTagHelper__sget_instance 0 0
 ParentInventoryTagHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ParentInventoryTagHelper__clinit() ))
-    (( ParentInventoryTagHelper__sv_instance = v ))
+    (( ParentInventoryTagHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ParentInventoryTagHelper__sset_instance 1 1
@@ -35,7 +35,7 @@ ParentInventoryTagHelper__clinit() {
     fi
     (( ParentInventoryTagHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( ParentInventoryTagHelper__sv_instance = ParentInventoryTagHelper__new_0() ))
+    (( ParentInventoryTagHelper__sv_instance = jr_p0(ParentInventoryTagHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M ParentInventoryTagHelper__clinit 0 0

@@ -26,7 +26,7 @@ functions -M MediaPlayerUtil__sget_instance 0 0
 MediaPlayerUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaPlayerUtil__clinit() ))
-    (( MediaPlayerUtil__sv_instance = v ))
+    (( MediaPlayerUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaPlayerUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ MediaPlayerUtil__clinit() {
     fi
     (( MediaPlayerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaPlayerUtil__sv_instance = MediaPlayerUtil__new_0() ))
+    (( MediaPlayerUtil__sv_instance = jr_p0(MediaPlayerUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MediaPlayerUtil__clinit 0 0
@@ -77,12 +77,14 @@ MediaPlayerUtil__s_getInstance_0() {
 functions -M MediaPlayerUtil__s_getInstance_0 0 0
 MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaPlayer=${2/#$jMIN/$jMINX}
-    local -i l_mediaPlayer=0 l_MESSAGE=0 l_METHOD_NAME=0 l_index=0
+    local -i l_mediaPlayer=0 l_MESSAGE=0 l_METHOD_NAME=0 l_index=0 jrl_N68861=0
     (( l_mediaPlayer = p_mediaPlayer ))
     (( l_MESSAGE = jr_str(jr_lit(jls_d340786e39727fd2)) ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_489d9a42ff4d9e11)) ))
     (( l_index = 0 ))
+    (( jrl_N68861 = jr_rdepth() ))
     while (( (jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50)))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N68861) ))
         (( jm_putF_3__hSOS__xString_Any_String(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
@@ -93,6 +95,7 @@ MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N68861) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

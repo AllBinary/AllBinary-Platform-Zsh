@@ -61,7 +61,7 @@ InventoryView__new_1() {
 functions -M InventoryView__new_1 1 1
 InventoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_inventoryEntityInterface=0 l_inventoryNode=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N77204=0 l_itemInterface=0 l_node=0 l_e=0
+    local -i l_document=0 l_inventoryEntityInterface=0 l_inventoryNode=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N77204=0 jrl_N77204=0 l_itemInterface=0 l_node=0 l_e=0
     (( l_document = p_document ))
     while true; do
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -94,7 +94,9 @@ InventoryView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N77204 = 1 ))
+        (( jrl_N77204 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77204) ))
             if (( (!jfirst_N77204) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -122,6 +124,7 @@ InventoryView__m_toXmlNode_1__pO__xDocument() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N77204) ))
         if (( (jexc != 0) )); then
             break
         fi

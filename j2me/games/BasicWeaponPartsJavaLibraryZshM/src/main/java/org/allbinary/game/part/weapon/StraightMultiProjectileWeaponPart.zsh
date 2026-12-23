@@ -79,7 +79,7 @@ StraightMultiProjectileWeaponPart__new_7() {
 functions -M StraightMultiProjectileWeaponPart__new_7 7 7
 StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX} p_weaponProperties=${5/#$jMIN/$jMINX} p_scoreableInterface=${6/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0 l_sourceLayerInterface=0 l_reducedWidth=0 l_halfWidth=0 l_x=0 l_y=0 l_sine=0 l_beamX=0 l_cosine=0 l_beamY=0 l_weaponLayer=0 l_increment=0 l_next=0 l_index=0 jfirst_N74501=0
+    local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0 l_sourceLayerInterface=0 l_reducedWidth=0 l_halfWidth=0 l_x=0 l_y=0 l_sine=0 l_beamX=0 l_cosine=0 l_beamY=0 l_weaponLayer=0 l_increment=0 l_next=0 l_index=0 jfirst_N74501=0 jrl_N74501=0 lk_weaponLayer=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
@@ -114,7 +114,9 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
     (( l_next = ji((0 - l_halfWidth)) ))
     (( l_index = 0 ))
     (( jfirst_N74501 = 1 ))
+    (( jrl_N74501 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74501) ))
         if (( (!jfirst_N74501) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -138,7 +140,8 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
+        (( l_weaponLayer = jr_lkeep(jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface), jrl_N74501, jrl_N74501, l_weaponLayer, lk_weaponLayer) ))
+        (( lk_weaponLayer = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -148,6 +151,7 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
         fi
         (( l_next = ji((l_next + l_increment)) ))
     done
+    (( jr_rpopTo(jrl_N74501) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

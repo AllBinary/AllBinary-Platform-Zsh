@@ -25,7 +25,7 @@ functions -M ResizableListenerHandler__sget_instance 0 0
 ResizableListenerHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ResizableListenerHandler__clinit() ))
-    (( ResizableListenerHandler__sv_instance = v ))
+    (( ResizableListenerHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ResizableListenerHandler__sset_instance 1 1
@@ -35,7 +35,7 @@ ResizableListenerHandler__clinit() {
     fi
     (( ResizableListenerHandler__sinit = 1 ))
     (( Object__clinit() ))
-    (( ResizableListenerHandler__sv_instance = ResizableListenerHandler__new_0() ))
+    (( ResizableListenerHandler__sv_instance = jr_p0(ResizableListenerHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M ResizableListenerHandler__clinit 0 0

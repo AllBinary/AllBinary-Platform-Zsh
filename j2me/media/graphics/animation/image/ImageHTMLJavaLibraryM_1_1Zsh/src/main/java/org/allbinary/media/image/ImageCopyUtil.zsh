@@ -26,7 +26,7 @@ functions -M ImageCopyUtil__sget_instance 0 0
 ImageCopyUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCopyUtil__clinit() ))
-    (( ImageCopyUtil__sv_instance = v ))
+    (( ImageCopyUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCopyUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageCopyUtil__clinit() {
     fi
     (( ImageCopyUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageCopyUtil__sv_instance = ImageCopyUtil__new_0() ))
+    (( ImageCopyUtil__sv_instance = jr_p0(ImageCopyUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCopyUtil__clinit 0 0

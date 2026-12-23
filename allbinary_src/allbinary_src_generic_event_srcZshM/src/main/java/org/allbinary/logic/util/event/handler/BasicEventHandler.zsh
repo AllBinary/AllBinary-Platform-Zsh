@@ -26,7 +26,7 @@ functions -M BasicEventHandler__sget_PERFORMANCE_MESSAGE 0 0
 BasicEventHandler__sset_PERFORMANCE_MESSAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicEventHandler__clinit() ))
-    (( BasicEventHandler__sv_PERFORMANCE_MESSAGE = v ))
+    (( BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicEventHandler__sset_PERFORMANCE_MESSAGE 1 1
@@ -36,7 +36,7 @@ BasicEventHandler__clinit() {
     fi
     (( BasicEventHandler__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_str(jr_lit(jls_5f769069c36bc5b8)) ))
+    (( BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_p0(jr_str(jr_lit(jls_5f769069c36bc5b8))) ))
     (( 0 )); return
 }
 functions -M BasicEventHandler__clinit 0 0
@@ -76,7 +76,7 @@ BasicEventHandler__new_0() {
 functions -M BasicEventHandler__new_0 0 0
 BasicEventHandler__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_LISTENER=0 l_eventListenerInterface=0 l_index=0 l_e=0 l_commonStrings=0
+    local -i l_stringBuffer=0 l_LISTENER=0 l_eventListenerInterface=0 l_index=0 jrl_N68543=0 lk_eventListenerInterface=0 l_e=0 l_commonStrings=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -92,9 +92,12 @@ BasicEventHandler__m_toString_0() {
     fi
     (( l_eventListenerInterface = 0 ))
     (( l_index = 0 ))
+    (( jrl_N68543 = jr_rdepth() ))
     while (( (jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N68543) ))
         while true; do
-            (( l_eventListenerInterface = jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface) ))
+            (( l_eventListenerInterface = jr_lkeep(jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface), jrl_N68543, jrl_N68543, l_eventListenerInterface, lk_eventListenerInterface) ))
+            (( lk_eventListenerInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -125,6 +128,7 @@ BasicEventHandler__m_toString_0() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N68543) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -195,13 +199,16 @@ BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 l_eventListenerInterface=0 l_e=0 l_commonStrings=0
+    local -i l_eventObject=0 l_index=0 l_eventListenerInterface=0 jrl_N69671=0 lk_eventListenerInterface=0 l_e=0 l_commonStrings=0
     (( l_eventObject = p_eventObject ))
     (( l_index = 0 ))
     (( l_eventListenerInterface = 0 ))
+    (( jrl_N69671 = jr_rdepth() ))
     while (( (jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N69671) ))
         while true; do
-            (( l_eventListenerInterface = jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface) ))
+            (( l_eventListenerInterface = jr_lkeep(jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface), jrl_N69671, jrl_N69671, l_eventListenerInterface, lk_eventListenerInterface) ))
+            (( lk_eventListenerInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -228,6 +235,7 @@ BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N69671) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

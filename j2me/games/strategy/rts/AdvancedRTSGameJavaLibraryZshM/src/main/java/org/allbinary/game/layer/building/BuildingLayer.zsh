@@ -421,7 +421,7 @@ BuildingLayer__m_setEfficiency_1__pI() {
 functions -M BuildingLayer__m_setEfficiency_1__pI 2 2
 BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_occupyList=0 l_surroundList=0 l_NO_DIRECTION=0 l_geographicMapDirectionUtil=0 l_pathsList=0 l_occupyGeographicMapCellPosition=0 l_surroundGeographicMapCellPosition=0 l_list=0 l_index2=0 jfirst_N92352=0 l_index=0 jfirst_N92465=0
+    local -i l_occupyList=0 l_surroundList=0 l_NO_DIRECTION=0 l_geographicMapDirectionUtil=0 l_pathsList=0 l_occupyGeographicMapCellPosition=0 l_surroundGeographicMapCellPosition=0 l_list=0 l_index2=0 jfirst_N92352=0 jrl_N92352=0 lk_pathsList=0 lk_occupyGeographicMapCellPosition=0 l_index=0 jfirst_N92465=0 jrl_N92465=0 lk_surroundGeographicMapCellPosition=0 lk_list=0
     (( l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -444,7 +444,9 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
     (( l_list = 0 ))
     (( l_index2 = ji((jm_size_0(l_occupyList) - 1)) ))
     (( jfirst_N92352 = 1 ))
+    (( jrl_N92352 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N92352) ))
         if (( (!jfirst_N92352) )); then
             (( l_index2 = ji((l_index2 - 1)) ))
         fi
@@ -452,17 +454,21 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
         if (( ((!jt(jb((l_index2 >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_pathsList = BasicArrayListD__new_0() ))
+        (( l_pathsList = jr_lkeep(BasicArrayListD__new_0(), jrl_N92352, jrl_N92352, l_pathsList, lk_pathsList) ))
+        (( lk_pathsList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_occupyGeographicMapCellPosition = jm_get_1__hI__xint(l_occupyList, l_index2) ))
+        (( l_occupyGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_occupyList, l_index2), jrl_N92352, jrl_N92352, l_occupyGeographicMapCellPosition, lk_occupyGeographicMapCellPosition) ))
+        (( lk_occupyGeographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = ji((jm_size_0(l_surroundList) - 1)) ))
         (( jfirst_N92465 = 1 ))
+        (( jrl_N92465 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N92465) ))
             if (( (!jfirst_N92465) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -470,12 +476,14 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_surroundGeographicMapCellPosition = jm_get_1__hI__xint(l_surroundList, l_index) ))
+            (( l_surroundGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_surroundList, l_index), jrl_N92352, jrl_N92465, l_surroundGeographicMapCellPosition, lk_surroundGeographicMapCellPosition) ))
+            (( lk_surroundGeographicMapCellPosition = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION))) && (jexc == 0)) )); then
-                (( l_list = BasicArrayListS__new_1(1) ))
+                (( l_list = jr_lkeep(BasicArrayListS__new_1(1), jrl_N92352, jrl_N92465, l_list, lk_list) ))
+                (( lk_list = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -491,6 +499,7 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N92465) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -499,6 +508,7 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N92352) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

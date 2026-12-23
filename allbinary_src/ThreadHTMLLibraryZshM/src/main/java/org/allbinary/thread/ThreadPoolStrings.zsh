@@ -26,7 +26,7 @@ functions -M ThreadPoolStrings__sget_instance 0 0
 ThreadPoolStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThreadPoolStrings__clinit() ))
-    (( ThreadPoolStrings__sv_instance = v ))
+    (( ThreadPoolStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThreadPoolStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ ThreadPoolStrings__clinit() {
     fi
     (( ThreadPoolStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThreadPoolStrings__sv_instance = ThreadPoolStrings__new_0() ))
+    (( ThreadPoolStrings__sv_instance = jr_p0(ThreadPoolStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M ThreadPoolStrings__clinit 0 0

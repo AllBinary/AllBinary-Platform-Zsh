@@ -95,7 +95,7 @@ DirectoryDataModel__m_getTransformDocumentInterface_0() {
 functions -M DirectoryDataModel__m_getTransformDocumentInterface_0 1 1
 DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N71048=0
+    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N71048=0 jrl_N71048=0 lk_nextFile=0 lk_fileNode=0
     (( l_document = p_document ))
     (( l_dirNode = jm_createElement_1__hS(l_document, jr_str(jr_lit(jls_e0a8bf5a3e5721e5))) ))
     if (( (jexc != 0) )); then
@@ -109,7 +109,9 @@ DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
     (( l_fileNode = 0 ))
     (( l_index = 0 ))
     (( jfirst_N71048 = 1 ))
+    (( jrl_N71048 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71048) ))
         if (( (!jfirst_N71048) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -117,11 +119,13 @@ DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextFile = jm_get_1__hI__xint(DirectoryDataModel__uget_fileBasicArrayList(this), l_index) ))
+        (( l_nextFile = jr_lkeep(jm_get_1__hI__xint(DirectoryDataModel__uget_fileBasicArrayList(this), l_index), jrl_N71048, jrl_N71048, l_nextFile, lk_nextFile) ))
+        (( lk_nextFile = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileNode = jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document) ))
+        (( l_fileNode = jr_lkeep(jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document), jrl_N71048, jrl_N71048, l_fileNode, lk_fileNode) ))
+        (( lk_fileNode = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -130,6 +134,7 @@ DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71048) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

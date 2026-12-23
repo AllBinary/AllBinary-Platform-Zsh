@@ -26,7 +26,7 @@ functions -M GeographicMapCellHistory__sget_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 
 GeographicMapCellHistory__sset_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellHistory__clinit() ))
-    (( GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = v ))
+    (( GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellHistory__sset_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 1 1
@@ -36,7 +36,7 @@ GeographicMapCellHistory__clinit() {
     fi
     (( GeographicMapCellHistory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jr_newArray(0) ))
+    (( GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jr_p0(jr_newArray(0)) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellHistory__clinit 0 0
@@ -149,7 +149,7 @@ GeographicMapCellHistory__m_getSize_0() {
 functions -M GeographicMapCellHistory__m_getSize_0 1 1
 GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N74175=0
+    local -i l_list=0 l_size=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N74175=0 jrl_N74175=0 lk_geographicMapCellPosition=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
@@ -166,7 +166,9 @@ GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList() {
     (( l_geographicMapCellPosition = 0 ))
     (( l_index = 0 ))
     (( jfirst_N74175 = 1 ))
+    (( jrl_N74175 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74175) ))
         if (( (!jfirst_N74175) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -174,7 +176,8 @@ GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_get_1__hI__xint(l_list, l_index) ))
+        (( l_geographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_list, l_index), jrl_N74175, jrl_N74175, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+        (( lk_geographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -183,6 +186,7 @@ GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74175) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -240,7 +244,7 @@ GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition(
 functions -M GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellHistory__m_getFirstUnvisited_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_localList=0 l_localVisitedList=0 l_size=0 l_value=0 l_index=0 jfirst_N75223=0
+    local -i l_localList=0 l_localVisitedList=0 l_size=0 l_value=0 l_index=0 jfirst_N75223=0 jrl_N75223=0 lk_value=0
     (( l_localList = GeographicMapCellHistory__uget_list(this) ))
     (( l_localVisitedList = GeographicMapCellHistory__uget_visitedList(this) ))
     (( l_size = jm_size_0(l_localVisitedList) ))
@@ -250,7 +254,9 @@ GeographicMapCellHistory__m_getFirstUnvisited_0() {
     (( l_value = 0 ))
     (( l_index = 0 ))
     (( jfirst_N75223 = 1 ))
+    (( jrl_N75223 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75223) ))
         if (( (!jfirst_N75223) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -258,16 +264,18 @@ GeographicMapCellHistory__m_getFirstUnvisited_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_value = jm_get_1__hI__xint(GeographicMapCellHistory__uget_visitedList(this), l_index) ))
+        (( l_value = jr_lkeep(jm_get_1__hI__xint(GeographicMapCellHistory__uget_visitedList(this), l_index), jrl_N75223, jrl_N75223, l_value, lk_value) ))
+        (( lk_value = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((l_value == jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this))))) && (jexc == 0)) )); then
-            (( jm_get_1__hI__xint(l_localList, l_index) )); return
+            (( jr_rret(jm_get_1__hI__xint(l_localList, l_index), jrl_N75223) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75223) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -277,7 +285,7 @@ GeographicMapCellHistory__m_getFirstUnvisited_0() {
 functions -M GeographicMapCellHistory__m_getFirstUnvisited_0 1 1
 GeographicMapCellHistory__m_getFirstUnvisitedIndex_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_localVisitedList=0 l_size=0 l_value=0 l_index=0 jfirst_N75686=0
+    local -i l_localVisitedList=0 l_size=0 l_value=0 l_index=0 jfirst_N75686=0 jrl_N75686=0 lk_value=0
     (( l_localVisitedList = GeographicMapCellHistory__uget_visitedList(this) ))
     (( l_size = jm_size_0(l_localVisitedList) ))
     if (( (jexc != 0) )); then
@@ -286,7 +294,9 @@ GeographicMapCellHistory__m_getFirstUnvisitedIndex_0() {
     (( l_value = 0 ))
     (( l_index = 0 ))
     (( jfirst_N75686 = 1 ))
+    (( jrl_N75686 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75686) ))
         if (( (!jfirst_N75686) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -294,16 +304,18 @@ GeographicMapCellHistory__m_getFirstUnvisitedIndex_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_value = jm_get_1__hI__xint(GeographicMapCellHistory__uget_visitedList(this), l_index) ))
+        (( l_value = jr_lkeep(jm_get_1__hI__xint(GeographicMapCellHistory__uget_visitedList(this), l_index), jrl_N75686, jrl_N75686, l_value, lk_value) ))
+        (( lk_value = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((l_value == jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this))))) && (jexc == 0)) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N75686) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75686) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -313,7 +325,7 @@ GeographicMapCellHistory__m_getFirstUnvisitedIndex_0() {
 functions -M GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 1 1
 GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathList=${2/#$jMIN/$jMINX}
-    local -i l_pathList=0 l_inPathButNotTrackedList=0 l_localList=0 l_size=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N76134=0
+    local -i l_pathList=0 l_inPathButNotTrackedList=0 l_localList=0 l_size=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N76134=0 jrl_N76134=0 lk_geographicMapCellPosition=0
     (( l_pathList = p_pathList ))
     (( l_inPathButNotTrackedList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -327,7 +339,9 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList() {
     (( l_geographicMapCellPosition = 0 ))
     (( l_index = 0 ))
     (( jfirst_N76134 = 1 ))
+    (( jrl_N76134 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76134) ))
         if (( (!jfirst_N76134) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -335,7 +349,8 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_get_1__hI__xint(l_pathList, l_index) ))
+        (( l_geographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_pathList, l_index), jrl_N76134, jrl_N76134, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+        (( lk_geographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -348,6 +363,7 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76134) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -463,7 +479,7 @@ GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal() {
 functions -M GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal 2 2
 GeographicMapCellHistory__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_localVisitedList=0 l_localFalseBoolean=0 l_size=0 l_index=0 jfirst_N78016=0
+    local -i l_localVisitedList=0 l_localFalseBoolean=0 l_size=0 l_index=0 jfirst_N78016=0 jrl_N78016=0
     (( l_localVisitedList = GeographicMapCellHistory__uget_visitedList(this) ))
     (( l_localFalseBoolean = jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this)) ))
     if (( (jexc != 0) )); then
@@ -475,7 +491,9 @@ GeographicMapCellHistory__m_reset_0() {
     fi
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N78016 = 1 ))
+    (( jrl_N78016 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78016) ))
         if (( (!jfirst_N78016) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -488,6 +506,7 @@ GeographicMapCellHistory__m_reset_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78016) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -525,7 +544,7 @@ GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_Al
 functions -M GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint 4 4
 GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_geographicMapInterface=0 l_localVisitedList=0 l_size=0 l_geographicMapCellPosition=0 l_isCellVisitedBoolean=0 l_index=0 jfirst_N79127=0 l_e=0 l_commonStrings=0
+    local -i l_graphics=0 l_geographicMapInterface=0 l_localVisitedList=0 l_size=0 l_geographicMapCellPosition=0 l_isCellVisitedBoolean=0 l_index=0 jfirst_N79127=0 jrl_N79127=0 lk_geographicMapCellPosition=0 lk_isCellVisitedBoolean=0 l_e=0 l_commonStrings=0
     (( l_graphics = p_graphics ))
     (( l_geographicMapInterface = p_geographicMapInterface ))
     while true; do
@@ -546,16 +565,20 @@ GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap
         (( l_isCellVisitedBoolean = 0 ))
         (( l_index = l_size ))
         (( jfirst_N79127 = 1 ))
+        (( jrl_N79127 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79127) ))
             (( jfirst_N79127 = 0 ))
             if (( (!jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0)))) )); then
                 break
             fi
-            (( l_geographicMapCellPosition = jr_keep(jm_get_1__hI__xint(GeographicMapCellHistory__uget_list(this), l_index), l_geographicMapCellPosition) ))
+            (( l_geographicMapCellPosition = jr_lkeep(jr_keep(jm_get_1__hI__xint(GeographicMapCellHistory__uget_list(this), l_index), l_geographicMapCellPosition), jrl_N79127, jrl_N79127, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+            (( lk_geographicMapCellPosition = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_isCellVisitedBoolean = jr_keep(jm_get_1__hI__xint(l_localVisitedList, l_index), l_isCellVisitedBoolean) ))
+            (( l_isCellVisitedBoolean = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_localVisitedList, l_index), l_isCellVisitedBoolean), jrl_N79127, jrl_N79127, l_isCellVisitedBoolean, lk_isCellVisitedBoolean) ))
+            (( lk_isCellVisitedBoolean = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -568,6 +591,7 @@ GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79127) ))
         if (( (jexc != 0) )); then
             break
         fi

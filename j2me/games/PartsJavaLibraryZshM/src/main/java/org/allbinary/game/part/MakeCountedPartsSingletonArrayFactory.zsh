@@ -26,7 +26,7 @@ functions -M MakeCountedPartsSingletonArrayFactory__sget_instance 0 0
 MakeCountedPartsSingletonArrayFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MakeCountedPartsSingletonArrayFactory__clinit() ))
-    (( MakeCountedPartsSingletonArrayFactory__sv_instance = v ))
+    (( MakeCountedPartsSingletonArrayFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MakeCountedPartsSingletonArrayFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ MakeCountedPartsSingletonArrayFactory__clinit() {
     fi
     (( MakeCountedPartsSingletonArrayFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MakeCountedPartsSingletonArrayFactory__sv_instance = MakeCountedPartsSingletonArrayFactory__new_0() ))
+    (( MakeCountedPartsSingletonArrayFactory__sv_instance = jr_p0(MakeCountedPartsSingletonArrayFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MakeCountedPartsSingletonArrayFactory__clinit 0 0
@@ -81,7 +81,7 @@ MakeCountedPartsSingletonArrayFactory__s_getInstance_0() {
 functions -M MakeCountedPartsSingletonArrayFactory__s_getInstance_0 0 0
 MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_partInterfaceArray=${2/#$jMIN/$jMINX}
-    local -i l_partInterfaceArray=0 l_index=0 jfirst_N69619=0 l_countedBasicArrayList=0 l_layerInterfaceFactoryInterface=0 l_size=0 jfirst_N69914=0 l_stringBuffer=0 l_commonStrings=0 l_newPartInterfaceArray=0 l_newSize=0 jfirst_N70635=0
+    local -i l_partInterfaceArray=0 l_index=0 jfirst_N69619=0 jrl_N69619=0 l_countedBasicArrayList=0 l_layerInterfaceFactoryInterface=0 l_size=0 jfirst_N69914=0 jrl_N69914=0 lk_layerInterfaceFactoryInterface=0 l_stringBuffer=0 l_commonStrings=0 l_newPartInterfaceArray=0 l_newSize=0 jfirst_N70635=0 jrl_N70635=0
     (( l_partInterfaceArray = p_partInterfaceArray ))
     (( MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
@@ -89,7 +89,9 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69619 = 1 ))
+    (( jrl_N69619 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69619) ))
         if (( (!jfirst_N69619) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -102,6 +104,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69619) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +119,9 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69914 = 1 ))
+    (( jrl_N69914 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69914) ))
         if (( (!jfirst_N69914) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -124,7 +129,8 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index) ))
+        (( l_layerInterfaceFactoryInterface = jr_lkeep(jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index), jrl_N69914, jrl_N69914, l_layerInterfaceFactoryInterface, lk_layerInterfaceFactoryInterface) ))
+        (( lk_layerInterfaceFactoryInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -133,6 +139,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69914) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +181,9 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70635 = 1 ))
+    (( jrl_N70635 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70635) ))
         if (( (!jfirst_N70635) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -187,6 +196,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70635) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

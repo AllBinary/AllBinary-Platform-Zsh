@@ -26,7 +26,7 @@ functions -M NotificationUtil__sget_SINGLETON 0 0
 NotificationUtil__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NotificationUtil__clinit() ))
-    (( NotificationUtil__sv_SINGLETON = v ))
+    (( NotificationUtil__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NotificationUtil__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ NotificationUtil__clinit() {
     fi
     (( NotificationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( NotificationUtil__sv_SINGLETON = NotificationUtil__new_0() ))
+    (( NotificationUtil__sv_SINGLETON = jr_p0(NotificationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M NotificationUtil__clinit 0 0

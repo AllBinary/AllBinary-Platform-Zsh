@@ -26,7 +26,7 @@ functions -M CommandForm__sget_NULL_COMMAND_FORM 0 0
 CommandForm__sset_NULL_COMMAND_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommandForm__clinit() ))
-    (( CommandForm__sv_NULL_COMMAND_FORM = v ))
+    (( CommandForm__sv_NULL_COMMAND_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommandForm__sset_NULL_COMMAND_FORM 1 1
@@ -36,7 +36,7 @@ CommandForm__clinit() {
     fi
     (( CommandForm__sinit = 1 ))
     (( Form__clinit() ))
-    (( CommandForm__sv_NULL_COMMAND_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( CommandForm__sv_NULL_COMMAND_FORM = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M CommandForm__clinit 0 0
@@ -177,14 +177,16 @@ CommandForm__m_addCommand_1__pO__xCommand() {
 functions -M CommandForm__m_addCommand_1__pO__xCommand 2 2
 CommandForm__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N78854=0
+    local -i l_size=0 l_index=0 jfirst_N78854=0 jrl_N78854=0
     (( l_size = jm_size_0(CommandForm__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N78854 = 1 ))
+    (( jrl_N78854 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78854) ))
         if (( (!jfirst_N78854) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -197,6 +199,7 @@ CommandForm__m_removeAllCommands_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78854) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

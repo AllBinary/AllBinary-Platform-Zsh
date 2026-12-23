@@ -25,7 +25,7 @@ functions -M DownloadItemData__sget_NAME 0 0
 DownloadItemData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_NAME = v ))
+    (( DownloadItemData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M DownloadItemData__sget_ID 0 0
 DownloadItemData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_ID = v ))
+    (( DownloadItemData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_ID 1 1
@@ -51,7 +51,7 @@ functions -M DownloadItemData__sget_SYSTEM 0 0
 DownloadItemData__sset_SYSTEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_SYSTEM = v ))
+    (( DownloadItemData__sv_SYSTEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_SYSTEM 1 1
@@ -64,7 +64,7 @@ functions -M DownloadItemData__sget_PLATFORM 0 0
 DownloadItemData__sset_PLATFORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_PLATFORM = v ))
+    (( DownloadItemData__sv_PLATFORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_PLATFORM 1 1
@@ -77,7 +77,7 @@ functions -M DownloadItemData__sget_SPECIAL_NAME 0 0
 DownloadItemData__sset_SPECIAL_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_SPECIAL_NAME = v ))
+    (( DownloadItemData__sv_SPECIAL_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_SPECIAL_NAME 1 1
@@ -90,7 +90,7 @@ functions -M DownloadItemData__sget_VERSION 0 0
 DownloadItemData__sset_VERSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VERSION = v ))
+    (( DownloadItemData__sv_VERSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VERSION 1 1
@@ -103,7 +103,7 @@ functions -M DownloadItemData__sget_CHANGES 0 0
 DownloadItemData__sset_CHANGES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_CHANGES = v ))
+    (( DownloadItemData__sv_CHANGES = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_CHANGES 1 1
@@ -116,7 +116,7 @@ functions -M DownloadItemData__sget_LICENSE_FILE 0 0
 DownloadItemData__sset_LICENSE_FILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_LICENSE_FILE = v ))
+    (( DownloadItemData__sv_LICENSE_FILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_LICENSE_FILE 1 1
@@ -129,7 +129,7 @@ functions -M DownloadItemData__sget_FILE 0 0
 DownloadItemData__sset_FILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_FILE = v ))
+    (( DownloadItemData__sv_FILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_FILE 1 1
@@ -142,7 +142,7 @@ functions -M DownloadItemData__sget_EXTRA_FILES 0 0
 DownloadItemData__sset_EXTRA_FILES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_EXTRA_FILES = v ))
+    (( DownloadItemData__sv_EXTRA_FILES = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_EXTRA_FILES 1 1
@@ -155,7 +155,7 @@ functions -M DownloadItemData__sget_SIZE 0 0
 DownloadItemData__sset_SIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_SIZE = v ))
+    (( DownloadItemData__sv_SIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_SIZE 1 1
@@ -168,7 +168,7 @@ functions -M DownloadItemData__sget_VALID_TIME 0 0
 DownloadItemData__sset_VALID_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME = v ))
+    (( DownloadItemData__sv_VALID_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME 1 1
@@ -181,7 +181,7 @@ functions -M DownloadItemData__sget_VALID_TIME_YEARS 0 0
 DownloadItemData__sset_VALID_TIME_YEARS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_YEARS = v ))
+    (( DownloadItemData__sv_VALID_TIME_YEARS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_YEARS 1 1
@@ -194,7 +194,7 @@ functions -M DownloadItemData__sget_VALID_TIME_MONTHS 0 0
 DownloadItemData__sset_VALID_TIME_MONTHS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_MONTHS = v ))
+    (( DownloadItemData__sv_VALID_TIME_MONTHS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_MONTHS 1 1
@@ -207,7 +207,7 @@ functions -M DownloadItemData__sget_VALID_TIME_DAYS 0 0
 DownloadItemData__sset_VALID_TIME_DAYS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_DAYS = v ))
+    (( DownloadItemData__sv_VALID_TIME_DAYS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_DAYS 1 1
@@ -220,7 +220,7 @@ functions -M DownloadItemData__sget_VALID_TIME_HOURS 0 0
 DownloadItemData__sset_VALID_TIME_HOURS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_HOURS = v ))
+    (( DownloadItemData__sv_VALID_TIME_HOURS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_HOURS 1 1
@@ -233,7 +233,7 @@ functions -M DownloadItemData__sget_VALID_TIME_MINUTES 0 0
 DownloadItemData__sset_VALID_TIME_MINUTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_MINUTES = v ))
+    (( DownloadItemData__sv_VALID_TIME_MINUTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_MINUTES 1 1
@@ -246,7 +246,7 @@ functions -M DownloadItemData__sget_VALID_TIME_SECONDS 0 0
 DownloadItemData__sset_VALID_TIME_SECONDS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_VALID_TIME_SECONDS = v ))
+    (( DownloadItemData__sv_VALID_TIME_SECONDS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_VALID_TIME_SECONDS 1 1
@@ -259,7 +259,7 @@ functions -M DownloadItemData__sget_RETRIES 0 0
 DownloadItemData__sset_RETRIES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemData__clinit() ))
-    (( DownloadItemData__sv_RETRIES = v ))
+    (( DownloadItemData__sv_RETRIES = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemData__sset_RETRIES 1 1
@@ -269,25 +269,25 @@ DownloadItemData__clinit() {
     fi
     (( DownloadItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( DownloadItemData__sv_NAME = jr_str(jr_lit(jls_97e8c5eba0693ec3)) ))
-    (( DownloadItemData__sv_ID = jr_str(jr_lit(jls_f8966af7e2a7a2f4)) ))
-    (( DownloadItemData__sv_SYSTEM = jr_str(jr_lit(jls_55e727c5db3167bc)) ))
-    (( DownloadItemData__sv_PLATFORM = jr_str(jr_lit(jls_ab1571ecb55e01a2)) ))
-    (( DownloadItemData__sv_SPECIAL_NAME = jr_str(jr_lit(jls_bf1bafe79bbfde42)) ))
-    (( DownloadItemData__sv_VERSION = jr_str(jr_lit(jls_95fb15afefc10185)) ))
-    (( DownloadItemData__sv_CHANGES = jr_str(jr_lit(jls_4bf4b4c986b8d5ba)) ))
-    (( DownloadItemData__sv_LICENSE_FILE = jr_str(jr_lit(jls_8583198fc346b56b)) ))
-    (( DownloadItemData__sv_FILE = jr_str(jr_lit(jls_1bbbdb4cf67ec823)) ))
-    (( DownloadItemData__sv_EXTRA_FILES = jr_str(jr_lit(jls_084bb2816bcd0770)) ))
-    (( DownloadItemData__sv_SIZE = jr_str(jr_lit(jls_7858544337b4f04e)) ))
-    (( DownloadItemData__sv_VALID_TIME = jr_str(jr_lit(jls_ddfacad4a16fa4d1)) ))
-    (( DownloadItemData__sv_VALID_TIME_YEARS = jr_str(jr_lit(jls_e685c2a7415f75a0)) ))
-    (( DownloadItemData__sv_VALID_TIME_MONTHS = jr_str(jr_lit(jls_1bd7b18fa4fd65f1)) ))
-    (( DownloadItemData__sv_VALID_TIME_DAYS = jr_str(jr_lit(jls_0cdc7f0f6f786f4b)) ))
-    (( DownloadItemData__sv_VALID_TIME_HOURS = jr_str(jr_lit(jls_8de7103010296d88)) ))
-    (( DownloadItemData__sv_VALID_TIME_MINUTES = jr_str(jr_lit(jls_0ac34027e7a597d1)) ))
-    (( DownloadItemData__sv_VALID_TIME_SECONDS = jr_str(jr_lit(jls_3bd926417e648737)) ))
-    (( DownloadItemData__sv_RETRIES = jr_str(jr_lit(jls_e106af629b070ba1)) ))
+    (( DownloadItemData__sv_NAME = jr_p0(jr_str(jr_lit(jls_97e8c5eba0693ec3))) ))
+    (( DownloadItemData__sv_ID = jr_p0(jr_str(jr_lit(jls_f8966af7e2a7a2f4))) ))
+    (( DownloadItemData__sv_SYSTEM = jr_p0(jr_str(jr_lit(jls_55e727c5db3167bc))) ))
+    (( DownloadItemData__sv_PLATFORM = jr_p0(jr_str(jr_lit(jls_ab1571ecb55e01a2))) ))
+    (( DownloadItemData__sv_SPECIAL_NAME = jr_p0(jr_str(jr_lit(jls_bf1bafe79bbfde42))) ))
+    (( DownloadItemData__sv_VERSION = jr_p0(jr_str(jr_lit(jls_95fb15afefc10185))) ))
+    (( DownloadItemData__sv_CHANGES = jr_p0(jr_str(jr_lit(jls_4bf4b4c986b8d5ba))) ))
+    (( DownloadItemData__sv_LICENSE_FILE = jr_p0(jr_str(jr_lit(jls_8583198fc346b56b))) ))
+    (( DownloadItemData__sv_FILE = jr_p0(jr_str(jr_lit(jls_1bbbdb4cf67ec823))) ))
+    (( DownloadItemData__sv_EXTRA_FILES = jr_p0(jr_str(jr_lit(jls_084bb2816bcd0770))) ))
+    (( DownloadItemData__sv_SIZE = jr_p0(jr_str(jr_lit(jls_7858544337b4f04e))) ))
+    (( DownloadItemData__sv_VALID_TIME = jr_p0(jr_str(jr_lit(jls_ddfacad4a16fa4d1))) ))
+    (( DownloadItemData__sv_VALID_TIME_YEARS = jr_p0(jr_str(jr_lit(jls_e685c2a7415f75a0))) ))
+    (( DownloadItemData__sv_VALID_TIME_MONTHS = jr_p0(jr_str(jr_lit(jls_1bd7b18fa4fd65f1))) ))
+    (( DownloadItemData__sv_VALID_TIME_DAYS = jr_p0(jr_str(jr_lit(jls_0cdc7f0f6f786f4b))) ))
+    (( DownloadItemData__sv_VALID_TIME_HOURS = jr_p0(jr_str(jr_lit(jls_8de7103010296d88))) ))
+    (( DownloadItemData__sv_VALID_TIME_MINUTES = jr_p0(jr_str(jr_lit(jls_0ac34027e7a597d1))) ))
+    (( DownloadItemData__sv_VALID_TIME_SECONDS = jr_p0(jr_str(jr_lit(jls_3bd926417e648737))) ))
+    (( DownloadItemData__sv_RETRIES = jr_p0(jr_str(jr_lit(jls_e106af629b070ba1))) ))
     (( 0 )); return
 }
 functions -M DownloadItemData__clinit 0 0

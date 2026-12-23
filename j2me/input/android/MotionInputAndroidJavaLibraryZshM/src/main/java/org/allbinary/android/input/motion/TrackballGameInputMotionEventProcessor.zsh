@@ -26,7 +26,7 @@ functions -M TrackballGameInputMotionEventProcessor__sget_PROCESSOR 0 0
 TrackballGameInputMotionEventProcessor__sset_PROCESSOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TrackballGameInputMotionEventProcessor__clinit() ))
-    (( TrackballGameInputMotionEventProcessor__sv_PROCESSOR = v ))
+    (( TrackballGameInputMotionEventProcessor__sv_PROCESSOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M TrackballGameInputMotionEventProcessor__sset_PROCESSOR 1 1
@@ -36,7 +36,7 @@ TrackballGameInputMotionEventProcessor__clinit() {
     fi
     (( TrackballGameInputMotionEventProcessor__sinit = 1 ))
     (( MotionEventProcessor__clinit() ))
-    (( TrackballGameInputMotionEventProcessor__sv_PROCESSOR = TrackballGameInputMotionEventProcessor__new_0() ))
+    (( TrackballGameInputMotionEventProcessor__sv_PROCESSOR = jr_p0(TrackballGameInputMotionEventProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M TrackballGameInputMotionEventProcessor__clinit 0 0

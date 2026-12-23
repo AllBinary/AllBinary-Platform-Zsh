@@ -25,7 +25,7 @@ functions -M NullRTSFormInputFactory__sget_SINGLETON 0 0
 NullRTSFormInputFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRTSFormInputFactory__clinit() ))
-    (( NullRTSFormInputFactory__sv_SINGLETON = v ))
+    (( NullRTSFormInputFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRTSFormInputFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NullRTSFormInputFactory__clinit() {
     fi
     (( NullRTSFormInputFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullRTSFormInputFactory__sv_SINGLETON = RTSFormInput__new_1(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0())) ))
+    (( NullRTSFormInputFactory__sv_SINGLETON = jr_p0(RTSFormInput__new_1(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M NullRTSFormInputFactory__clinit 0 0

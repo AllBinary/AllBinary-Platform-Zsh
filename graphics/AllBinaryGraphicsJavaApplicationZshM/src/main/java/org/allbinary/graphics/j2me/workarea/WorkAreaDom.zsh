@@ -26,7 +26,7 @@ functions -M WorkAreaDom__sget_WORKAREA 0 0
 WorkAreaDom__sset_WORKAREA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkAreaDom__clinit() ))
-    (( WorkAreaDom__sv_WORKAREA = v ))
+    (( WorkAreaDom__sv_WORKAREA = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkAreaDom__sset_WORKAREA 1 1
@@ -39,7 +39,7 @@ functions -M WorkAreaDom__sget_NAME 0 0
 WorkAreaDom__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkAreaDom__clinit() ))
-    (( WorkAreaDom__sv_NAME = v ))
+    (( WorkAreaDom__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkAreaDom__sset_NAME 1 1
@@ -52,7 +52,7 @@ functions -M WorkAreaDom__sget_FRAMES 0 0
 WorkAreaDom__sset_FRAMES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkAreaDom__clinit() ))
-    (( WorkAreaDom__sv_FRAMES = v ))
+    (( WorkAreaDom__sv_FRAMES = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkAreaDom__sset_FRAMES 1 1
@@ -62,9 +62,9 @@ WorkAreaDom__clinit() {
     fi
     (( WorkAreaDom__sinit = 1 ))
     (( Object__clinit() ))
-    (( WorkAreaDom__sv_WORKAREA = jr_str(jr_lit(jls_08d0ab8b58982ac8)) ))
-    (( WorkAreaDom__sv_NAME = jr_str(jr_lit(jls_6d3180078c082563)) ))
-    (( WorkAreaDom__sv_FRAMES = jr_str(jr_lit(jls_cc09be81aa83b97b)) ))
+    (( WorkAreaDom__sv_WORKAREA = jr_p0(jr_str(jr_lit(jls_08d0ab8b58982ac8))) ))
+    (( WorkAreaDom__sv_NAME = jr_p0(jr_str(jr_lit(jls_6d3180078c082563))) ))
+    (( WorkAreaDom__sv_FRAMES = jr_p0(jr_str(jr_lit(jls_cc09be81aa83b97b))) ))
     (( 0 )); return
 }
 functions -M WorkAreaDom__clinit 0 0

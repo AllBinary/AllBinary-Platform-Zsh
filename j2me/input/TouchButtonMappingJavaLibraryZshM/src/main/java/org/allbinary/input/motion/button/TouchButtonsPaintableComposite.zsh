@@ -63,6 +63,12 @@ TouchButtonsPaintableComposite__initFields() {
     (( 0 )); return
 }
 functions -M TouchButtonsPaintableComposite__initFields 1 1
+TouchButtonsPaintableComposite__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TouchButtonsPaintableComposite__oset_timeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M TouchButtonsPaintableComposite__odrop 1 1
 TouchButtonsPaintableComposite__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_inputMappingInterface=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX}
     local -i l_inputMappingInterface=0 l_basicColor=0
@@ -140,7 +146,7 @@ TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xComp
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())))) && jt(jnot(jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this))))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jb((l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())))) && jt(jnot(jr_opop(jr_opush(TouchButtonsPaintableComposite__uget_timeHelper(this)) + jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this)))))))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_Any_String(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_FAST_REPEAT(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this)) ))
             if (( (jexc != 0) )); then
                 break

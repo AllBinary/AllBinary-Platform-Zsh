@@ -26,7 +26,7 @@ functions -M StoreTagWorkFlowFactory__sget_instance 0 0
 StoreTagWorkFlowFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreTagWorkFlowFactory__clinit() ))
-    (( StoreTagWorkFlowFactory__sv_instance = v ))
+    (( StoreTagWorkFlowFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreTagWorkFlowFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreTagWorkFlowFactory__clinit() {
     fi
     (( StoreTagWorkFlowFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreTagWorkFlowFactory__sv_instance = StoreTagWorkFlowFactory__new_0() ))
+    (( StoreTagWorkFlowFactory__sv_instance = jr_p0(StoreTagWorkFlowFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreTagWorkFlowFactory__clinit 0 0

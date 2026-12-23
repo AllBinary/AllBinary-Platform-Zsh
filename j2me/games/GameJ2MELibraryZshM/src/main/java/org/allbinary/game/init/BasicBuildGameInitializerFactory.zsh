@@ -25,7 +25,7 @@ functions -M BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIAL
 BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicBuildGameInitializerFactory__clinit() ))
-    (( BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v ))
+    (( BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY 1 1
@@ -35,7 +35,7 @@ BasicBuildGameInitializerFactory__clinit() {
     fi
     (( BasicBuildGameInitializerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = BasicBuildGameInitializerFactory__new_0() ))
+    (( BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jr_p0(BasicBuildGameInitializerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicBuildGameInitializerFactory__clinit 0 0

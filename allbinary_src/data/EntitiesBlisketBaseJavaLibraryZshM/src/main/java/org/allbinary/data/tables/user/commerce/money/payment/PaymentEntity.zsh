@@ -150,7 +150,7 @@ PaymentEntity__m_setDefault_2__pSO__xString_Integer() {
 functions -M PaymentEntity__m_setDefault_2__pSO__xString_Integer 3 3
 PaymentEntity__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX}
-    local -i l_userName=0 l_paymentVector=0 l_keyAndValue=0 l_paymentList=0 l_size=0 l_index=0 jfirst_N77247=0 l_paymentHashMap=0 l_payment=0 l_e=0
+    local -i l_userName=0 l_paymentVector=0 l_keyAndValue=0 l_paymentList=0 l_size=0 l_index=0 jfirst_N77247=0 jrl_N77247=0 l_paymentHashMap=0 l_payment=0 l_e=0
     (( l_userName = p_userName ))
     while true; do
         (( l_paymentVector = BasicArrayListD__new_0() ))
@@ -175,7 +175,9 @@ PaymentEntity__m_get_1__pS() {
         fi
         (( l_index = 0 ))
         (( jfirst_N77247 = 1 ))
+        (( jrl_N77247 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77247) ))
             if (( (!jfirst_N77247) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -198,6 +200,7 @@ PaymentEntity__m_get_1__pS() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N77247) ))
         if (( (jexc != 0) )); then
             break
         fi

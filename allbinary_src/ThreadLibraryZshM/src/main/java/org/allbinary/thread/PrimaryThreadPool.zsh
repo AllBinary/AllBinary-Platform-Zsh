@@ -25,7 +25,7 @@ functions -M PrimaryThreadPool__sget_THREAD_POOL 0 0
 PrimaryThreadPool__sset_THREAD_POOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PrimaryThreadPool__clinit() ))
-    (( PrimaryThreadPool__sv_THREAD_POOL = v ))
+    (( PrimaryThreadPool__sv_THREAD_POOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PrimaryThreadPool__sset_THREAD_POOL 1 1
@@ -35,7 +35,7 @@ PrimaryThreadPool__clinit() {
     fi
     (( PrimaryThreadPool__sinit = 1 ))
     (( ThreadPool__clinit() ))
-    (( PrimaryThreadPool__sv_THREAD_POOL = ThreadPool__new_3(jr_str(jr_lit(jls_965471720c46f487)), 1, ThreadPool__sget_NORMAL_PRIORITY()) ))
+    (( PrimaryThreadPool__sv_THREAD_POOL = jr_p0(ThreadPool__new_3(jr_str(jr_lit(jls_965471720c46f487)), 1, ThreadPool__sget_NORMAL_PRIORITY())) ))
     (( 0 )); return
 }
 functions -M PrimaryThreadPool__clinit 0 0

@@ -25,7 +25,7 @@ functions -M AnimationBehaviorFactory__sget_instance 0 0
 AnimationBehaviorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AnimationBehaviorFactory__clinit() ))
-    (( AnimationBehaviorFactory__sv_instance = v ))
+    (( AnimationBehaviorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AnimationBehaviorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ AnimationBehaviorFactory__clinit() {
     fi
     (( AnimationBehaviorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AnimationBehaviorFactory__sv_instance = AnimationBehaviorFactory__new_0() ))
+    (( AnimationBehaviorFactory__sv_instance = jr_p0(AnimationBehaviorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AnimationBehaviorFactory__clinit 0 0

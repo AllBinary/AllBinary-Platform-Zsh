@@ -26,7 +26,7 @@ functions -M UpdateFileValidationView__sget_UPDATEPRODUCT 0 0
 UpdateFileValidationView__sset_UPDATEPRODUCT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpdateFileValidationView__clinit() ))
-    (( UpdateFileValidationView__sv_UPDATEPRODUCT = v ))
+    (( UpdateFileValidationView__sv_UPDATEPRODUCT = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpdateFileValidationView__sset_UPDATEPRODUCT 1 1
@@ -36,7 +36,7 @@ UpdateFileValidationView__clinit() {
     fi
     (( UpdateFileValidationView__sinit = 1 ))
     (( InventoryItemView__clinit() ))
-    (( UpdateFileValidationView__sv_UPDATEPRODUCT = jgetf_UPDATE(CommonStrings__s_getInstance_0()) ))
+    (( UpdateFileValidationView__sv_UPDATEPRODUCT = jr_p0(jgetf_UPDATE(CommonStrings__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M UpdateFileValidationView__clinit 0 0

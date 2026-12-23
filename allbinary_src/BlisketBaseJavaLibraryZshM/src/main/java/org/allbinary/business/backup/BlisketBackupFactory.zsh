@@ -26,7 +26,7 @@ functions -M BlisketBackupFactory__sget_instance 0 0
 BlisketBackupFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BlisketBackupFactory__clinit() ))
-    (( BlisketBackupFactory__sv_instance = v ))
+    (( BlisketBackupFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BlisketBackupFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BlisketBackupFactory__clinit() {
     fi
     (( BlisketBackupFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BlisketBackupFactory__sv_instance = BlisketBackupFactory__new_0() ))
+    (( BlisketBackupFactory__sv_instance = jr_p0(BlisketBackupFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BlisketBackupFactory__clinit 0 0
@@ -157,7 +157,7 @@ BlisketBackupFactory__m_backup_0() {
 functions -M BlisketBackupFactory__m_backup_0 1 1
 BlisketBackupFactory__m_backupViews_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_viewsPath=0 l_index=0 jfirst_N75671=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_viewsPath=0 l_index=0 jfirst_N75671=0 jrl_N75671=0 lk_nextStore=0 lk_viewsPath=0 l_e=0
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a24a5310fbfda51f))) ))
         if (( (jexc != 0) )); then
@@ -203,7 +203,9 @@ BlisketBackupFactory__m_backupViews_0() {
         (( l_viewsPath = 0 ))
         (( l_index = 0 ))
         (( jfirst_N75671 = 1 ))
+        (( jrl_N75671 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75671) ))
             if (( (!jfirst_N75671) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -211,7 +213,8 @@ BlisketBackupFactory__m_backupViews_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore), jrl_N75671, jrl_N75671, l_nextStore, lk_nextStore) ))
+            (( lk_nextStore = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -231,7 +234,8 @@ BlisketBackupFactory__m_backupViews_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_viewsPath = jr_keep(jm_toString_0(l_stringBuffer), l_viewsPath) ))
+            (( l_viewsPath = jr_lkeep(jr_keep(jm_toString_0(l_stringBuffer), l_viewsPath), jrl_N75671, jrl_N75671, l_viewsPath, lk_viewsPath) ))
+            (( lk_viewsPath = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -264,6 +268,7 @@ BlisketBackupFactory__m_backupViews_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75671) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -289,7 +294,7 @@ BlisketBackupFactory__m_backupViews_0() {
 functions -M BlisketBackupFactory__m_backupViews_0 1 1
 BlisketBackupFactory__m_backupResources_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_storeFrontInterface=0 l_resourcesPath=0 l_index=0 jfirst_N77272=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_storeFrontInterface=0 l_resourcesPath=0 l_index=0 jfirst_N77272=0 jrl_N77272=0 lk_nextStore=0 lk_storeFrontInterface=0 lk_resourcesPath=0 l_e=0
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d580cac639a42849))) ))
         if (( (jexc != 0) )); then
@@ -336,7 +341,9 @@ BlisketBackupFactory__m_backupResources_0() {
         (( l_resourcesPath = 0 ))
         (( l_index = 0 ))
         (( jfirst_N77272 = 1 ))
+        (( jrl_N77272 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77272) ))
             if (( (!jfirst_N77272) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -344,11 +351,13 @@ BlisketBackupFactory__m_backupResources_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore), jrl_N77272, jrl_N77272, l_nextStore, lk_nextStore) ))
+            (( lk_nextStore = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_storeFrontInterface = jr_keep(jm_getStoreFrontInterface_1__hS__xString(l_storeFrontsEntity, l_nextStore), l_storeFrontInterface) ))
+            (( l_storeFrontInterface = jr_lkeep(jr_keep(jm_getStoreFrontInterface_1__hS__xString(l_storeFrontsEntity, l_nextStore), l_storeFrontInterface), jrl_N77272, jrl_N77272, l_storeFrontInterface, lk_storeFrontInterface) ))
+            (( lk_storeFrontInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -368,7 +377,8 @@ BlisketBackupFactory__m_backupResources_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_resourcesPath = jr_keep(jm_toString_0(l_stringBuffer), l_resourcesPath) ))
+            (( l_resourcesPath = jr_lkeep(jr_keep(jm_toString_0(l_stringBuffer), l_resourcesPath), jrl_N77272, jrl_N77272, l_resourcesPath, lk_resourcesPath) ))
+            (( lk_resourcesPath = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -401,6 +411,7 @@ BlisketBackupFactory__m_backupResources_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77272) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -426,7 +437,7 @@ BlisketBackupFactory__m_backupResources_0() {
 functions -M BlisketBackupFactory__m_backupResources_0 1 1
 BlisketBackupFactory__m_backupJsps_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_index=0 jfirst_N78872=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_index=0 jfirst_N78872=0 jrl_N78872=0 lk_nextStore=0 l_e=0
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_bc469068b4fe2678))) ))
         if (( (jexc != 0) )); then
@@ -471,7 +482,9 @@ BlisketBackupFactory__m_backupJsps_0() {
         (( l_nextStore = 0 ))
         (( l_index = 0 ))
         (( jfirst_N78872 = 1 ))
+        (( jrl_N78872 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78872) ))
             if (( (!jfirst_N78872) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -479,7 +492,8 @@ BlisketBackupFactory__m_backupJsps_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore), jrl_N78872, jrl_N78872, l_nextStore, lk_nextStore) ))
+            (( lk_nextStore = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -504,6 +518,7 @@ BlisketBackupFactory__m_backupJsps_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78872) ))
         if (( (jexc != 0) )); then
             break
         fi

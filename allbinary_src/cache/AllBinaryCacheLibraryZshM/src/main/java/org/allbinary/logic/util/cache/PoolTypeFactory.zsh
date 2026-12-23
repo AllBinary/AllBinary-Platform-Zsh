@@ -12,7 +12,7 @@ functions -M PoolTypeFactory__sget_instance 0 0
 PoolTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PoolTypeFactory__clinit() ))
-    (( PoolTypeFactory__sv_instance = v ))
+    (( PoolTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PoolTypeFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ PoolTypeFactory__clinit() {
     fi
     (( PoolTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PoolTypeFactory__sv_instance = PoolTypeFactory__new_0() ))
+    (( PoolTypeFactory__sv_instance = jr_p0(PoolTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PoolTypeFactory__clinit 0 0

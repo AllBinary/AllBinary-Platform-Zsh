@@ -25,7 +25,7 @@ functions -M UserEmailEventConfigurationData__sget_NAME 0 0
 UserEmailEventConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventConfigurationData__clinit() ))
-    (( UserEmailEventConfigurationData__sv_NAME = v ))
+    (( UserEmailEventConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventConfigurationData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH 0 0
 UserEmailEventConfigurationData__sset_LISTENER_CLASSPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventConfigurationData__clinit() ))
-    (( UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = v ))
+    (( UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventConfigurationData__sset_LISTENER_CLASSPATH 1 1
@@ -48,8 +48,8 @@ UserEmailEventConfigurationData__clinit() {
     fi
     (( UserEmailEventConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserEmailEventConfigurationData__sv_NAME = jr_str(jr_lit(jls_9d81452cd571110c)) ))
-    (( UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = jr_str(jr_lit(jls_4a412b334ae0479f)) ))
+    (( UserEmailEventConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_9d81452cd571110c))) ))
+    (( UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = jr_p0(jr_str(jr_lit(jls_4a412b334ae0479f))) ))
     (( 0 )); return
 }
 functions -M UserEmailEventConfigurationData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M LicenseLoadingTypeFactory__sget_instance 0 0
 LicenseLoadingTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseLoadingTypeFactory__clinit() ))
-    (( LicenseLoadingTypeFactory__sv_instance = v ))
+    (( LicenseLoadingTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseLoadingTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LicenseLoadingTypeFactory__clinit() {
     fi
     (( LicenseLoadingTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LicenseLoadingTypeFactory__sv_instance = LicenseLoadingTypeFactory__new_0() ))
+    (( LicenseLoadingTypeFactory__sv_instance = jr_p0(LicenseLoadingTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LicenseLoadingTypeFactory__clinit 0 0

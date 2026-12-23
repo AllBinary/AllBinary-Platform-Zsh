@@ -25,7 +25,7 @@ functions -M BasketRequestHelperFactory__sget_CLASSNAME 0 0
 BasketRequestHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketRequestHelperFactory__clinit() ))
-    (( BasketRequestHelperFactory__sv_CLASSNAME = v ))
+    (( BasketRequestHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketRequestHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BasketRequestHelperFactory__sget_FACTORYNAME 0 0
 BasketRequestHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketRequestHelperFactory__clinit() ))
-    (( BasketRequestHelperFactory__sv_FACTORYNAME = v ))
+    (( BasketRequestHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketRequestHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BasketRequestHelperFactory__clinit() {
     fi
     (( BasketRequestHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasketRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_8270f9eac386b10f)) ))
-    (( BasketRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_6f3e2241e8e85c0c)) ))
+    (( BasketRequestHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_8270f9eac386b10f))) ))
+    (( BasketRequestHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_6f3e2241e8e85c0c))) ))
     (( 0 )); return
 }
 functions -M BasketRequestHelperFactory__clinit 0 0

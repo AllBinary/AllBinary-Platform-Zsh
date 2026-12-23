@@ -26,7 +26,7 @@ functions -M StdUtil__sget_instance 0 0
 StdUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StdUtil__clinit() ))
-    (( StdUtil__sv_instance = v ))
+    (( StdUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StdUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ StdUtil__clinit() {
     fi
     (( StdUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( StdUtil__sv_instance = StdUtil__new_0() ))
+    (( StdUtil__sv_instance = jr_p0(StdUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M StdUtil__clinit 0 0

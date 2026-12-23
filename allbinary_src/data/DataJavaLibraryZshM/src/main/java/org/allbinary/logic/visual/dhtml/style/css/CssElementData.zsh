@@ -26,7 +26,7 @@ functions -M CssElementData__sget_instance 0 0
 CssElementData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CssElementData__clinit() ))
-    (( CssElementData__sv_instance = v ))
+    (( CssElementData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CssElementData__sset_instance 1 1
@@ -36,7 +36,7 @@ CssElementData__clinit() {
     fi
     (( CssElementData__sinit = 1 ))
     (( Object__clinit() ))
-    (( CssElementData__sv_instance = CssElementData__new_0() ))
+    (( CssElementData__sv_instance = jr_p0(CssElementData__new_0()) ))
     (( 0 )); return
 }
 functions -M CssElementData__clinit 0 0

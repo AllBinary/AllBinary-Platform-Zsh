@@ -25,7 +25,7 @@ functions -M NoMenuInputProcessor__sget_SINGLETON 0 0
 NoMenuInputProcessor__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoMenuInputProcessor__clinit() ))
-    (( NoMenuInputProcessor__sv_SINGLETON = v ))
+    (( NoMenuInputProcessor__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoMenuInputProcessor__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoMenuInputProcessor__clinit() {
     fi
     (( NoMenuInputProcessor__sinit = 1 ))
     (( BasicMenuInputProcessor__clinit() ))
-    (( NoMenuInputProcessor__sv_SINGLETON = NoMenuInputProcessor__new_0() ))
+    (( NoMenuInputProcessor__sv_SINGLETON = jr_p0(NoMenuInputProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M NoMenuInputProcessor__clinit 0 0

@@ -25,7 +25,7 @@ functions -M NameSpaceRequestParamData__sget_NAME 0 0
 NameSpaceRequestParamData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_NAME = v ))
+    (( NameSpaceRequestParamData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M NameSpaceRequestParamData__sget_VALUE 0 0
 NameSpaceRequestParamData__sset_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_VALUE = v ))
+    (( NameSpaceRequestParamData__sv_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_VALUE 1 1
@@ -51,7 +51,7 @@ functions -M NameSpaceRequestParamData__sget_PROPERTIES 0 0
 NameSpaceRequestParamData__sset_PROPERTIES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_PROPERTIES = v ))
+    (( NameSpaceRequestParamData__sv_PROPERTIES = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_PROPERTIES 1 1
@@ -64,7 +64,7 @@ functions -M NameSpaceRequestParamData__sget_SEP 0 0
 NameSpaceRequestParamData__sset_SEP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_SEP = v ))
+    (( NameSpaceRequestParamData__sv_SEP = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_SEP 1 1
@@ -77,7 +77,7 @@ functions -M NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR 0 0
 NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = v ))
+    (( NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR 1 1
@@ -90,7 +90,7 @@ functions -M NameSpaceRequestParamData__sget_DOCUMENT 0 0
 NameSpaceRequestParamData__sset_DOCUMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NameSpaceRequestParamData__clinit() ))
-    (( NameSpaceRequestParamData__sv_DOCUMENT = v ))
+    (( NameSpaceRequestParamData__sv_DOCUMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M NameSpaceRequestParamData__sset_DOCUMENT 1 1
@@ -100,12 +100,12 @@ NameSpaceRequestParamData__clinit() {
     fi
     (( NameSpaceRequestParamData__sinit = 1 ))
     (( Object__clinit() ))
-    (( NameSpaceRequestParamData__sv_NAME = jr_str(jr_lit(jls_aeb9006294a78d39)) ))
-    (( NameSpaceRequestParamData__sv_VALUE = jr_str(jr_lit(jls_c5da34d2984e87e6)) ))
-    (( NameSpaceRequestParamData__sv_PROPERTIES = jr_str(jr_lit(jls_11c357e09ea8c4cd)) ))
-    (( NameSpaceRequestParamData__sv_SEP = jr_str(jr_lit(jls_cbfaabffe8e1237b)) ))
-    (( NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = jr_str(jr_lit(jls_b85e9920c860c0da)) ))
-    (( NameSpaceRequestParamData__sv_DOCUMENT = jr_str(jr_lit(jls_9ac37fbfb3ae1fdb)) ))
+    (( NameSpaceRequestParamData__sv_NAME = jr_p0(jr_str(jr_lit(jls_aeb9006294a78d39))) ))
+    (( NameSpaceRequestParamData__sv_VALUE = jr_p0(jr_str(jr_lit(jls_c5da34d2984e87e6))) ))
+    (( NameSpaceRequestParamData__sv_PROPERTIES = jr_p0(jr_str(jr_lit(jls_11c357e09ea8c4cd))) ))
+    (( NameSpaceRequestParamData__sv_SEP = jr_p0(jr_str(jr_lit(jls_cbfaabffe8e1237b))) ))
+    (( NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = jr_p0(jr_str(jr_lit(jls_b85e9920c860c0da))) ))
+    (( NameSpaceRequestParamData__sv_DOCUMENT = jr_p0(jr_str(jr_lit(jls_9ac37fbfb3ae1fdb))) ))
     (( 0 )); return
 }
 functions -M NameSpaceRequestParamData__clinit 0 0

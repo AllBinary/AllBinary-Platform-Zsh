@@ -53,7 +53,7 @@ GenericProfileCaptureWorkerFactory__new_0() {
 functions -M GenericProfileCaptureWorkerFactory__new_0 0 0
 GenericProfileCaptureWorkerFactory__s_getInstance_1__pO() {
     local -i p_genericProfile=${1/#$jMIN/$jMINX}
-    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N68162=0 l_genericProfileDataWorkerType=0
+    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N68162=0 jrl_N68162=0 l_genericProfileDataWorkerType=0
     (( GenericProfileCaptureWorkerFactory__clinit() ))
     (( l_genericProfile = p_genericProfile ))
     (( l_vector = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile) ))
@@ -66,7 +66,9 @@ GenericProfileCaptureWorkerFactory__s_getInstance_1__pO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68162 = 1 ))
+    (( jrl_N68162 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68162) ))
         if (( (!jfirst_N68162) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -79,11 +81,12 @@ GenericProfileCaptureWorkerFactory__s_getInstance_1__pO() {
             break
         fi
         if (( jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SCREEN_CAPTURE()))) )); then
-            (( ScreenCaptureImagesWorker__new_0() )); return
+            (( jr_rret(ScreenCaptureImagesWorker__new_0(), jrl_N68162) )); return
         elif (( jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SAVED_CAPTURE()))) )); then
-            (( SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType) )); return
+            (( jr_rret(SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType), jrl_N68162) )); return
         fi
     done
+    (( jr_rpopTo(jrl_N68162) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

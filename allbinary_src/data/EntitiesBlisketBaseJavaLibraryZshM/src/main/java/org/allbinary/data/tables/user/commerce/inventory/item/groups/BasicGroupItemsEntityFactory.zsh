@@ -26,7 +26,7 @@ functions -M BasicGroupItemsEntityFactory__sget_instance 0 0
 BasicGroupItemsEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemsEntityFactory__clinit() ))
-    (( BasicGroupItemsEntityFactory__sv_instance = v ))
+    (( BasicGroupItemsEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemsEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicGroupItemsEntityFactory__clinit() {
     fi
     (( BasicGroupItemsEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGroupItemsEntityFactory__sv_instance = BasicGroupItemsEntityFactory__new_0() ))
+    (( BasicGroupItemsEntityFactory__sv_instance = jr_p0(BasicGroupItemsEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicGroupItemsEntityFactory__clinit 0 0

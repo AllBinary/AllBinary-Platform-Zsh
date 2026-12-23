@@ -26,7 +26,7 @@ functions -M AbCryptUtil__sget_instance 0 0
 AbCryptUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbCryptUtil__clinit() ))
-    (( AbCryptUtil__sv_instance = v ))
+    (( AbCryptUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbCryptUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AbCryptUtil__clinit() {
     fi
     (( AbCryptUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbCryptUtil__sv_instance = AbCryptUtil__new_0() ))
+    (( AbCryptUtil__sv_instance = jr_p0(AbCryptUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AbCryptUtil__clinit 0 0

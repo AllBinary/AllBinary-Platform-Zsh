@@ -25,7 +25,7 @@ functions -M GenericProfileActionsData__sget_NAME 0 0
 GenericProfileActionsData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionsData__clinit() ))
-    (( GenericProfileActionsData__sv_NAME = v ))
+    (( GenericProfileActionsData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionsData__sset_NAME 1 1
@@ -35,7 +35,7 @@ GenericProfileActionsData__clinit() {
     fi
     (( GenericProfileActionsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileActionsData__sv_NAME = jr_str(jr_lit(jls_512cdc2d2e5a9054)) ))
+    (( GenericProfileActionsData__sv_NAME = jr_p0(jr_str(jr_lit(jls_512cdc2d2e5a9054))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionsData__clinit 0 0

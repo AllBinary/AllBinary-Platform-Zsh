@@ -26,7 +26,7 @@ functions -M DownGameKeyEventHandlerBase__sget_TOTAL_LISTENERS 0 0
 DownGameKeyEventHandlerBase__sset_TOTAL_LISTENERS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownGameKeyEventHandlerBase__clinit() ))
-    (( DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = v ))
+    (( DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownGameKeyEventHandlerBase__sset_TOTAL_LISTENERS 1 1
@@ -39,7 +39,7 @@ functions -M DownGameKeyEventHandlerBase__sget_LISTENER_LABEL 0 0
 DownGameKeyEventHandlerBase__sset_LISTENER_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownGameKeyEventHandlerBase__clinit() ))
-    (( DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = v ))
+    (( DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownGameKeyEventHandlerBase__sset_LISTENER_LABEL 1 1
@@ -49,8 +49,8 @@ DownGameKeyEventHandlerBase__clinit() {
     fi
     (( DownGameKeyEventHandlerBase__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(jr_lit(jls_bbc14ee959cf3f2b)) ))
-    (( DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_str(jr_lit(jls_971e0d5c676f9107)) ))
+    (( DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_p0(jr_str(jr_lit(jls_bbc14ee959cf3f2b))) ))
+    (( DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_p0(jr_str(jr_lit(jls_971e0d5c676f9107))) ))
     (( 0 )); return
 }
 functions -M DownGameKeyEventHandlerBase__clinit 0 0
@@ -63,6 +63,12 @@ DownGameKeyEventHandlerBase__initFields() {
     (( 0 )); return
 }
 functions -M DownGameKeyEventHandlerBase__initFields 1 1
+DownGameKeyEventHandlerBase__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DownGameKeyEventHandlerBase__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M DownGameKeyEventHandlerBase__odrop 1 1
 DownGameKeyEventHandlerBase__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicEventHandler__init_0(this) ))
@@ -88,8 +94,8 @@ DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+    if (( (jt(jnot(jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_contains_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_add_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -101,7 +107,7 @@ DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
 functions -M DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput 2 2
 DownGameKeyEventHandlerBase__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(DownGameKeyEventHandlerBase__uget_list(this)) ))
+    (( jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_clear_0(DownGameKeyEventHandlerBase__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +122,7 @@ DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListene
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_remove_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +137,7 @@ DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_remove_1__hO__xAny(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,12 +150,14 @@ DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2 2
 DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68319=0 l_playerGameInput=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68325=0 jrl_N68325=0 l_playerGameInput=0 l_e=0
     (( l_eventObject = p_eventObject ))
-    (( l_index = jm_size_0(DownGameKeyEventHandlerBase__uget_list(this)) ))
-    (( jfirst_N68319 = 1 ))
+    (( l_index = jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_size_0(DownGameKeyEventHandlerBase__uget_list(this))) ))
+    (( jfirst_N68325 = 1 ))
+    (( jrl_N68325 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68319 = 0 ))
+        (( jr_rnext(jrl_N68325) ))
+        (( jfirst_N68325 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -176,6 +184,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68325) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,7 +210,7 @@ DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListen
 functions -M DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 DownGameKeyEventHandlerBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_eventListenerInterface=0 l_size=0 l_index=0 l_e=0
+    local -i l_stringBuffer=0 l_eventListenerInterface=0 l_size=0 l_index=0 jrl_N69399=0 lk_eventListenerInterface=0 l_e=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -214,19 +223,22 @@ DownGameKeyEventHandlerBase__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(DownGameKeyEventHandlerBase__uget_list(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_size_0(DownGameKeyEventHandlerBase__uget_list(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_eventListenerInterface = 0 ))
-    (( l_size = jm_size_0(DownGameKeyEventHandlerBase__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_size_0(DownGameKeyEventHandlerBase__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
+    (( jrl_N69399 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N69399) ))
         while true; do
-            (( l_eventListenerInterface = jr_keep(jm_get_1__hI__xint(DownGameKeyEventHandlerBase__uget_list(this), l_index), l_eventListenerInterface) ))
+            (( l_eventListenerInterface = jr_lkeep(jr_keep(jr_opop(jr_opush(DownGameKeyEventHandlerBase__uget_list(this)) + jm_get_1__hI__xint(DownGameKeyEventHandlerBase__uget_list(this), l_index)), l_eventListenerInterface), jrl_N69399, jrl_N69399, l_eventListenerInterface, lk_eventListenerInterface) ))
+            (( lk_eventListenerInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -253,6 +265,7 @@ DownGameKeyEventHandlerBase__m_toString_0() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N69399) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

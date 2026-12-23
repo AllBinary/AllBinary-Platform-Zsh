@@ -26,7 +26,7 @@ functions -M AcceptableResponseGenerator__sget_instance 0 0
 AcceptableResponseGenerator__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AcceptableResponseGenerator__clinit() ))
-    (( AcceptableResponseGenerator__sv_instance = v ))
+    (( AcceptableResponseGenerator__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AcceptableResponseGenerator__sset_instance 1 1
@@ -36,7 +36,7 @@ AcceptableResponseGenerator__clinit() {
     fi
     (( AcceptableResponseGenerator__sinit = 1 ))
     (( Object__clinit() ))
-    (( AcceptableResponseGenerator__sv_instance = AcceptableResponseGenerator__new_0() ))
+    (( AcceptableResponseGenerator__sv_instance = jr_p0(AcceptableResponseGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M AcceptableResponseGenerator__clinit 0 0
@@ -78,7 +78,7 @@ AcceptableResponseGenerator__new_0() {
 functions -M AcceptableResponseGenerator__new_0 0 0
 AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
-    local -i l_httpServletRequest=0 l_commonStrings=0 l_acceptableResponseUtil=0 l_acceptable=0 l_result=0 l_size=0 l_index=0 jfirst_N68814=0 l_e=0
+    local -i l_httpServletRequest=0 l_commonStrings=0 l_acceptableResponseUtil=0 l_acceptable=0 l_result=0 l_size=0 l_index=0 jfirst_N68814=0 jrl_N68814=0 lk_result=0 l_e=0
     (( l_httpServletRequest = p_httpServletRequest ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -112,7 +112,9 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
             fi
             (( l_index = 0 ))
             (( jfirst_N68814 = 1 ))
+            (( jrl_N68814 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N68814) ))
                 if (( (!jfirst_N68814) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -121,7 +123,8 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
                     break
                 fi
                 if (( (jt(jb((jm_compareTo_1__hS(l_acceptable, jm_get_1__hI__xint(l_acceptableResponseUtil, l_index)) == 0))) && (jexc == 0)) )); then
-                    (( l_result = jr_keep(jm_getTagName_1__hI__xint(l_acceptableResponseUtil, l_index), l_result) ))
+                    (( l_result = jr_lkeep(jr_keep(jm_getTagName_1__hI__xint(l_acceptableResponseUtil, l_index), l_result), jrl_N68814, jrl_N68814, l_result, lk_result) ))
+                    (( lk_result = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -129,6 +132,7 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N68814) ))
             if (( (jexc != 0) )); then
                 break
             fi

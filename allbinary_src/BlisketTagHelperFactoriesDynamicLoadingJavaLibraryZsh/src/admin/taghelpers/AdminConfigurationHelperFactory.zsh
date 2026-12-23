@@ -25,7 +25,7 @@ functions -M AdminConfigurationHelperFactory__sget_CLASSNAME 0 0
 AdminConfigurationHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdminConfigurationHelperFactory__clinit() ))
-    (( AdminConfigurationHelperFactory__sv_CLASSNAME = v ))
+    (( AdminConfigurationHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdminConfigurationHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M AdminConfigurationHelperFactory__sget_FACTORYNAME 0 0
 AdminConfigurationHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdminConfigurationHelperFactory__clinit() ))
-    (( AdminConfigurationHelperFactory__sv_FACTORYNAME = v ))
+    (( AdminConfigurationHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdminConfigurationHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ AdminConfigurationHelperFactory__clinit() {
     fi
     (( AdminConfigurationHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdminConfigurationHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_d18ee7e07873fc3e)) ))
-    (( AdminConfigurationHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_84195048998a19b0)) ))
+    (( AdminConfigurationHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_d18ee7e07873fc3e))) ))
+    (( AdminConfigurationHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_84195048998a19b0))) ))
     (( 0 )); return
 }
 functions -M AdminConfigurationHelperFactory__clinit 0 0

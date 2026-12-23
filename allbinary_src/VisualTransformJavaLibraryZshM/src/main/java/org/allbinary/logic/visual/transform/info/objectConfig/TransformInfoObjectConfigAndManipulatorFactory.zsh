@@ -26,7 +26,7 @@ functions -M TransformInfoObjectConfigAndManipulatorFactory__sget_instance 0 0
 TransformInfoObjectConfigAndManipulatorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfoObjectConfigAndManipulatorFactory__clinit() ))
-    (( TransformInfoObjectConfigAndManipulatorFactory__sv_instance = v ))
+    (( TransformInfoObjectConfigAndManipulatorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfoObjectConfigAndManipulatorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformInfoObjectConfigAndManipulatorFactory__clinit() {
     fi
     (( TransformInfoObjectConfigAndManipulatorFactory__sinit = 1 ))
     (( TransformInfoObjectConfigAndManipulatorFactoryBase__clinit() ))
-    (( TransformInfoObjectConfigAndManipulatorFactory__sv_instance = TransformInfoObjectConfigAndManipulatorFactory__new_0() ))
+    (( TransformInfoObjectConfigAndManipulatorFactory__sv_instance = jr_p0(TransformInfoObjectConfigAndManipulatorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformInfoObjectConfigAndManipulatorFactory__clinit 0 0

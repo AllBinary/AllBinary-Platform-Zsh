@@ -26,7 +26,7 @@ functions -M PathFindingInfo__sget_NULL_PATH_FINDING_INFO 0 0
 PathFindingInfo__sset_NULL_PATH_FINDING_INFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingInfo__clinit() ))
-    (( PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v ))
+    (( PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingInfo__sset_NULL_PATH_FINDING_INFO 1 1
@@ -36,7 +36,7 @@ PathFindingInfo__clinit() {
     fi
     (( PathFindingInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathFindingInfo__sv_NULL_PATH_FINDING_INFO = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) ))
+    (( PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jr_p0(PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M PathFindingInfo__clinit 0 0

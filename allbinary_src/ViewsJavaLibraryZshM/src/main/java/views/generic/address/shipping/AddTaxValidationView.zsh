@@ -61,7 +61,7 @@ AddTaxValidationView__new_1() {
 functions -M AddTaxValidationView__new_1 1 1
 AddTaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N76906=0 l_aStreetAddress=0 l_e=0
+    local -i l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N76906=0 jrl_N76906=0 l_aStreetAddress=0 l_e=0
     while true; do
         (( AddTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this))) ))
         if (( (jexc != 0) )); then
@@ -100,7 +100,9 @@ AddTaxValidationView__m_isValid_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N76906 = 1 ))
+        (( jrl_N76906 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76906) ))
             if (( (!jfirst_N76906) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -113,11 +115,12 @@ AddTaxValidationView__m_isValid_0() {
                 break
             fi
             if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0))) && (jexc == 0)) )); then
-                (( Boolean__sget_FALSE() )); return
+                (( jr_rret(Boolean__sget_FALSE(), jrl_N76906) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76906) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,7 +148,7 @@ AddTaxValidationView__m_isValid_0() {
 functions -M AddTaxValidationView__m_isValid_0 1 1
 AddTaxValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N78021=0 l_aStreetAddress=0 jret_N78295=0 l_e=0
+    local -i l_stringBuffer=0 l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N78021=0 jrl_N78021=0 l_aStreetAddress=0 jret_N78295=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -188,7 +191,9 @@ AddTaxValidationView__m_validationInfo_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N78021 = 1 ))
+        (( jrl_N78021 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78021) ))
             if (( (!jfirst_N78021) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -209,6 +214,7 @@ AddTaxValidationView__m_validationInfo_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78021) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M UserDbInitInfo__sget_INITFILE 0 0
 UserDbInitInfo__sset_INITFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserDbInitInfo__clinit() ))
-    (( UserDbInitInfo__sv_INITFILE = v ))
+    (( UserDbInitInfo__sv_INITFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserDbInitInfo__sset_INITFILE 1 1
@@ -35,7 +35,7 @@ UserDbInitInfo__clinit() {
     fi
     (( UserDbInitInfo__sinit = 1 ))
     (( DbInitInfo__clinit() ))
-    (( UserDbInitInfo__sv_INITFILE = jr_str(jr_lit(jls_5fb454249c1b6582)) ))
+    (( UserDbInitInfo__sv_INITFILE = jr_p0(jr_str(jr_lit(jls_5fb454249c1b6582))) ))
     (( 0 )); return
 }
 functions -M UserDbInitInfo__clinit 0 0

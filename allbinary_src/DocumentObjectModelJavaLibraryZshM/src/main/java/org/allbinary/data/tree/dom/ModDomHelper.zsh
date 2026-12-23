@@ -180,7 +180,7 @@ ModDomHelper__s_createNameValueNodes_3__pOSO() {
 functions -M ModDomHelper__s_createNameValueNodes_3__pOSO 3 3
 ModDomHelper__s_createNameValueNodes_3__pOOO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N70893=0 l_objectKey=0 l_name=0 l_anyType=0 l_value=0
+    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N70893=0 jrl_N70893=0 l_objectKey=0 l_name=0 l_anyType=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_node = p_node ))
@@ -203,7 +203,9 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N70893 = 1 ))
+    (( jrl_N70893 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70893) ))
         if (( (!jfirst_N70893) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -250,6 +252,7 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N70893) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -259,7 +262,7 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
 functions -M ModDomHelper__s_createNameValueNodes_3__pOOO 3 3
 ModDomHelper__s_createNameValueNodes_4__pOSSO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_rootNodeName=${2/#$jMIN/$jMINX} p_duplicateNodeName=${3/#$jMIN/$jMINX} p_valueVector=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_i=0 jfirst_N72015=0 l_value=0
+    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_i=0 jfirst_N72015=0 jrl_N72015=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_rootNodeName = p_rootNodeName ))
@@ -279,7 +282,9 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N72015 = 1 ))
+    (( jrl_N72015 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72015) ))
         if (( (!jfirst_N72015) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -296,6 +301,7 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72015) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -305,7 +311,7 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
 functions -M ModDomHelper__s_createNameValueNodes_4__pOSSO 4 4
 ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_rootNodeName=${2/#$jMIN/$jMINX} p_duplicateNodeName=${3/#$jMIN/$jMINX} p_valueVector=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_index=0 jfirst_N72571=0 l_value=0
+    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_index=0 jfirst_N72571=0 jrl_N72571=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_rootNodeName = p_rootNodeName ))
@@ -325,7 +331,9 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72571 = 1 ))
+    (( jrl_N72571 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72571) ))
         if (( (!jfirst_N72571) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -342,6 +350,7 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72571) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -366,7 +375,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOSO() {
 functions -M ModDomHelper__s_createNodeWithValueNodes_3__pOSO 3 3
 ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N73395=0 l_name=0 l_anyType=0 l_value=0
+    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N73395=0 jrl_N73395=0 l_name=0 l_anyType=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_node = p_node ))
@@ -389,7 +398,9 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N73395 = 1 ))
+    (( jrl_N73395 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73395) ))
         if (( (!jfirst_N73395) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -414,6 +425,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73395) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

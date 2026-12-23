@@ -25,7 +25,7 @@ functions -M NullKeyInputViewComposite__sget_NULL_KEY_INPUT_VIEW_COMPOSITE 0 0
 NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullKeyInputViewComposite__clinit() ))
-    (( NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = v ))
+    (( NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE 1 1
@@ -35,7 +35,7 @@ NullKeyInputViewComposite__clinit() {
     fi
     (( NullKeyInputViewComposite__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = NullKeyInputViewComposite__new_0() ))
+    (( NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = jr_p0(NullKeyInputViewComposite__new_0()) ))
     (( 0 )); return
 }
 functions -M NullKeyInputViewComposite__clinit 0 0

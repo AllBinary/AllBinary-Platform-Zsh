@@ -25,7 +25,7 @@ functions -M BillingAddressHelperFactory__sget_CLASSNAME 0 0
 BillingAddressHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressHelperFactory__clinit() ))
-    (( BillingAddressHelperFactory__sv_CLASSNAME = v ))
+    (( BillingAddressHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BillingAddressHelperFactory__sget_FACTORYNAME 0 0
 BillingAddressHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressHelperFactory__clinit() ))
-    (( BillingAddressHelperFactory__sv_FACTORYNAME = v ))
+    (( BillingAddressHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BillingAddressHelperFactory__clinit() {
     fi
     (( BillingAddressHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BillingAddressHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_3f15af33b6d7ab2a)) ))
-    (( BillingAddressHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_5f3219652eaef18e)) ))
+    (( BillingAddressHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_3f15af33b6d7ab2a))) ))
+    (( BillingAddressHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_5f3219652eaef18e))) ))
     (( 0 )); return
 }
 functions -M BillingAddressHelperFactory__clinit 0 0

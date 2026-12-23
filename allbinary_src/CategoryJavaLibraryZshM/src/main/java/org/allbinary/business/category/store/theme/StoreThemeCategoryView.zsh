@@ -56,7 +56,7 @@ StoreThemeCategoryView__new_1() {
 functions -M StoreThemeCategoryView__new_1 1 1
 StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N69916=0 l_themeValidation=0
+    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N69916=0 jrl_N69916=0 l_themeValidation=0
     (( l_document = p_document ))
     (( l_node = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
@@ -80,7 +80,9 @@ StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69916 = 1 ))
+    (( jrl_N69916 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69916) ))
         if (( (!jfirst_N69916) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -97,6 +99,7 @@ StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69916) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

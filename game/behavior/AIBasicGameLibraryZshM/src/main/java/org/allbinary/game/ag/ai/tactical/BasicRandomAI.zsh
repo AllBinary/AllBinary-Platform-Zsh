@@ -74,7 +74,7 @@ BasicRandomAI__new_4() {
 functions -M BasicRandomAI__new_4 4 4
 BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78475=0 l_key=0
+    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78475=0 jrl_N78475=0 l_key=0 lk_likelyhoodIntegerKeyArray=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( (jt(jm_isTime_1__hL__xlong(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI__xint(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this)))) ))
@@ -107,7 +107,9 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             (( l_likelyhoodIntegerKeyArray = 0 ))
             (( l_index = 0 ))
             (( jfirst_N78475 = 1 ))
+            (( jrl_N78475 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78475) ))
                 if (( (!jfirst_N78475) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -119,7 +121,8 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_likelyhoodIntegerKeyArray = jr_aget(l_likelyhoodIntegerArray, l_key) ))
+                (( l_likelyhoodIntegerKeyArray = jr_lkeep(jr_aget(l_likelyhoodIntegerArray, l_key), jrl_N78475, jrl_N78475, l_likelyhoodIntegerKeyArray, lk_likelyhoodIntegerKeyArray) ))
+                (( lk_likelyhoodIntegerKeyArray = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -137,6 +140,7 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78475) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

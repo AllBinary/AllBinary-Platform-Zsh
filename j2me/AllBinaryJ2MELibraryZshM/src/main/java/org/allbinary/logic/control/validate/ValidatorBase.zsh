@@ -25,7 +25,7 @@ functions -M ValidatorBase__sget_instance 0 0
 ValidatorBase__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ValidatorBase__clinit() ))
-    (( ValidatorBase__sv_instance = v ))
+    (( ValidatorBase__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ValidatorBase__sset_instance 1 1
@@ -35,7 +35,7 @@ ValidatorBase__clinit() {
     fi
     (( ValidatorBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( ValidatorBase__sv_instance = ValidatorBase__new_0() ))
+    (( ValidatorBase__sv_instance = jr_p0(ValidatorBase__new_0()) ))
     (( 0 )); return
 }
 functions -M ValidatorBase__clinit 0 0

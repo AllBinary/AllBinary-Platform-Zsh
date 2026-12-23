@@ -25,7 +25,7 @@ functions -M AllBinaryThreedTiledLayerFactory__sget_instance 0 0
 AllBinaryThreedTiledLayerFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryThreedTiledLayerFactory__clinit() ))
-    (( AllBinaryThreedTiledLayerFactory__sv_instance = v ))
+    (( AllBinaryThreedTiledLayerFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryThreedTiledLayerFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ AllBinaryThreedTiledLayerFactory__clinit() {
     fi
     (( AllBinaryThreedTiledLayerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryThreedTiledLayerFactory__sv_instance = AllBinaryThreedTiledLayerFactory__new_0() ))
+    (( AllBinaryThreedTiledLayerFactory__sv_instance = jr_p0(AllBinaryThreedTiledLayerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AllBinaryThreedTiledLayerFactory__clinit 0 0

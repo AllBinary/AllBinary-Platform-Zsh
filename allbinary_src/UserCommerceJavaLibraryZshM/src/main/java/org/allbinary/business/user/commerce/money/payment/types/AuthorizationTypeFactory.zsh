@@ -26,7 +26,7 @@ functions -M AuthorizationTypeFactory__sget_instance 0 0
 AuthorizationTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizationTypeFactory__clinit() ))
-    (( AuthorizationTypeFactory__sv_instance = v ))
+    (( AuthorizationTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizationTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AuthorizationTypeFactory__clinit() {
     fi
     (( AuthorizationTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AuthorizationTypeFactory__sv_instance = AuthorizationTypeFactory__new_0() ))
+    (( AuthorizationTypeFactory__sv_instance = jr_p0(AuthorizationTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AuthorizationTypeFactory__clinit 0 0

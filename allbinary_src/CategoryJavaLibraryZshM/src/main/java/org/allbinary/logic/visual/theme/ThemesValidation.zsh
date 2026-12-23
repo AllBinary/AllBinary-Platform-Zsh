@@ -31,6 +31,12 @@ ThemesValidation__initFields() {
     (( 0 )); return
 }
 functions -M ThemesValidation__initFields 1 1
+ThemesValidation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ThemesValidation__oset_themeVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M ThemesValidation__odrop 1 1
 ThemesValidation__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Validation__init_0(this) ))
@@ -38,7 +44,7 @@ ThemesValidation__init_0() {
         (( 0 )); return
     fi
     (( ThemesValidation__initFields(this) ))
-    (( ThemesValidation__uset_themeVector(this, BasicArrayListD__new_0()) ))
+    (( ThemesValidation__oset_themeVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,27 +138,29 @@ ThemesValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M ThemesValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 ThemesValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_i=0 jfirst_N70276=0 l_themeDomNodeInterface=0
+    local -i l_document=0 l_node=0 l_size=0 l_i=0 jfirst_N70279=0 jrl_N70279=0 l_themeDomNodeInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(ThemesValidation__uget_themeVector(this)) ))
+    (( l_size = jr_opop(jr_opush(ThemesValidation__uget_themeVector(this)) + jm_size_0(ThemesValidation__uget_themeVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N70276 = 1 ))
+    (( jfirst_N70279 = 1 ))
+    (( jrl_N70279 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70276) )); then
+        (( jr_rnext(jrl_N70279) ))
+        if (( (!jfirst_N70279) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N70276 = 0 ))
+        (( jfirst_N70279 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_themeDomNodeInterface = jm_get_1__hI__xint(ThemesValidation__uget_themeVector(this), l_i) ))
+        (( l_themeDomNodeInterface = jr_opop(jr_opush(ThemesValidation__uget_themeVector(this)) + jm_get_1__hI__xint(ThemesValidation__uget_themeVector(this), l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -161,6 +169,7 @@ ThemesValidation__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70279) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

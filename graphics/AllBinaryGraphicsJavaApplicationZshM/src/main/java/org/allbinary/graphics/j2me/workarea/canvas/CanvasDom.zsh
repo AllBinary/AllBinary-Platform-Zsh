@@ -26,7 +26,7 @@ functions -M CanvasDom__sget_FRAME 0 0
 CanvasDom__sset_FRAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_FRAME = v ))
+    (( CanvasDom__sv_FRAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_FRAME 1 1
@@ -39,7 +39,7 @@ functions -M CanvasDom__sget_ROTATE 0 0
 CanvasDom__sset_ROTATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_ROTATE = v ))
+    (( CanvasDom__sv_ROTATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_ROTATE 1 1
@@ -52,7 +52,7 @@ functions -M CanvasDom__sget_SIZE 0 0
 CanvasDom__sset_SIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_SIZE = v ))
+    (( CanvasDom__sv_SIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_SIZE 1 1
@@ -65,7 +65,7 @@ functions -M CanvasDom__sget_X 0 0
 CanvasDom__sset_X() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_X = v ))
+    (( CanvasDom__sv_X = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_X 1 1
@@ -78,7 +78,7 @@ functions -M CanvasDom__sget_Y 0 0
 CanvasDom__sset_Y() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_Y = v ))
+    (( CanvasDom__sv_Y = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_Y 1 1
@@ -91,7 +91,7 @@ functions -M CanvasDom__sget_ZOOM 0 0
 CanvasDom__sset_ZOOM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_ZOOM = v ))
+    (( CanvasDom__sv_ZOOM = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_ZOOM 1 1
@@ -104,7 +104,7 @@ functions -M CanvasDom__sget_GRID 0 0
 CanvasDom__sset_GRID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_GRID = v ))
+    (( CanvasDom__sv_GRID = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_GRID 1 1
@@ -117,7 +117,7 @@ functions -M CanvasDom__sget_ENABLED 0 0
 CanvasDom__sset_ENABLED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_ENABLED = v ))
+    (( CanvasDom__sv_ENABLED = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_ENABLED 1 1
@@ -130,7 +130,7 @@ functions -M CanvasDom__sget_POSSIBLE 0 0
 CanvasDom__sset_POSSIBLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_POSSIBLE = v ))
+    (( CanvasDom__sv_POSSIBLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_POSSIBLE 1 1
@@ -143,7 +143,7 @@ functions -M CanvasDom__sget_GRAPHICITEMS 0 0
 CanvasDom__sset_GRAPHICITEMS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_GRAPHICITEMS = v ))
+    (( CanvasDom__sv_GRAPHICITEMS = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_GRAPHICITEMS 1 1
@@ -156,7 +156,7 @@ functions -M CanvasDom__sget_REAL_SIZE 0 0
 CanvasDom__sset_REAL_SIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDom__clinit() ))
-    (( CanvasDom__sv_REAL_SIZE = v ))
+    (( CanvasDom__sv_REAL_SIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDom__sset_REAL_SIZE 1 1
@@ -166,17 +166,17 @@ CanvasDom__clinit() {
     fi
     (( CanvasDom__sinit = 1 ))
     (( Object__clinit() ))
-    (( CanvasDom__sv_FRAME = jr_str(jr_lit(jls_b308a6bf88851b16)) ))
-    (( CanvasDom__sv_ROTATE = jr_str(jr_lit(jls_8c78c32d1e472036)) ))
-    (( CanvasDom__sv_SIZE = jr_str(jr_lit(jls_cd2e518297ad37c3)) ))
-    (( CanvasDom__sv_X = jr_str(jr_lit(jls_1e160201945908b4)) ))
-    (( CanvasDom__sv_Y = jr_str(jr_lit(jls_99a22ff80e15a8ca)) ))
-    (( CanvasDom__sv_ZOOM = jr_str(jr_lit(jls_36fdac888dc098dc)) ))
-    (( CanvasDom__sv_GRID = jr_str(jr_lit(jls_c0344b5300b27742)) ))
-    (( CanvasDom__sv_ENABLED = jr_str(jr_lit(jls_80c9c5aa7126ce1f)) ))
-    (( CanvasDom__sv_POSSIBLE = jr_str(jr_lit(jls_ee2bef04263c6da4)) ))
-    (( CanvasDom__sv_GRAPHICITEMS = jr_str(jr_lit(jls_79331956b23107ec)) ))
-    (( CanvasDom__sv_REAL_SIZE = jr_str(jr_lit(jls_8bd9222e4e4e5280)) ))
+    (( CanvasDom__sv_FRAME = jr_p0(jr_str(jr_lit(jls_b308a6bf88851b16))) ))
+    (( CanvasDom__sv_ROTATE = jr_p0(jr_str(jr_lit(jls_8c78c32d1e472036))) ))
+    (( CanvasDom__sv_SIZE = jr_p0(jr_str(jr_lit(jls_cd2e518297ad37c3))) ))
+    (( CanvasDom__sv_X = jr_p0(jr_str(jr_lit(jls_1e160201945908b4))) ))
+    (( CanvasDom__sv_Y = jr_p0(jr_str(jr_lit(jls_99a22ff80e15a8ca))) ))
+    (( CanvasDom__sv_ZOOM = jr_p0(jr_str(jr_lit(jls_36fdac888dc098dc))) ))
+    (( CanvasDom__sv_GRID = jr_p0(jr_str(jr_lit(jls_c0344b5300b27742))) ))
+    (( CanvasDom__sv_ENABLED = jr_p0(jr_str(jr_lit(jls_80c9c5aa7126ce1f))) ))
+    (( CanvasDom__sv_POSSIBLE = jr_p0(jr_str(jr_lit(jls_ee2bef04263c6da4))) ))
+    (( CanvasDom__sv_GRAPHICITEMS = jr_p0(jr_str(jr_lit(jls_79331956b23107ec))) ))
+    (( CanvasDom__sv_REAL_SIZE = jr_p0(jr_str(jr_lit(jls_8bd9222e4e4e5280))) ))
     (( 0 )); return
 }
 functions -M CanvasDom__clinit 0 0
@@ -511,7 +511,7 @@ CanvasDom__m_getPointNode_2__pOS__xGPoint_String() {
 functions -M CanvasDom__m_getPointNode_2__pOS__xGPoint_String 3 3
 CanvasDom__m_toDom_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N80840=0 l_item=0
+    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N80840=0 jrl_N80840=0 l_item=0
     (( l_document = WorkAreaJPanel__s_getDocument_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -670,7 +670,9 @@ CanvasDom__m_toDom_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N80840 = 1 ))
+    (( jrl_N80840 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80840) ))
         if (( (!jfirst_N80840) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -695,6 +697,7 @@ CanvasDom__m_toDom_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80840) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

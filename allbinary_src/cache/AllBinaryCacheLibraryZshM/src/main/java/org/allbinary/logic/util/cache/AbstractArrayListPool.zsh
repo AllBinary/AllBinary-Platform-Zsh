@@ -97,11 +97,13 @@ AbstractArrayListPool__m_add_1__pO__xCacheableInterface() {
 functions -M AbstractArrayListPool__m_add_1__pO__xCacheableInterface 2 2
 AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterfaces=${2/#$jMIN/$jMINX}
-    local -i l_cacheableInterfaces=0 l_index=0 jfirst_N67379=0
+    local -i l_cacheableInterfaces=0 l_index=0 jfirst_N67379=0 jrl_N67379=0
     (( l_cacheableInterfaces = p_cacheableInterfaces ))
     (( l_index = 0 ))
     (( jfirst_N67379 = 1 ))
+    (( jrl_N67379 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67379) ))
         if (( (!jfirst_N67379) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -114,6 +116,7 @@ AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67379) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

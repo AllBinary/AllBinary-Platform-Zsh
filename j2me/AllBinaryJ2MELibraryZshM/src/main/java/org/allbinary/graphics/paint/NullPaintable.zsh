@@ -25,7 +25,7 @@ functions -M NullPaintable__sget_SINGLETON 0 0
 NullPaintable__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullPaintable__clinit() ))
-    (( NullPaintable__sv_SINGLETON = v ))
+    (( NullPaintable__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullPaintable__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NullPaintable__clinit() {
     fi
     (( NullPaintable__sinit = 1 ))
     (( Paintable__clinit() ))
-    (( NullPaintable__sv_SINGLETON = NullPaintable__new_0() ))
+    (( NullPaintable__sv_SINGLETON = jr_p0(NullPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullPaintable__clinit 0 0

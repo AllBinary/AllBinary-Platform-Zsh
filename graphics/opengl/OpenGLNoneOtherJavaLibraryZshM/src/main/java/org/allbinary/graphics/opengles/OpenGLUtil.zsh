@@ -11,7 +11,7 @@ functions -M OpenGLUtil__sget_instance 0 0
 OpenGLUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLUtil__clinit() ))
-    (( OpenGLUtil__sv_instance = v ))
+    (( OpenGLUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLUtil__clinit() {
     fi
     (( OpenGLUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLUtil__sv_instance = OpenGLUtil__new_0() ))
+    (( OpenGLUtil__sv_instance = jr_p0(OpenGLUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLUtil__clinit 0 0

@@ -25,7 +25,7 @@ functions -M ModifierBaseProcessor__sget_instance 0 0
 ModifierBaseProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ModifierBaseProcessor__clinit() ))
-    (( ModifierBaseProcessor__sv_instance = v ))
+    (( ModifierBaseProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ModifierBaseProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ ModifierBaseProcessor__clinit() {
     fi
     (( ModifierBaseProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( ModifierBaseProcessor__sv_instance = ModifierBaseProcessor__new_0() ))
+    (( ModifierBaseProcessor__sv_instance = jr_p0(ModifierBaseProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M ModifierBaseProcessor__clinit 0 0

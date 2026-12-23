@@ -77,7 +77,7 @@ InsertCustomizerValidationView__new_1() {
 functions -M InsertCustomizerValidationView__new_1 1 1
 InsertCustomizerValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_objectConfig=0 l_componentVector=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N74982=0 l_transformInfo=0 l_transformInfoName=0 l_componentInterface=0 l_templateViewObjectConfig=0 l_storeName=0 l_endIndex=0 l_storePrepend=0 l_viewNamePostfix=0 l_newViewNameStringBuffer=0 l_commonSeps=0 l_transformInfosData=0 l_newViewName=0 l_updatedTransformInfoHashMap=0 l_e=0
+    local -i l_isValid=0 l_objectConfig=0 l_componentVector=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N74982=0 jrl_N74982=0 l_transformInfo=0 l_transformInfoName=0 l_componentInterface=0 l_templateViewObjectConfig=0 l_storeName=0 l_endIndex=0 l_storePrepend=0 l_viewNamePostfix=0 l_newViewNameStringBuffer=0 l_commonSeps=0 l_transformInfosData=0 l_newViewName=0 l_updatedTransformInfoHashMap=0 l_e=0
     while true; do
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_62414c80922aa012)), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
@@ -131,7 +131,9 @@ InsertCustomizerValidationView__m_isValid_0() {
             fi
             (( l_index = 0 ))
             (( jfirst_N74982 = 1 ))
+            (( jrl_N74982 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N74982) ))
                 if (( (!jfirst_N74982) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -315,6 +317,7 @@ InsertCustomizerValidationView__m_isValid_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N74982) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -25,7 +25,7 @@ functions -M CaptionAnimationHelperBase__sget_INSTANCE 0 0
 CaptionAnimationHelperBase__sset_INSTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CaptionAnimationHelperBase__clinit() ))
-    (( CaptionAnimationHelperBase__sv_INSTANCE = v ))
+    (( CaptionAnimationHelperBase__sv_INSTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CaptionAnimationHelperBase__sset_INSTANCE 1 1
@@ -35,7 +35,7 @@ CaptionAnimationHelperBase__clinit() {
     fi
     (( CaptionAnimationHelperBase__sinit = 1 ))
     (( Animation__clinit() ))
-    (( CaptionAnimationHelperBase__sv_INSTANCE = CaptionAnimationHelperBase__new_0() ))
+    (( CaptionAnimationHelperBase__sv_INSTANCE = jr_p0(CaptionAnimationHelperBase__new_0()) ))
     (( 0 )); return
 }
 functions -M CaptionAnimationHelperBase__clinit 0 0

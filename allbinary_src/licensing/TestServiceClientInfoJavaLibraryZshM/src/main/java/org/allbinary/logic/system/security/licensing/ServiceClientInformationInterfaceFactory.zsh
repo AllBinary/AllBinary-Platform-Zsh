@@ -25,7 +25,7 @@ functions -M ServiceClientInformationInterfaceFactory__sget_instance 0 0
 ServiceClientInformationInterfaceFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ServiceClientInformationInterfaceFactory__clinit() ))
-    (( ServiceClientInformationInterfaceFactory__sv_instance = v ))
+    (( ServiceClientInformationInterfaceFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ServiceClientInformationInterfaceFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ServiceClientInformationInterfaceFactory__clinit() {
     fi
     (( ServiceClientInformationInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ServiceClientInformationInterfaceFactory__sv_instance = TestClientInformation__new_0() ))
+    (( ServiceClientInformationInterfaceFactory__sv_instance = jr_p0(TestClientInformation__new_0()) ))
     (( 0 )); return
 }
 functions -M ServiceClientInformationInterfaceFactory__clinit 0 0

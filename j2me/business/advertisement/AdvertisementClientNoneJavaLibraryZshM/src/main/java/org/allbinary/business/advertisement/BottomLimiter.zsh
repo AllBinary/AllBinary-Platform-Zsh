@@ -26,7 +26,7 @@ functions -M BottomLimiter__sget_instance 0 0
 BottomLimiter__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BottomLimiter__clinit() ))
-    (( BottomLimiter__sv_instance = v ))
+    (( BottomLimiter__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BottomLimiter__sset_instance 1 1
@@ -36,7 +36,7 @@ BottomLimiter__clinit() {
     fi
     (( BottomLimiter__sinit = 1 ))
     (( Object__clinit() ))
-    (( BottomLimiter__sv_instance = BottomLimiter__new_0() ))
+    (( BottomLimiter__sv_instance = jr_p0(BottomLimiter__new_0()) ))
     (( 0 )); return
 }
 functions -M BottomLimiter__clinit 0 0

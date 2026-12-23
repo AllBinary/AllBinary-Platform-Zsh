@@ -25,7 +25,7 @@ functions -M NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER 0 0
 NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoShakeAnimationListener__clinit() ))
-    (( NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = v ))
+    (( NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER 1 1
@@ -35,7 +35,7 @@ NoShakeAnimationListener__clinit() {
     fi
     (( NoShakeAnimationListener__sinit = 1 ))
     (( ShakeAnimationListener__clinit() ))
-    (( NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = NoShakeAnimationListener__new_0() ))
+    (( NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = jr_p0(NoShakeAnimationListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NoShakeAnimationListener__clinit 0 0

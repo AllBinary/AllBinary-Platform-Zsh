@@ -25,7 +25,7 @@ functions -M NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY 0 0
 NullProgressActivity__sset_NULL_PROGRESS_ACTIVITY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullProgressActivity__clinit() ))
-    (( NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = v ))
+    (( NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullProgressActivity__sset_NULL_PROGRESS_ACTIVITY 1 1
@@ -35,7 +35,7 @@ NullProgressActivity__clinit() {
     fi
     (( NullProgressActivity__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = NullProgressActivity__new_0() ))
+    (( NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = jr_p0(NullProgressActivity__new_0()) ))
     (( 0 )); return
 }
 functions -M NullProgressActivity__clinit 0 0

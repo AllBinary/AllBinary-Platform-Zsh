@@ -115,17 +115,21 @@ Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
 functions -M Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 Waypoint__m_releaseCachedPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_columnIndex=0 jfirst_N80785=0 l_rowIndex=0 jfirst_N80793=0 l_pathsList=0
+    local -i l_columnIndex=0 jfirst_N80785=0 jrl_N80785=0 l_rowIndex=0 jfirst_N80793=0 jrl_N80793=0 l_pathsList=0
     (( l_columnIndex = jr_alen(Waypoint__uget_paths(this)) ))
     (( jfirst_N80785 = 1 ))
+    (( jrl_N80785 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80785) ))
         (( jfirst_N80785 = 0 ))
         if (( ((!jt(jb(((l_columnIndex = ((((l_columnIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rowIndex = jr_alen(Waypoint__uget_paths(this)) ))
         (( jfirst_N80793 = 1 ))
+        (( jrl_N80793 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N80793) ))
             (( jfirst_N80793 = 0 ))
             if (( ((!jt(jb(((l_rowIndex = ((((l_rowIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
@@ -143,10 +147,12 @@ Waypoint__m_releaseCachedPaths_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N80793) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80785) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +193,7 @@ Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
 functions -M Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
 Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N81824=0
+    local -i l_startGeographicMapCellPosition=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N81824=0 jrl_N81824=0 lk_endGeographicMapCellPosition=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
     (( l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(Waypoint__uget_basicArrayListUtil(this), Waypoint__uget_endList(this)) ))
     if (( (jexc != 0) )); then
@@ -196,7 +202,9 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() 
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(Waypoint__uget_endList(this)) - 1)) ))
         (( jfirst_N81824 = 1 ))
+        (( jrl_N81824 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N81824) ))
             if (( (!jfirst_N81824) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -204,7 +212,8 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() 
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_endGeographicMapCellPosition = jm_get_1__hI__xint(Waypoint__uget_endList(this), l_index) ))
+            (( l_endGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(Waypoint__uget_endList(this), l_index), jrl_N81824, jrl_N81824, l_endGeographicMapCellPosition, lk_endGeographicMapCellPosition) ))
+            (( lk_endGeographicMapCellPosition = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -212,6 +221,7 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() 
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N81824) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -322,17 +332,21 @@ Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent() {
 functions -M Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent 2 2
 Waypoint__m_clearPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_columnIndex=0 jfirst_N83696=0 l_rowIndex=0 jfirst_N83704=0
+    local -i l_columnIndex=0 jfirst_N83696=0 jrl_N83696=0 l_rowIndex=0 jfirst_N83704=0 jrl_N83704=0
     (( l_columnIndex = jr_alen(Waypoint__uget_paths(this)) ))
     (( jfirst_N83696 = 1 ))
+    (( jrl_N83696 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N83696) ))
         (( jfirst_N83696 = 0 ))
         if (( ((!jt(jb(((l_columnIndex = ((((l_columnIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rowIndex = jr_alen(Waypoint__uget_paths(this)) ))
         (( jfirst_N83704 = 1 ))
+        (( jrl_N83704 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N83704) ))
             (( jfirst_N83704 = 0 ))
             if (( ((!jt(jb(((l_rowIndex = ((((l_rowIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
@@ -342,10 +356,12 @@ Waypoint__m_clearPaths_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N83704) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N83696) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -367,7 +383,7 @@ Waypoint__m_reset_0() {
 functions -M Waypoint__m_reset_0 1 1
 Waypoint__m_visit_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 jrl_N84320=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(Waypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
         (( 0 )); return
@@ -383,7 +399,9 @@ Waypoint__m_visit_1__pO__xPathFindingLayerInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N84320 = jr_rdepth() ))
         while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N84320) ))
             (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
@@ -407,6 +425,7 @@ Waypoint__m_visit_1__pO__xPathFindingLayerInterface() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N84320) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

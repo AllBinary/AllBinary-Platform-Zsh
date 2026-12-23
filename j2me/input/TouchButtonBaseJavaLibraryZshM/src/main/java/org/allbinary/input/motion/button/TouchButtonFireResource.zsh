@@ -25,7 +25,7 @@ functions -M TouchButtonFireResource__sget_instance 0 0
 TouchButtonFireResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonFireResource__clinit() ))
-    (( TouchButtonFireResource__sv_instance = v ))
+    (( TouchButtonFireResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonFireResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonFireResource__clinit() {
     fi
     (( TouchButtonFireResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonFireResource__sv_instance = TouchButtonFireResource__new_0() ))
+    (( TouchButtonFireResource__sv_instance = jr_p0(TouchButtonFireResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonFireResource__clinit 0 0

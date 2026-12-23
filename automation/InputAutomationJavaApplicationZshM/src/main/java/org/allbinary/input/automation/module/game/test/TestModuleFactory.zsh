@@ -26,7 +26,7 @@ functions -M TestModuleFactory__sget_NAME 0 0
 TestModuleFactory__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TestModuleFactory__clinit() ))
-    (( TestModuleFactory__sv_NAME = v ))
+    (( TestModuleFactory__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TestModuleFactory__sset_NAME 1 1
@@ -36,7 +36,7 @@ TestModuleFactory__clinit() {
     fi
     (( TestModuleFactory__sinit = 1 ))
     (( AbstractInputAutomationFactory__clinit() ))
-    (( TestModuleFactory__sv_NAME = jr_concat(jr_str(jr_lit(jls_41e2be2294fb59a2)), InputAutomationModuleData__sget_MODULE_NAME_END()) ))
+    (( TestModuleFactory__sv_NAME = jr_p0(jr_concat(jr_str(jr_lit(jls_41e2be2294fb59a2)), InputAutomationModuleData__sget_MODULE_NAME_END())) ))
     (( 0 )); return
 }
 functions -M TestModuleFactory__clinit 0 0

@@ -57,9 +57,11 @@ AllBinaryRendererBase3__new_0() {
 functions -M AllBinaryRendererBase3__new_0 0 0
 AllBinaryRendererBase3__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_openGLESImage=0
+    local -i l_gl=0 jrl_N73169=0 l_openGLESImage=0
     (( l_gl = p_gl ))
+    (( jrl_N73169 = jr_rdepth() ))
     while (( (jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N73169) ))
         (( l_openGLESImage = jm_removeAt_1__hI__xint(AllBinaryRendererBase3__uget_list(this), 0) ))
         if (( (jexc != 0) )); then
             break
@@ -71,6 +73,7 @@ AllBinaryRendererBase3__m_update_1__pO__xGL10() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N73169) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

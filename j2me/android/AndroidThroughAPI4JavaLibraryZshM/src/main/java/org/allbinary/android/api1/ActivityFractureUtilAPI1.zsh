@@ -25,7 +25,7 @@ functions -M ActivityFractureUtilAPI1__sget_instance 0 0
 ActivityFractureUtilAPI1__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ActivityFractureUtilAPI1__clinit() ))
-    (( ActivityFractureUtilAPI1__sv_instance = v ))
+    (( ActivityFractureUtilAPI1__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ActivityFractureUtilAPI1__sset_instance 1 1
@@ -35,7 +35,7 @@ ActivityFractureUtilAPI1__clinit() {
     fi
     (( ActivityFractureUtilAPI1__sinit = 1 ))
     (( ActivityFractureUtil__clinit() ))
-    (( ActivityFractureUtilAPI1__sv_instance = ActivityFractureUtilAPI1__new_0() ))
+    (( ActivityFractureUtilAPI1__sv_instance = jr_p0(ActivityFractureUtilAPI1__new_0()) ))
     (( 0 )); return
 }
 functions -M ActivityFractureUtilAPI1__clinit 0 0

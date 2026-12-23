@@ -25,7 +25,7 @@ functions -M TouchButtonUpResource__sget_instance 0 0
 TouchButtonUpResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonUpResource__clinit() ))
-    (( TouchButtonUpResource__sv_instance = v ))
+    (( TouchButtonUpResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonUpResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonUpResource__clinit() {
     fi
     (( TouchButtonUpResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonUpResource__sv_instance = TouchButtonUpResource__new_0() ))
+    (( TouchButtonUpResource__sv_instance = jr_p0(TouchButtonUpResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonUpResource__clinit 0 0

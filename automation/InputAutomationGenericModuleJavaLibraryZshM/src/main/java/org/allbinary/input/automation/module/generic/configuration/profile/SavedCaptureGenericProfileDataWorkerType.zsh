@@ -26,7 +26,7 @@ functions -M SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE 0 0
 SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SavedCaptureGenericProfileDataWorkerType__clinit() ))
-    (( SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v ))
+    (( SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_p0(v) ))
     (( v )); return
 }
 functions -M SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE 1 1
@@ -36,7 +36,7 @@ SavedCaptureGenericProfileDataWorkerType__clinit() {
     fi
     (( SavedCaptureGenericProfileDataWorkerType__sinit = 1 ))
     (( GenericProfileDataWorkerType__clinit() ))
-    (( SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str(jr_lit(jls_c35bb6dd8f91a282)), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str(jr_lit(jls_8b3d3a558768dbf8)), 100) ))
+    (( SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_p0(SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str(jr_lit(jls_c35bb6dd8f91a282)), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str(jr_lit(jls_8b3d3a558768dbf8)), 100)) ))
     (( 0 )); return
 }
 functions -M SavedCaptureGenericProfileDataWorkerType__clinit 0 0

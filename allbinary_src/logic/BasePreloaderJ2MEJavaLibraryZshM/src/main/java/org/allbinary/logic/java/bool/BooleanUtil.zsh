@@ -26,7 +26,7 @@ functions -M BooleanUtil__sget_instance 0 0
 BooleanUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BooleanUtil__clinit() ))
-    (( BooleanUtil__sv_instance = v ))
+    (( BooleanUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BooleanUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ BooleanUtil__clinit() {
     fi
     (( BooleanUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BooleanUtil__sv_instance = BooleanUtil__new_0() ))
+    (( BooleanUtil__sv_instance = jr_p0(BooleanUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BooleanUtil__clinit 0 0
@@ -137,7 +137,7 @@ BooleanUtil__m_isStringBoolean_1__pS() {
 functions -M BooleanUtil__m_isStringBoolean_1__pS 2 2
 BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
     local -i this=${1/#$jMIN/$jMINX} p_booleanArray=${2/#$jMIN/$jMINX}
-    local -i l_booleanArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N67660=0
+    local -i l_booleanArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N67660=0 jrl_N67660=0
     (( l_booleanArray = p_booleanArray ))
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -149,7 +149,9 @@ BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67660 = 1 ))
+    (( jrl_N67660 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67660) ))
         if (( (!jfirst_N67660) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -162,6 +164,7 @@ BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67660) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

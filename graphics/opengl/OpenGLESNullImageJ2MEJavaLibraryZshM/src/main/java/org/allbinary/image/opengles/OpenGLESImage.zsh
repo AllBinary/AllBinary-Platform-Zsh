@@ -26,7 +26,7 @@ functions -M OpenGLESImage__sget_NULL_OPENGL_IMAGE 0 0
 OpenGLESImage__sset_NULL_OPENGL_IMAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImage__clinit() ))
-    (( OpenGLESImage__sv_NULL_OPENGL_IMAGE = v ))
+    (( OpenGLESImage__sv_NULL_OPENGL_IMAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImage__sset_NULL_OPENGL_IMAGE 1 1
@@ -39,7 +39,7 @@ functions -M OpenGLESImage__sget_texture2dList 0 0
 OpenGLESImage__sset_texture2dList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImage__clinit() ))
-    (( OpenGLESImage__sv_texture2dList = v ))
+    (( OpenGLESImage__sv_texture2dList = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImage__sset_texture2dList 1 1
@@ -61,8 +61,8 @@ OpenGLESImage__clinit() {
     fi
     (( OpenGLESImage__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImage__sv_NULL_OPENGL_IMAGE = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY()) ))
-    (( OpenGLESImage__sv_texture2dList = BasicArrayListD__new_0() ))
+    (( OpenGLESImage__sv_NULL_OPENGL_IMAGE = jr_p0(OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY())) ))
+    (( OpenGLESImage__sv_texture2dList = jr_p0(BasicArrayListD__new_0()) ))
     (( OpenGLESImage__sv_TYPE = 4 ))
     (( 0 )); return
 }

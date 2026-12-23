@@ -26,7 +26,7 @@ functions -M DemoGameMidletStateFactory__sget_STATE 0 0
 DemoGameMidletStateFactory__sset_STATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DemoGameMidletStateFactory__clinit() ))
-    (( DemoGameMidletStateFactory__sv_STATE = v ))
+    (( DemoGameMidletStateFactory__sv_STATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DemoGameMidletStateFactory__sset_STATE 1 1
@@ -36,7 +36,7 @@ DemoGameMidletStateFactory__clinit() {
     fi
     (( DemoGameMidletStateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DemoGameMidletStateFactory__sv_STATE = DemoGameMidletStateFactory__new_0() ))
+    (( DemoGameMidletStateFactory__sv_STATE = jr_p0(DemoGameMidletStateFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DemoGameMidletStateFactory__clinit 0 0

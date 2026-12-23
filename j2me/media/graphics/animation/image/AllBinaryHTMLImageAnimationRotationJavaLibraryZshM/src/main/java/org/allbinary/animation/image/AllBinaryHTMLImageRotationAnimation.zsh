@@ -51,6 +51,13 @@ AllBinaryHTMLImageRotationAnimation__initFields() {
     (( 0 )); return
 }
 functions -M AllBinaryHTMLImageRotationAnimation__initFields 1 1
+AllBinaryHTMLImageRotationAnimation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AllBinaryHTMLImageRotationAnimation__oset_twoImages(this, 0) ))
+    (( AllBinaryHTMLImageRotationAnimation__oset_canvasSurfaceArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M AllBinaryHTMLImageRotationAnimation__odrop 1 1
 AllBinaryHTMLImageRotationAnimation__init_5() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_angleInfo=${4/#$jMIN/$jMINX} p_totalAngle=${5/#$jMIN/$jMINX} p_animationBehavior=${6/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_angleInfo=0 l_totalAngle=0 l_animationBehavior=0

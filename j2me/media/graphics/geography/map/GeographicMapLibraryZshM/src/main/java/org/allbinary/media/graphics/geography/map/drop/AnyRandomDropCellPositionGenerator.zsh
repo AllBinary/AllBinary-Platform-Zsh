@@ -61,7 +61,7 @@ AnyRandomDropCellPositionGenerator__new_0() {
 functions -M AnyRandomDropCellPositionGenerator__new_0 0 0
 AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
-    local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0 l_basicGeographicMapCellPositionFactory=0 l_randomFactory=0 l_tiledLayer=0 l_total=0 l_randomColumn=0 l_randomRow=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71287=0
+    local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0 l_basicGeographicMapCellPositionFactory=0 l_randomFactory=0 l_tiledLayer=0 l_total=0 l_randomColumn=0 l_randomRow=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71287=0 jrl_N71287=0 lk_geographicMapCellPosition=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface) ))
@@ -86,7 +86,9 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
     (( l_geographicMapCellPosition = 0 ))
     (( l_index = l_total ))
     (( jfirst_N71287 = 1 ))
+    (( jrl_N71287 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71287) ))
         (( jfirst_N71287 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
@@ -99,7 +101,8 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_getAt_2__hII__xint_int(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow) ))
+        (( l_geographicMapCellPosition = jr_lkeep(jm_getAt_2__hII__xint_int(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow), jrl_N71287, jrl_N71287, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+        (( lk_geographicMapCellPosition = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -112,6 +115,7 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71287) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

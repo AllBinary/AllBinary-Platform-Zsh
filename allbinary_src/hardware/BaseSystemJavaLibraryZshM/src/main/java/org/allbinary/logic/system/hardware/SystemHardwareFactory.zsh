@@ -26,7 +26,7 @@ functions -M SystemHardwareFactory__sget_instance 0 0
 SystemHardwareFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SystemHardwareFactory__clinit() ))
-    (( SystemHardwareFactory__sv_instance = v ))
+    (( SystemHardwareFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SystemHardwareFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SystemHardwareFactory__clinit() {
     fi
     (( SystemHardwareFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SystemHardwareFactory__sv_instance = SystemHardwareFactory__new_0() ))
+    (( SystemHardwareFactory__sv_instance = jr_p0(SystemHardwareFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SystemHardwareFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M DisposalUtil__sget_instance 0 0
 DisposalUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisposalUtil__clinit() ))
-    (( DisposalUtil__sv_instance = v ))
+    (( DisposalUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisposalUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ DisposalUtil__clinit() {
     fi
     (( DisposalUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( DisposalUtil__sv_instance = DisposalUtil__new_0() ))
+    (( DisposalUtil__sv_instance = jr_p0(DisposalUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M DisposalUtil__clinit 0 0

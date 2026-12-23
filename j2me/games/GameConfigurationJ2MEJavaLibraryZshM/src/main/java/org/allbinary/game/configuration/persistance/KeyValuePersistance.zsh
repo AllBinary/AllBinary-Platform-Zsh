@@ -72,7 +72,7 @@ KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
 functions -M KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface 2 2
 KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_size=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_size=0 l_recordStore=0 l_recordEnum=0 l_hashtable=0 l_name=0 l_value=0 l_smallIntegerSingletonFactory=0 l_stringBuffer=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_index=0 jfirst_N73061=0 l_e=0 jsave_N71918=0
+    local -i l_abeClientInformation=0 l_size=0 l_recordStore=0 l_recordEnum=0 l_hashtable=0 l_name=0 l_value=0 l_smallIntegerSingletonFactory=0 l_stringBuffer=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 jrl_N72550=0 l_id=0 lk_recordAsBytes=0 lk_byteArrayInputStream=0 lk_inputStream=0 lk_hashtable=0 l_index=0 jfirst_N73061=0 jrl_N73061=0 lk_name=0 lk_value=0 l_e=0 jsave_N71918=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_size = p_size ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
@@ -99,7 +99,9 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
         (( l_recordAsBytes = 0 ))
         (( l_byteArrayInputStream = 0 ))
         (( l_inputStream = 0 ))
+        (( jrl_N72550 = jr_rdepth() ))
         while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N72550) ))
             (( l_id = jm_nextRecordId_0(l_recordEnum) ))
             if (( (jexc != 0) )); then
                 break
@@ -112,26 +114,32 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+            (( l_recordAsBytes = jr_lkeep(jr_keep(jm_getRecord_2__hOI__xAny_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes), jrl_N72550, jrl_N72550, l_recordAsBytes, lk_recordAsBytes) ))
+            (( lk_recordAsBytes = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_recordAsBytes != 0))) )); then
-                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
+                (( l_byteArrayInputStream = jr_lkeep(jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream), jrl_N72550, jrl_N72550, l_byteArrayInputStream, lk_byteArrayInputStream) ))
+                (( lk_byteArrayInputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
+                (( l_inputStream = jr_lkeep(jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream), jrl_N72550, jrl_N72550, l_inputStream, lk_inputStream) ))
+                (( lk_inputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_hashtable = jr_keep(ABHashtable__new_0(), l_hashtable) ))
+                (( l_hashtable = jr_lkeep(jr_keep(ABHashtable__new_0(), l_hashtable), jrl_N72550, jrl_N72550, l_hashtable, lk_hashtable) ))
+                (( lk_hashtable = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_index = 0 ))
                 (( jfirst_N73061 = 1 ))
+                (( jrl_N73061 = jr_rdepth() ))
                 while true; do
+                    (( jr_rnext(jrl_N73061) ))
                     if (( (!jfirst_N73061) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
@@ -139,7 +147,8 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                     if (( (!jt(jb((l_index < l_size)))) )); then
                         break
                     fi
-                    (( l_name = jr_keep(jm_readUTF_0(l_inputStream), l_name) ))
+                    (( l_name = jr_lkeep(jr_keep(jm_readUTF_0(l_inputStream), l_name), jrl_N72550, jrl_N73061, l_name, lk_name) ))
+                    (( lk_name = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -147,7 +156,8 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_value = jr_keep(jm_readUTF_0(l_inputStream), l_value) ))
+                    (( l_value = jr_lkeep(jr_keep(jm_readUTF_0(l_inputStream), l_value), jrl_N72550, jrl_N73061, l_value, lk_value) ))
+                    (( lk_value = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -156,6 +166,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                         break
                     fi
                 done
+                (( jr_rpopTo(jrl_N73061) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -169,6 +180,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N72550) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,7 +220,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
 functions -M KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int 3 3
 KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_byteArrayOutputStream=0 l_outputStream=0 l_value=0 l_commonSeps=0 l_objectArray=0 l_anyType=0 l_size=0 l_index=0 jfirst_N74383=0 l_tsUtil=0 l_savedGameBytes=0 l_e=0 jsave_N73609=0
+    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_byteArrayOutputStream=0 l_outputStream=0 l_value=0 l_commonSeps=0 l_objectArray=0 l_anyType=0 l_size=0 l_index=0 jfirst_N74383=0 jrl_N74383=0 lk_anyType=0 lk_value=0 l_tsUtil=0 l_savedGameBytes=0 l_e=0 jsave_N73609=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_hashtable = p_hashtable ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
@@ -245,7 +257,9 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
         fi
         (( l_index = 0 ))
         (( jfirst_N74383 = 1 ))
+        (( jrl_N74383 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74383) ))
             if (( (!jfirst_N74383) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -261,11 +275,13 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_anyType = jr_keep(jr_aget(l_objectArray, l_index), l_anyType) ))
+            (( l_anyType = jr_lkeep(jr_keep(jr_aget(l_objectArray, l_index), l_anyType), jrl_N74383, jrl_N74383, l_anyType, lk_anyType) ))
+            (( lk_anyType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jr_keep(jm_get_1__hO__xAny(l_hashtable, l_anyType), l_value) ))
+            (( l_value = jr_lkeep(jr_keep(jm_get_1__hO__xAny(l_hashtable, l_anyType), l_value), jrl_N74383, jrl_N74383, l_value, lk_value) ))
+            (( lk_value = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -274,6 +290,7 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74383) ))
         if (( (jexc != 0) )); then
             break
         fi

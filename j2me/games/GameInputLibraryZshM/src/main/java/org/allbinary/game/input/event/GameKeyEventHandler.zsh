@@ -26,7 +26,7 @@ functions -M GameKeyEventHandler__sget_instance 0 0
 GameKeyEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKeyEventHandler__clinit() ))
-    (( GameKeyEventHandler__sv_instance = v ))
+    (( GameKeyEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKeyEventHandler__sset_instance 1 1
@@ -36,7 +36,7 @@ GameKeyEventHandler__clinit() {
     fi
     (( GameKeyEventHandler__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameKeyEventHandler__sv_instance = GameKeyEventHandler__new_0() ))
+    (( GameKeyEventHandler__sv_instance = jr_p0(GameKeyEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M GameKeyEventHandler__clinit 0 0

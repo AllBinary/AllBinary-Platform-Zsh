@@ -26,7 +26,7 @@ functions -M ABKeyEventWrapper__sget_instance 0 0
 ABKeyEventWrapper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABKeyEventWrapper__clinit() ))
-    (( ABKeyEventWrapper__sv_instance = v ))
+    (( ABKeyEventWrapper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABKeyEventWrapper__sset_instance 1 1
@@ -36,7 +36,7 @@ ABKeyEventWrapper__clinit() {
     fi
     (( ABKeyEventWrapper__sinit = 1 ))
     (( Object__clinit() ))
-    (( ABKeyEventWrapper__sv_instance = ABKeyEventWrapper__new_0() ))
+    (( ABKeyEventWrapper__sv_instance = jr_p0(ABKeyEventWrapper__new_0()) ))
     (( 0 )); return
 }
 functions -M ABKeyEventWrapper__clinit 0 0

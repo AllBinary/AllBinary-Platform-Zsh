@@ -43,6 +43,12 @@ SaveCapturedImageWorker__initFields() {
     (( 0 )); return
 }
 functions -M SaveCapturedImageWorker__initFields 1 1
+SaveCapturedImageWorker__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SaveCapturedImageWorker__oset_capturedImageWorkerResultsEventVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M SaveCapturedImageWorker__odrop 1 1
 SaveCapturedImageWorker__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicEventHandler__init_0(this) ))
@@ -82,7 +88,7 @@ SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEven
     local -i this=${1/#$jMIN/$jMINX} p_capturedImageEvent=${2/#$jMIN/$jMINX}
     local -i l_capturedImageEvent=0
     (( l_capturedImageEvent = p_capturedImageEvent ))
-    (( jm_add_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent) ))
+    (( jr_opop(jr_opush(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this)) + jm_add_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +130,7 @@ SaveCapturedImageWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_capturedImageWorkerResultsEvent = (jm_get_1__hI__xint(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0)) ))
+        (( l_capturedImageWorkerResultsEvent = (jr_opop(jr_opush(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this)) + jm_get_1__hI__xint(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +142,7 @@ SaveCapturedImageWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent) ))
+        (( jr_opop(jr_opush(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this)) + jm_remove_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent)) ))
         if (( (jexc != 0) )); then
             break
         fi

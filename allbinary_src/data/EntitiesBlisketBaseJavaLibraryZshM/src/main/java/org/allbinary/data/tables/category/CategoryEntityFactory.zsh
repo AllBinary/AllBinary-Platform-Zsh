@@ -26,7 +26,7 @@ functions -M CategoryEntityFactory__sget_instance 0 0
 CategoryEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CategoryEntityFactory__clinit() ))
-    (( CategoryEntityFactory__sv_instance = v ))
+    (( CategoryEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CategoryEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CategoryEntityFactory__clinit() {
     fi
     (( CategoryEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CategoryEntityFactory__sv_instance = CategoryEntityFactory__new_0() ))
+    (( CategoryEntityFactory__sv_instance = jr_p0(CategoryEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CategoryEntityFactory__clinit 0 0

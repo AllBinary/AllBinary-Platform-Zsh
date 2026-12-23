@@ -25,7 +25,7 @@ functions -M ViewPositionBase__sget_NULL_VIEW_POSITION 0 0
 ViewPositionBase__sset_NULL_VIEW_POSITION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ViewPositionBase__clinit() ))
-    (( ViewPositionBase__sv_NULL_VIEW_POSITION = v ))
+    (( ViewPositionBase__sv_NULL_VIEW_POSITION = jr_p0(v) ))
     (( v )); return
 }
 functions -M ViewPositionBase__sset_NULL_VIEW_POSITION 1 1
@@ -35,7 +35,7 @@ ViewPositionBase__clinit() {
     fi
     (( ViewPositionBase__sinit = 1 ))
     (( GPoint__clinit() ))
-    (( ViewPositionBase__sv_NULL_VIEW_POSITION = ViewPositionBase__new_3(0, 0, 0) ))
+    (( ViewPositionBase__sv_NULL_VIEW_POSITION = jr_p0(ViewPositionBase__new_3(0, 0, 0)) ))
     (( 0 )); return
 }
 functions -M ViewPositionBase__clinit 0 0

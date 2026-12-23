@@ -26,7 +26,7 @@ functions -M OperatingSystemFactory__sget_instance 0 0
 OperatingSystemFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OperatingSystemFactory__clinit() ))
-    (( OperatingSystemFactory__sv_instance = v ))
+    (( OperatingSystemFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OperatingSystemFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ OperatingSystemFactory__clinit() {
     fi
     (( OperatingSystemFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OperatingSystemFactory__sv_instance = OperatingSystemFactory__new_0() ))
+    (( OperatingSystemFactory__sv_instance = jr_p0(OperatingSystemFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OperatingSystemFactory__clinit 0 0

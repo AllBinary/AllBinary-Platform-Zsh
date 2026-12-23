@@ -24,7 +24,7 @@ functions -M TechEventHandler__sget_eventHandler 0 0
 TechEventHandler__sset_eventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TechEventHandler__clinit() ))
-    (( TechEventHandler__sv_eventHandler = v ))
+    (( TechEventHandler__sv_eventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M TechEventHandler__sset_eventHandler 1 1
@@ -34,7 +34,7 @@ TechEventHandler__clinit() {
     fi
     (( TechEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( TechEventHandler__sv_eventHandler = TechEventHandler__new_0() ))
+    (( TechEventHandler__sv_eventHandler = jr_p0(TechEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M TechEventHandler__clinit 0 0

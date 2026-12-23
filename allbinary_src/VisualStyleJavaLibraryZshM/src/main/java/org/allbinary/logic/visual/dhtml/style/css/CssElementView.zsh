@@ -240,7 +240,7 @@ CssElementView__m_toHashMap_0() {
 functions -M CssElementView__m_toHashMap_0 1 1
 CssElementView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_node=0 l_size=0 l_index=0 jfirst_N74979=0 l_cssPropertyDomNodeInterface=0 l_size2=0 jfirst_N75267=0 l_cssElementDomNodeInterface=0
+    local -i l_document=0 l_hashMap=0 l_node=0 l_size=0 l_index=0 jfirst_N74979=0 jrl_N74979=0 l_cssPropertyDomNodeInterface=0 l_size2=0 jfirst_N75267=0 jrl_N75267=0 l_cssElementDomNodeInterface=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMap_0(this) ))
     if (( (jexc != 0) )); then
@@ -264,7 +264,9 @@ CssElementView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74979 = 1 ))
+    (( jrl_N74979 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74979) ))
         if (( (!jfirst_N74979) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -281,6 +283,7 @@ CssElementView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74979) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -290,7 +293,9 @@ CssElementView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75267 = 1 ))
+    (( jrl_N75267 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75267) ))
         if (( (!jfirst_N75267) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -307,6 +312,7 @@ CssElementView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75267) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

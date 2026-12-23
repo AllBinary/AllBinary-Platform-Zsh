@@ -138,7 +138,7 @@ StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_existingFont=0 l_displayInfo=0 l_beginWidth=0 l_index=0 jfirst_N83987=0
+    local -i l_graphics=0 l_existingFont=0 l_displayInfo=0 l_beginWidth=0 l_index=0 jfirst_N83987=0 jrl_N83987=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -163,7 +163,9 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
     (( l_beginWidth = 0 ))
     (( l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)) ))
     (( jfirst_N83987 = 1 ))
+    (( jrl_N83987 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N83987) ))
         if (( (!jfirst_N83987) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -186,6 +188,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N83987) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -199,7 +202,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
 functions -M StartIntermissionPaintable__m_paint_1__pO__xGraphics 2 2
 StartIntermissionPaintable__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_level=0 l_index=0 jfirst_N84905=0
+    local -i l_level=0 l_index=0 jfirst_N84905=0 jrl_N84905=0
     (( l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -210,7 +213,9 @@ StartIntermissionPaintable__m_update_0() {
     fi
     (( l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)) ))
     (( jfirst_N84905 = 1 ))
+    (( jrl_N84905 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84905) ))
         if (( (!jfirst_N84905) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -223,6 +228,7 @@ StartIntermissionPaintable__m_update_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N84905) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

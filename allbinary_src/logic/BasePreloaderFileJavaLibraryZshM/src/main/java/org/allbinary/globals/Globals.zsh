@@ -26,7 +26,7 @@ functions -M Globals__sget_instance 0 0
 Globals__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Globals__clinit() ))
-    (( Globals__sv_instance = v ))
+    (( Globals__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M Globals__sset_instance 1 1
@@ -36,7 +36,7 @@ Globals__clinit() {
     fi
     (( Globals__sinit = 1 ))
     (( Object__clinit() ))
-    (( Globals__sv_instance = Globals__new_0() ))
+    (( Globals__sv_instance = jr_p0(Globals__new_0()) ))
     (( 0 )); return
 }
 functions -M Globals__clinit 0 0

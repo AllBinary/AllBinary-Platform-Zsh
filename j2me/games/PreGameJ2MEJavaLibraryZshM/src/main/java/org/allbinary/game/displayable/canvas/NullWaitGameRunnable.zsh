@@ -25,7 +25,7 @@ functions -M NullWaitGameRunnable__sget_instance 0 0
 NullWaitGameRunnable__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullWaitGameRunnable__clinit() ))
-    (( NullWaitGameRunnable__sv_instance = v ))
+    (( NullWaitGameRunnable__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullWaitGameRunnable__sset_instance 1 1
@@ -35,7 +35,7 @@ NullWaitGameRunnable__clinit() {
     fi
     (( NullWaitGameRunnable__sinit = 1 ))
     (( GameRunnable__clinit() ))
-    (( NullWaitGameRunnable__sv_instance = NullWaitGameRunnable__new_0() ))
+    (( NullWaitGameRunnable__sv_instance = jr_p0(NullWaitGameRunnable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullWaitGameRunnable__clinit 0 0

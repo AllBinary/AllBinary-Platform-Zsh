@@ -83,7 +83,7 @@ IndexedBasicArrayListCache__new_0() {
 functions -M IndexedBasicArrayListCache__new_0 0 0
 IndexedBasicArrayListCache__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N67194=0
+    local -i l_size=0 l_index=0 jfirst_N67194=0 jrl_N67194=0
     (( l_size = p_size ))
     if (( jt(jb((IndexedBasicArrayListCache__uget_size(this) < l_size))) )); then
         (( jm_ensureCapacity_1__hI__xint(IndexedBasicArrayListCache__uget_list(this), l_size) ))
@@ -92,7 +92,9 @@ IndexedBasicArrayListCache__m_init_1__pI() {
         fi
         (( l_index = ji((l_size - 1)) ))
         (( jfirst_N67194 = 1 ))
+        (( jrl_N67194 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67194) ))
             if (( (!jfirst_N67194) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -105,6 +107,7 @@ IndexedBasicArrayListCache__m_init_1__pI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67194) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -25,7 +25,7 @@ functions -M NullAudioFormat__sget_NULL_AUDIO_FORMAT 0 0
 NullAudioFormat__sset_NULL_AUDIO_FORMAT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAudioFormat__clinit() ))
-    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = v ))
+    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAudioFormat__sset_NULL_AUDIO_FORMAT 1 1
@@ -35,7 +35,7 @@ NullAudioFormat__clinit() {
     fi
     (( NullAudioFormat__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(AudioFormat_Encoding__sget_PCM_UNSIGNED(), jd(0.0), 0, 0, 0, jd(0.0), 0) ))
+    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = jr_p0(AudioFormat__new_7(AudioFormat_Encoding__sget_PCM_UNSIGNED(), jd(0.0), 0, 0, 0, jd(0.0), 0)) ))
     (( 0 )); return
 }
 functions -M NullAudioFormat__clinit 0 0

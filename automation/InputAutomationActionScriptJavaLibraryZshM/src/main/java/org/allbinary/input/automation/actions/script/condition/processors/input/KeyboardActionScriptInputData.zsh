@@ -25,7 +25,7 @@ functions -M KeyboardActionScriptInputData__sget_NAME 0 0
 KeyboardActionScriptInputData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInputData__clinit() ))
-    (( KeyboardActionScriptInputData__sv_NAME = v ))
+    (( KeyboardActionScriptInputData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInputData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M KeyboardActionScriptInputData__sget_KEY 0 0
 KeyboardActionScriptInputData__sset_KEY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInputData__clinit() ))
-    (( KeyboardActionScriptInputData__sv_KEY = v ))
+    (( KeyboardActionScriptInputData__sv_KEY = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInputData__sset_KEY 1 1
@@ -51,7 +51,7 @@ functions -M KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS 0 0
 KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInputData__clinit() ))
-    (( KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = v ))
+    (( KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS 1 1
@@ -64,7 +64,7 @@ functions -M KeyboardActionScriptInputData__sget_PRESS 0 0
 KeyboardActionScriptInputData__sset_PRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInputData__clinit() ))
-    (( KeyboardActionScriptInputData__sv_PRESS = v ))
+    (( KeyboardActionScriptInputData__sv_PRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInputData__sset_PRESS 1 1
@@ -77,7 +77,7 @@ functions -M KeyboardActionScriptInputData__sget_RELEASE 0 0
 KeyboardActionScriptInputData__sset_RELEASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInputData__clinit() ))
-    (( KeyboardActionScriptInputData__sv_RELEASE = v ))
+    (( KeyboardActionScriptInputData__sv_RELEASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInputData__sset_RELEASE 1 1
@@ -87,11 +87,11 @@ KeyboardActionScriptInputData__clinit() {
     fi
     (( KeyboardActionScriptInputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( KeyboardActionScriptInputData__sv_NAME = jr_str(jr_lit(jls_963b151cb8653c84)) ))
-    (( KeyboardActionScriptInputData__sv_KEY = jr_str(jr_lit(jls_7201c26cfbfd719a)) ))
-    (( KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = jr_str(jr_lit(jls_82772a2eaa17cba4)) ))
-    (( KeyboardActionScriptInputData__sv_PRESS = jr_str(jr_lit(jls_3d499bef46ae4291)) ))
-    (( KeyboardActionScriptInputData__sv_RELEASE = jr_str(jr_lit(jls_3444aa343e9de99f)) ))
+    (( KeyboardActionScriptInputData__sv_NAME = jr_p0(jr_str(jr_lit(jls_963b151cb8653c84))) ))
+    (( KeyboardActionScriptInputData__sv_KEY = jr_p0(jr_str(jr_lit(jls_7201c26cfbfd719a))) ))
+    (( KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = jr_p0(jr_str(jr_lit(jls_82772a2eaa17cba4))) ))
+    (( KeyboardActionScriptInputData__sv_PRESS = jr_p0(jr_str(jr_lit(jls_3d499bef46ae4291))) ))
+    (( KeyboardActionScriptInputData__sv_RELEASE = jr_p0(jr_str(jr_lit(jls_3444aa343e9de99f))) ))
     (( 0 )); return
 }
 functions -M KeyboardActionScriptInputData__clinit 0 0

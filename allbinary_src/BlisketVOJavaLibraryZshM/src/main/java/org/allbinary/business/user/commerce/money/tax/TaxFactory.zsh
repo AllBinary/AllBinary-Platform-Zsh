@@ -26,7 +26,7 @@ functions -M TaxFactory__sget_instance 0 0
 TaxFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TaxFactory__clinit() ))
-    (( TaxFactory__sv_instance = v ))
+    (( TaxFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TaxFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TaxFactory__clinit() {
     fi
     (( TaxFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TaxFactory__sv_instance = TaxFactory__new_0() ))
+    (( TaxFactory__sv_instance = jr_p0(TaxFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TaxFactory__clinit 0 0
@@ -86,7 +86,7 @@ TaxFactory__new_0() {
 functions -M TaxFactory__new_0 0 0
 TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_abPath=0 l_transformInfoObjectConfigData=0 l_data=0 l_document=0 l_taxNameNodeList=0 l_index=0 jfirst_N74336=0 l_node=0 l_nodeList=0 l_classNameNode=0 l_className=0
+    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_abPath=0 l_transformInfoObjectConfigData=0 l_data=0 l_document=0 l_taxNameNodeList=0 l_index=0 jfirst_N74336=0 jrl_N74336=0 l_node=0 l_nodeList=0 l_classNameNode=0 l_className=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -147,7 +147,9 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
     fi
     (( l_index = 0 ))
     (( jfirst_N74336 = 1 ))
+    (( jrl_N74336 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74336) ))
         if (( (!jfirst_N74336) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -173,7 +175,7 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className) )); return
+                (( jr_rret(jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className), jrl_N74336) )); return
             else
                 if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_Any_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
@@ -195,6 +197,7 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N74336) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

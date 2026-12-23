@@ -26,7 +26,7 @@ functions -M ShaderStrings__sget_instance 0 0
 ShaderStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShaderStrings__clinit() ))
-    (( ShaderStrings__sv_instance = v ))
+    (( ShaderStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShaderStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ ShaderStrings__clinit() {
     fi
     (( ShaderStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShaderStrings__sv_instance = ShaderStrings__new_0() ))
+    (( ShaderStrings__sv_instance = jr_p0(ShaderStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M ShaderStrings__clinit 0 0

@@ -25,7 +25,7 @@ functions -M TsUtil__sget_instance 0 0
 TsUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TsUtil__clinit() ))
-    (( TsUtil__sv_instance = v ))
+    (( TsUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TsUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ TsUtil__clinit() {
     fi
     (( TsUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TsUtil__sv_instance = TsUtil__new_0() ))
+    (( TsUtil__sv_instance = jr_p0(TsUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TsUtil__clinit 0 0

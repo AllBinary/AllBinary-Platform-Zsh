@@ -25,7 +25,7 @@ functions -M MyFontProcessor__sget_instance 0 0
 MyFontProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyFontProcessor__clinit() ))
-    (( MyFontProcessor__sv_instance = v ))
+    (( MyFontProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyFontProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ MyFontProcessor__clinit() {
     fi
     (( MyFontProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( MyFontProcessor__sv_instance = MyFontProcessor__new_0() ))
+    (( MyFontProcessor__sv_instance = jr_p0(MyFontProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M MyFontProcessor__clinit 0 0

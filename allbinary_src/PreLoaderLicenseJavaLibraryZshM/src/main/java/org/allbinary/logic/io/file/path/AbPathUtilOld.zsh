@@ -26,7 +26,7 @@ functions -M AbPathUtilOld__sget_instance 0 0
 AbPathUtilOld__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbPathUtilOld__clinit() ))
-    (( AbPathUtilOld__sv_instance = v ))
+    (( AbPathUtilOld__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbPathUtilOld__sset_instance 1 1
@@ -48,7 +48,7 @@ AbPathUtilOld__clinit() {
     fi
     (( AbPathUtilOld__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbPathUtilOld__sv_instance = AbPathUtilOld__new_0() ))
+    (( AbPathUtilOld__sv_instance = jr_p0(AbPathUtilOld__new_0()) ))
     (( AbPathUtilOld__sv_MIN = 4 ))
     (( 0 )); return
 }

@@ -25,7 +25,7 @@ functions -M PermissionItemData__sget_WHO 0 0
 PermissionItemData__sset_WHO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_WHO = v ))
+    (( PermissionItemData__sv_WHO = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_WHO 1 1
@@ -38,7 +38,7 @@ functions -M PermissionItemData__sget_WHAT 0 0
 PermissionItemData__sset_WHAT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_WHAT = v ))
+    (( PermissionItemData__sv_WHAT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_WHAT 1 1
@@ -51,7 +51,7 @@ functions -M PermissionItemData__sget_TYPE 0 0
 PermissionItemData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_TYPE = v ))
+    (( PermissionItemData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_TYPE 1 1
@@ -64,7 +64,7 @@ functions -M PermissionItemData__sget_START_TIME 0 0
 PermissionItemData__sset_START_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_START_TIME = v ))
+    (( PermissionItemData__sv_START_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_START_TIME 1 1
@@ -77,7 +77,7 @@ functions -M PermissionItemData__sget_END_TIME 0 0
 PermissionItemData__sset_END_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_END_TIME = v ))
+    (( PermissionItemData__sv_END_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_END_TIME 1 1
@@ -90,7 +90,7 @@ functions -M PermissionItemData__sget_REMOTE_ADDR 0 0
 PermissionItemData__sset_REMOTE_ADDR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemData__clinit() ))
-    (( PermissionItemData__sv_REMOTE_ADDR = v ))
+    (( PermissionItemData__sv_REMOTE_ADDR = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemData__sset_REMOTE_ADDR 1 1
@@ -100,12 +100,12 @@ PermissionItemData__clinit() {
     fi
     (( PermissionItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PermissionItemData__sv_WHO = jr_str(jr_lit(jls_a7dd7357f586158f)) ))
-    (( PermissionItemData__sv_WHAT = jr_str(jr_lit(jls_9052e0503b7480f7)) ))
-    (( PermissionItemData__sv_TYPE = jr_str(jr_lit(jls_2105e9fd558566e4)) ))
-    (( PermissionItemData__sv_START_TIME = jr_str(jr_lit(jls_d95163e3e31c52af)) ))
-    (( PermissionItemData__sv_END_TIME = jr_str(jr_lit(jls_3f866056352c4ade)) ))
-    (( PermissionItemData__sv_REMOTE_ADDR = jr_str(jr_lit(jls_43b042de469ff456)) ))
+    (( PermissionItemData__sv_WHO = jr_p0(jr_str(jr_lit(jls_a7dd7357f586158f))) ))
+    (( PermissionItemData__sv_WHAT = jr_p0(jr_str(jr_lit(jls_9052e0503b7480f7))) ))
+    (( PermissionItemData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_2105e9fd558566e4))) ))
+    (( PermissionItemData__sv_START_TIME = jr_p0(jr_str(jr_lit(jls_d95163e3e31c52af))) ))
+    (( PermissionItemData__sv_END_TIME = jr_p0(jr_str(jr_lit(jls_3f866056352c4ade))) ))
+    (( PermissionItemData__sv_REMOTE_ADDR = jr_p0(jr_str(jr_lit(jls_43b042de469ff456))) ))
     (( 0 )); return
 }
 functions -M PermissionItemData__clinit 0 0

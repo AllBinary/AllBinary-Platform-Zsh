@@ -26,7 +26,7 @@ functions -M BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART 0 0
 BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicWeaponPart__clinit() ))
-    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = v ))
+    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART 1 1
@@ -36,7 +36,7 @@ BasicWeaponPart__clinit() {
     fi
     (( BasicWeaponPart__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = BasicWeaponPart__s_createBasicWeaponPart_1__hO__xAnimation(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jr_p0(BasicWeaponPart__s_createBasicWeaponPart_1__hO__xAnimation(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0))) ))
     (( 0 )); return
 }
 functions -M BasicWeaponPart__clinit 0 0

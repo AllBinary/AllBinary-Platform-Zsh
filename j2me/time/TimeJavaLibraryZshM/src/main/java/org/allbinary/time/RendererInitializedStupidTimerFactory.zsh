@@ -25,7 +25,7 @@ functions -M RendererInitializedStupidTimerFactory__sget_instance 0 0
 RendererInitializedStupidTimerFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RendererInitializedStupidTimerFactory__clinit() ))
-    (( RendererInitializedStupidTimerFactory__sv_instance = v ))
+    (( RendererInitializedStupidTimerFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RendererInitializedStupidTimerFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ RendererInitializedStupidTimerFactory__clinit() {
     fi
     (( RendererInitializedStupidTimerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RendererInitializedStupidTimerFactory__sv_instance = StupidTimer__new_0() ))
+    (( RendererInitializedStupidTimerFactory__sv_instance = jr_p0(StupidTimer__new_0()) ))
     (( 0 )); return
 }
 functions -M RendererInitializedStupidTimerFactory__clinit 0 0

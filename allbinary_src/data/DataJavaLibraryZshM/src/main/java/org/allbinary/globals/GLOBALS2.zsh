@@ -25,7 +25,7 @@ functions -M GLOBALS2__sget_GETCURRENTLOCATION 0 0
 GLOBALS2__sset_GETCURRENTLOCATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_GETCURRENTLOCATION = v ))
+    (( GLOBALS2__sv_GETCURRENTLOCATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_GETCURRENTLOCATION 1 1
@@ -38,7 +38,7 @@ functions -M GLOBALS2__sget_GETCURRENTHOMELOCATION 0 0
 GLOBALS2__sset_GETCURRENTHOMELOCATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_GETCURRENTHOMELOCATION = v ))
+    (( GLOBALS2__sv_GETCURRENTHOMELOCATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_GETCURRENTHOMELOCATION 1 1
@@ -51,7 +51,7 @@ functions -M GLOBALS2__sget_GENERATEALLSTORES 0 0
 GLOBALS2__sset_GENERATEALLSTORES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_GENERATEALLSTORES = v ))
+    (( GLOBALS2__sv_GENERATEALLSTORES = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_GENERATEALLSTORES 1 1
@@ -64,7 +64,7 @@ functions -M GLOBALS2__sget_LICENSEAGREEMENT 0 0
 GLOBALS2__sset_LICENSEAGREEMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_LICENSEAGREEMENT = v ))
+    (( GLOBALS2__sv_LICENSEAGREEMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_LICENSEAGREEMENT 1 1
@@ -77,7 +77,7 @@ functions -M GLOBALS2__sget_CREATEDATABASES 0 0
 GLOBALS2__sset_CREATEDATABASES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_CREATEDATABASES = v ))
+    (( GLOBALS2__sv_CREATEDATABASES = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_CREATEDATABASES 1 1
@@ -90,7 +90,7 @@ functions -M GLOBALS2__sget_VIEWNAME 0 0
 GLOBALS2__sset_VIEWNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_VIEWNAME = v ))
+    (( GLOBALS2__sv_VIEWNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_VIEWNAME 1 1
@@ -103,7 +103,7 @@ functions -M GLOBALS2__sget_SETSHIPPINGTYPE 0 0
 GLOBALS2__sset_SETSHIPPINGTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SETSHIPPINGTYPE = v ))
+    (( GLOBALS2__sv_SETSHIPPINGTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SETSHIPPINGTYPE 1 1
@@ -116,7 +116,7 @@ functions -M GLOBALS2__sget_VIEWSUMMARY 0 0
 GLOBALS2__sset_VIEWSUMMARY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_VIEWSUMMARY = v ))
+    (( GLOBALS2__sv_VIEWSUMMARY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_VIEWSUMMARY 1 1
@@ -129,7 +129,7 @@ functions -M GLOBALS2__sget_SET 0 0
 GLOBALS2__sset_SET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SET = v ))
+    (( GLOBALS2__sv_SET = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SET 1 1
@@ -142,7 +142,7 @@ functions -M GLOBALS2__sget_SELECT 0 0
 GLOBALS2__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SELECT = v ))
+    (( GLOBALS2__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SELECT 1 1
@@ -155,7 +155,7 @@ functions -M GLOBALS2__sget_SELECTNEW 0 0
 GLOBALS2__sset_SELECTNEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SELECTNEW = v ))
+    (( GLOBALS2__sv_SELECTNEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SELECTNEW 1 1
@@ -168,7 +168,7 @@ functions -M GLOBALS2__sget_SELECTEXISTING 0 0
 GLOBALS2__sset_SELECTEXISTING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SELECTEXISTING = v ))
+    (( GLOBALS2__sv_SELECTEXISTING = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SELECTEXISTING 1 1
@@ -181,7 +181,7 @@ functions -M GLOBALS2__sget_PROCESS 0 0
 GLOBALS2__sset_PROCESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_PROCESS = v ))
+    (( GLOBALS2__sv_PROCESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_PROCESS 1 1
@@ -194,7 +194,7 @@ functions -M GLOBALS2__sget_LOGINSUCCESS 0 0
 GLOBALS2__sset_LOGINSUCCESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_LOGINSUCCESS = v ))
+    (( GLOBALS2__sv_LOGINSUCCESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_LOGINSUCCESS 1 1
@@ -207,7 +207,7 @@ functions -M GLOBALS2__sget_LOGINFAILED 0 0
 GLOBALS2__sset_LOGINFAILED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_LOGINFAILED = v ))
+    (( GLOBALS2__sv_LOGINFAILED = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_LOGINFAILED 1 1
@@ -220,7 +220,7 @@ functions -M GLOBALS2__sget_NONE 0 0
 GLOBALS2__sset_NONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_NONE = v ))
+    (( GLOBALS2__sv_NONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_NONE 1 1
@@ -233,7 +233,7 @@ functions -M GLOBALS2__sget_TOP 0 0
 GLOBALS2__sset_TOP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_TOP = v ))
+    (( GLOBALS2__sv_TOP = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_TOP 1 1
@@ -246,7 +246,7 @@ functions -M GLOBALS2__sget_LEFT 0 0
 GLOBALS2__sset_LEFT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_LEFT = v ))
+    (( GLOBALS2__sv_LEFT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_LEFT 1 1
@@ -259,7 +259,7 @@ functions -M GLOBALS2__sget_RIGHT 0 0
 GLOBALS2__sset_RIGHT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_RIGHT = v ))
+    (( GLOBALS2__sv_RIGHT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_RIGHT 1 1
@@ -272,7 +272,7 @@ functions -M GLOBALS2__sget_BACK 0 0
 GLOBALS2__sset_BACK() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_BACK = v ))
+    (( GLOBALS2__sv_BACK = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_BACK 1 1
@@ -285,7 +285,7 @@ functions -M GLOBALS2__sget_BOTTOM 0 0
 GLOBALS2__sset_BOTTOM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_BOTTOM = v ))
+    (( GLOBALS2__sv_BOTTOM = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_BOTTOM 1 1
@@ -298,7 +298,7 @@ functions -M GLOBALS2__sget_FRONT 0 0
 GLOBALS2__sset_FRONT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_FRONT = v ))
+    (( GLOBALS2__sv_FRONT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_FRONT 1 1
@@ -311,7 +311,7 @@ functions -M GLOBALS2__sget_AUTHORIZE 0 0
 GLOBALS2__sset_AUTHORIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZE = v ))
+    (( GLOBALS2__sv_AUTHORIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZE 1 1
@@ -324,7 +324,7 @@ functions -M GLOBALS2__sget_AUTHORIZEANDEVALBODY 0 0
 GLOBALS2__sset_AUTHORIZEANDEVALBODY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEANDEVALBODY = v ))
+    (( GLOBALS2__sv_AUTHORIZEANDEVALBODY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEANDEVALBODY 1 1
@@ -337,7 +337,7 @@ functions -M GLOBALS2__sget_AUTHORIZEANDEVALBODYONERROR 0 0
 GLOBALS2__sset_AUTHORIZEANDEVALBODYONERROR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = v ))
+    (( GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEANDEVALBODYONERROR 1 1
@@ -350,7 +350,7 @@ functions -M GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR 0 0
 GLOBALS2__sset_AUTHORIZEORDEREVALBODYONERROR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = v ))
+    (( GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEORDEREVALBODYONERROR 1 1
@@ -363,7 +363,7 @@ functions -M GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR 0 0
 GLOBALS2__sset_AUTHORIZEFORMEVALBODYONERROR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = v ))
+    (( GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEFORMEVALBODYONERROR 1 1
@@ -376,7 +376,7 @@ functions -M GLOBALS2__sget_AUTHORIZEORDERANDSKIPBODY 0 0
 GLOBALS2__sset_AUTHORIZEORDERANDSKIPBODY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = v ))
+    (( GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEORDERANDSKIPBODY 1 1
@@ -389,7 +389,7 @@ functions -M GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY 0 0
 GLOBALS2__sset_AUTHORIZEORDERANDEVALBODY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = v ))
+    (( GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AUTHORIZEORDERANDEVALBODY 1 1
@@ -402,7 +402,7 @@ functions -M GLOBALS2__sget_EDITPRICING 0 0
 GLOBALS2__sset_EDITPRICING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_EDITPRICING = v ))
+    (( GLOBALS2__sv_EDITPRICING = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_EDITPRICING 1 1
@@ -415,7 +415,7 @@ functions -M GLOBALS2__sget_UPDATEPRICING 0 0
 GLOBALS2__sset_UPDATEPRICING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_UPDATEPRICING = v ))
+    (( GLOBALS2__sv_UPDATEPRICING = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_UPDATEPRICING 1 1
@@ -428,7 +428,7 @@ functions -M GLOBALS2__sget_SETPAYMENTMETHOD 0 0
 GLOBALS2__sset_SETPAYMENTMETHOD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SETPAYMENTMETHOD = v ))
+    (( GLOBALS2__sv_SETPAYMENTMETHOD = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SETPAYMENTMETHOD 1 1
@@ -441,7 +441,7 @@ functions -M GLOBALS2__sget_BACKUP 0 0
 GLOBALS2__sset_BACKUP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_BACKUP = v ))
+    (( GLOBALS2__sv_BACKUP = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_BACKUP 1 1
@@ -454,7 +454,7 @@ functions -M GLOBALS2__sget_RESTORE 0 0
 GLOBALS2__sset_RESTORE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_RESTORE = v ))
+    (( GLOBALS2__sv_RESTORE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_RESTORE 1 1
@@ -467,7 +467,7 @@ functions -M GLOBALS2__sget_SUMMARY 0 0
 GLOBALS2__sset_SUMMARY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SUMMARY = v ))
+    (( GLOBALS2__sv_SUMMARY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SUMMARY 1 1
@@ -480,7 +480,7 @@ functions -M GLOBALS2__sget_DESCRIPTION 0 0
 GLOBALS2__sset_DESCRIPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_DESCRIPTION = v ))
+    (( GLOBALS2__sv_DESCRIPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_DESCRIPTION 1 1
@@ -493,7 +493,7 @@ functions -M GLOBALS2__sget_IMG 0 0
 GLOBALS2__sset_IMG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_IMG = v ))
+    (( GLOBALS2__sv_IMG = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_IMG 1 1
@@ -506,7 +506,7 @@ functions -M GLOBALS2__sget_HREF 0 0
 GLOBALS2__sset_HREF() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_HREF = v ))
+    (( GLOBALS2__sv_HREF = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_HREF 1 1
@@ -519,7 +519,7 @@ functions -M GLOBALS2__sget_KEYWORD 0 0
 GLOBALS2__sset_KEYWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_KEYWORD = v ))
+    (( GLOBALS2__sv_KEYWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_KEYWORD 1 1
@@ -532,7 +532,7 @@ functions -M GLOBALS2__sget_TYPE 0 0
 GLOBALS2__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_TYPE = v ))
+    (( GLOBALS2__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_TYPE 1 1
@@ -545,7 +545,7 @@ functions -M GLOBALS2__sget_DATA 0 0
 GLOBALS2__sset_DATA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_DATA = v ))
+    (( GLOBALS2__sv_DATA = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_DATA 1 1
@@ -558,7 +558,7 @@ functions -M GLOBALS2__sget_NUM 0 0
 GLOBALS2__sset_NUM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_NUM = v ))
+    (( GLOBALS2__sv_NUM = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_NUM 1 1
@@ -571,7 +571,7 @@ functions -M GLOBALS2__sget_PRICE 0 0
 GLOBALS2__sset_PRICE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_PRICE = v ))
+    (( GLOBALS2__sv_PRICE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_PRICE 1 1
@@ -584,7 +584,7 @@ functions -M GLOBALS2__sget_REGISTER 0 0
 GLOBALS2__sset_REGISTER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_REGISTER = v ))
+    (( GLOBALS2__sv_REGISTER = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_REGISTER 1 1
@@ -597,7 +597,7 @@ functions -M GLOBALS2__sget_CHECKOUT 0 0
 GLOBALS2__sset_CHECKOUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_CHECKOUT = v ))
+    (( GLOBALS2__sv_CHECKOUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_CHECKOUT 1 1
@@ -610,7 +610,7 @@ functions -M GLOBALS2__sget_ADMINCOMMAND 0 0
 GLOBALS2__sset_ADMINCOMMAND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_ADMINCOMMAND = v ))
+    (( GLOBALS2__sv_ADMINCOMMAND = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_ADMINCOMMAND 1 1
@@ -623,7 +623,7 @@ functions -M GLOBALS2__sget_PROCESSBODYIFNOTAUTHENTICATED 0 0
 GLOBALS2__sset_PROCESSBODYIFNOTAUTHENTICATED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = v ))
+    (( GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_PROCESSBODYIFNOTAUTHENTICATED 1 1
@@ -636,7 +636,7 @@ functions -M GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED 0 0
 GLOBALS2__sset_PROCESSBODYIFAUTHENTICATED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = v ))
+    (( GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_PROCESSBODYIFAUTHENTICATED 1 1
@@ -649,7 +649,7 @@ functions -M GLOBALS2__sget_PROCESSTRANSACTION 0 0
 GLOBALS2__sset_PROCESSTRANSACTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_PROCESSTRANSACTION = v ))
+    (( GLOBALS2__sv_PROCESSTRANSACTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_PROCESSTRANSACTION 1 1
@@ -662,7 +662,7 @@ functions -M GLOBALS2__sget_NEWPASSWORD 0 0
 GLOBALS2__sset_NEWPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_NEWPASSWORD = v ))
+    (( GLOBALS2__sv_NEWPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_NEWPASSWORD 1 1
@@ -675,7 +675,7 @@ functions -M GLOBALS2__sget_CHANGEPASSWORD 0 0
 GLOBALS2__sset_CHANGEPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_CHANGEPASSWORD = v ))
+    (( GLOBALS2__sv_CHANGEPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_CHANGEPASSWORD 1 1
@@ -688,7 +688,7 @@ functions -M GLOBALS2__sget_JDBCDRIVER 0 0
 GLOBALS2__sset_JDBCDRIVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_JDBCDRIVER = v ))
+    (( GLOBALS2__sv_JDBCDRIVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_JDBCDRIVER 1 1
@@ -701,7 +701,7 @@ functions -M GLOBALS2__sget_WEBAPPPATH 0 0
 GLOBALS2__sset_WEBAPPPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_WEBAPPPATH = v ))
+    (( GLOBALS2__sv_WEBAPPPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_WEBAPPPATH 1 1
@@ -714,7 +714,7 @@ functions -M GLOBALS2__sget_AMOUNTVALUE 0 0
 GLOBALS2__sset_AMOUNTVALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_AMOUNTVALUE = v ))
+    (( GLOBALS2__sv_AMOUNTVALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_AMOUNTVALUE 1 1
@@ -727,7 +727,7 @@ functions -M GLOBALS2__sget_GETORDERIDFROMSESSION 0 0
 GLOBALS2__sset_GETORDERIDFROMSESSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_GETORDERIDFROMSESSION = v ))
+    (( GLOBALS2__sv_GETORDERIDFROMSESSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_GETORDERIDFROMSESSION 1 1
@@ -740,7 +740,7 @@ functions -M GLOBALS2__sget_SETUPPAYMENTMETHODS 0 0
 GLOBALS2__sset_SETUPPAYMENTMETHODS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SETUPPAYMENTMETHODS = v ))
+    (( GLOBALS2__sv_SETUPPAYMENTMETHODS = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SETUPPAYMENTMETHODS 1 1
@@ -753,7 +753,7 @@ functions -M GLOBALS2__sget_CANCELSTOREFRONT 0 0
 GLOBALS2__sset_CANCELSTOREFRONT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_CANCELSTOREFRONT = v ))
+    (( GLOBALS2__sv_CANCELSTOREFRONT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_CANCELSTOREFRONT 1 1
@@ -766,7 +766,7 @@ functions -M GLOBALS2__sget_ADJUST 0 0
 GLOBALS2__sset_ADJUST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_ADJUST = v ))
+    (( GLOBALS2__sv_ADJUST = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_ADJUST 1 1
@@ -779,7 +779,7 @@ functions -M GLOBALS2__sget_ISASUBSET 0 0
 GLOBALS2__sset_ISASUBSET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_ISASUBSET = v ))
+    (( GLOBALS2__sv_ISASUBSET = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_ISASUBSET 1 1
@@ -792,7 +792,7 @@ functions -M GLOBALS2__sget_NOTASUBSET 0 0
 GLOBALS2__sset_NOTASUBSET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_NOTASUBSET = v ))
+    (( GLOBALS2__sv_NOTASUBSET = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_NOTASUBSET 1 1
@@ -805,7 +805,7 @@ functions -M GLOBALS2__sget_GENERATE 0 0
 GLOBALS2__sset_GENERATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_GENERATE = v ))
+    (( GLOBALS2__sv_GENERATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_GENERATE 1 1
@@ -818,7 +818,7 @@ functions -M GLOBALS2__sget_VIEW 0 0
 GLOBALS2__sset_VIEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_VIEW = v ))
+    (( GLOBALS2__sv_VIEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_VIEW 1 1
@@ -831,7 +831,7 @@ functions -M GLOBALS2__sget_EDIT 0 0
 GLOBALS2__sset_EDIT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_EDIT = v ))
+    (( GLOBALS2__sv_EDIT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_EDIT 1 1
@@ -844,7 +844,7 @@ functions -M GLOBALS2__sget_NEW 0 0
 GLOBALS2__sset_NEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_NEW = v ))
+    (( GLOBALS2__sv_NEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_NEW 1 1
@@ -857,7 +857,7 @@ functions -M GLOBALS2__sget_SEARCH 0 0
 GLOBALS2__sset_SEARCH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLOBALS2__clinit() ))
-    (( GLOBALS2__sv_SEARCH = v ))
+    (( GLOBALS2__sv_SEARCH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLOBALS2__sset_SEARCH 1 1
@@ -867,71 +867,71 @@ GLOBALS2__clinit() {
     fi
     (( GLOBALS2__sinit = 1 ))
     (( Object__clinit() ))
-    (( GLOBALS2__sv_GETCURRENTLOCATION = jr_str(jr_lit(jls_353afd0a7dd49920)) ))
-    (( GLOBALS2__sv_GETCURRENTHOMELOCATION = jr_str(jr_lit(jls_41defc2b3adb298e)) ))
-    (( GLOBALS2__sv_GENERATEALLSTORES = jr_str(jr_lit(jls_39f4f15ea918f967)) ))
-    (( GLOBALS2__sv_LICENSEAGREEMENT = jr_str(jr_lit(jls_8983d689c34318b0)) ))
-    (( GLOBALS2__sv_CREATEDATABASES = jr_str(jr_lit(jls_d8e4c1d242c64165)) ))
-    (( GLOBALS2__sv_VIEWNAME = jr_str(jr_lit(jls_7faf78968d990fff)) ))
-    (( GLOBALS2__sv_SETSHIPPINGTYPE = jr_str(jr_lit(jls_44e9df0fc3740f3e)) ))
-    (( GLOBALS2__sv_VIEWSUMMARY = jr_str(jr_lit(jls_4c70ea2c4dfb6c47)) ))
-    (( GLOBALS2__sv_SET = jr_str(jr_lit(jls_d3ead10faa4a794d)) ))
-    (( GLOBALS2__sv_SELECT = jr_str(jr_lit(jls_ec3227fbe27d675e)) ))
-    (( GLOBALS2__sv_SELECTNEW = jr_str(jr_lit(jls_d2c8a674ae39de91)) ))
-    (( GLOBALS2__sv_SELECTEXISTING = jr_str(jr_lit(jls_79e57741f72de234)) ))
-    (( GLOBALS2__sv_PROCESS = jr_str(jr_lit(jls_32ef4ece815499a4)) ))
-    (( GLOBALS2__sv_LOGINSUCCESS = jr_str(jr_lit(jls_112c67eb8b6f9fd3)) ))
-    (( GLOBALS2__sv_LOGINFAILED = jr_str(jr_lit(jls_aacdb92feee84125)) ))
-    (( GLOBALS2__sv_NONE = jr_str(jr_lit(jls_94b29531397ac579)) ))
-    (( GLOBALS2__sv_TOP = jr_str(jr_lit(jls_b5b273408b7f9cc6)) ))
-    (( GLOBALS2__sv_LEFT = jr_str(jr_lit(jls_6861eefc7e645ef2)) ))
-    (( GLOBALS2__sv_RIGHT = jr_str(jr_lit(jls_f8241dd6e8e5f783)) ))
-    (( GLOBALS2__sv_BACK = jr_str(jr_lit(jls_9395769c03c33191)) ))
-    (( GLOBALS2__sv_BOTTOM = jr_str(jr_lit(jls_d2bb823243c5ac58)) ))
-    (( GLOBALS2__sv_FRONT = jr_str(jr_lit(jls_79f9e5cdcdbd43b8)) ))
-    (( GLOBALS2__sv_AUTHORIZE = jr_str(jr_lit(jls_11fcdf771cc54967)) ))
-    (( GLOBALS2__sv_AUTHORIZEANDEVALBODY = jr_str(jr_lit(jls_1ff1e68bc16eabca)) ))
-    (( GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = jr_str(jr_lit(jls_7ed35de6d65a0da4)) ))
-    (( GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = jr_str(jr_lit(jls_21b33a19cb74f15d)) ))
-    (( GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = jr_str(jr_lit(jls_ed0347a8e554665d)) ))
-    (( GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = jr_str(jr_lit(jls_bc76d048f341d27a)) ))
-    (( GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = jr_str(jr_lit(jls_6367e72281d82018)) ))
-    (( GLOBALS2__sv_EDITPRICING = jr_str(jr_lit(jls_f58e2d6692d84aee)) ))
-    (( GLOBALS2__sv_UPDATEPRICING = jr_str(jr_lit(jls_d36a2fc6921316f7)) ))
-    (( GLOBALS2__sv_SETPAYMENTMETHOD = jr_str(jr_lit(jls_a44e7d7573b81d0d)) ))
-    (( GLOBALS2__sv_BACKUP = jr_str(jr_lit(jls_0446f987ca45da3d)) ))
-    (( GLOBALS2__sv_RESTORE = jr_str(jr_lit(jls_68991a4ab6ba3cac)) ))
-    (( GLOBALS2__sv_SUMMARY = jr_str(jr_lit(jls_df36df3eda49fec4)) ))
-    (( GLOBALS2__sv_DESCRIPTION = jr_str(jr_lit(jls_de7d9bcd8c083d06)) ))
-    (( GLOBALS2__sv_IMG = jr_str(jr_lit(jls_cd96193447222513)) ))
-    (( GLOBALS2__sv_HREF = jr_str(jr_lit(jls_1abfb8bc75d6e216)) ))
-    (( GLOBALS2__sv_KEYWORD = jr_str(jr_lit(jls_bb48cda9e5a3b8c2)) ))
-    (( GLOBALS2__sv_TYPE = jr_str(jr_lit(jls_c05a96a6d028405c)) ))
-    (( GLOBALS2__sv_DATA = jr_str(jr_lit(jls_76427661615ef964)) ))
-    (( GLOBALS2__sv_NUM = jr_str(jr_lit(jls_22acb9bb283af6fc)) ))
-    (( GLOBALS2__sv_PRICE = jr_str(jr_lit(jls_db344e1e25ae9f74)) ))
-    (( GLOBALS2__sv_REGISTER = jr_str(jr_lit(jls_6c8740704447d26c)) ))
-    (( GLOBALS2__sv_CHECKOUT = jr_str(jr_lit(jls_f6b1b4f2f9ad47f1)) ))
-    (( GLOBALS2__sv_ADMINCOMMAND = jr_str(jr_lit(jls_6d1b4dbe35bef667)) ))
-    (( GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = jr_str(jr_lit(jls_2fd1bcde254e8f70)) ))
-    (( GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = jr_str(jr_lit(jls_c8a5aa0180fc3918)) ))
-    (( GLOBALS2__sv_PROCESSTRANSACTION = jr_str(jr_lit(jls_6c5684d9bd3a433a)) ))
-    (( GLOBALS2__sv_NEWPASSWORD = jr_str(jr_lit(jls_0b83139d85dc5a6c)) ))
-    (( GLOBALS2__sv_CHANGEPASSWORD = jr_str(jr_lit(jls_6aec485c793acae7)) ))
-    (( GLOBALS2__sv_JDBCDRIVER = jr_str(jr_lit(jls_531a1df548baf81b)) ))
-    (( GLOBALS2__sv_WEBAPPPATH = jr_str(jr_lit(jls_f493373c8c054127)) ))
-    (( GLOBALS2__sv_AMOUNTVALUE = jr_str(jr_lit(jls_35a675a9e1002fb4)) ))
-    (( GLOBALS2__sv_GETORDERIDFROMSESSION = jr_str(jr_lit(jls_3eadf2993cd4d2df)) ))
-    (( GLOBALS2__sv_SETUPPAYMENTMETHODS = jr_str(jr_lit(jls_d72787526fb2f81b)) ))
-    (( GLOBALS2__sv_CANCELSTOREFRONT = jr_str(jr_lit(jls_1a9166f4741960d6)) ))
-    (( GLOBALS2__sv_ADJUST = jr_str(jr_lit(jls_fcb5e0477fcd1261)) ))
-    (( GLOBALS2__sv_ISASUBSET = jr_str(jr_lit(jls_d62be2fa53b7d7a3)) ))
-    (( GLOBALS2__sv_NOTASUBSET = jr_str(jr_lit(jls_7cdb1e085137badc)) ))
-    (( GLOBALS2__sv_GENERATE = jr_str(jr_lit(jls_1bd515f525c215f7)) ))
-    (( GLOBALS2__sv_VIEW = jr_str(jr_lit(jls_93821a63eb0bedee)) ))
-    (( GLOBALS2__sv_EDIT = jr_str(jr_lit(jls_f525d889371896f4)) ))
-    (( GLOBALS2__sv_NEW = jr_str(jr_lit(jls_9cb5b7fc1038ce26)) ))
-    (( GLOBALS2__sv_SEARCH = jr_str(jr_lit(jls_069b241df892ccb8)) ))
+    (( GLOBALS2__sv_GETCURRENTLOCATION = jr_p0(jr_str(jr_lit(jls_353afd0a7dd49920))) ))
+    (( GLOBALS2__sv_GETCURRENTHOMELOCATION = jr_p0(jr_str(jr_lit(jls_41defc2b3adb298e))) ))
+    (( GLOBALS2__sv_GENERATEALLSTORES = jr_p0(jr_str(jr_lit(jls_39f4f15ea918f967))) ))
+    (( GLOBALS2__sv_LICENSEAGREEMENT = jr_p0(jr_str(jr_lit(jls_8983d689c34318b0))) ))
+    (( GLOBALS2__sv_CREATEDATABASES = jr_p0(jr_str(jr_lit(jls_d8e4c1d242c64165))) ))
+    (( GLOBALS2__sv_VIEWNAME = jr_p0(jr_str(jr_lit(jls_7faf78968d990fff))) ))
+    (( GLOBALS2__sv_SETSHIPPINGTYPE = jr_p0(jr_str(jr_lit(jls_44e9df0fc3740f3e))) ))
+    (( GLOBALS2__sv_VIEWSUMMARY = jr_p0(jr_str(jr_lit(jls_4c70ea2c4dfb6c47))) ))
+    (( GLOBALS2__sv_SET = jr_p0(jr_str(jr_lit(jls_d3ead10faa4a794d))) ))
+    (( GLOBALS2__sv_SELECT = jr_p0(jr_str(jr_lit(jls_ec3227fbe27d675e))) ))
+    (( GLOBALS2__sv_SELECTNEW = jr_p0(jr_str(jr_lit(jls_d2c8a674ae39de91))) ))
+    (( GLOBALS2__sv_SELECTEXISTING = jr_p0(jr_str(jr_lit(jls_79e57741f72de234))) ))
+    (( GLOBALS2__sv_PROCESS = jr_p0(jr_str(jr_lit(jls_32ef4ece815499a4))) ))
+    (( GLOBALS2__sv_LOGINSUCCESS = jr_p0(jr_str(jr_lit(jls_112c67eb8b6f9fd3))) ))
+    (( GLOBALS2__sv_LOGINFAILED = jr_p0(jr_str(jr_lit(jls_aacdb92feee84125))) ))
+    (( GLOBALS2__sv_NONE = jr_p0(jr_str(jr_lit(jls_94b29531397ac579))) ))
+    (( GLOBALS2__sv_TOP = jr_p0(jr_str(jr_lit(jls_b5b273408b7f9cc6))) ))
+    (( GLOBALS2__sv_LEFT = jr_p0(jr_str(jr_lit(jls_6861eefc7e645ef2))) ))
+    (( GLOBALS2__sv_RIGHT = jr_p0(jr_str(jr_lit(jls_f8241dd6e8e5f783))) ))
+    (( GLOBALS2__sv_BACK = jr_p0(jr_str(jr_lit(jls_9395769c03c33191))) ))
+    (( GLOBALS2__sv_BOTTOM = jr_p0(jr_str(jr_lit(jls_d2bb823243c5ac58))) ))
+    (( GLOBALS2__sv_FRONT = jr_p0(jr_str(jr_lit(jls_79f9e5cdcdbd43b8))) ))
+    (( GLOBALS2__sv_AUTHORIZE = jr_p0(jr_str(jr_lit(jls_11fcdf771cc54967))) ))
+    (( GLOBALS2__sv_AUTHORIZEANDEVALBODY = jr_p0(jr_str(jr_lit(jls_1ff1e68bc16eabca))) ))
+    (( GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = jr_p0(jr_str(jr_lit(jls_7ed35de6d65a0da4))) ))
+    (( GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = jr_p0(jr_str(jr_lit(jls_21b33a19cb74f15d))) ))
+    (( GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = jr_p0(jr_str(jr_lit(jls_ed0347a8e554665d))) ))
+    (( GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = jr_p0(jr_str(jr_lit(jls_bc76d048f341d27a))) ))
+    (( GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = jr_p0(jr_str(jr_lit(jls_6367e72281d82018))) ))
+    (( GLOBALS2__sv_EDITPRICING = jr_p0(jr_str(jr_lit(jls_f58e2d6692d84aee))) ))
+    (( GLOBALS2__sv_UPDATEPRICING = jr_p0(jr_str(jr_lit(jls_d36a2fc6921316f7))) ))
+    (( GLOBALS2__sv_SETPAYMENTMETHOD = jr_p0(jr_str(jr_lit(jls_a44e7d7573b81d0d))) ))
+    (( GLOBALS2__sv_BACKUP = jr_p0(jr_str(jr_lit(jls_0446f987ca45da3d))) ))
+    (( GLOBALS2__sv_RESTORE = jr_p0(jr_str(jr_lit(jls_68991a4ab6ba3cac))) ))
+    (( GLOBALS2__sv_SUMMARY = jr_p0(jr_str(jr_lit(jls_df36df3eda49fec4))) ))
+    (( GLOBALS2__sv_DESCRIPTION = jr_p0(jr_str(jr_lit(jls_de7d9bcd8c083d06))) ))
+    (( GLOBALS2__sv_IMG = jr_p0(jr_str(jr_lit(jls_cd96193447222513))) ))
+    (( GLOBALS2__sv_HREF = jr_p0(jr_str(jr_lit(jls_1abfb8bc75d6e216))) ))
+    (( GLOBALS2__sv_KEYWORD = jr_p0(jr_str(jr_lit(jls_bb48cda9e5a3b8c2))) ))
+    (( GLOBALS2__sv_TYPE = jr_p0(jr_str(jr_lit(jls_c05a96a6d028405c))) ))
+    (( GLOBALS2__sv_DATA = jr_p0(jr_str(jr_lit(jls_76427661615ef964))) ))
+    (( GLOBALS2__sv_NUM = jr_p0(jr_str(jr_lit(jls_22acb9bb283af6fc))) ))
+    (( GLOBALS2__sv_PRICE = jr_p0(jr_str(jr_lit(jls_db344e1e25ae9f74))) ))
+    (( GLOBALS2__sv_REGISTER = jr_p0(jr_str(jr_lit(jls_6c8740704447d26c))) ))
+    (( GLOBALS2__sv_CHECKOUT = jr_p0(jr_str(jr_lit(jls_f6b1b4f2f9ad47f1))) ))
+    (( GLOBALS2__sv_ADMINCOMMAND = jr_p0(jr_str(jr_lit(jls_6d1b4dbe35bef667))) ))
+    (( GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = jr_p0(jr_str(jr_lit(jls_2fd1bcde254e8f70))) ))
+    (( GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = jr_p0(jr_str(jr_lit(jls_c8a5aa0180fc3918))) ))
+    (( GLOBALS2__sv_PROCESSTRANSACTION = jr_p0(jr_str(jr_lit(jls_6c5684d9bd3a433a))) ))
+    (( GLOBALS2__sv_NEWPASSWORD = jr_p0(jr_str(jr_lit(jls_0b83139d85dc5a6c))) ))
+    (( GLOBALS2__sv_CHANGEPASSWORD = jr_p0(jr_str(jr_lit(jls_6aec485c793acae7))) ))
+    (( GLOBALS2__sv_JDBCDRIVER = jr_p0(jr_str(jr_lit(jls_531a1df548baf81b))) ))
+    (( GLOBALS2__sv_WEBAPPPATH = jr_p0(jr_str(jr_lit(jls_f493373c8c054127))) ))
+    (( GLOBALS2__sv_AMOUNTVALUE = jr_p0(jr_str(jr_lit(jls_35a675a9e1002fb4))) ))
+    (( GLOBALS2__sv_GETORDERIDFROMSESSION = jr_p0(jr_str(jr_lit(jls_3eadf2993cd4d2df))) ))
+    (( GLOBALS2__sv_SETUPPAYMENTMETHODS = jr_p0(jr_str(jr_lit(jls_d72787526fb2f81b))) ))
+    (( GLOBALS2__sv_CANCELSTOREFRONT = jr_p0(jr_str(jr_lit(jls_1a9166f4741960d6))) ))
+    (( GLOBALS2__sv_ADJUST = jr_p0(jr_str(jr_lit(jls_fcb5e0477fcd1261))) ))
+    (( GLOBALS2__sv_ISASUBSET = jr_p0(jr_str(jr_lit(jls_d62be2fa53b7d7a3))) ))
+    (( GLOBALS2__sv_NOTASUBSET = jr_p0(jr_str(jr_lit(jls_7cdb1e085137badc))) ))
+    (( GLOBALS2__sv_GENERATE = jr_p0(jr_str(jr_lit(jls_1bd515f525c215f7))) ))
+    (( GLOBALS2__sv_VIEW = jr_p0(jr_str(jr_lit(jls_93821a63eb0bedee))) ))
+    (( GLOBALS2__sv_EDIT = jr_p0(jr_str(jr_lit(jls_f525d889371896f4))) ))
+    (( GLOBALS2__sv_NEW = jr_p0(jr_str(jr_lit(jls_9cb5b7fc1038ce26))) ))
+    (( GLOBALS2__sv_SEARCH = jr_p0(jr_str(jr_lit(jls_069b241df892ccb8))) ))
     (( 0 )); return
 }
 functions -M GLOBALS2__clinit 0 0

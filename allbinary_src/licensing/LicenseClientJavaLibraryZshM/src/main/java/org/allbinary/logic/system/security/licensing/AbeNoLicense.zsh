@@ -26,7 +26,7 @@ functions -M AbeNoLicense__sget_abeNoLicense 0 0
 AbeNoLicense__sset_abeNoLicense() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeNoLicense__clinit() ))
-    (( AbeNoLicense__sv_abeNoLicense = v ))
+    (( AbeNoLicense__sv_abeNoLicense = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeNoLicense__sset_abeNoLicense 1 1
@@ -36,7 +36,7 @@ AbeNoLicense__clinit() {
     fi
     (( AbeNoLicense__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbeNoLicense__sv_abeNoLicense = AbeNoLicense__new_0() ))
+    (( AbeNoLicense__sv_abeNoLicense = jr_p0(AbeNoLicense__new_0()) ))
     (( 0 )); return
 }
 functions -M AbeNoLicense__clinit 0 0

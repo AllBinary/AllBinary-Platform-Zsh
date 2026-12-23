@@ -165,7 +165,7 @@ LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int() {
 functions -M LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int 4 4
 LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N81114=0 l_anyType=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N81114=0 jrl_N81114=0 l_anyType=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -181,7 +181,9 @@ LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N81114 = 1 ))
+    (( jrl_N81114 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81114) ))
         if (( (!jfirst_N81114) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -202,6 +204,7 @@ LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81114) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

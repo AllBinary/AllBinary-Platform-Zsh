@@ -26,7 +26,7 @@ functions -M SelectionTool__sget_NAME 0 0
 SelectionTool__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SelectionTool__clinit() ))
-    (( SelectionTool__sv_NAME = v ))
+    (( SelectionTool__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M SelectionTool__sset_NAME 1 1
@@ -36,7 +36,7 @@ SelectionTool__clinit() {
     fi
     (( SelectionTool__sinit = 1 ))
     (( Object__clinit() ))
-    (( SelectionTool__sv_NAME = jr_str(jr_lit(jls_ec9759903abf31f6)) ))
+    (( SelectionTool__sv_NAME = jr_p0(jr_str(jr_lit(jls_ec9759903abf31f6))) ))
     (( 0 )); return
 }
 functions -M SelectionTool__clinit 0 0
@@ -193,7 +193,7 @@ SelectionTool__m_getAngle_0() {
 functions -M SelectionTool__m_getAngle_0 1 1
 SelectionTool__m_makeSelection_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78404=0 l_item=0
+    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78404=0 jrl_N78404=0 l_item=0
     (( l_xRect = jm_getXRect_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -224,7 +224,9 @@ SelectionTool__m_makeSelection_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N78404 = 1 ))
+    (( jrl_N78404 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78404) ))
         if (( (!jfirst_N78404) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -262,6 +264,7 @@ SelectionTool__m_makeSelection_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78404) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

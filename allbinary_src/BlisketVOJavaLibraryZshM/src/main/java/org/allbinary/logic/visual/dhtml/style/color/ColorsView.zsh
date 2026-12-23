@@ -119,7 +119,7 @@ ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int() {
 functions -M ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int 5 5
 ColorsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_blackNode=0 l_index=0 jfirst_N69603=0 l_hexColorStringBuffer=0 l_colorNode=0 l_whiteNode=0 l_blueIndex=0 jfirst_N70532=0 l_greenIndex=0 jfirst_N70540=0 l_redIndex=0 jfirst_N70548=0 jfirst_N70994=0 jfirst_N71002=0 jfirst_N71010=0 jfirst_N71456=0 jfirst_N71464=0 jfirst_N71472=0 jfirst_N71918=0 jfirst_N71926=0 jfirst_N71934=0
+    local -i l_document=0 l_node=0 l_blackNode=0 l_index=0 jfirst_N69603=0 jrl_N69603=0 l_hexColorStringBuffer=0 l_colorNode=0 l_whiteNode=0 l_blueIndex=0 jfirst_N70532=0 jrl_N70532=0 l_greenIndex=0 jfirst_N70540=0 jrl_N70540=0 l_redIndex=0 jfirst_N70548=0 jrl_N70548=0 jfirst_N70994=0 jrl_N70994=0 jfirst_N71002=0 jrl_N71002=0 jfirst_N71010=0 jrl_N71010=0 jfirst_N71456=0 jrl_N71456=0 jfirst_N71464=0 jrl_N71464=0 jfirst_N71472=0 jrl_N71472=0 jfirst_N71918=0 jrl_N71918=0 jfirst_N71926=0 jrl_N71926=0 jfirst_N71934=0 jrl_N71934=0
     (( l_document = p_document ))
     (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jr_lit(jls_ff1ad55a792e2979))) ))
     if (( (jexc != 0) )); then
@@ -135,7 +135,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69603 = 1 ))
+    (( jrl_N69603 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69603) ))
         if (( (!jfirst_N69603) )); then
             (( l_index = ji((l_index + ColorsView__uget_delta(this))) ))
         fi
@@ -186,6 +188,7 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69603) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -199,7 +202,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_blueIndex = jidiv(ColorsView__uget_MAX(this), 2) ))
     (( jfirst_N70532 = 1 ))
+    (( jrl_N70532 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70532) ))
         if (( (!jfirst_N70532) )); then
             (( l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this))) ))
         fi
@@ -209,7 +214,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_greenIndex = 0 ))
         (( jfirst_N70540 = 1 ))
+        (( jrl_N70540 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70540) ))
             if (( (!jfirst_N70540) )); then
                 (( l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this))) ))
             fi
@@ -219,7 +226,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_redIndex = 0 ))
             (( jfirst_N70548 = 1 ))
+            (( jrl_N70548 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N70548) ))
                 if (( (!jfirst_N70548) )); then
                     (( l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this))) ))
                 fi
@@ -232,20 +241,25 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N70548) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70540) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70532) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_redIndex = jidiv(ColorsView__uget_MAX(this), 2) ))
     (( jfirst_N70994 = 1 ))
+    (( jrl_N70994 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70994) ))
         if (( (!jfirst_N70994) )); then
             (( l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this))) ))
         fi
@@ -255,7 +269,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_greenIndex = 0 ))
         (( jfirst_N71002 = 1 ))
+        (( jrl_N71002 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71002) ))
             if (( (!jfirst_N71002) )); then
                 (( l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this))) ))
             fi
@@ -265,7 +281,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_blueIndex = 0 ))
             (( jfirst_N71010 = 1 ))
+            (( jrl_N71010 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N71010) ))
                 if (( (!jfirst_N71010) )); then
                     (( l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this))) ))
                 fi
@@ -278,20 +296,25 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N71010) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71002) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70994) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_greenIndex = jidiv(ColorsView__uget_MAX(this), 2) ))
     (( jfirst_N71456 = 1 ))
+    (( jrl_N71456 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71456) ))
         if (( (!jfirst_N71456) )); then
             (( l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this))) ))
         fi
@@ -301,7 +324,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_redIndex = 0 ))
         (( jfirst_N71464 = 1 ))
+        (( jrl_N71464 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71464) ))
             if (( (!jfirst_N71464) )); then
                 (( l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this))) ))
             fi
@@ -311,7 +336,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_blueIndex = 0 ))
             (( jfirst_N71472 = 1 ))
+            (( jrl_N71472 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N71472) ))
                 if (( (!jfirst_N71472) )); then
                     (( l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this))) ))
                 fi
@@ -324,20 +351,25 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N71472) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71464) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71456) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_greenIndex = 0 ))
     (( jfirst_N71918 = 1 ))
+    (( jrl_N71918 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71918) ))
         if (( (!jfirst_N71918) )); then
             (( l_greenIndex = ji((l_greenIndex + ji((2 * ColorsView__uget_delta(this))))) ))
         fi
@@ -347,7 +379,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_redIndex = 0 ))
         (( jfirst_N71926 = 1 ))
+        (( jrl_N71926 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71926) ))
             if (( (!jfirst_N71926) )); then
                 (( l_redIndex = ji((l_redIndex + ji((2 * ColorsView__uget_delta(this))))) ))
             fi
@@ -357,7 +391,9 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_blueIndex = 0 ))
             (( jfirst_N71934 = 1 ))
+            (( jrl_N71934 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N71934) ))
                 if (( (!jfirst_N71934) )); then
                     (( l_blueIndex = ji((l_blueIndex + ji((2 * ColorsView__uget_delta(this))))) ))
                 fi
@@ -370,14 +406,17 @@ ColorsView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N71934) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71926) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71918) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

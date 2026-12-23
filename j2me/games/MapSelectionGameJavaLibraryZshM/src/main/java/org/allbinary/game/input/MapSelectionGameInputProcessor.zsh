@@ -43,6 +43,12 @@ MapSelectionGameInputProcessor__initFields() {
     (( 0 )); return
 }
 functions -M MapSelectionGameInputProcessor__initFields 1 1
+MapSelectionGameInputProcessor__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MapSelectionGameInputProcessor__oset_inputTimeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M MapSelectionGameInputProcessor__odrop 1 1
 MapSelectionGameInputProcessor__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_gameCanvas=${2/#$jMIN/$jMINX} p_raceTrackGeographicMapInterfaceFactoryInterface=${3/#$jMIN/$jMINX} p_mapSelectorPaintable=${4/#$jMIN/$jMINX} p_lockedIndex=${5/#$jMIN/$jMINX}
     local -i l_gameCanvas=0 l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_mapSelectorPaintable=0 l_lockedIndex=0
@@ -89,19 +95,21 @@ MapSelectionGameInputProcessor__m_process_0() {
 functions -M MapSelectionGameInputProcessor__m_process_0 1 1
 MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N86179=0 l_anyType=0 l_key=0 l_selectedIndex=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N86180=0 jrl_N86180=0 l_anyType=0 l_key=0 l_selectedIndex=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86179 = 1 ))
+    (( jfirst_N86180 = 1 ))
+    (( jrl_N86180 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N86179) )); then
+        (( jr_rnext(jrl_N86180) ))
+        if (( (!jfirst_N86180) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86179 = 0 ))
+        (( jfirst_N86180 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -114,7 +122,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
             break
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN())))))) )); then
-            if (( (jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) && (jexc == 0)) )); then
+            if (( (jt(jr_opop(jr_opush(MapSelectionGameInputProcessor__uget_inputTimeHelper(this)) + jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this)))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
@@ -160,6 +168,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N86180) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

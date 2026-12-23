@@ -25,7 +25,7 @@ functions -M FormUtil__sget_instance 0 0
 FormUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FormUtil__clinit() ))
-    (( FormUtil__sv_instance = v ))
+    (( FormUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FormUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ FormUtil__clinit() {
     fi
     (( FormUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FormUtil__sv_instance = FormUtil__new_0() ))
+    (( FormUtil__sv_instance = jr_p0(FormUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FormUtil__clinit 0 0

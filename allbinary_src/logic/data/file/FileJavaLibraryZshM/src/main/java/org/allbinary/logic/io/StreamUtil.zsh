@@ -26,7 +26,7 @@ functions -M StreamUtil__sget_instance 0 0
 StreamUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StreamUtil__clinit() ))
-    (( StreamUtil__sv_instance = v ))
+    (( StreamUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StreamUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ StreamUtil__clinit() {
     fi
     (( StreamUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( StreamUtil__sv_instance = StreamUtil__new_0() ))
+    (( StreamUtil__sv_instance = jr_p0(StreamUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M StreamUtil__clinit 0 0
@@ -78,12 +78,14 @@ StreamUtil__new_0() {
 functions -M StreamUtil__new_0 0 0
 StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_outputStream=${3/#$jMIN/$jMINX} p_buffer=${4/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_outputStream=0 l_buffer=0 l_len=0
+    local -i l_inputStream=0 l_outputStream=0 l_buffer=0 l_len=0 jrl_N68911=0
     (( l_inputStream = p_inputStream ))
     (( l_outputStream = p_outputStream ))
     (( l_buffer = p_buffer ))
     (( l_len = 0 ))
+    (( jrl_N68911 = jr_rdepth() ))
     while (( jt(1) )); do
+        (( jr_rnext(jrl_N68911) ))
         (( l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer)) ))
         if (( (jexc != 0) )); then
             break
@@ -98,6 +100,7 @@ StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68911) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M CategoryRequestHelper__sget_categoryRequest 0 0
 CategoryRequestHelper__sset_categoryRequest() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CategoryRequestHelper__clinit() ))
-    (( CategoryRequestHelper__sv_categoryRequest = v ))
+    (( CategoryRequestHelper__sv_categoryRequest = jr_p0(v) ))
     (( v )); return
 }
 functions -M CategoryRequestHelper__sset_categoryRequest 1 1
@@ -36,7 +36,7 @@ CategoryRequestHelper__clinit() {
     fi
     (( CategoryRequestHelper__sinit = 1 ))
     (( ModifyTable__clinit() ))
-    (( CategoryRequestHelper__sv_categoryRequest = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a6ccbd9f07424f42))), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(jr_lit(jls_60f0933a262c16b7)))) ))
+    (( CategoryRequestHelper__sv_categoryRequest = jr_p0(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a6ccbd9f07424f42))), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(jr_lit(jls_60f0933a262c16b7))))) ))
     (( 0 )); return
 }
 functions -M CategoryRequestHelper__clinit 0 0
@@ -104,7 +104,7 @@ CategoryRequestHelper__new_2() {
 functions -M CategoryRequestHelper__new_2 2 2
 CategoryRequestHelper__m_getXmlData_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_map=0 l_categoryData=0 l_keys=0 l_keyArray=0 l_size=0 l_xmlRequest=0 l_index=0 l_document=0 l_requestNode=0 l_parentCategoryNode=0 l_categoryNode=0 l_childCategoryNode=0 l_e=0
+    local -i l_map=0 l_categoryData=0 l_keys=0 l_keyArray=0 l_size=0 l_xmlRequest=0 l_index=0 jrl_N75425=0 lk_xmlRequest=0 l_document=0 l_requestNode=0 l_parentCategoryNode=0 l_categoryNode=0 l_childCategoryNode=0 l_e=0
     while true; do
         (( l_map = jm_getParameterMap_0(CategoryRequestHelper__uget_request(this)) ))
         if (( (jexc != 0) )); then
@@ -132,8 +132,11 @@ CategoryRequestHelper__m_getXmlData_0() {
                 break
             fi
             (( l_index = 1 ))
+            (( jrl_N75425 = jr_rdepth() ))
             while (( (jt(jb((jt(jb((l_index < l_size))) && jt(jnot(jm_startsWith_1__hS(l_xmlRequest, CategoryRequestHelper__sget_categoryRequest())))))) && (jexc == 0)) )); do
-                (( l_xmlRequest = jr_keep(jr_aget(l_keyArray, l_index), l_xmlRequest) ))
+                (( jr_rnext(jrl_N75425) ))
+                (( l_xmlRequest = jr_lkeep(jr_keep(jr_aget(l_keyArray, l_index), l_xmlRequest), jrl_N75425, jrl_N75425, l_xmlRequest, lk_xmlRequest) ))
+                (( lk_xmlRequest = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -143,6 +146,7 @@ CategoryRequestHelper__m_getXmlData_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N75425) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -88,7 +88,7 @@ TestInputAutomationCaptureWorker__new_4() {
 functions -M TestInputAutomationCaptureWorker__new_4 4 4
 TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72217=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
+    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72217=0 jrl_N72217=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
     (( l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -120,7 +120,9 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72217 = 1 ))
+        (( jrl_N72217 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72217) ))
             if (( (!jfirst_N72217) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -145,6 +147,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72217) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

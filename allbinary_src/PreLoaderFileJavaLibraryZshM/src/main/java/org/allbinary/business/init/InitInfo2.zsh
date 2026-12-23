@@ -26,7 +26,7 @@ functions -M InitInfo2__sget_instance 0 0
 InitInfo2__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitInfo2__clinit() ))
-    (( InitInfo2__sv_instance = v ))
+    (( InitInfo2__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitInfo2__sset_instance 1 1
@@ -36,7 +36,7 @@ InitInfo2__clinit() {
     fi
     (( InitInfo2__sinit = 1 ))
     (( Object__clinit() ))
-    (( InitInfo2__sv_instance = InitInfo2__new_0() ))
+    (( InitInfo2__sv_instance = jr_p0(InitInfo2__new_0()) ))
     (( 0 )); return
 }
 functions -M InitInfo2__clinit 0 0

@@ -39,6 +39,12 @@ ThemeValidation__initFields() {
     (( 0 )); return
 }
 functions -M ThemeValidation__initFields 1 1
+ThemeValidation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ThemeValidation__oset_fileAbPath(this, 0) ))
+    (( 0 )); return
+}
+functions -M ThemeValidation__odrop 1 1
 ThemeValidation__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX} p_cssStyleValidation=${3/#$jMIN/$jMINX} p_categoryThemePath=${4/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0 l_cssStyleValidation=0 l_categoryThemePath=0 l_pathData=0 l_pathUtil=0
@@ -264,7 +270,7 @@ ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeThemeCategoryInterface=${2/#$jMIN/$jMINX}
     local -i l_storeThemeCategoryInterface=0
     (( l_storeThemeCategoryInterface = p_storeThemeCategoryInterface ))
-    (( ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
+    (( ThemeValidation__oset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -309,7 +315,7 @@ ThemeValidation__m_getCssStyleValidation_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_cssStyleFileAbPath=0 l_cryptFileReader=0 l_document=0
     if (( jt(jb((ThemeValidation__uget_styleValidationInterface(this) == 0))) )); then
-        (( l_cssStyleFileAbPath = AbPath__new_2(jm_toString_0(ThemeValidation__uget_fileAbPath(this)), jr_concat(jr_concat(ThemeValidation__uget_themeName(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()))) ))
+        (( l_cssStyleFileAbPath = AbPath__new_2(jr_opop(jr_opush(ThemeValidation__uget_fileAbPath(this)) + jm_toString_0(ThemeValidation__uget_fileAbPath(this))), jr_concat(jr_concat(ThemeValidation__uget_themeName(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -390,7 +396,7 @@ ThemeValidation__m_isValid_0() {
 functions -M ThemeValidation__m_isValid_0 1 1
 ThemeValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N79342=0 l_e=0
+    local -i l_stringBuffer=0 jret_N79345=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -400,11 +406,11 @@ ThemeValidation__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N79342 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N79345 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N79342 )); return
+        (( jret_N79345 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

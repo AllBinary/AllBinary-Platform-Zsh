@@ -26,7 +26,7 @@ functions -M AbeClassLoader__sget_classes 0 0
 AbeClassLoader__sset_classes() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeClassLoader__clinit() ))
-    (( AbeClassLoader__sv_classes = v ))
+    (( AbeClassLoader__sv_classes = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeClassLoader__sset_classes 1 1
@@ -39,7 +39,7 @@ functions -M AbeClassLoader__sget_PATH 0 0
 AbeClassLoader__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeClassLoader__clinit() ))
-    (( AbeClassLoader__sv_PATH = v ))
+    (( AbeClassLoader__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeClassLoader__sset_PATH 1 1
@@ -49,7 +49,7 @@ AbeClassLoader__clinit() {
     fi
     (( AbeClassLoader__sinit = 1 ))
     (( ClassLoader__clinit() ))
-    (( AbeClassLoader__sv_classes = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+    (( AbeClassLoader__sv_classes = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M AbeClassLoader__clinit 0 0

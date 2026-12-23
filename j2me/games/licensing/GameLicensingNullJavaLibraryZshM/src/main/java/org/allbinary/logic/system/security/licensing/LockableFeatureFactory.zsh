@@ -26,7 +26,7 @@ functions -M LockableFeatureFactory__sget_instance 0 0
 LockableFeatureFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LockableFeatureFactory__clinit() ))
-    (( LockableFeatureFactory__sv_instance = v ))
+    (( LockableFeatureFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LockableFeatureFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LockableFeatureFactory__clinit() {
     fi
     (( LockableFeatureFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LockableFeatureFactory__sv_instance = LockableFeatureFactory__new_0() ))
+    (( LockableFeatureFactory__sv_instance = jr_p0(LockableFeatureFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LockableFeatureFactory__clinit 0 0

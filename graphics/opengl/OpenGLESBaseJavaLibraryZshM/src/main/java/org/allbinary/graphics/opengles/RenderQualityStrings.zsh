@@ -12,7 +12,7 @@ functions -M RenderQualityStrings__sget_INSTANCE 0 0
 RenderQualityStrings__sset_INSTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RenderQualityStrings__clinit() ))
-    (( RenderQualityStrings__sv_INSTANCE = v ))
+    (( RenderQualityStrings__sv_INSTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M RenderQualityStrings__sset_INSTANCE 1 1
@@ -22,7 +22,7 @@ RenderQualityStrings__clinit() {
     fi
     (( RenderQualityStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( RenderQualityStrings__sv_INSTANCE = RenderQualityStrings__new_0() ))
+    (( RenderQualityStrings__sv_INSTANCE = jr_p0(RenderQualityStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M RenderQualityStrings__clinit 0 0

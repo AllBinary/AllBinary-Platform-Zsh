@@ -26,7 +26,7 @@ functions -M MotionGestureEvent__sget_PREVIOUS 0 0
 MotionGestureEvent__sset_PREVIOUS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MotionGestureEvent__clinit() ))
-    (( MotionGestureEvent__sv_PREVIOUS = v ))
+    (( MotionGestureEvent__sv_PREVIOUS = jr_p0(v) ))
     (( v )); return
 }
 functions -M MotionGestureEvent__sset_PREVIOUS 1 1
@@ -39,7 +39,7 @@ functions -M MotionGestureEvent__sget_HASHCODE 0 0
 MotionGestureEvent__sset_HASHCODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MotionGestureEvent__clinit() ))
-    (( MotionGestureEvent__sv_HASHCODE = v ))
+    (( MotionGestureEvent__sv_HASHCODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MotionGestureEvent__sset_HASHCODE 1 1
@@ -49,8 +49,8 @@ MotionGestureEvent__clinit() {
     fi
     (( MotionGestureEvent__sinit = 1 ))
     (( AllBinaryEventObject__clinit() ))
-    (( MotionGestureEvent__sv_PREVIOUS = jr_str(jr_lit(jls_0b8def54fef70201)) ))
-    (( MotionGestureEvent__sv_HASHCODE = jr_str(jr_lit(jls_e835260d1b25e672)) ))
+    (( MotionGestureEvent__sv_PREVIOUS = jr_p0(jr_str(jr_lit(jls_0b8def54fef70201))) ))
+    (( MotionGestureEvent__sv_HASHCODE = jr_p0(jr_str(jr_lit(jls_e835260d1b25e672))) ))
     (( 0 )); return
 }
 functions -M MotionGestureEvent__clinit 0 0

@@ -11,7 +11,7 @@ functions -M MultiPlayerGameFeatureFactory__sget_instance 0 0
 MultiPlayerGameFeatureFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MultiPlayerGameFeatureFactory__clinit() ))
-    (( MultiPlayerGameFeatureFactory__sv_instance = v ))
+    (( MultiPlayerGameFeatureFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MultiPlayerGameFeatureFactory__sset_instance 1 1
@@ -21,7 +21,7 @@ MultiPlayerGameFeatureFactory__clinit() {
     fi
     (( MultiPlayerGameFeatureFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MultiPlayerGameFeatureFactory__sv_instance = MultiPlayerGameFeatureFactory__new_0() ))
+    (( MultiPlayerGameFeatureFactory__sv_instance = jr_p0(MultiPlayerGameFeatureFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MultiPlayerGameFeatureFactory__clinit 0 0

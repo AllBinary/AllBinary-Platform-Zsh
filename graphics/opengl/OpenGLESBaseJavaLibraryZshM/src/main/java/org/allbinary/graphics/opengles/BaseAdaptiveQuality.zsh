@@ -69,6 +69,12 @@ BaseAdaptiveQuality__initFields() {
     (( 0 )); return
 }
 functions -M BaseAdaptiveQuality__initFields 1 1
+BaseAdaptiveQuality__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BaseAdaptiveQuality__oset_sampler(this, 0) ))
+    (( 0 )); return
+}
+functions -M BaseAdaptiveQuality__odrop 1 1
 BaseAdaptiveQuality__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_source=${2/#$jMIN/$jMINX} p_tag=${3/#$jMIN/$jMINX}
     local -i l_source=0 l_tag=0
@@ -132,7 +138,7 @@ BaseAdaptiveQuality__m_start_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_reset_0(BaseAdaptiveQuality__uget_sampler(this)) ))
+    (( jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_reset_0(BaseAdaptiveQuality__uget_sampler(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +160,7 @@ BaseAdaptiveQuality__m_samplingDemo_0() {
     fi
     if (( jt(jb((BaseAdaptiveQuality__uget_lastScene(this) != FrameQuality__sget_NONE()))) )); then
         (( BaseAdaptiveQuality__uset_lastScene(this, FrameQuality__sget_NONE()) ))
-        (( jm_reset_0(BaseAdaptiveQuality__uget_sampler(this)) ))
+        (( jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_reset_0(BaseAdaptiveQuality__uget_sampler(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -182,7 +188,7 @@ BaseAdaptiveQuality__m_measure_3__pLZZ() {
     if (( jt(jb((l_scene != BaseAdaptiveQuality__uget_lastScene(this)))) )); then
         (( BaseAdaptiveQuality__uset_lastScene(this, l_scene) ))
         (( BaseAdaptiveQuality__uset_reportedStable(this, 0) ))
-        (( jm_reset_0(BaseAdaptiveQuality__uget_sampler(this)) ))
+        (( jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_reset_0(BaseAdaptiveQuality__uget_sampler(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -194,7 +200,7 @@ BaseAdaptiveQuality__m_measure_3__pLZZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_result = jm_sample_4__hLIII__xlong_int_int_int(BaseAdaptiveQuality__uget_sampler(this), l_now, l_scene, l_target, BaseAdaptiveQuality__uget_qualityLevel(this)) ))
+    (( l_result = jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_sample_4__hLIII__xlong_int_int_int(BaseAdaptiveQuality__uget_sampler(this), l_now, l_scene, l_target, BaseAdaptiveQuality__uget_qualityLevel(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -207,7 +213,7 @@ BaseAdaptiveQuality__m_measure_3__pLZZ() {
     fi
     (( BaseAdaptiveQuality__uset_reportedStable(this, l_stable) ))
     (( BaseAdaptiveQuality__uset_pendingLegacy(this, jb((jt(jb((l_result == FrameQuality__sget_LEGACY()))) && jt(jnot(l_canRestartDemo))))) ))
-    (( jm_putF_3__hSOS__xString_Any_String(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_MEASURED(this)), FrameQuality__s_name_1__hI__xint(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_SCENE(this)), BaseAdaptiveQuality__uget_DEMO(this)), BaseAdaptiveQuality__uget_AVERAGE_MS(this)), jm_averageMs_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_TARGET_MS(this)), l_target), BaseAdaptiveQuality__uget_LATE_PERCENT(this)), jm_latePercent_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI__xint(l_result)), BaseAdaptiveQuality__uget_STABLE(this)), l_stable), BaseAdaptiveQuality__uget_NEXT_LAUNCH(this)), BaseAdaptiveQuality__uget_pendingLegacy(this))), this, BaseAdaptiveQuality__uget_MEASURE_METHOD(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_MEASURED(this)), FrameQuality__s_name_1__hI__xint(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_SCENE(this)), BaseAdaptiveQuality__uget_DEMO(this)), BaseAdaptiveQuality__uget_AVERAGE_MS(this)), jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_averageMs_0(BaseAdaptiveQuality__uget_sampler(this)))), BaseAdaptiveQuality__uget_TARGET_MS(this)), l_target), BaseAdaptiveQuality__uget_LATE_PERCENT(this)), jr_opop(jr_opush(BaseAdaptiveQuality__uget_sampler(this)) + jm_latePercent_0(BaseAdaptiveQuality__uget_sampler(this)))), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI__xint(l_result)), BaseAdaptiveQuality__uget_STABLE(this)), l_stable), BaseAdaptiveQuality__uget_NEXT_LAUNCH(this)), BaseAdaptiveQuality__uget_pendingLegacy(this))), this, BaseAdaptiveQuality__uget_MEASURE_METHOD(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

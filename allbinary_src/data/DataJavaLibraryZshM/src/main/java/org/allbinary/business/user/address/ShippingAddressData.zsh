@@ -25,7 +25,7 @@ functions -M ShippingAddressData__sget_SETTOBILLINGADDRESS 0 0
 ShippingAddressData__sset_SETTOBILLINGADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_SETTOBILLINGADDRESS = v ))
+    (( ShippingAddressData__sv_SETTOBILLINGADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_SETTOBILLINGADDRESS 1 1
@@ -38,7 +38,7 @@ functions -M ShippingAddressData__sget_SELECT 0 0
 ShippingAddressData__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_SELECT = v ))
+    (( ShippingAddressData__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_SELECT 1 1
@@ -51,7 +51,7 @@ functions -M ShippingAddressData__sget_SELECTNAME 0 0
 ShippingAddressData__sset_SELECTNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_SELECTNAME = v ))
+    (( ShippingAddressData__sv_SELECTNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_SELECTNAME 1 1
@@ -64,7 +64,7 @@ functions -M ShippingAddressData__sget_MULTIPLE 0 0
 ShippingAddressData__sset_MULTIPLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_MULTIPLE = v ))
+    (( ShippingAddressData__sv_MULTIPLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_MULTIPLE 1 1
@@ -77,7 +77,7 @@ functions -M ShippingAddressData__sget_SHIPPINGADDRESSES 0 0
 ShippingAddressData__sset_SHIPPINGADDRESSES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_SHIPPINGADDRESSES = v ))
+    (( ShippingAddressData__sv_SHIPPINGADDRESSES = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_SHIPPINGADDRESSES 1 1
@@ -90,7 +90,7 @@ functions -M ShippingAddressData__sget_SHIPPINGADDRESS 0 0
 ShippingAddressData__sset_SHIPPINGADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_SHIPPINGADDRESS = v ))
+    (( ShippingAddressData__sv_SHIPPINGADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_SHIPPINGADDRESS 1 1
@@ -103,7 +103,7 @@ functions -M ShippingAddressData__sget_ID 0 0
 ShippingAddressData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_ID = v ))
+    (( ShippingAddressData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_ID 1 1
@@ -116,7 +116,7 @@ functions -M ShippingAddressData__sget_ADDRESS 0 0
 ShippingAddressData__sset_ADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_ADDRESS = v ))
+    (( ShippingAddressData__sv_ADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_ADDRESS 1 1
@@ -129,7 +129,7 @@ functions -M ShippingAddressData__sget_NAME 0 0
 ShippingAddressData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_NAME = v ))
+    (( ShippingAddressData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_NAME 1 1
@@ -142,7 +142,7 @@ functions -M ShippingAddressData__sget_STREET 0 0
 ShippingAddressData__sset_STREET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_STREET = v ))
+    (( ShippingAddressData__sv_STREET = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_STREET 1 1
@@ -155,7 +155,7 @@ functions -M ShippingAddressData__sget_CITY 0 0
 ShippingAddressData__sset_CITY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_CITY = v ))
+    (( ShippingAddressData__sv_CITY = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_CITY 1 1
@@ -168,7 +168,7 @@ functions -M ShippingAddressData__sget_STATE 0 0
 ShippingAddressData__sset_STATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_STATE = v ))
+    (( ShippingAddressData__sv_STATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_STATE 1 1
@@ -181,7 +181,7 @@ functions -M ShippingAddressData__sget_CODE 0 0
 ShippingAddressData__sset_CODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_CODE = v ))
+    (( ShippingAddressData__sv_CODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_CODE 1 1
@@ -194,7 +194,7 @@ functions -M ShippingAddressData__sget_COUNTRY 0 0
 ShippingAddressData__sset_COUNTRY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_COUNTRY = v ))
+    (( ShippingAddressData__sv_COUNTRY = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_COUNTRY 1 1
@@ -207,7 +207,7 @@ functions -M ShippingAddressData__sget_TAX 0 0
 ShippingAddressData__sset_TAX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressData__clinit() ))
-    (( ShippingAddressData__sv_TAX = v ))
+    (( ShippingAddressData__sv_TAX = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressData__sset_TAX 1 1
@@ -217,21 +217,21 @@ ShippingAddressData__clinit() {
     fi
     (( ShippingAddressData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShippingAddressData__sv_SETTOBILLINGADDRESS = jr_str(jr_lit(jls_2c30faaf6800ff1e)) ))
-    (( ShippingAddressData__sv_SELECT = jr_str(jr_lit(jls_de137ca1c776374c)) ))
-    (( ShippingAddressData__sv_SELECTNAME = jr_str(jr_lit(jls_2aba0b387a4e36c8)) ))
-    (( ShippingAddressData__sv_MULTIPLE = jr_str(jr_lit(jls_9c5c011b4f879e7f)) ))
-    (( ShippingAddressData__sv_SHIPPINGADDRESSES = jr_str(jr_lit(jls_9c5c011b4f879e7f)) ))
-    (( ShippingAddressData__sv_SHIPPINGADDRESS = jr_str(jr_lit(jls_2860d6285ee1c6bd)) ))
-    (( ShippingAddressData__sv_ID = jr_str(jr_lit(jls_d76f58fe7b8004cf)) ))
-    (( ShippingAddressData__sv_ADDRESS = jr_str(jr_lit(jls_b6ef7b167fdd7a8b)) ))
-    (( ShippingAddressData__sv_NAME = jr_str(jr_lit(jls_be233e223aba2f00)) ))
-    (( ShippingAddressData__sv_STREET = jr_str(jr_lit(jls_23b56b9ee7ca3bd7)) ))
-    (( ShippingAddressData__sv_CITY = jr_str(jr_lit(jls_d061383f77e5b79f)) ))
-    (( ShippingAddressData__sv_STATE = jr_str(jr_lit(jls_a8a86076035c14b9)) ))
-    (( ShippingAddressData__sv_CODE = jr_str(jr_lit(jls_a8ca0cd8e77690cd)) ))
-    (( ShippingAddressData__sv_COUNTRY = jr_str(jr_lit(jls_f2e279389a1c6b98)) ))
-    (( ShippingAddressData__sv_TAX = jr_str(jr_lit(jls_4609ac9697241489)) ))
+    (( ShippingAddressData__sv_SETTOBILLINGADDRESS = jr_p0(jr_str(jr_lit(jls_2c30faaf6800ff1e))) ))
+    (( ShippingAddressData__sv_SELECT = jr_p0(jr_str(jr_lit(jls_de137ca1c776374c))) ))
+    (( ShippingAddressData__sv_SELECTNAME = jr_p0(jr_str(jr_lit(jls_2aba0b387a4e36c8))) ))
+    (( ShippingAddressData__sv_MULTIPLE = jr_p0(jr_str(jr_lit(jls_9c5c011b4f879e7f))) ))
+    (( ShippingAddressData__sv_SHIPPINGADDRESSES = jr_p0(jr_str(jr_lit(jls_9c5c011b4f879e7f))) ))
+    (( ShippingAddressData__sv_SHIPPINGADDRESS = jr_p0(jr_str(jr_lit(jls_2860d6285ee1c6bd))) ))
+    (( ShippingAddressData__sv_ID = jr_p0(jr_str(jr_lit(jls_d76f58fe7b8004cf))) ))
+    (( ShippingAddressData__sv_ADDRESS = jr_p0(jr_str(jr_lit(jls_b6ef7b167fdd7a8b))) ))
+    (( ShippingAddressData__sv_NAME = jr_p0(jr_str(jr_lit(jls_be233e223aba2f00))) ))
+    (( ShippingAddressData__sv_STREET = jr_p0(jr_str(jr_lit(jls_23b56b9ee7ca3bd7))) ))
+    (( ShippingAddressData__sv_CITY = jr_p0(jr_str(jr_lit(jls_d061383f77e5b79f))) ))
+    (( ShippingAddressData__sv_STATE = jr_p0(jr_str(jr_lit(jls_a8a86076035c14b9))) ))
+    (( ShippingAddressData__sv_CODE = jr_p0(jr_str(jr_lit(jls_a8ca0cd8e77690cd))) ))
+    (( ShippingAddressData__sv_COUNTRY = jr_p0(jr_str(jr_lit(jls_f2e279389a1c6b98))) ))
+    (( ShippingAddressData__sv_TAX = jr_p0(jr_str(jr_lit(jls_4609ac9697241489))) ))
     (( 0 )); return
 }
 functions -M ShippingAddressData__clinit 0 0

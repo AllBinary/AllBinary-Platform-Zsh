@@ -26,7 +26,7 @@ functions -M CustomItemUtil__sget_instance 0 0
 CustomItemUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CustomItemUtil__clinit() ))
-    (( CustomItemUtil__sv_instance = v ))
+    (( CustomItemUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CustomItemUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ CustomItemUtil__clinit() {
     fi
     (( CustomItemUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( CustomItemUtil__sv_instance = CustomItemUtil__new_0() ))
+    (( CustomItemUtil__sv_instance = jr_p0(CustomItemUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M CustomItemUtil__clinit 0 0

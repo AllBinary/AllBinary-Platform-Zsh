@@ -26,7 +26,7 @@ functions -M TransformInfoObjectFactory__sget_instance 0 0
 TransformInfoObjectFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfoObjectFactory__clinit() ))
-    (( TransformInfoObjectFactory__sv_instance = v ))
+    (( TransformInfoObjectFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfoObjectFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformInfoObjectFactory__clinit() {
     fi
     (( TransformInfoObjectFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformInfoObjectFactory__sv_instance = TransformInfoObjectFactory__new_0() ))
+    (( TransformInfoObjectFactory__sv_instance = jr_p0(TransformInfoObjectFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformInfoObjectFactory__clinit 0 0

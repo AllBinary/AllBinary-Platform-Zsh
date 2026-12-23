@@ -26,7 +26,7 @@ functions -M SqlConnectionPool__sget_instance 0 0
 SqlConnectionPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SqlConnectionPool__clinit() ))
-    (( SqlConnectionPool__sv_instance = v ))
+    (( SqlConnectionPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SqlConnectionPool__sset_instance 1 1
@@ -36,7 +36,7 @@ SqlConnectionPool__clinit() {
     fi
     (( SqlConnectionPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( SqlConnectionPool__sv_instance = SqlConnectionPool__new_0() ))
+    (( SqlConnectionPool__sv_instance = jr_p0(SqlConnectionPool__new_0()) ))
     (( 0 )); return
 }
 functions -M SqlConnectionPool__clinit 0 0
@@ -126,7 +126,7 @@ SqlConnectionPool__new_0() {
 functions -M SqlConnectionPool__new_0 0 0
 SqlConnectionPool__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
-    local -i l_url=0 l_connectionVector=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N74244=0 l_sqlConnection=0
+    local -i l_url=0 l_connectionVector=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N74244=0 jrl_N74244=0 l_sqlConnection=0
     (( l_url = p_url ))
     if (( jt(jb((SqlConnectionPool__uget_connectionHashMap(this) == 0))) )); then
         (( SqlConnectionPool__uset_connectionHashMap(this, jm_createHashMap_0(SqlConnectionPool__uget_stdUtil(this))) ))
@@ -204,7 +204,9 @@ SqlConnectionPool__m_get_1__pS() {
             fi
             (( l_i = 0 ))
             (( jfirst_N74244 = 1 ))
+            (( jrl_N74244 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N74244) ))
                 if (( (!jfirst_N74244) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
@@ -257,11 +259,12 @@ SqlConnectionPool__m_get_1__pS() {
                     elif (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_sqlConnection )); return
+                    (( jr_rret(l_sqlConnection, jrl_N74244) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N74244) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

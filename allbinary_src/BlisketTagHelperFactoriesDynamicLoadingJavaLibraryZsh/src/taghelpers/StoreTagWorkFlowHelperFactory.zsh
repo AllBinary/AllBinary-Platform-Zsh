@@ -25,7 +25,7 @@ functions -M StoreTagWorkFlowHelperFactory__sget_CLASSNAME 0 0
 StoreTagWorkFlowHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreTagWorkFlowHelperFactory__clinit() ))
-    (( StoreTagWorkFlowHelperFactory__sv_CLASSNAME = v ))
+    (( StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreTagWorkFlowHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M StoreTagWorkFlowHelperFactory__sget_FACTORYNAME 0 0
 StoreTagWorkFlowHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreTagWorkFlowHelperFactory__clinit() ))
-    (( StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = v ))
+    (( StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreTagWorkFlowHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ StoreTagWorkFlowHelperFactory__clinit() {
     fi
     (( StoreTagWorkFlowHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_7eae6018518ce876)) ))
-    (( StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_7f1bf2d9572a6d1a)) ))
+    (( StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_7eae6018518ce876))) ))
+    (( StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_7f1bf2d9572a6d1a))) ))
     (( 0 )); return
 }
 functions -M StoreTagWorkFlowHelperFactory__clinit 0 0

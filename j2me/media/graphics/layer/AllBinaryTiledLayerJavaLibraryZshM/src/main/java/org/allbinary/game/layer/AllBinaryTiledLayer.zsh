@@ -86,7 +86,7 @@ AllBinaryTiledLayer__new_5() {
 functions -M AllBinaryTiledLayer__new_5 5 5
 AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX}
-    local -i l_mapTwoDArray=0 l_stringBuffer=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70488=0 l_row=0 jfirst_N70496=0
+    local -i l_mapTwoDArray=0 l_stringBuffer=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70488=0 jrl_N70488=0 l_row=0 jfirst_N70496=0 jrl_N70496=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -138,7 +138,9 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
     fi
     (( l_col = 0 ))
     (( jfirst_N70488 = 1 ))
+    (( jrl_N70488 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70488) ))
         if (( (!jfirst_N70488) )); then
             (( l_col = ji((l_col + 1)) ))
         fi
@@ -148,7 +150,9 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
         fi
         (( l_row = 0 ))
         (( jfirst_N70496 = 1 ))
+        (( jrl_N70496 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70496) ))
             if (( (!jfirst_N70496) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
@@ -161,10 +165,12 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70496) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70488) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -173,7 +179,7 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
 functions -M AllBinaryTiledLayer__m_setCells_1__pA__xintAA 2 2
 AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX} p_fromTileId=${3/#$jMIN/$jMINX} p_toTileId=${4/#$jMIN/$jMINX}
-    local -i l_mapTwoDArray=0 l_fromTileId=0 l_toTileId=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70905=0 l_row=0 jfirst_N70913=0
+    local -i l_mapTwoDArray=0 l_fromTileId=0 l_toTileId=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70905=0 jrl_N70905=0 l_row=0 jfirst_N70913=0 jrl_N70913=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
     (( l_fromTileId = p_fromTileId ))
     (( l_toTileId = p_toTileId ))
@@ -187,7 +193,9 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
     fi
     (( l_col = 0 ))
     (( jfirst_N70905 = 1 ))
+    (( jrl_N70905 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70905) ))
         if (( (!jfirst_N70905) )); then
             (( l_col = ji((l_col + 1)) ))
         fi
@@ -197,7 +205,9 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
         fi
         (( l_row = 0 ))
         (( jfirst_N70913 = 1 ))
+        (( jrl_N70913 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70913) ))
             if (( (!jfirst_N70913) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
@@ -218,10 +228,12 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70913) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70905) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

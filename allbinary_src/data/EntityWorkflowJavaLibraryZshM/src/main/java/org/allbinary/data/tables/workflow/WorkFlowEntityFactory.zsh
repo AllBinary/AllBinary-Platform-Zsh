@@ -26,7 +26,7 @@ functions -M WorkFlowEntityFactory__sget_instance 0 0
 WorkFlowEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkFlowEntityFactory__clinit() ))
-    (( WorkFlowEntityFactory__sv_instance = v ))
+    (( WorkFlowEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkFlowEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ WorkFlowEntityFactory__clinit() {
     fi
     (( WorkFlowEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( WorkFlowEntityFactory__sv_instance = WorkFlowEntityFactory__new_0() ))
+    (( WorkFlowEntityFactory__sv_instance = jr_p0(WorkFlowEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M WorkFlowEntityFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M AlphaBaseProcessor__sget_instance 0 0
 AlphaBaseProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AlphaBaseProcessor__clinit() ))
-    (( AlphaBaseProcessor__sv_instance = v ))
+    (( AlphaBaseProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AlphaBaseProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ AlphaBaseProcessor__clinit() {
     fi
     (( AlphaBaseProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( AlphaBaseProcessor__sv_instance = AlphaBaseProcessor__new_0() ))
+    (( AlphaBaseProcessor__sv_instance = jr_p0(AlphaBaseProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M AlphaBaseProcessor__clinit 0 0

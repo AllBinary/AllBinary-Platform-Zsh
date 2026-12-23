@@ -26,7 +26,7 @@ functions -M CheatGameInputProcessor__sget_inputProcessor 0 0
 CheatGameInputProcessor__sset_inputProcessor() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CheatGameInputProcessor__clinit() ))
-    (( CheatGameInputProcessor__sv_inputProcessor = v ))
+    (( CheatGameInputProcessor__sv_inputProcessor = jr_p0(v) ))
     (( v )); return
 }
 functions -M CheatGameInputProcessor__sset_inputProcessor 1 1
@@ -36,7 +36,7 @@ CheatGameInputProcessor__clinit() {
     fi
     (( CheatGameInputProcessor__sinit = 1 ))
     (( PlayerGameInput__clinit() ))
-    (( CheatGameInputProcessor__sv_inputProcessor = SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT() ))
+    (( CheatGameInputProcessor__sv_inputProcessor = jr_p0(SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT()) ))
     (( 0 )); return
 }
 functions -M CheatGameInputProcessor__clinit 0 0
@@ -80,7 +80,7 @@ CheatGameInputProcessor__new_1() {
 functions -M CheatGameInputProcessor__new_1 1 1
 CheatGameInputProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83281=0 l_anyType=0 l_key=0 l_e=0
+    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83281=0 jrl_N83281=0 l_anyType=0 l_key=0 l_e=0
     while true; do
         (( l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this)) ))
         if (( (jexc != 0) )); then
@@ -96,7 +96,9 @@ CheatGameInputProcessor__m_update_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N83281 = 1 ))
+        (( jrl_N83281 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N83281) ))
             if (( (!jfirst_N83281) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -179,6 +181,7 @@ CheatGameInputProcessor__m_update_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N83281) ))
         if (( (jexc != 0) )); then
             break
         fi

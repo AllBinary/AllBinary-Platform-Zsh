@@ -26,7 +26,7 @@ functions -M KeyboardActionScriptInput__sget_NAME 0 0
 KeyboardActionScriptInput__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeyboardActionScriptInput__clinit() ))
-    (( KeyboardActionScriptInput__sv_NAME = v ))
+    (( KeyboardActionScriptInput__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeyboardActionScriptInput__sset_NAME 1 1
@@ -36,7 +36,7 @@ KeyboardActionScriptInput__clinit() {
     fi
     (( KeyboardActionScriptInput__sinit = 1 ))
     (( BasicProfileActionScriptInput__clinit() ))
-    (( KeyboardActionScriptInput__sv_NAME = jr_str(jr_lit(jls_f079fe6f7ff6c82c)) ))
+    (( KeyboardActionScriptInput__sv_NAME = jr_p0(jr_str(jr_lit(jls_f079fe6f7ff6c82c))) ))
     (( 0 )); return
 }
 functions -M KeyboardActionScriptInput__clinit 0 0
@@ -55,7 +55,7 @@ KeyboardActionScriptInput__initFields() {
 functions -M KeyboardActionScriptInput__initFields 1 1
 KeyboardActionScriptInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_vector=0 l_index=0 jfirst_N72868=0 l_childNode=0 l_keyString=0 l_time=0 l_value=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_vector=0 l_index=0 jfirst_N72868=0 jrl_N72868=0 l_childNode=0 l_keyString=0 l_time=0 l_value=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptInput__init_2(this, KeyboardActionScriptInput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
@@ -81,7 +81,9 @@ KeyboardActionScriptInput__init_1() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72868 = 1 ))
+        (( jrl_N72868 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72868) ))
             if (( (!jfirst_N72868) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -144,6 +146,7 @@ KeyboardActionScriptInput__init_1() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N72868) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -346,7 +349,7 @@ KeyboardActionScriptInput__m_setText_1__pS() {
 functions -M KeyboardActionScriptInput__m_setText_1__pS 2 2
 KeyboardActionScriptInput__s_getText_1__pA() {
     local -i p_integerArray=${1/#$jMIN/$jMINX}
-    local -i l_integerArray=0 l_index=0 l_stringBuffer=0 l_nextInteger=0
+    local -i l_integerArray=0 l_index=0 l_stringBuffer=0 jrl_N75625=0 l_nextInteger=0
     (( KeyboardActionScriptInput__clinit() ))
     (( l_integerArray = p_integerArray ))
     (( l_index = 0 ))
@@ -354,7 +357,9 @@ KeyboardActionScriptInput__s_getText_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N75625 = jr_rdepth() ))
     while (( (jt(jb((l_index < jr_alen(l_integerArray)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N75625) ))
         (( l_nextInteger = jr_aget(l_integerArray, l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -374,6 +379,7 @@ KeyboardActionScriptInput__s_getText_1__pA() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N75625) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -383,7 +389,7 @@ KeyboardActionScriptInput__s_getText_1__pA() {
 functions -M KeyboardActionScriptInput__s_getText_1__pA 1 1
 KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
-    local -i l_text=0 l_vector=0 l_index=0 l_aChar=0 l_endIndex=0 l_nextCharString=0 l_integerArray=0
+    local -i l_text=0 l_vector=0 l_index=0 jrl_N76183=0 l_aChar=0 l_endIndex=0 l_nextCharString=0 l_integerArray=0
     (( l_text = p_text ))
     (( jm_putF_3__hSOS__xString_Any_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_str(jr_lit(jls_854d9eeb9b1cd3d8))) ))
     if (( (jexc != 0) )); then
@@ -394,7 +400,9 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
+    (( jrl_N76183 = jr_rdepth() ))
     while (( (jt(jb((l_index < jm_length_0(l_text)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N76183) ))
         (( l_aChar = jm_charAt_1__hI(l_text, l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -434,6 +442,7 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N76183) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -447,14 +456,16 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
 functions -M KeyboardActionScriptInput__m_integerArrayValue_1__pS 2 2
 KeyboardActionScriptInput__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_index=0 jfirst_N77230=0
+    local -i l_hashMap=0 l_index=0 jfirst_N77230=0 jrl_N77230=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N77230 = 1 ))
+    (( jrl_N77230 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77230) ))
         if (( (!jfirst_N77230) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -467,6 +478,7 @@ KeyboardActionScriptInput__m_toHashMap_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77230) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

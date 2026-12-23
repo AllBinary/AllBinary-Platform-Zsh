@@ -25,7 +25,7 @@ functions -M StoreFrontsHelperFactory__sget_CLASSNAME 0 0
 StoreFrontsHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsHelperFactory__clinit() ))
-    (( StoreFrontsHelperFactory__sv_CLASSNAME = v ))
+    (( StoreFrontsHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M StoreFrontsHelperFactory__sget_FACTORYNAME 0 0
 StoreFrontsHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsHelperFactory__clinit() ))
-    (( StoreFrontsHelperFactory__sv_FACTORYNAME = v ))
+    (( StoreFrontsHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ StoreFrontsHelperFactory__clinit() {
     fi
     (( StoreFrontsHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFrontsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_c9da8a7d82f23798)) ))
-    (( StoreFrontsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_c2defce86cfd8843)) ))
+    (( StoreFrontsHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_c9da8a7d82f23798))) ))
+    (( StoreFrontsHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_c2defce86cfd8843))) ))
     (( 0 )); return
 }
 functions -M StoreFrontsHelperFactory__clinit 0 0

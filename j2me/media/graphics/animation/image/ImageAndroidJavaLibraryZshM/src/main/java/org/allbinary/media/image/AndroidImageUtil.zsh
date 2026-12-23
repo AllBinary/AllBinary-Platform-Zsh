@@ -25,7 +25,7 @@ functions -M AndroidImageUtil__sget_instance 0 0
 AndroidImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidImageUtil__clinit() ))
-    (( AndroidImageUtil__sv_instance = v ))
+    (( AndroidImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidImageUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ AndroidImageUtil__clinit() {
     fi
     (( AndroidImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidImageUtil__sv_instance = AndroidImageUtil__new_0() ))
+    (( AndroidImageUtil__sv_instance = jr_p0(AndroidImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AndroidImageUtil__clinit 0 0

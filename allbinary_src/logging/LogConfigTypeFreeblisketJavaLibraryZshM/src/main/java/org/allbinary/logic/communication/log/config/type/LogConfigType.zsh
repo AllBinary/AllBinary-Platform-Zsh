@@ -26,7 +26,7 @@ functions -M LogConfigType__sget_availableLogConfigTypes 0 0
 LogConfigType__sset_availableLogConfigTypes() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigType__clinit() ))
-    (( LogConfigType__sv_availableLogConfigTypes = v ))
+    (( LogConfigType__sv_availableLogConfigTypes = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigType__sset_availableLogConfigTypes 1 1
@@ -36,7 +36,7 @@ LogConfigType__clinit() {
     fi
     (( LogConfigType__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogConfigType__sv_availableLogConfigTypes = BasicArrayListD__new_0() ))
+    (( LogConfigType__sv_availableLogConfigTypes = jr_p0(BasicArrayListD__new_0()) ))
     (( 0 )); return
 }
 functions -M LogConfigType__clinit 0 0

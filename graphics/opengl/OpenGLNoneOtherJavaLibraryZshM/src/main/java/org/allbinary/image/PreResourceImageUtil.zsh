@@ -25,7 +25,7 @@ functions -M PreResourceImageUtil__sget_instance 0 0
 PreResourceImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PreResourceImageUtil__clinit() ))
-    (( PreResourceImageUtil__sv_instance = v ))
+    (( PreResourceImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PreResourceImageUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ PreResourceImageUtil__clinit() {
     fi
     (( PreResourceImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PreResourceImageUtil__sv_instance = PreResourceImageUtil__new_0() ))
+    (( PreResourceImageUtil__sv_instance = jr_p0(PreResourceImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PreResourceImageUtil__clinit 0 0

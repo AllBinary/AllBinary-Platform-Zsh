@@ -25,7 +25,7 @@ functions -M NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER 0 0
 NullPathFindingLayer__sset_NULL_PATH_FINDING_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullPathFindingLayer__clinit() ))
-    (( NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = v ))
+    (( NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullPathFindingLayer__sset_NULL_PATH_FINDING_LAYER 1 1
@@ -35,7 +35,7 @@ NullPathFindingLayer__clinit() {
     fi
     (( NullPathFindingLayer__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = NullPathFindingLayer__new_0() ))
+    (( NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = jr_p0(NullPathFindingLayer__new_0()) ))
     (( 0 )); return
 }
 functions -M NullPathFindingLayer__clinit 0 0

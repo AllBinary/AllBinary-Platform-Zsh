@@ -38,7 +38,7 @@ functions -M DemoCanvas__sget_BOT_GAME_STATS 0 0
 DemoCanvas__sset_BOT_GAME_STATS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DemoCanvas__clinit() ))
-    (( DemoCanvas__sv_BOT_GAME_STATS = v ))
+    (( DemoCanvas__sv_BOT_GAME_STATS = jr_p0(v) ))
     (( v )); return
 }
 functions -M DemoCanvas__sset_BOT_GAME_STATS 1 1
@@ -61,7 +61,7 @@ DemoCanvas__clinit() {
     (( DemoCanvas__sinit = 1 ))
     (( RunnableCanvas__clinit() ))
     (( DemoCanvas__sv_id = 0 ))
-    (( DemoCanvas__sv_BOT_GAME_STATS = jr_str(jr_lit(jls_fd22ae7529f718ea)) ))
+    (( DemoCanvas__sv_BOT_GAME_STATS = jr_p0(jr_str(jr_lit(jls_fd22ae7529f718ea))) ))
     (( DemoCanvas__sv_TYPE = 3 ))
     (( 0 )); return
 }
@@ -207,6 +207,12 @@ DemoCanvas__initFields() {
     (( 0 )); return
 }
 functions -M DemoCanvas__initFields 1 1
+DemoCanvas__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DemoCanvas__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M DemoCanvas__odrop 1 1
 DemoCanvas__init_7() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX} p_highScoresFactoryInterface=${4/#$jMIN/$jMINX} p_paintable=${5/#$jMIN/$jMINX} p_overlayPaintable=${6/#$jMIN/$jMINX} p_gameInitializationInterfaceFactoryInterface=${7/#$jMIN/$jMINX} p_isContinue=${8/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commandListener=0 l_highScoresFactoryInterface=0 l_paintable=0 l_overlayPaintable=0 l_gameInitializationInterfaceFactoryInterface=0 l_isContinue=0
@@ -437,7 +443,7 @@ DemoCanvas__m_getCustomCommands_0() {
 functions -M DemoCanvas__m_getCustomCommands_0 1 1
 DemoCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
-    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N106909=0
+    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N106910=0 jrl_N106910=0
     (( l_cmdListener = p_cmdListener ))
     (( jm_removeAllCommands_0(this) ))
     if (( (jexc != 0) )); then
@@ -452,12 +458,14 @@ DemoCanvas__m_initCommands_1__pO__xCommandListener() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N106909 = 1 ))
+    (( jfirst_N106910 = 1 ))
+    (( jrl_N106910 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N106909) )); then
+        (( jr_rnext(jrl_N106910) ))
+        if (( (!jfirst_N106910) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N106909 = 0 ))
+        (( jfirst_N106910 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -466,6 +474,7 @@ DemoCanvas__m_initCommands_1__pO__xCommandListener() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N106910) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1155,7 +1164,7 @@ DemoCanvas__m_process_0() {
             (( 0 )); return
         fi
         if (( (jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < 1))) && (jexc == 0)) )); then
-            (( jm_setStartTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this)) ))
+            (( jr_opop(jr_opush(DemoCanvas__uget_timeDelayHelper(this)) + jm_setStartTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1319,7 +1328,7 @@ DemoCanvas__m_processGame_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jm_isTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this))) && jt(jm_isReadyForStateChange_0(this))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jr_opop(jr_opush(DemoCanvas__uget_timeDelayHelper(this)) + jm_isTimeTNT_0(DemoCanvas__uget_timeDelayHelper(this)))) && jt(jm_isReadyForStateChange_0(this))))) && (jexc == 0)) )); then
         (( jm_demoStateChange_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1337,7 +1346,7 @@ DemoCanvas__m_processGame_0() {
 functions -M DemoCanvas__m_processGame_0 1 1
 DemoCanvas__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_progressCanvas=0 l_features=0 l_openGLFeatureFactory=0 l_demoGameRunnable=0 l_currentDisplayableFactory=0 l_e=0
+    local -i l_progressCanvas=0 l_features=0 l_openGLFeatureFactory=0 jrl_N118548=0 l_demoGameRunnable=0 l_currentDisplayableFactory=0 l_e=0
     (( jm_putF_3__hSOS__xString_Any_String(DemoCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1397,7 +1406,9 @@ DemoCanvas__m_run_0() {
             break
         fi
         if (( (jt(jm_isDefault_1__hO__xFeature(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) && (jexc == 0)) )); then
+            (( jrl_N118548 = jr_rdepth() ))
             while (( (jt(jb((jt(jb((DemoCanvas__uget_gameCanvas(this) == NullGameCanvas__s_getInstance_0()))) || jt(jnot(jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this))))))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N118548) ))
                 (( jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -1411,6 +1422,7 @@ DemoCanvas__m_run_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N118548) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1484,12 +1496,16 @@ DemoCanvas__m_run_0() {
 functions -M DemoCanvas__m_run_0 1 1
 DemoCanvas__m_runCanvasLoop_0() {
     local -i this=${1/#$jMIN/$jMINX}
+    local -i jrl_N119498=0
+    (( jrl_N119498 = jr_rdepth() ))
     while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N119498) ))
         (( jm_run3_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N119498) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

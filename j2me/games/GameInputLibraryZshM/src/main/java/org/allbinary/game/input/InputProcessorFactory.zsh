@@ -26,7 +26,7 @@ functions -M InputProcessorFactory__sget_instance 0 0
 InputProcessorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputProcessorFactory__clinit() ))
-    (( InputProcessorFactory__sv_instance = v ))
+    (( InputProcessorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputProcessorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ InputProcessorFactory__clinit() {
     fi
     (( InputProcessorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputProcessorFactory__sv_instance = InputProcessorFactory__new_0() ))
+    (( InputProcessorFactory__sv_instance = jr_p0(InputProcessorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputProcessorFactory__clinit 0 0

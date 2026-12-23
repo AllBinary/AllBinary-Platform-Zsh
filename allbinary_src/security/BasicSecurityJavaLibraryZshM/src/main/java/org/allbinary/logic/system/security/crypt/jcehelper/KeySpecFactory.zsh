@@ -26,7 +26,7 @@ functions -M KeySpecFactory__sget_instance 0 0
 KeySpecFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeySpecFactory__clinit() ))
-    (( KeySpecFactory__sv_instance = v ))
+    (( KeySpecFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeySpecFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ KeySpecFactory__clinit() {
     fi
     (( KeySpecFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( KeySpecFactory__sv_instance = KeySpecFactory__new_0() ))
+    (( KeySpecFactory__sv_instance = jr_p0(KeySpecFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M KeySpecFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M PointsUtil__sget_instance 0 0
 PointsUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PointsUtil__clinit() ))
-    (( PointsUtil__sv_instance = v ))
+    (( PointsUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PointsUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ PointsUtil__clinit() {
     fi
     (( PointsUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PointsUtil__sv_instance = PointsUtil__new_0() ))
+    (( PointsUtil__sv_instance = jr_p0(PointsUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PointsUtil__clinit 0 0

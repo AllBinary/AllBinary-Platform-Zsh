@@ -25,7 +25,7 @@ functions -M GameInitializedEventHandler__sget_gameKeyEventHandler 0 0
 GameInitializedEventHandler__sset_gameKeyEventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInitializedEventHandler__clinit() ))
-    (( GameInitializedEventHandler__sv_gameKeyEventHandler = v ))
+    (( GameInitializedEventHandler__sv_gameKeyEventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInitializedEventHandler__sset_gameKeyEventHandler 1 1
@@ -35,7 +35,7 @@ GameInitializedEventHandler__clinit() {
     fi
     (( GameInitializedEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( GameInitializedEventHandler__sv_gameKeyEventHandler = GameInitializedEventHandler__new_0() ))
+    (( GameInitializedEventHandler__sv_gameKeyEventHandler = jr_p0(GameInitializedEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M GameInitializedEventHandler__clinit 0 0

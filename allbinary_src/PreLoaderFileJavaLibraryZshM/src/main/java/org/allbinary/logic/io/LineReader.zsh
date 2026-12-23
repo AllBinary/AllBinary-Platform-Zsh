@@ -43,6 +43,12 @@ LineReader__initFields() {
     (( 0 )); return
 }
 functions -M LineReader__initFields 1 1
+LineReader__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LineReader__oset_idData(this, 0) ))
+    (( 0 )); return
+}
+functions -M LineReader__odrop 1 1
 LineReader__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_fileName=${2/#$jMIN/$jMINX}
     local -i l_fileName=0 l_bytes=0 l_e=0

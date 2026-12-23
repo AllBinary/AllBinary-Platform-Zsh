@@ -26,7 +26,7 @@ functions -M TransformGeneratorUtil__sget_instance 0 0
 TransformGeneratorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformGeneratorUtil__clinit() ))
-    (( TransformGeneratorUtil__sv_instance = v ))
+    (( TransformGeneratorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformGeneratorUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformGeneratorUtil__clinit() {
     fi
     (( TransformGeneratorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformGeneratorUtil__sv_instance = TransformGeneratorUtil__new_0() ))
+    (( TransformGeneratorUtil__sv_instance = jr_p0(TransformGeneratorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformGeneratorUtil__clinit 0 0

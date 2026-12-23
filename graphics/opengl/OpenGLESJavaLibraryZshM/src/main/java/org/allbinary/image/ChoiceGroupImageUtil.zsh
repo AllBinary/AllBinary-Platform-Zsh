@@ -25,7 +25,7 @@ functions -M ChoiceGroupImageUtil__sget_instance 0 0
 ChoiceGroupImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ChoiceGroupImageUtil__clinit() ))
-    (( ChoiceGroupImageUtil__sv_instance = v ))
+    (( ChoiceGroupImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ChoiceGroupImageUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ChoiceGroupImageUtil__clinit() {
     fi
     (( ChoiceGroupImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ChoiceGroupImageUtil__sv_instance = ChoiceGroupImageUtil__new_0() ))
+    (( ChoiceGroupImageUtil__sv_instance = jr_p0(ChoiceGroupImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ChoiceGroupImageUtil__clinit 0 0
@@ -72,7 +72,7 @@ ChoiceGroupImageUtil__s_getInstance_0() {
 functions -M ChoiceGroupImageUtil__s_getInstance_0 0 0
 ChoiceGroupImageUtil__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N71987=0
+    local -i l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N71987=0 jrl_N71987=0
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -96,7 +96,9 @@ ChoiceGroupImageUtil__m_init_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71987 = 1 ))
+        (( jrl_N71987 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71987) ))
             if (( (!jfirst_N71987) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -109,6 +111,7 @@ ChoiceGroupImageUtil__m_init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71987) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,7 +127,7 @@ ChoiceGroupImageUtil__m_init_0() {
 functions -M ChoiceGroupImageUtil__m_init_0 1 1
 ChoiceGroupImageUtil__m_update_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72563=0
+    local -i l_gl=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72563=0 jrl_N72563=0
     (( l_gl = p_gl ))
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -149,7 +152,9 @@ ChoiceGroupImageUtil__m_update_1__pO__xGL() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72563 = 1 ))
+        (( jrl_N72563 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72563) ))
             if (( (!jfirst_N72563) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -162,6 +167,7 @@ ChoiceGroupImageUtil__m_update_1__pO__xGL() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72563) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -177,7 +183,7 @@ ChoiceGroupImageUtil__m_update_1__pO__xGL() {
 functions -M ChoiceGroupImageUtil__m_update_1__pO__xGL 2 2
 ChoiceGroupImageUtil__m_update_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N73136=0
+    local -i l_graphics=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N73136=0 jrl_N73136=0
     (( l_graphics = p_graphics ))
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -202,7 +208,9 @@ ChoiceGroupImageUtil__m_update_1__pO__xGraphics() {
         fi
         (( l_index = 0 ))
         (( jfirst_N73136 = 1 ))
+        (( jrl_N73136 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73136) ))
             if (( (!jfirst_N73136) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -215,6 +223,7 @@ ChoiceGroupImageUtil__m_update_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73136) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

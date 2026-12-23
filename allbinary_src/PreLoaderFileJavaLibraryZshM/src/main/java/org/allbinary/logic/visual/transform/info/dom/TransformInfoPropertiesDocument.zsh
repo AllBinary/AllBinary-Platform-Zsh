@@ -69,7 +69,7 @@ TransformInfoPropertiesDocument__new_1() {
 functions -M TransformInfoPropertiesDocument__new_1 1 1
 TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N73262=0 l_e=0 l_commonStrings=0
+    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N73262=0 jrl_N73262=0 lk_node=0 lk_transformInfoProperties=0 l_e=0 l_commonStrings=0
     while true; do
         (( l_transformInfoPropertiesHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -103,7 +103,9 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
         (( l_transformInfoProperties = 0 ))
         (( l_index = 0 ))
         (( jfirst_N73262 = 1 ))
+        (( jrl_N73262 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73262) ))
             if (( (!jfirst_N73262) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -111,11 +113,13 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_node = jr_keep(jm_get_1__hI__xint(l_transformInfoNodeVector, l_index), l_node) ))
+            (( l_node = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_transformInfoNodeVector, l_index), l_node), jrl_N73262, jrl_N73262, l_node, lk_node) ))
+            (( lk_node = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_transformInfoProperties = jr_keep(jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node), l_transformInfoProperties) ))
+            (( l_transformInfoProperties = jr_lkeep(jr_keep(jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node), l_transformInfoProperties), jrl_N73262, jrl_N73262, l_transformInfoProperties, lk_transformInfoProperties) ))
+            (( lk_transformInfoProperties = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,6 +128,7 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73262) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M SWTRunnableProcessor__sget_instanceR 0 0
 SWTRunnableProcessor__sset_instanceR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SWTRunnableProcessor__clinit() ))
-    (( SWTRunnableProcessor__sv_instanceR = v ))
+    (( SWTRunnableProcessor__sv_instanceR = jr_p0(v) ))
     (( v )); return
 }
 functions -M SWTRunnableProcessor__sset_instanceR 1 1
@@ -35,7 +35,7 @@ SWTRunnableProcessor__clinit() {
     fi
     (( SWTRunnableProcessor__sinit = 1 ))
     (( SWTProcessor__clinit() ))
-    (( SWTRunnableProcessor__sv_instanceR = SWTRunnableProcessor__new_0() ))
+    (( SWTRunnableProcessor__sv_instanceR = jr_p0(SWTRunnableProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M SWTRunnableProcessor__clinit 0 0

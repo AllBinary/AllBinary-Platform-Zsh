@@ -25,7 +25,7 @@ functions -M GeologicalGameResources__sget_instance 0 0
 GeologicalGameResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeologicalGameResources__clinit() ))
-    (( GeologicalGameResources__sv_instance = v ))
+    (( GeologicalGameResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeologicalGameResources__sset_instance 1 1
@@ -35,7 +35,7 @@ GeologicalGameResources__clinit() {
     fi
     (( GeologicalGameResources__sinit = 1 ))
     (( BasicGameResources__clinit() ))
-    (( GeologicalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GeologicalGameResources__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GeologicalGameResources__clinit 0 0

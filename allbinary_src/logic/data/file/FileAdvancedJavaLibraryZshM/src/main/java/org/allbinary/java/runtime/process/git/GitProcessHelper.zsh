@@ -26,7 +26,7 @@ functions -M GitProcessHelper__sget_instance 0 0
 GitProcessHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GitProcessHelper__clinit() ))
-    (( GitProcessHelper__sv_instance = v ))
+    (( GitProcessHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GitProcessHelper__sset_instance 1 1
@@ -36,7 +36,7 @@ GitProcessHelper__clinit() {
     fi
     (( GitProcessHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( GitProcessHelper__sv_instance = GitProcessHelper__new_0() ))
+    (( GitProcessHelper__sv_instance = jr_p0(GitProcessHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M GitProcessHelper__clinit 0 0
@@ -101,7 +101,7 @@ GitProcessHelper__m_trackedFiles_2__pSS() {
 functions -M GitProcessHelper__m_trackedFiles_2__pSS 3 3
 GitProcessHelper__m_trackedFiles_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_rootAsString=${2/#$jMIN/$jMINX} p_pathspec=${3/#$jMIN/$jMINX} p_suffix=${4/#$jMIN/$jMINX}
-    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78590=0
+    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78590=0 jrl_N78590=0 lk_relativePath=0
     (( l_rootAsString = p_rootAsString ))
     (( l_pathspec = p_pathspec ))
     (( l_suffix = p_suffix ))
@@ -131,7 +131,9 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
     (( l_relativePath = 0 ))
     (( l_index = 0 ))
     (( jfirst_N78590 = 1 ))
+    (( jrl_N78590 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78590) ))
         if (( (!jfirst_N78590) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -140,7 +142,8 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
             break
         fi
         if (( (jt(jb((jr_aget(l_output, l_index) == 0))) && (jexc == 0)) )); then
-            (( l_relativePath = jr_newString1(l_output) ))
+            (( l_relativePath = jr_lkeep(jr_newString1(l_output), jrl_N78590, jrl_N78590, l_relativePath, lk_relativePath) ))
+            (( lk_relativePath = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -157,6 +160,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78590) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

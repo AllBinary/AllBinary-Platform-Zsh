@@ -12,7 +12,7 @@ functions -M GameAdStateFactory__sget_instance 0 0
 GameAdStateFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameAdStateFactory__clinit() ))
-    (( GameAdStateFactory__sv_instance = v ))
+    (( GameAdStateFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameAdStateFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ GameAdStateFactory__clinit() {
     fi
     (( GameAdStateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameAdStateFactory__sv_instance = GameAdStateFactory__new_0() ))
+    (( GameAdStateFactory__sv_instance = jr_p0(GameAdStateFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameAdStateFactory__clinit 0 0

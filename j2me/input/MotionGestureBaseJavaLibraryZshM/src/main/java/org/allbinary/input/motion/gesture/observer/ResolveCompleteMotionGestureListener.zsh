@@ -71,7 +71,7 @@ ResolveCompleteMotionGestureListener__new_0() {
 functions -M ResolveCompleteMotionGestureListener__new_0 0 0
 ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_configuration=0 l_commandActionsList=0 l_size=0 l_index=0 jfirst_N69566=0 l_association=0 l_completeMotionGestureInputEvent=0
+    local -i l_list=0 l_configuration=0 l_commandActionsList=0 l_size=0 l_index=0 jfirst_N69566=0 jrl_N69566=0 l_association=0 l_completeMotionGestureInputEvent=0
     (( l_list = p_list ))
     (( l_configuration = MotionGestureConfigurationFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -87,7 +87,9 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
     fi
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N69566 = 1 ))
+    (( jrl_N69566 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69566) ))
         if (( (!jfirst_N69566) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -113,6 +115,7 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69566) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -12,7 +12,7 @@ functions -M FixedPoint__sget_instance 0 0
 FixedPoint__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FixedPoint__clinit() ))
-    (( FixedPoint__sv_instance = v ))
+    (( FixedPoint__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FixedPoint__sset_instance 1 1
@@ -22,7 +22,7 @@ FixedPoint__clinit() {
     fi
     (( FixedPoint__sinit = 1 ))
     (( Object__clinit() ))
-    (( FixedPoint__sv_instance = FixedPoint__new_0() ))
+    (( FixedPoint__sv_instance = jr_p0(FixedPoint__new_0()) ))
     (( 0 )); return
 }
 functions -M FixedPoint__clinit 0 0

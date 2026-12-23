@@ -11,7 +11,7 @@ functions -M OpenGLImageUtil__sget_instance 0 0
 OpenGLImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLImageUtil__clinit() ))
-    (( OpenGLImageUtil__sv_instance = v ))
+    (( OpenGLImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLImageUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLImageUtil__clinit() {
     fi
     (( OpenGLImageUtil__sinit = 1 ))
     (( OpenGLImageUtilBase__clinit() ))
-    (( OpenGLImageUtil__sv_instance = OpenGLImageUtil__new_0() ))
+    (( OpenGLImageUtil__sv_instance = jr_p0(OpenGLImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLImageUtil__clinit 0 0

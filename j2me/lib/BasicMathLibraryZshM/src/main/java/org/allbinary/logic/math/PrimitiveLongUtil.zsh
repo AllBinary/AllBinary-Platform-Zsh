@@ -103,7 +103,7 @@ PrimitiveLongUtil__new_2() {
 functions -M PrimitiveLongUtil__new_2 2 2
 PrimitiveLongUtil__m_getCharArray_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_index=0 l_div=0 l_lastValue=0 l_digit=0
+    local -i l_value=0 l_index=0 l_div=0 l_lastValue=0 jrl_N68885=0 l_digit=0
     (( l_value = p_value ))
     if (( jt(jb((l_value < 10))) )); then
         (( jm_setCurrentTotalDigits_1__hI__xint(this, 1) ))
@@ -122,7 +122,9 @@ PrimitiveLongUtil__m_getCharArray_1__pI() {
     (( l_index = 0 ))
     (( l_div = PrimitiveLongUtil__uget_powerOfTen(this) ))
     (( l_lastValue = 0 ))
+    (( jrl_N68885 = jr_rdepth() ))
     while (( jt(jb((l_div >= 1))) )); do
+        (( jr_rnext(jrl_N68885) ))
         (( l_digit = jidiv((ji((l_value - l_lastValue))), l_div) ))
         if (( (jexc != 0) )); then
             break
@@ -140,6 +142,7 @@ PrimitiveLongUtil__m_getCharArray_1__pI() {
         fi
         (( l_div = jidiv(l_div, 10) ))
     done
+    (( jr_rpopTo(jrl_N68885) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

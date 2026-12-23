@@ -25,7 +25,7 @@ functions -M LeftOrientationInputToGameKeyEventAction__sget_instance 0 0
 LeftOrientationInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LeftOrientationInputToGameKeyEventAction__clinit() ))
-    (( LeftOrientationInputToGameKeyEventAction__sv_instance = v ))
+    (( LeftOrientationInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LeftOrientationInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ LeftOrientationInputToGameKeyEventAction__clinit() {
     fi
     (( LeftOrientationInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( LeftOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( LeftOrientationInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M LeftOrientationInputToGameKeyEventAction__clinit 0 0

@@ -26,7 +26,7 @@ functions -M HtmlTableData__sget_instance 0 0
 HtmlTableData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HtmlTableData__clinit() ))
-    (( HtmlTableData__sv_instance = v ))
+    (( HtmlTableData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HtmlTableData__sset_instance 1 1
@@ -36,7 +36,7 @@ HtmlTableData__clinit() {
     fi
     (( HtmlTableData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HtmlTableData__sv_instance = HtmlTableData__new_0() ))
+    (( HtmlTableData__sv_instance = jr_p0(HtmlTableData__new_0()) ))
     (( 0 )); return
 }
 functions -M HtmlTableData__clinit 0 0

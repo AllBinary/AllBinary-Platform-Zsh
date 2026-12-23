@@ -26,7 +26,7 @@ functions -M PathData__sget_instance 0 0
 PathData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathData__clinit() ))
-    (( PathData__sv_instance = v ))
+    (( PathData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathData__sset_instance 1 1
@@ -36,7 +36,7 @@ PathData__clinit() {
     fi
     (( PathData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathData__sv_instance = PathData__new_0() ))
+    (( PathData__sv_instance = jr_p0(PathData__new_0()) ))
     (( 0 )); return
 }
 functions -M PathData__clinit 0 0

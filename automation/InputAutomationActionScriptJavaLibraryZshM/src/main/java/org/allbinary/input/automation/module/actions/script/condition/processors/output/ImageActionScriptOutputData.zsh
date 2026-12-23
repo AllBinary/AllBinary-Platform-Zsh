@@ -25,7 +25,7 @@ functions -M ImageActionScriptOutputData__sget_NAME 0 0
 ImageActionScriptOutputData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutputData__clinit() ))
-    (( ImageActionScriptOutputData__sv_NAME = v ))
+    (( ImageActionScriptOutputData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutputData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M ImageActionScriptOutputData__sget_SAVE 0 0
 ImageActionScriptOutputData__sset_SAVE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutputData__clinit() ))
-    (( ImageActionScriptOutputData__sv_SAVE = v ))
+    (( ImageActionScriptOutputData__sv_SAVE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutputData__sset_SAVE 1 1
@@ -51,7 +51,7 @@ functions -M ImageActionScriptOutputData__sget_DISPLAY 0 0
 ImageActionScriptOutputData__sset_DISPLAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutputData__clinit() ))
-    (( ImageActionScriptOutputData__sv_DISPLAY = v ))
+    (( ImageActionScriptOutputData__sv_DISPLAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutputData__sset_DISPLAY 1 1
@@ -64,7 +64,7 @@ functions -M ImageActionScriptOutputData__sget_TYPE 0 0
 ImageActionScriptOutputData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutputData__clinit() ))
-    (( ImageActionScriptOutputData__sv_TYPE = v ))
+    (( ImageActionScriptOutputData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutputData__sset_TYPE 1 1
@@ -77,7 +77,7 @@ functions -M ImageActionScriptOutputData__sget_TYPES 0 0
 ImageActionScriptOutputData__sset_TYPES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutputData__clinit() ))
-    (( ImageActionScriptOutputData__sv_TYPES = v ))
+    (( ImageActionScriptOutputData__sv_TYPES = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutputData__sset_TYPES 1 1
@@ -87,11 +87,11 @@ ImageActionScriptOutputData__clinit() {
     fi
     (( ImageActionScriptOutputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageActionScriptOutputData__sv_NAME = jr_str(jr_lit(jls_69b2cb8c8ca20952)) ))
-    (( ImageActionScriptOutputData__sv_SAVE = jr_str(jr_lit(jls_4792b1d72eb6acb8)) ))
-    (( ImageActionScriptOutputData__sv_DISPLAY = jr_str(jr_lit(jls_f3eff8c7782101dd)) ))
-    (( ImageActionScriptOutputData__sv_TYPE = jr_str(jr_lit(jls_6029f7953ad5c255)) ))
-    (( ImageActionScriptOutputData__sv_TYPES = jr_str(jr_lit(jls_80e688c64acf1d7d)) ))
+    (( ImageActionScriptOutputData__sv_NAME = jr_p0(jr_str(jr_lit(jls_69b2cb8c8ca20952))) ))
+    (( ImageActionScriptOutputData__sv_SAVE = jr_p0(jr_str(jr_lit(jls_4792b1d72eb6acb8))) ))
+    (( ImageActionScriptOutputData__sv_DISPLAY = jr_p0(jr_str(jr_lit(jls_f3eff8c7782101dd))) ))
+    (( ImageActionScriptOutputData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_6029f7953ad5c255))) ))
+    (( ImageActionScriptOutputData__sv_TYPES = jr_p0(jr_str(jr_lit(jls_80e688c64acf1d7d))) ))
     (( 0 )); return
 }
 functions -M ImageActionScriptOutputData__clinit 0 0

@@ -25,7 +25,7 @@ functions -M LastKeyAIVisitorFactory__sget_instance 0 0
 LastKeyAIVisitorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LastKeyAIVisitorFactory__clinit() ))
-    (( LastKeyAIVisitorFactory__sv_instance = v ))
+    (( LastKeyAIVisitorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LastKeyAIVisitorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ LastKeyAIVisitorFactory__clinit() {
     fi
     (( LastKeyAIVisitorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LastKeyAIVisitorFactory__sv_instance = LastKeyAIVisitor__new_0() ))
+    (( LastKeyAIVisitorFactory__sv_instance = jr_p0(LastKeyAIVisitor__new_0()) ))
     (( 0 )); return
 }
 functions -M LastKeyAIVisitorFactory__clinit 0 0

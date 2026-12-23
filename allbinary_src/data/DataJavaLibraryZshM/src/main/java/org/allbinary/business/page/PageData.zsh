@@ -26,7 +26,7 @@ functions -M PageData__sget_instance 0 0
 PageData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PageData__clinit() ))
-    (( PageData__sv_instance = v ))
+    (( PageData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PageData__sset_instance 1 1
@@ -36,7 +36,7 @@ PageData__clinit() {
     fi
     (( PageData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PageData__sv_instance = PageData__new_0() ))
+    (( PageData__sv_instance = jr_p0(PageData__new_0()) ))
     (( 0 )); return
 }
 functions -M PageData__clinit 0 0

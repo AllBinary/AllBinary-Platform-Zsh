@@ -26,7 +26,7 @@ functions -M GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY 0 0
 GeographicMapCellType__sset_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellType__clinit() ))
-    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY = v ))
+    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellType__sset_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY 1 1
@@ -39,7 +39,7 @@ functions -M GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE 0 0
 GeographicMapCellType__sset_NULL_GEOGRAPHIC_MAP_CELL_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellType__clinit() ))
-    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE = v ))
+    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellType__sset_NULL_GEOGRAPHIC_MAP_CELL_TYPE 1 1
@@ -49,8 +49,8 @@ GeographicMapCellType__clinit() {
     fi
     (( GeographicMapCellType__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY = jr_newArray(0) ))
-    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE = GeographicMapCellType__new_2(Integer__sget_MIN_VALUE(), 0) ))
+    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY = jr_p0(jr_newArray(0)) ))
+    (( GeographicMapCellType__sv_NULL_GEOGRAPHIC_MAP_CELL_TYPE = jr_p0(GeographicMapCellType__new_2(Integer__sget_MIN_VALUE(), 0)) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellType__clinit 0 0

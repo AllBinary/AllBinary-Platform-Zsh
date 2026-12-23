@@ -26,7 +26,7 @@ functions -M NumberStringHudFactory__sget_instance 0 0
 NumberStringHudFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NumberStringHudFactory__clinit() ))
-    (( NumberStringHudFactory__sv_instance = v ))
+    (( NumberStringHudFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NumberStringHudFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ NumberStringHudFactory__clinit() {
     fi
     (( NumberStringHudFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NumberStringHudFactory__sv_instance = NullUtil__s_getInstance_0() ))
+    (( NumberStringHudFactory__sv_instance = jr_p0(NullUtil__s_getInstance_0()) ))
     (( 0 )); return
 }
 functions -M NumberStringHudFactory__clinit 0 0

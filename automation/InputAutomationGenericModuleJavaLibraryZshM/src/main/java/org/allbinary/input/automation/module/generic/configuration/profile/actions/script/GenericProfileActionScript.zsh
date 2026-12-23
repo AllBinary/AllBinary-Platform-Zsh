@@ -26,7 +26,7 @@ functions -M GenericProfileActionScript__sget_NAME 0 0
 GenericProfileActionScript__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScript__clinit() ))
-    (( GenericProfileActionScript__sv_NAME = v ))
+    (( GenericProfileActionScript__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScript__sset_NAME 1 1
@@ -36,7 +36,7 @@ GenericProfileActionScript__clinit() {
     fi
     (( GenericProfileActionScript__sinit = 1 ))
     (( DefaultMutableTreeNode__clinit() ))
-    (( GenericProfileActionScript__sv_NAME = jr_str(jr_lit(jls_b70039e725d9fbcb)) ))
+    (( GenericProfileActionScript__sv_NAME = jr_p0(jr_str(jr_lit(jls_b70039e725d9fbcb))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionScript__clinit 0 0
@@ -55,7 +55,7 @@ GenericProfileActionScript__initFields() {
 functions -M GenericProfileActionScript__initFields 1 1
 GenericProfileActionScript__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_genericProfileActionJPanel=${2/#$jMIN/$jMINX} p_node=${3/#$jMIN/$jMINX}
-    local -i l_genericProfileActionJPanel=0 l_node=0 l_actionScriptNode=0 l_nodeList=0 l_index=0 jfirst_N71792=0 l_actionConditionNode=0
+    local -i l_genericProfileActionJPanel=0 l_node=0 l_actionScriptNode=0 l_nodeList=0 l_index=0 jfirst_N71792=0 jrl_N71792=0 l_actionConditionNode=0
     (( l_genericProfileActionJPanel = p_genericProfileActionJPanel ))
     (( l_node = p_node ))
     (( DefaultMutableTreeNode__init_1(this, GenericProfileActionScript__uget_NAME(this)) ))
@@ -79,7 +79,9 @@ GenericProfileActionScript__init_2() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71792 = 1 ))
+        (( jrl_N71792 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71792) ))
             if (( (!jfirst_N71792) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -100,6 +102,7 @@ GenericProfileActionScript__init_2() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71792) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -222,7 +225,7 @@ GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xB
 functions -M GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList 2 2
 GenericProfileActionScript__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_vector=0 l_size=0 l_index=0 jfirst_N73122=0 l_profileActionConditionInterface=0
+    local -i l_document=0 l_node=0 l_vector=0 l_size=0 l_index=0 jfirst_N73122=0 jrl_N73122=0 l_profileActionConditionInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfileActionData__sget_SCRIPT()) ))
     if (( (jexc != 0) )); then
@@ -238,7 +241,9 @@ GenericProfileActionScript__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73122 = 1 ))
+    (( jrl_N73122 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73122) ))
         if (( (!jfirst_N73122) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -255,6 +260,7 @@ GenericProfileActionScript__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73122) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

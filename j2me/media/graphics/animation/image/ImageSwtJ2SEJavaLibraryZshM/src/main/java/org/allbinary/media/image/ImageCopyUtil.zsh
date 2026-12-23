@@ -26,7 +26,7 @@ functions -M ImageCopyUtil__sget_instance 0 0
 ImageCopyUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCopyUtil__clinit() ))
-    (( ImageCopyUtil__sv_instance = v ))
+    (( ImageCopyUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCopyUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageCopyUtil__clinit() {
     fi
     (( ImageCopyUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageCopyUtil__sv_instance = ImageCopyUtil__new_0() ))
+    (( ImageCopyUtil__sv_instance = jr_p0(ImageCopyUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCopyUtil__clinit 0 0
@@ -523,7 +523,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
 functions -M ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean 5 5
 ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_canvasScale=${3/#$jMIN/$jMINX} p_resize=${4/#$jMIN/$jMINX}
-    local -i l_originalImage=0 l_canvasScale=0 l_resize=0 l_newWidth=0 l_newHeight=0 l_image=0 l_originalImageData=0 l_mutableImage2=0 l_halfWidthDelta=0 l_halfHeightDelta=0 l_originalPixelArray=0 l_newPixelArray=0 l_width=0 l_height=0 l_i=0 jfirst_N93867=0 l_index=0 jfirst_N94052=0 l_index2=0 jfirst_N94060=0 l_originalImmutableImage=0 jfirst_N92487=0 jfirst_N92672=0 jfirst_N92680=0
+    local -i l_originalImage=0 l_canvasScale=0 l_resize=0 l_newWidth=0 l_newHeight=0 l_image=0 l_originalImageData=0 l_mutableImage2=0 l_halfWidthDelta=0 l_halfHeightDelta=0 l_originalPixelArray=0 l_newPixelArray=0 l_width=0 l_height=0 l_i=0 jfirst_N93867=0 jrl_N93867=0 l_index=0 jfirst_N94052=0 jrl_N94052=0 l_index2=0 jfirst_N94060=0 jrl_N94060=0 l_originalImmutableImage=0 jfirst_N92487=0 jrl_N92487=0 jfirst_N92672=0 jrl_N92672=0 jfirst_N92680=0 jrl_N92680=0
     (( l_originalImage = p_originalImage ))
     (( l_canvasScale = p_canvasScale ))
     (( l_resize = p_resize ))
@@ -588,7 +588,9 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
         fi
         (( l_i = 0 ))
         (( jfirst_N93867 = 1 ))
+        (( jrl_N93867 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N93867) ))
             if (( (!jfirst_N93867) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -601,12 +603,15 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N93867) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = l_halfWidthDelta ))
         (( jfirst_N94052 = 1 ))
+        (( jrl_N94052 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N94052) ))
             if (( (!jfirst_N94052) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -616,7 +621,9 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             fi
             (( l_index2 = l_halfHeightDelta ))
             (( jfirst_N94060 = 1 ))
+            (( jrl_N94060 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N94060) ))
                 if (( (!jfirst_N94060) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
@@ -629,10 +636,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N94060) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N94052) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -675,7 +684,9 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
         fi
         (( l_i = 0 ))
         (( jfirst_N92487 = 1 ))
+        (( jrl_N92487 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N92487) ))
             if (( (!jfirst_N92487) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -688,12 +699,15 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N92487) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = l_halfWidthDelta ))
         (( jfirst_N92672 = 1 ))
+        (( jrl_N92672 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N92672) ))
             if (( (!jfirst_N92672) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -703,7 +717,9 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             fi
             (( l_index2 = l_halfHeightDelta ))
             (( jfirst_N92680 = 1 ))
+            (( jrl_N92680 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N92680) ))
                 if (( (!jfirst_N92680) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
@@ -716,10 +732,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N92680) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N92672) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

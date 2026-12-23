@@ -26,7 +26,7 @@ functions -M SoundStrings__sget_instance 0 0
 SoundStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SoundStrings__clinit() ))
-    (( SoundStrings__sv_instance = v ))
+    (( SoundStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SoundStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ SoundStrings__clinit() {
     fi
     (( SoundStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( SoundStrings__sv_instance = SoundStrings__new_0() ))
+    (( SoundStrings__sv_instance = jr_p0(SoundStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M SoundStrings__clinit 0 0

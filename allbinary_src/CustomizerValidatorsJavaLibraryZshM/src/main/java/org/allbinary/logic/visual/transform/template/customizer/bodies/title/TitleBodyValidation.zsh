@@ -79,7 +79,7 @@ TitleBodyValidation__new_0() {
 functions -M TitleBodyValidation__new_0 0 0
 TitleBodyValidation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N72009=0 l_aBodyNode=0 l_aBodyValueNode=0 l_titleNode=0
+    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N72009=0 jrl_N72009=0 l_aBodyNode=0 l_aBodyValueNode=0 l_titleNode=0
     (( l_document = p_document ))
     (( Validation__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -100,7 +100,9 @@ TitleBodyValidation__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72009 = 1 ))
+    (( jrl_N72009 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72009) ))
         if (( (!jfirst_N72009) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -139,6 +141,7 @@ TitleBodyValidation__init_1() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N72009) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

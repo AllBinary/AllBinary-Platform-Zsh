@@ -26,7 +26,7 @@ functions -M TouchScreenFactory__sget_SINGLETON 0 0
 TouchScreenFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchScreenFactory__clinit() ))
-    (( TouchScreenFactory__sv_SINGLETON = v ))
+    (( TouchScreenFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchScreenFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ TouchScreenFactory__clinit() {
     fi
     (( TouchScreenFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TouchScreenFactory__sv_SINGLETON = TouchScreenFactory__new_0() ))
+    (( TouchScreenFactory__sv_SINGLETON = jr_p0(TouchScreenFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchScreenFactory__clinit 0 0

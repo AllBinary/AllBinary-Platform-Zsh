@@ -25,7 +25,7 @@ functions -M TiledLayerUtil__sget_instance 0 0
 TiledLayerUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TiledLayerUtil__clinit() ))
-    (( TiledLayerUtil__sv_instance = v ))
+    (( TiledLayerUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TiledLayerUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ TiledLayerUtil__clinit() {
     fi
     (( TiledLayerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TiledLayerUtil__sv_instance = TiledLayerUtil__new_0() ))
+    (( TiledLayerUtil__sv_instance = jr_p0(TiledLayerUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TiledLayerUtil__clinit 0 0

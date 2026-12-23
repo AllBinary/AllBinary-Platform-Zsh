@@ -24,7 +24,7 @@ functions -M AttackSound__sget_soundInterface 0 0
 AttackSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AttackSound__clinit() ))
-    (( AttackSound__sv_soundInterface = v ))
+    (( AttackSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M AttackSound__sset_soundInterface 1 1
@@ -34,7 +34,7 @@ AttackSound__clinit() {
     fi
     (( AttackSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( AttackSound__sv_soundInterface = AttackSound__new_0() ))
+    (( AttackSound__sv_soundInterface = jr_p0(AttackSound__new_0()) ))
     (( 0 )); return
 }
 functions -M AttackSound__clinit 0 0

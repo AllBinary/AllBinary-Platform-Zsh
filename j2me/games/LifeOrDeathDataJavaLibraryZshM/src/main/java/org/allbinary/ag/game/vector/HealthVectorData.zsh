@@ -25,7 +25,7 @@ functions -M HealthVectorData__sget_points 0 0
 HealthVectorData__sset_points() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HealthVectorData__clinit() ))
-    (( HealthVectorData__sv_points = v ))
+    (( HealthVectorData__sv_points = jr_p0(v) ))
     (( v )); return
 }
 functions -M HealthVectorData__sset_points 1 1
@@ -35,7 +35,7 @@ HealthVectorData__clinit() {
     fi
     (( HealthVectorData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HealthVectorData__sv_points = jr_arrayOfN(1, jr_arrayOfN(21, jr_arrayOfN(2, 2, 1), jr_arrayOfN(2, 3, 2), jr_arrayOfN(2, 3, 2), jr_arrayOfN(2, 4, 1), jr_arrayOfN(2, 4, 1), jr_arrayOfN(2, 5, 1), jr_arrayOfN(2, 5, 1), jr_arrayOfN(2, 6, 2), jr_arrayOfN(2, 6, 2), jr_arrayOfN(2, 6, 3), jr_arrayOfN(2, 6, 3), jr_arrayOfN(2, 3, 6), jr_arrayOfN(2, 3, 6), jr_arrayOfN(2, 0, 3), jr_arrayOfN(2, 0, 3), jr_arrayOfN(2, 0, 2), jr_arrayOfN(2, 0, 2), jr_arrayOfN(2, 1, 1), jr_arrayOfN(2, 1, 1), jr_arrayOfN(2, 2, 1), jr_arrayOfN(2, 1000, 1000))) ))
+    (( HealthVectorData__sv_points = jr_p0(jr_arrayOfN(1, jr_arrayOfN(21, jr_arrayOfN(2, 2, 1), jr_arrayOfN(2, 3, 2), jr_arrayOfN(2, 3, 2), jr_arrayOfN(2, 4, 1), jr_arrayOfN(2, 4, 1), jr_arrayOfN(2, 5, 1), jr_arrayOfN(2, 5, 1), jr_arrayOfN(2, 6, 2), jr_arrayOfN(2, 6, 2), jr_arrayOfN(2, 6, 3), jr_arrayOfN(2, 6, 3), jr_arrayOfN(2, 3, 6), jr_arrayOfN(2, 3, 6), jr_arrayOfN(2, 0, 3), jr_arrayOfN(2, 0, 3), jr_arrayOfN(2, 0, 2), jr_arrayOfN(2, 0, 2), jr_arrayOfN(2, 1, 1), jr_arrayOfN(2, 1, 1), jr_arrayOfN(2, 2, 1), jr_arrayOfN(2, 1000, 1000)))) ))
     (( 0 )); return
 }
 functions -M HealthVectorData__clinit 0 0

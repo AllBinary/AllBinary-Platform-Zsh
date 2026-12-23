@@ -26,7 +26,7 @@ functions -M ColorsData__sget_instance 0 0
 ColorsData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorsData__clinit() ))
-    (( ColorsData__sv_instance = v ))
+    (( ColorsData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorsData__sset_instance 1 1
@@ -36,7 +36,7 @@ ColorsData__clinit() {
     fi
     (( ColorsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorsData__sv_instance = ColorsData__new_0() ))
+    (( ColorsData__sv_instance = jr_p0(ColorsData__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorsData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M StoreRoleFactory__sget_instance 0 0
 StoreRoleFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreRoleFactory__clinit() ))
-    (( StoreRoleFactory__sv_instance = v ))
+    (( StoreRoleFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreRoleFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreRoleFactory__clinit() {
     fi
     (( StoreRoleFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreRoleFactory__sv_instance = StoreRoleFactory__new_0() ))
+    (( StoreRoleFactory__sv_instance = jr_p0(StoreRoleFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreRoleFactory__clinit 0 0

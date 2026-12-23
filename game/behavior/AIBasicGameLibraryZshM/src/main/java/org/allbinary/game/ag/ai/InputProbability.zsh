@@ -26,7 +26,7 @@ functions -M InputProbability__sget_INPUT_PROBABILITY 0 0
 InputProbability__sset_INPUT_PROBABILITY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputProbability__clinit() ))
-    (( InputProbability__sv_INPUT_PROBABILITY = v ))
+    (( InputProbability__sv_INPUT_PROBABILITY = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputProbability__sset_INPUT_PROBABILITY 1 1
@@ -36,7 +36,7 @@ InputProbability__clinit() {
     fi
     (( InputProbability__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
+    (( InputProbability__sv_INPUT_PROBABILITY = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     (( 0 )); return
 }
 functions -M InputProbability__clinit 0 0

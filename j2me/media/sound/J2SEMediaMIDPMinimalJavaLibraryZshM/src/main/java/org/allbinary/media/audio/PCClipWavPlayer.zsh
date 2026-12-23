@@ -271,7 +271,7 @@ PCClipWavPlayer__m_getDuration_0() {
 functions -M PCClipWavPlayer__m_getDuration_0 1 1
 PCClipWavPlayer__m_update_1__pO__xLineEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
-    local -i l_event=0 l_size=0 l_index=0 jfirst_N85932=0 l_listener=0
+    local -i l_event=0 l_size=0 l_index=0 jfirst_N85932=0 jrl_N85932=0 l_listener=0
     (( l_event = p_event ))
     if (( (jt(jm_equals_1__hU(jm_getType_0(l_event), LineEvent_Type__sget_STOP())) && (jexc == 0)) )); then
         (( l_size = jm_size_0(PCClipWavPlayer__uget_listenersList(this)) ))
@@ -280,7 +280,9 @@ PCClipWavPlayer__m_update_1__pO__xLineEvent() {
         fi
         (( l_index = 0 ))
         (( jfirst_N85932 = 1 ))
+        (( jrl_N85932 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N85932) ))
             if (( (!jfirst_N85932) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -297,6 +299,7 @@ PCClipWavPlayer__m_update_1__pO__xLineEvent() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N85932) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

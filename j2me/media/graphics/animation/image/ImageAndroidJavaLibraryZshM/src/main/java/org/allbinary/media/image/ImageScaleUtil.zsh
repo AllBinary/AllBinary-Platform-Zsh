@@ -26,7 +26,7 @@ functions -M ImageScaleUtil__sget_instance 0 0
 ImageScaleUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageScaleUtil__clinit() ))
-    (( ImageScaleUtil__sv_instance = v ))
+    (( ImageScaleUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageScaleUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageScaleUtil__clinit() {
     fi
     (( ImageScaleUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageScaleUtil__sv_instance = ImageScaleUtil__new_0() ))
+    (( ImageScaleUtil__sv_instance = jr_p0(ImageScaleUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageScaleUtil__clinit 0 0
@@ -73,6 +73,15 @@ ImageScaleUtil__initFields() {
     (( 0 )); return
 }
 functions -M ImageScaleUtil__initFields 1 1
+ImageScaleUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageScaleUtil__oset_imageBasicArrayList(this, 0) ))
+    (( ImageScaleUtil__oset_scaledImageBasicArrayList(this, 0) ))
+    (( ImageScaleUtil__oset_scaleXBasicArrayList(this, 0) ))
+    (( ImageScaleUtil__oset_scaleYBasicArrayList(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageScaleUtil__odrop 1 1
 ImageScaleUtil__s_getInstance_0() {
     (( ImageScaleUtil__clinit() ))
     (( ImageScaleUtil__sget_instance() )); return
@@ -158,13 +167,13 @@ ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_index = jm_indexOf_1__hO__xAny(ImageScaleUtil__uget_imageBasicArrayList(this), l_originalImage) ))
+    (( l_index = jr_opop(jr_opush(ImageScaleUtil__uget_imageBasicArrayList(this)) + jm_indexOf_1__hO__xAny(ImageScaleUtil__uget_imageBasicArrayList(this), l_originalImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_alreadyAvailable = 0 ))
     if (( jt(jb((l_index >= 0))) )); then
-        (( l_scaleX2Float = jm_get_1__hI__xint(ImageScaleUtil__uget_scaleXBasicArrayList(this), l_index) ))
+        (( l_scaleX2Float = jr_opop(jr_opush(ImageScaleUtil__uget_scaleXBasicArrayList(this)) + jm_get_1__hI__xint(ImageScaleUtil__uget_scaleXBasicArrayList(this), l_index)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -172,7 +181,7 @@ ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean()
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_scaleY2Float = jm_get_1__hI__xint(ImageScaleUtil__uget_scaleYBasicArrayList(this), l_index) ))
+        (( l_scaleY2Float = jr_opop(jr_opush(ImageScaleUtil__uget_scaleYBasicArrayList(this)) + jm_get_1__hI__xint(ImageScaleUtil__uget_scaleYBasicArrayList(this), l_index)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -185,25 +194,25 @@ ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean()
         fi
     fi
     if (( jt(l_alreadyAvailable) )); then
-        (( jm_get_1__hI__xint(ImageScaleUtil__uget_scaledImageBasicArrayList(this), l_index) )); return
+        (( jr_opop(jr_opush(ImageScaleUtil__uget_scaledImageBasicArrayList(this)) + jm_get_1__hI__xint(ImageScaleUtil__uget_scaledImageBasicArrayList(this), l_index)) )); return
     else
         (( l_scaledImage = jm_getScaledImage_7__hOODDIIZ__xImageCache_Image_float_float_int_int_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_width, l_height, l_cached) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(ImageScaleUtil__uget_imageBasicArrayList(this), l_originalImage) ))
+        (( jr_opop(jr_opush(ImageScaleUtil__uget_imageBasicArrayList(this)) + jm_add_1__hO__xAny(ImageScaleUtil__uget_imageBasicArrayList(this), l_originalImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(ImageScaleUtil__uget_scaledImageBasicArrayList(this), l_scaledImage) ))
+        (( jr_opop(jr_opush(ImageScaleUtil__uget_scaledImageBasicArrayList(this)) + jm_add_1__hO__xAny(ImageScaleUtil__uget_scaledImageBasicArrayList(this), l_scaledImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(ImageScaleUtil__uget_scaleXBasicArrayList(this), Float__s_valueOf_1__hD(l_scaleX)) ))
+        (( jr_opop(jr_opush(ImageScaleUtil__uget_scaleXBasicArrayList(this)) + jm_add_1__hO__xAny(ImageScaleUtil__uget_scaleXBasicArrayList(this), Float__s_valueOf_1__hD(l_scaleX))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(ImageScaleUtil__uget_scaleYBasicArrayList(this), Float__s_valueOf_1__hD(l_scaleY)) ))
+        (( jr_opop(jr_opush(ImageScaleUtil__uget_scaleYBasicArrayList(this)) + jm_add_1__hO__xAny(ImageScaleUtil__uget_scaleYBasicArrayList(this), Float__s_valueOf_1__hD(l_scaleY))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

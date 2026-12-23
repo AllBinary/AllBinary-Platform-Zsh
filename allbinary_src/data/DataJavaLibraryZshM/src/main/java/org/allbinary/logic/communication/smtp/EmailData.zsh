@@ -25,7 +25,7 @@ functions -M EmailData__sget_SERVER 0 0
 EmailData__sset_SERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_SERVER = v ))
+    (( EmailData__sv_SERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_SERVER 1 1
@@ -38,7 +38,7 @@ functions -M EmailData__sget_NAME 0 0
 EmailData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_NAME = v ))
+    (( EmailData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_NAME 1 1
@@ -51,7 +51,7 @@ functions -M EmailData__sget_FROM 0 0
 EmailData__sset_FROM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_FROM = v ))
+    (( EmailData__sv_FROM = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_FROM 1 1
@@ -64,7 +64,7 @@ functions -M EmailData__sget_TO 0 0
 EmailData__sset_TO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_TO = v ))
+    (( EmailData__sv_TO = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_TO 1 1
@@ -77,7 +77,7 @@ functions -M EmailData__sget_CC 0 0
 EmailData__sset_CC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_CC = v ))
+    (( EmailData__sv_CC = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_CC 1 1
@@ -90,7 +90,7 @@ functions -M EmailData__sget_BCC 0 0
 EmailData__sset_BCC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_BCC = v ))
+    (( EmailData__sv_BCC = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_BCC 1 1
@@ -103,7 +103,7 @@ functions -M EmailData__sget_SUBJECT 0 0
 EmailData__sset_SUBJECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_SUBJECT = v ))
+    (( EmailData__sv_SUBJECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_SUBJECT 1 1
@@ -116,7 +116,7 @@ functions -M EmailData__sget_CONTENT 0 0
 EmailData__sset_CONTENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailData__clinit() ))
-    (( EmailData__sv_CONTENT = v ))
+    (( EmailData__sv_CONTENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailData__sset_CONTENT 1 1
@@ -126,14 +126,14 @@ EmailData__clinit() {
     fi
     (( EmailData__sinit = 1 ))
     (( Object__clinit() ))
-    (( EmailData__sv_SERVER = jr_str(jr_lit(jls_db4a813d29d5be33)) ))
-    (( EmailData__sv_NAME = jr_str(jr_lit(jls_68e3375c85fc0a1a)) ))
-    (( EmailData__sv_FROM = jr_str(jr_lit(jls_7348c97bff4fbbcc)) ))
-    (( EmailData__sv_TO = jr_str(jr_lit(jls_9f036a0e6bf9eafc)) ))
-    (( EmailData__sv_CC = jr_str(jr_lit(jls_73b35d224ee6ca02)) ))
-    (( EmailData__sv_BCC = jr_str(jr_lit(jls_c152a9121f8cb177)) ))
-    (( EmailData__sv_SUBJECT = jr_str(jr_lit(jls_2e63c97bf4c90669)) ))
-    (( EmailData__sv_CONTENT = jr_str(jr_lit(jls_b70338bcfcdbc384)) ))
+    (( EmailData__sv_SERVER = jr_p0(jr_str(jr_lit(jls_db4a813d29d5be33))) ))
+    (( EmailData__sv_NAME = jr_p0(jr_str(jr_lit(jls_68e3375c85fc0a1a))) ))
+    (( EmailData__sv_FROM = jr_p0(jr_str(jr_lit(jls_7348c97bff4fbbcc))) ))
+    (( EmailData__sv_TO = jr_p0(jr_str(jr_lit(jls_9f036a0e6bf9eafc))) ))
+    (( EmailData__sv_CC = jr_p0(jr_str(jr_lit(jls_73b35d224ee6ca02))) ))
+    (( EmailData__sv_BCC = jr_p0(jr_str(jr_lit(jls_c152a9121f8cb177))) ))
+    (( EmailData__sv_SUBJECT = jr_p0(jr_str(jr_lit(jls_2e63c97bf4c90669))) ))
+    (( EmailData__sv_CONTENT = jr_p0(jr_str(jr_lit(jls_b70338bcfcdbc384))) ))
     (( 0 )); return
 }
 functions -M EmailData__clinit 0 0

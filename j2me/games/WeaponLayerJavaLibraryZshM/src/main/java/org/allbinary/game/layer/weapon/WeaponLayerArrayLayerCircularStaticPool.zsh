@@ -26,7 +26,7 @@ functions -M WeaponLayerArrayLayerCircularStaticPool__sget_instance 0 0
 WeaponLayerArrayLayerCircularStaticPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeaponLayerArrayLayerCircularStaticPool__clinit() ))
-    (( WeaponLayerArrayLayerCircularStaticPool__sv_instance = v ))
+    (( WeaponLayerArrayLayerCircularStaticPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeaponLayerArrayLayerCircularStaticPool__sset_instance 1 1
@@ -36,7 +36,7 @@ WeaponLayerArrayLayerCircularStaticPool__clinit() {
     fi
     (( WeaponLayerArrayLayerCircularStaticPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( WeaponLayerArrayLayerCircularStaticPool__sv_instance = WeaponLayerArrayLayerCircularStaticPool__new_0() ))
+    (( WeaponLayerArrayLayerCircularStaticPool__sv_instance = jr_p0(WeaponLayerArrayLayerCircularStaticPool__new_0()) ))
     (( 0 )); return
 }
 functions -M WeaponLayerArrayLayerCircularStaticPool__clinit 0 0
@@ -93,10 +93,12 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
 functions -M WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 0 0
 WeaponLayerArrayLayerCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N72173=0
+    local -i l_index=0 jfirst_N72173=0 jrl_N72173=0
     (( l_index = 0 ))
     (( jfirst_N72173 = 1 ))
+    (( jrl_N72173 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72173) ))
         if (( (!jfirst_N72173) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -117,6 +119,7 @@ WeaponLayerArrayLayerCircularStaticPool__m_init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72173) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

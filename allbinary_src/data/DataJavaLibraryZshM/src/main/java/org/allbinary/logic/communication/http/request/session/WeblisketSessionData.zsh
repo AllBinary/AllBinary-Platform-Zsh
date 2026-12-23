@@ -25,7 +25,7 @@ functions -M WeblisketSessionData__sget_INVALIDATESESSION 0 0
 WeblisketSessionData__sset_INVALIDATESESSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_INVALIDATESESSION = v ))
+    (( WeblisketSessionData__sv_INVALIDATESESSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_INVALIDATESESSION 1 1
@@ -38,7 +38,7 @@ functions -M WeblisketSessionData__sget_ATTEMPTS 0 0
 WeblisketSessionData__sset_ATTEMPTS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_ATTEMPTS = v ))
+    (( WeblisketSessionData__sv_ATTEMPTS = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_ATTEMPTS 1 1
@@ -51,7 +51,7 @@ functions -M WeblisketSessionData__sget_TIMEOUT 0 0
 WeblisketSessionData__sset_TIMEOUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_TIMEOUT = v ))
+    (( WeblisketSessionData__sv_TIMEOUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_TIMEOUT 1 1
@@ -64,7 +64,7 @@ functions -M WeblisketSessionData__sget_REMOVABLEUSERNAME 0 0
 WeblisketSessionData__sset_REMOVABLEUSERNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_REMOVABLEUSERNAME = v ))
+    (( WeblisketSessionData__sv_REMOVABLEUSERNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_REMOVABLEUSERNAME 1 1
@@ -77,7 +77,7 @@ functions -M WeblisketSessionData__sget_REMOVABLEPASSWORD 0 0
 WeblisketSessionData__sset_REMOVABLEPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_REMOVABLEPASSWORD = v ))
+    (( WeblisketSessionData__sv_REMOVABLEPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_REMOVABLEPASSWORD 1 1
@@ -90,7 +90,7 @@ functions -M WeblisketSessionData__sget_REMOVABLENEWPASSWORD 0 0
 WeblisketSessionData__sset_REMOVABLENEWPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_REMOVABLENEWPASSWORD = v ))
+    (( WeblisketSessionData__sv_REMOVABLENEWPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_REMOVABLENEWPASSWORD 1 1
@@ -103,7 +103,7 @@ functions -M WeblisketSessionData__sget_REMOVABLEREENTERNEWPASSWORD 0 0
 WeblisketSessionData__sset_REMOVABLEREENTERNEWPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = v ))
+    (( WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_REMOVABLEREENTERNEWPASSWORD 1 1
@@ -116,7 +116,7 @@ functions -M WeblisketSessionData__sget_AUTHENTICATED 0 0
 WeblisketSessionData__sset_AUTHENTICATED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketSessionData__clinit() ))
-    (( WeblisketSessionData__sv_AUTHENTICATED = v ))
+    (( WeblisketSessionData__sv_AUTHENTICATED = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketSessionData__sset_AUTHENTICATED 1 1
@@ -126,14 +126,14 @@ WeblisketSessionData__clinit() {
     fi
     (( WeblisketSessionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( WeblisketSessionData__sv_INVALIDATESESSION = jr_str(jr_lit(jls_c264f9adabb95788)) ))
-    (( WeblisketSessionData__sv_ATTEMPTS = jr_str(jr_lit(jls_fbb128dea51fa977)) ))
-    (( WeblisketSessionData__sv_TIMEOUT = jr_str(jr_lit(jls_aa8dda00f246b981)) ))
-    (( WeblisketSessionData__sv_REMOVABLEUSERNAME = jr_str(jr_lit(jls_97f076983737693b)) ))
-    (( WeblisketSessionData__sv_REMOVABLEPASSWORD = jr_str(jr_lit(jls_55dfc6495a2057e9)) ))
-    (( WeblisketSessionData__sv_REMOVABLENEWPASSWORD = jr_str(jr_lit(jls_e99fb2f3754bd549)) ))
-    (( WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = jr_str(jr_lit(jls_3f6c23442909b7ea)) ))
-    (( WeblisketSessionData__sv_AUTHENTICATED = jr_str(jr_lit(jls_023f051115b47bbd)) ))
+    (( WeblisketSessionData__sv_INVALIDATESESSION = jr_p0(jr_str(jr_lit(jls_c264f9adabb95788))) ))
+    (( WeblisketSessionData__sv_ATTEMPTS = jr_p0(jr_str(jr_lit(jls_fbb128dea51fa977))) ))
+    (( WeblisketSessionData__sv_TIMEOUT = jr_p0(jr_str(jr_lit(jls_aa8dda00f246b981))) ))
+    (( WeblisketSessionData__sv_REMOVABLEUSERNAME = jr_p0(jr_str(jr_lit(jls_97f076983737693b))) ))
+    (( WeblisketSessionData__sv_REMOVABLEPASSWORD = jr_p0(jr_str(jr_lit(jls_55dfc6495a2057e9))) ))
+    (( WeblisketSessionData__sv_REMOVABLENEWPASSWORD = jr_p0(jr_str(jr_lit(jls_e99fb2f3754bd549))) ))
+    (( WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = jr_p0(jr_str(jr_lit(jls_3f6c23442909b7ea))) ))
+    (( WeblisketSessionData__sv_AUTHENTICATED = jr_p0(jr_str(jr_lit(jls_023f051115b47bbd))) ))
     (( 0 )); return
 }
 functions -M WeblisketSessionData__clinit 0 0

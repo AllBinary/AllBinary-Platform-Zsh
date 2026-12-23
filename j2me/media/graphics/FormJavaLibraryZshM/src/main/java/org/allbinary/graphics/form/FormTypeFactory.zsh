@@ -26,7 +26,7 @@ functions -M FormTypeFactory__sget_instance 0 0
 FormTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FormTypeFactory__clinit() ))
-    (( FormTypeFactory__sv_instance = v ))
+    (( FormTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FormTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ FormTypeFactory__clinit() {
     fi
     (( FormTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( FormTypeFactory__sv_instance = FormTypeFactory__new_0() ))
+    (( FormTypeFactory__sv_instance = jr_p0(FormTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M FormTypeFactory__clinit 0 0

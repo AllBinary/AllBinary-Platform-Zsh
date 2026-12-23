@@ -68,7 +68,7 @@ CategoryView__m_getCategoryInterface_0() {
 functions -M CategoryView__m_getCategoryInterface_0 1 1
 CategoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_childCategoryVector=0 l_size=0 l_i=0 jfirst_N71171=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0 l_isImpl=0 l_childCategoryNode=0
+    local -i l_document=0 l_node=0 l_childCategoryVector=0 l_size=0 l_i=0 jfirst_N71171=0 jrl_N71171=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0 l_isImpl=0 l_childCategoryNode=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -92,7 +92,9 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_i = 0 ))
     (( jfirst_N71171 = 1 ))
+    (( jrl_N71171 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71171) ))
         if (( (!jfirst_N71171) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -136,6 +138,7 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71171) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

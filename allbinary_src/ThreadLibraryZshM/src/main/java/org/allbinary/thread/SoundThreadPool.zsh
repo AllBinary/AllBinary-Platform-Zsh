@@ -25,7 +25,7 @@ functions -M SoundThreadPool__sget_instance 0 0
 SoundThreadPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SoundThreadPool__clinit() ))
-    (( SoundThreadPool__sv_instance = v ))
+    (( SoundThreadPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SoundThreadPool__sset_instance 1 1
@@ -35,7 +35,7 @@ SoundThreadPool__clinit() {
     fi
     (( SoundThreadPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( SoundThreadPool__sv_instance = ThreadPool__new_3(jr_str(jr_lit(jls_34ae315a1e5c44ce)), 1, ThreadPool__sget_NORMAL_PRIORITY()) ))
+    (( SoundThreadPool__sv_instance = jr_p0(ThreadPool__new_3(jr_str(jr_lit(jls_34ae315a1e5c44ce)), 1, ThreadPool__sget_NORMAL_PRIORITY())) ))
     (( 0 )); return
 }
 functions -M SoundThreadPool__clinit 0 0

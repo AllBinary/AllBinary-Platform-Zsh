@@ -300,7 +300,7 @@ StreetAddressesEntity__m_getLastId_0() {
 functions -M StreetAddressesEntity__m_getLastId_0 1 1
 StreetAddressesEntity__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_streetAddressVector=0 l_keyAndValue=0 l_addressList=0 l_size=0 l_index=0 jfirst_N77360=0 l_addressHashMap=0 l_streetAddress=0 l_e=0
+    local -i l_streetAddressVector=0 l_keyAndValue=0 l_addressList=0 l_size=0 l_index=0 jfirst_N77360=0 jrl_N77360=0 l_addressHashMap=0 l_streetAddress=0 l_e=0
     while true; do
         (( l_streetAddressVector = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
@@ -324,7 +324,9 @@ StreetAddressesEntity__m_get_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N77360 = 1 ))
+        (( jrl_N77360 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77360) ))
             if (( (!jfirst_N77360) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -347,6 +349,7 @@ StreetAddressesEntity__m_get_0() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N77360) ))
         if (( (jexc != 0) )); then
             break
         fi

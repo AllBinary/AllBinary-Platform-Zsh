@@ -26,7 +26,7 @@ functions -M BasicHudFactory__sget_instance 0 0
 BasicHudFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicHudFactory__clinit() ))
-    (( BasicHudFactory__sv_instance = v ))
+    (( BasicHudFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicHudFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicHudFactory__clinit() {
     fi
     (( BasicHudFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicHudFactory__sv_instance = BasicHudFactory__new_0() ))
+    (( BasicHudFactory__sv_instance = jr_p0(BasicHudFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicHudFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M BasicGroupFactory__sget_instance 0 0
 BasicGroupFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupFactory__clinit() ))
-    (( BasicGroupFactory__sv_instance = v ))
+    (( BasicGroupFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicGroupFactory__clinit() {
     fi
     (( BasicGroupFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGroupFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( BasicGroupFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M BasicGroupFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M OpenGLVUtil__sget_instance 0 0
 OpenGLVUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLVUtil__clinit() ))
-    (( OpenGLVUtil__sv_instance = v ))
+    (( OpenGLVUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLVUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ OpenGLVUtil__clinit() {
     fi
     (( OpenGLVUtil__sinit = 1 ))
     (( OpenGLVUtilBase__clinit() ))
-    (( OpenGLVUtil__sv_instance = OpenGLVUtil__new_0() ))
+    (( OpenGLVUtil__sv_instance = jr_p0(OpenGLVUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLVUtil__clinit 0 0

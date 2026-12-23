@@ -26,7 +26,7 @@ functions -M AbeClientInformationData__sget_instance 0 0
 AbeClientInformationData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeClientInformationData__clinit() ))
-    (( AbeClientInformationData__sv_instance = v ))
+    (( AbeClientInformationData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeClientInformationData__sset_instance 1 1
@@ -36,7 +36,7 @@ AbeClientInformationData__clinit() {
     fi
     (( AbeClientInformationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbeClientInformationData__sv_instance = AbeClientInformationData__new_0() ))
+    (( AbeClientInformationData__sv_instance = jr_p0(AbeClientInformationData__new_0()) ))
     (( 0 )); return
 }
 functions -M AbeClientInformationData__clinit 0 0

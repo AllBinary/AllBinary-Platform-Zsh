@@ -26,7 +26,7 @@ functions -M Direction__sget_directionArray 0 0
 Direction__sset_directionArray() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Direction__clinit() ))
-    (( Direction__sv_directionArray = v ))
+    (( Direction__sv_directionArray = jr_p0(v) ))
     (( v )); return
 }
 functions -M Direction__sset_directionArray 1 1
@@ -36,7 +36,7 @@ Direction__clinit() {
     fi
     (( Direction__sinit = 1 ))
     (( Object__clinit() ))
-    (( Direction__sv_directionArray = jr_newArray(13) ))
+    (( Direction__sv_directionArray = jr_p0(jr_newArray(13)) ))
     (( 0 )); return
 }
 functions -M Direction__clinit 0 0

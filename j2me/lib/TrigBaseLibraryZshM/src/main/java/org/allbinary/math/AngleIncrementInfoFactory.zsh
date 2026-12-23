@@ -26,7 +26,7 @@ functions -M AngleIncrementInfoFactory__sget_instance 0 0
 AngleIncrementInfoFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AngleIncrementInfoFactory__clinit() ))
-    (( AngleIncrementInfoFactory__sv_instance = v ))
+    (( AngleIncrementInfoFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AngleIncrementInfoFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AngleIncrementInfoFactory__clinit() {
     fi
     (( AngleIncrementInfoFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AngleIncrementInfoFactory__sv_instance = AngleIncrementInfoFactory__new_0() ))
+    (( AngleIncrementInfoFactory__sv_instance = jr_p0(AngleIncrementInfoFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AngleIncrementInfoFactory__clinit 0 0

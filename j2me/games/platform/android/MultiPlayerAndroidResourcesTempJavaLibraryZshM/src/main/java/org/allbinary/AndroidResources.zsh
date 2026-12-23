@@ -12,7 +12,7 @@ functions -M AndroidResources__sget_instance 0 0
 AndroidResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidResources__clinit() ))
-    (( AndroidResources__sv_instance = v ))
+    (( AndroidResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidResources__sset_instance 1 1
@@ -22,7 +22,7 @@ AndroidResources__clinit() {
     fi
     (( AndroidResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidResources__sv_instance = AndroidResources__new_0() ))
+    (( AndroidResources__sv_instance = jr_p0(AndroidResources__new_0()) ))
     (( 0 )); return
 }
 functions -M AndroidResources__clinit 0 0

@@ -26,7 +26,7 @@ functions -M XslData__sget_instance 0 0
 XslData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( XslData__clinit() ))
-    (( XslData__sv_instance = v ))
+    (( XslData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M XslData__sset_instance 1 1
@@ -36,7 +36,7 @@ XslData__clinit() {
     fi
     (( XslData__sinit = 1 ))
     (( Object__clinit() ))
-    (( XslData__sv_instance = XslData__new_0() ))
+    (( XslData__sv_instance = jr_p0(XslData__new_0()) ))
     (( 0 )); return
 }
 functions -M XslData__clinit 0 0

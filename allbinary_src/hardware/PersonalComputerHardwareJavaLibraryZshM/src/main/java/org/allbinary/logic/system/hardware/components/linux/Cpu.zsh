@@ -132,7 +132,7 @@ Cpu__m_init_1__pS() {
 functions -M Cpu__m_init_1__pS 2 2
 Cpu__m_init_2__pOS__xLineNumberReader_String() {
     local -i this=${1/#$jMIN/$jMINX} p_lineNumberReader=${2/#$jMIN/$jMINX} p_filePath=${3/#$jMIN/$jMINX}
-    local -i l_lineNumberReader=0 l_filePath=0 l_fileReader=0 l_fileVector=0 l_file=0 l_nextLine=0 l_index=0 l_key=0 l_valueIndex=0 l_value=0 jsave_N89547=0
+    local -i l_lineNumberReader=0 l_filePath=0 l_fileReader=0 l_fileVector=0 l_file=0 l_nextLine=0 jrl_N90417=0 l_index=0 l_key=0 l_valueIndex=0 l_value=0 lk_nextLine=0 jsave_N89547=0
     (( l_lineNumberReader = p_lineNumberReader ))
     (( l_filePath = p_filePath ))
     while true; do
@@ -179,7 +179,9 @@ Cpu__m_init_2__pOS__xLineNumberReader_String() {
             if (( (jexc != 0) )); then
                 break
             fi
+            (( jrl_N90417 = jr_rdepth() ))
             while (( jt(jb((l_nextLine != 0))) )); do
+                (( jr_rnext(jrl_N90417) ))
                 (( l_index = String__m_indexOfChar_1(l_nextLine, 58) ))
                 if (( (jexc != 0) )); then
                     break
@@ -259,11 +261,13 @@ Cpu__m_init_2__pOS__xLineNumberReader_String() {
                         break
                     fi
                 fi
-                (( l_nextLine = jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine) ))
+                (( l_nextLine = jr_lkeep(jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine), jrl_N90417, jrl_N90417, l_nextLine, lk_nextLine) ))
+                (( lk_nextLine = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N90417) ))
             if (( (jexc != 0) )); then
                 break
             fi

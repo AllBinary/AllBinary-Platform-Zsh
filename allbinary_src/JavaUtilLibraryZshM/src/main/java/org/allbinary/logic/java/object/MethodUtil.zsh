@@ -53,7 +53,7 @@ MethodUtil__new_0() {
 functions -M MethodUtil__new_0 0 0
 MethodUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_method=0 l_index=0 jfirst_N67195=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_method=0 l_index=0 jfirst_N67195=0 jrl_N67195=0
     (( MethodUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -75,7 +75,9 @@ MethodUtil__s_viewAll_2__pOS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67195 = 1 ))
+    (( jrl_N67195 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67195) ))
         if (( (!jfirst_N67195) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -112,6 +114,7 @@ MethodUtil__s_viewAll_2__pOS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67195) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

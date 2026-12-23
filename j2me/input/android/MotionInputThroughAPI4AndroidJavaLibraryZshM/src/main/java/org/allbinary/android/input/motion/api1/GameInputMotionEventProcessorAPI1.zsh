@@ -26,7 +26,7 @@ functions -M GameInputMotionEventProcessorAPI1__sget_instance 0 0
 GameInputMotionEventProcessorAPI1__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMotionEventProcessorAPI1__clinit() ))
-    (( GameInputMotionEventProcessorAPI1__sv_instance = v ))
+    (( GameInputMotionEventProcessorAPI1__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMotionEventProcessorAPI1__sset_instance 1 1
@@ -36,7 +36,7 @@ GameInputMotionEventProcessorAPI1__clinit() {
     fi
     (( GameInputMotionEventProcessorAPI1__sinit = 1 ))
     (( BaseGameInputMotionEventProcessor__clinit() ))
-    (( GameInputMotionEventProcessorAPI1__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameInputMotionEventProcessorAPI1__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameInputMotionEventProcessorAPI1__clinit 0 0

@@ -66,7 +66,7 @@ DownloadableItemView__new_1() {
 functions -M DownloadableItemView__new_1 1 1
 DownloadableItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_totalTime=0 l_calendar=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0 l_yearDelta=0 l_monthDelta=0 l_dayDelta=0 l_hourDelta=0 l_minuteDelta=0 l_secondDelta=0 l_keySet=0 l_node=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N73503=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_totalTime=0 l_calendar=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0 l_yearDelta=0 l_monthDelta=0 l_dayDelta=0 l_hourDelta=0 l_minuteDelta=0 l_secondDelta=0 l_keySet=0 l_node=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N73503=0 jrl_N73503=0 l_name=0 l_value=0
     (( l_document = p_document ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(DownloadableItemView__uget_logUtil(this), jgetf_START(DownloadableItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
@@ -186,7 +186,9 @@ DownloadableItemView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73503 = 1 ))
+    (( jrl_N73503 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73503) ))
         if (( (!jfirst_N73503) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -211,6 +213,7 @@ DownloadableItemView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73503) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

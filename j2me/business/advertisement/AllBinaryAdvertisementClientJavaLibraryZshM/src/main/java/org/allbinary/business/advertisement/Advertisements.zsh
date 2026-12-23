@@ -43,6 +43,13 @@ Advertisements__initFields() {
     (( 0 )); return
 }
 functions -M Advertisements__initFields 1 1
+Advertisements__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Advertisements__oset_bannerList(this, 0) ))
+    (( Advertisements__oset_pageList(this, 0) ))
+    (( 0 )); return
+}
+functions -M Advertisements__odrop 1 1
 Advertisements__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -67,8 +74,8 @@ Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) ))
+    if (( (jt(jnot(jr_opop(jr_opush(Advertisements__uget_pageList(this)) + jm_contains_1__hO__xAny(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(Advertisements__uget_pageList(this)) + jm_add_1__hO__xAny(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -81,7 +88,7 @@ functions -M Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface 2
 Advertisements__m_startRandomPage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_random=0 l_advertisementProcessorInterface=0
-    (( l_size = jm_size_0(Advertisements__uget_pageList(this)) ))
+    (( l_size = jr_opop(jr_opush(Advertisements__uget_pageList(this)) + jm_size_0(Advertisements__uget_pageList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +113,7 @@ Advertisements__m_processRandomPage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_random=0 l_advertisementProcessorInterface=0
     if (( (jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && (jexc == 0)) )); then
-        (( l_size = jm_size_0(Advertisements__uget_pageList(this)) ))
+        (( l_size = jr_opop(jr_opush(Advertisements__uget_pageList(this)) + jm_size_0(Advertisements__uget_pageList(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -132,11 +139,13 @@ Advertisements__m_processRandomPage_0() {
 functions -M Advertisements__m_processRandomPage_0 1 1
 Advertisements__m_stopAllPage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67639=0 l_advertisementProcessorInterface=0
-    (( l_index = jm_size_0(Advertisements__uget_pageList(this)) ))
-    (( jfirst_N67639 = 1 ))
+    local -i l_index=0 jfirst_N67644=0 jrl_N67644=0 l_advertisementProcessorInterface=0
+    (( l_index = jr_opop(jr_opush(Advertisements__uget_pageList(this)) + jm_size_0(Advertisements__uget_pageList(this))) ))
+    (( jfirst_N67644 = 1 ))
+    (( jrl_N67644 = jr_rdepth() ))
     while true; do
-        (( jfirst_N67639 = 0 ))
+        (( jr_rnext(jrl_N67644) ))
+        (( jfirst_N67644 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -149,6 +158,7 @@ Advertisements__m_stopAllPage_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67644) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -159,8 +169,8 @@ Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) ))
+    if (( (jt(jnot(jr_opop(jr_opush(Advertisements__uget_bannerList(this)) + jm_contains_1__hO__xAny(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(Advertisements__uget_bannerList(this)) + jm_add_1__hO__xAny(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -172,11 +182,13 @@ Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface() {
 functions -M Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface 2 2
 Advertisements__m_startAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N68007=0 l_advertisementProcessorInterface=0
-    (( l_index = jm_size_0(Advertisements__uget_bannerList(this)) ))
-    (( jfirst_N68007 = 1 ))
+    local -i l_index=0 jfirst_N68015=0 jrl_N68015=0 l_advertisementProcessorInterface=0
+    (( l_index = jr_opop(jr_opush(Advertisements__uget_bannerList(this)) + jm_size_0(Advertisements__uget_bannerList(this))) ))
+    (( jfirst_N68015 = 1 ))
+    (( jrl_N68015 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68007 = 0 ))
+        (( jr_rnext(jrl_N68015) ))
+        (( jfirst_N68015 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -189,6 +201,7 @@ Advertisements__m_startAll_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68015) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -197,11 +210,13 @@ Advertisements__m_startAll_0() {
 functions -M Advertisements__m_startAll_0 1 1
 Advertisements__m_stopAllBanner_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N68230=0 l_advertisementProcessorInterface=0
-    (( l_index = jm_size_0(Advertisements__uget_bannerList(this)) ))
-    (( jfirst_N68230 = 1 ))
+    local -i l_index=0 jfirst_N68239=0 jrl_N68239=0 l_advertisementProcessorInterface=0
+    (( l_index = jr_opop(jr_opush(Advertisements__uget_bannerList(this)) + jm_size_0(Advertisements__uget_bannerList(this))) ))
+    (( jfirst_N68239 = 1 ))
+    (( jrl_N68239 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68230 = 0 ))
+        (( jr_rnext(jrl_N68239) ))
+        (( jfirst_N68239 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -214,6 +229,7 @@ Advertisements__m_stopAllBanner_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68239) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

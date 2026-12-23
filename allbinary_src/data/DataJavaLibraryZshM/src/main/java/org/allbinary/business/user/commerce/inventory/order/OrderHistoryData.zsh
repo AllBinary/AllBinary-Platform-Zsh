@@ -38,7 +38,7 @@ functions -M OrderHistoryData__sget_DATEDELTA 0 0
 OrderHistoryData__sset_DATEDELTA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_DATEDELTA = v ))
+    (( OrderHistoryData__sv_DATEDELTA = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_DATEDELTA 1 1
@@ -51,7 +51,7 @@ functions -M OrderHistoryData__sget_DATETYPE 0 0
 OrderHistoryData__sset_DATETYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_DATETYPE = v ))
+    (( OrderHistoryData__sv_DATETYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_DATETYPE 1 1
@@ -64,7 +64,7 @@ functions -M OrderHistoryData__sget_TYPELONG 0 0
 OrderHistoryData__sset_TYPELONG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TYPELONG = v ))
+    (( OrderHistoryData__sv_TYPELONG = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TYPELONG 1 1
@@ -77,7 +77,7 @@ functions -M OrderHistoryData__sget_TYPECAESAR 0 0
 OrderHistoryData__sset_TYPECAESAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TYPECAESAR = v ))
+    (( OrderHistoryData__sv_TYPECAESAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TYPECAESAR 1 1
@@ -90,7 +90,7 @@ functions -M OrderHistoryData__sget_TODATE 0 0
 OrderHistoryData__sset_TODATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TODATE = v ))
+    (( OrderHistoryData__sv_TODATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TODATE 1 1
@@ -103,7 +103,7 @@ functions -M OrderHistoryData__sget_FROMHOUR 0 0
 OrderHistoryData__sset_FROMHOUR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_FROMHOUR = v ))
+    (( OrderHistoryData__sv_FROMHOUR = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_FROMHOUR 1 1
@@ -116,7 +116,7 @@ functions -M OrderHistoryData__sget_FROMDAY 0 0
 OrderHistoryData__sset_FROMDAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_FROMDAY = v ))
+    (( OrderHistoryData__sv_FROMDAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_FROMDAY 1 1
@@ -129,7 +129,7 @@ functions -M OrderHistoryData__sget_FROMMONTH 0 0
 OrderHistoryData__sset_FROMMONTH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_FROMMONTH = v ))
+    (( OrderHistoryData__sv_FROMMONTH = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_FROMMONTH 1 1
@@ -142,7 +142,7 @@ functions -M OrderHistoryData__sget_FROMYEAR 0 0
 OrderHistoryData__sset_FROMYEAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_FROMYEAR = v ))
+    (( OrderHistoryData__sv_FROMYEAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_FROMYEAR 1 1
@@ -155,7 +155,7 @@ functions -M OrderHistoryData__sget_TOHOUR 0 0
 OrderHistoryData__sset_TOHOUR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TOHOUR = v ))
+    (( OrderHistoryData__sv_TOHOUR = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TOHOUR 1 1
@@ -168,7 +168,7 @@ functions -M OrderHistoryData__sget_TODAY 0 0
 OrderHistoryData__sset_TODAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TODAY = v ))
+    (( OrderHistoryData__sv_TODAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TODAY 1 1
@@ -181,7 +181,7 @@ functions -M OrderHistoryData__sget_TOMONTH 0 0
 OrderHistoryData__sset_TOMONTH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TOMONTH = v ))
+    (( OrderHistoryData__sv_TOMONTH = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TOMONTH 1 1
@@ -194,7 +194,7 @@ functions -M OrderHistoryData__sget_TOYEAR 0 0
 OrderHistoryData__sset_TOYEAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TOYEAR = v ))
+    (( OrderHistoryData__sv_TOYEAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TOYEAR 1 1
@@ -207,7 +207,7 @@ functions -M OrderHistoryData__sget_ORDERHISTORY 0 0
 OrderHistoryData__sset_ORDERHISTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_ORDERHISTORY = v ))
+    (( OrderHistoryData__sv_ORDERHISTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_ORDERHISTORY 1 1
@@ -220,7 +220,7 @@ functions -M OrderHistoryData__sget_SHIPPEDDATE 0 0
 OrderHistoryData__sset_SHIPPEDDATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SHIPPEDDATE = v ))
+    (( OrderHistoryData__sv_SHIPPEDDATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SHIPPEDDATE 1 1
@@ -233,7 +233,7 @@ functions -M OrderHistoryData__sget_ORDERDATE 0 0
 OrderHistoryData__sset_ORDERDATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_ORDERDATE = v ))
+    (( OrderHistoryData__sv_ORDERDATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_ORDERDATE 1 1
@@ -246,7 +246,7 @@ functions -M OrderHistoryData__sget_TRANSDATE 0 0
 OrderHistoryData__sset_TRANSDATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TRANSDATE = v ))
+    (( OrderHistoryData__sv_TRANSDATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TRANSDATE 1 1
@@ -259,7 +259,7 @@ functions -M OrderHistoryData__sget_CANCELDATE 0 0
 OrderHistoryData__sset_CANCELDATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELDATE = v ))
+    (( OrderHistoryData__sv_CANCELDATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELDATE 1 1
@@ -272,7 +272,7 @@ functions -M OrderHistoryData__sget_SHIPPEDDATEFORMATTED 0 0
 OrderHistoryData__sset_SHIPPEDDATEFORMATTED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SHIPPEDDATEFORMATTED = v ))
+    (( OrderHistoryData__sv_SHIPPEDDATEFORMATTED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SHIPPEDDATEFORMATTED 1 1
@@ -285,7 +285,7 @@ functions -M OrderHistoryData__sget_ORDERDATEFORMATTED 0 0
 OrderHistoryData__sset_ORDERDATEFORMATTED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_ORDERDATEFORMATTED = v ))
+    (( OrderHistoryData__sv_ORDERDATEFORMATTED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_ORDERDATEFORMATTED 1 1
@@ -298,7 +298,7 @@ functions -M OrderHistoryData__sget_TRANSDATEFORMATTED 0 0
 OrderHistoryData__sset_TRANSDATEFORMATTED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TRANSDATEFORMATTED = v ))
+    (( OrderHistoryData__sv_TRANSDATEFORMATTED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TRANSDATEFORMATTED 1 1
@@ -311,7 +311,7 @@ functions -M OrderHistoryData__sget_CANCELDATEFORMATTED 0 0
 OrderHistoryData__sset_CANCELDATEFORMATTED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELDATEFORMATTED = v ))
+    (( OrderHistoryData__sv_CANCELDATEFORMATTED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELDATEFORMATTED 1 1
@@ -324,7 +324,7 @@ functions -M OrderHistoryData__sget_SUBTOTAL 0 0
 OrderHistoryData__sset_SUBTOTAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SUBTOTAL = v ))
+    (( OrderHistoryData__sv_SUBTOTAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SUBTOTAL 1 1
@@ -337,7 +337,7 @@ functions -M OrderHistoryData__sget_SHIPPINGCOST 0 0
 OrderHistoryData__sset_SHIPPINGCOST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SHIPPINGCOST = v ))
+    (( OrderHistoryData__sv_SHIPPINGCOST = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SHIPPINGCOST 1 1
@@ -350,7 +350,7 @@ functions -M OrderHistoryData__sget_TAX 0 0
 OrderHistoryData__sset_TAX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TAX = v ))
+    (( OrderHistoryData__sv_TAX = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TAX 1 1
@@ -363,7 +363,7 @@ functions -M OrderHistoryData__sget_TOTAL 0 0
 OrderHistoryData__sset_TOTAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_TOTAL = v ))
+    (( OrderHistoryData__sv_TOTAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_TOTAL 1 1
@@ -376,7 +376,7 @@ functions -M OrderHistoryData__sget_CANCELINFO 0 0
 OrderHistoryData__sset_CANCELINFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELINFO = v ))
+    (( OrderHistoryData__sv_CANCELINFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELINFO 1 1
@@ -389,7 +389,7 @@ functions -M OrderHistoryData__sget_CANCELTYPE 0 0
 OrderHistoryData__sset_CANCELTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELTYPE = v ))
+    (( OrderHistoryData__sv_CANCELTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELTYPE 1 1
@@ -402,7 +402,7 @@ functions -M OrderHistoryData__sget_STATUS 0 0
 OrderHistoryData__sset_STATUS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_STATUS = v ))
+    (( OrderHistoryData__sv_STATUS = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_STATUS 1 1
@@ -415,7 +415,7 @@ functions -M OrderHistoryData__sget_PREPROCESSINGNAME 0 0
 OrderHistoryData__sset_PREPROCESSINGNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PREPROCESSINGNAME = v ))
+    (( OrderHistoryData__sv_PREPROCESSINGNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PREPROCESSINGNAME 1 1
@@ -428,7 +428,7 @@ functions -M OrderHistoryData__sget_PROCESSINGNAME 0 0
 OrderHistoryData__sset_PROCESSINGNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PROCESSINGNAME = v ))
+    (( OrderHistoryData__sv_PROCESSINGNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PROCESSINGNAME 1 1
@@ -441,7 +441,7 @@ functions -M OrderHistoryData__sget_CANCELLEDNAME 0 0
 OrderHistoryData__sset_CANCELLEDNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELLEDNAME = v ))
+    (( OrderHistoryData__sv_CANCELLEDNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELLEDNAME 1 1
@@ -454,7 +454,7 @@ functions -M OrderHistoryData__sget_PARTIALLYSHIPPEDNAME 0 0
 OrderHistoryData__sset_PARTIALLYSHIPPEDNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = v ))
+    (( OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PARTIALLYSHIPPEDNAME 1 1
@@ -467,7 +467,7 @@ functions -M OrderHistoryData__sget_SHIPPEDNAME 0 0
 OrderHistoryData__sset_SHIPPEDNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SHIPPEDNAME = v ))
+    (( OrderHistoryData__sv_SHIPPEDNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SHIPPEDNAME 1 1
@@ -480,7 +480,7 @@ functions -M OrderHistoryData__sget_PREPROCESSING 0 0
 OrderHistoryData__sset_PREPROCESSING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PREPROCESSING = v ))
+    (( OrderHistoryData__sv_PREPROCESSING = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PREPROCESSING 1 1
@@ -493,7 +493,7 @@ functions -M OrderHistoryData__sget_PROCESSING 0 0
 OrderHistoryData__sset_PROCESSING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PROCESSING = v ))
+    (( OrderHistoryData__sv_PROCESSING = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PROCESSING 1 1
@@ -506,7 +506,7 @@ functions -M OrderHistoryData__sget_CANCELLED 0 0
 OrderHistoryData__sset_CANCELLED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_CANCELLED = v ))
+    (( OrderHistoryData__sv_CANCELLED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_CANCELLED 1 1
@@ -519,7 +519,7 @@ functions -M OrderHistoryData__sget_PARTIALLYSHIPPED 0 0
 OrderHistoryData__sset_PARTIALLYSHIPPED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_PARTIALLYSHIPPED = v ))
+    (( OrderHistoryData__sv_PARTIALLYSHIPPED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_PARTIALLYSHIPPED 1 1
@@ -532,7 +532,7 @@ functions -M OrderHistoryData__sget_SHIPPED 0 0
 OrderHistoryData__sset_SHIPPED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SHIPPED = v ))
+    (( OrderHistoryData__sv_SHIPPED = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SHIPPED 1 1
@@ -545,7 +545,7 @@ functions -M OrderHistoryData__sget_SETSTATUS 0 0
 OrderHistoryData__sset_SETSTATUS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderHistoryData__clinit() ))
-    (( OrderHistoryData__sv_SETSTATUS = v ))
+    (( OrderHistoryData__sv_SETSTATUS = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderHistoryData__sset_SETSTATUS 1 1
@@ -556,46 +556,46 @@ OrderHistoryData__clinit() {
     (( OrderHistoryData__sinit = 1 ))
     (( Object__clinit() ))
     (( OrderHistoryData__sv_MAXIDLEN = 19 ))
-    (( OrderHistoryData__sv_DATEDELTA = jr_str(jr_lit(jls_626b4c65fbe73077)) ))
-    (( OrderHistoryData__sv_DATETYPE = jr_str(jr_lit(jls_e21b9d1486af9eba)) ))
-    (( OrderHistoryData__sv_TYPELONG = jr_str(jr_lit(jls_83be92aa67444a41)) ))
-    (( OrderHistoryData__sv_TYPECAESAR = jr_str(jr_lit(jls_babb3e6e0f7d3965)) ))
-    (( OrderHistoryData__sv_TODATE = jr_str(jr_lit(jls_14868bb4190c304c)) ))
-    (( OrderHistoryData__sv_FROMHOUR = jr_str(jr_lit(jls_cd9f6c7bd068c59c)) ))
-    (( OrderHistoryData__sv_FROMDAY = jr_str(jr_lit(jls_8911fd6941ae3639)) ))
-    (( OrderHistoryData__sv_FROMMONTH = jr_str(jr_lit(jls_b30e538a5ad09c92)) ))
-    (( OrderHistoryData__sv_FROMYEAR = jr_str(jr_lit(jls_7e5710f6d6c28c46)) ))
-    (( OrderHistoryData__sv_TOHOUR = jr_str(jr_lit(jls_8353c5c8805ddaed)) ))
-    (( OrderHistoryData__sv_TODAY = jr_str(jr_lit(jls_331e1cda130d6762)) ))
-    (( OrderHistoryData__sv_TOMONTH = jr_str(jr_lit(jls_e4cf7ca6a60cd570)) ))
-    (( OrderHistoryData__sv_TOYEAR = jr_str(jr_lit(jls_949fdf5b9be30352)) ))
-    (( OrderHistoryData__sv_ORDERHISTORY = jr_str(jr_lit(jls_e36d6735c1afb89f)) ))
-    (( OrderHistoryData__sv_SHIPPEDDATE = jr_str(jr_lit(jls_850c25387cf16e71)) ))
-    (( OrderHistoryData__sv_ORDERDATE = jr_str(jr_lit(jls_94837aaa6e1f39ae)) ))
-    (( OrderHistoryData__sv_TRANSDATE = jr_str(jr_lit(jls_3cfb9d40530b6669)) ))
-    (( OrderHistoryData__sv_CANCELDATE = jr_str(jr_lit(jls_7197bc4bbc2dd093)) ))
-    (( OrderHistoryData__sv_SHIPPEDDATEFORMATTED = jr_str(jr_lit(jls_d684e1a61764e461)) ))
-    (( OrderHistoryData__sv_ORDERDATEFORMATTED = jr_str(jr_lit(jls_0084093bb3ff0e6d)) ))
-    (( OrderHistoryData__sv_TRANSDATEFORMATTED = jr_str(jr_lit(jls_9ef784685c100afd)) ))
-    (( OrderHistoryData__sv_CANCELDATEFORMATTED = jr_str(jr_lit(jls_b6c95177273140f2)) ))
-    (( OrderHistoryData__sv_SUBTOTAL = jr_str(jr_lit(jls_c8000dd29ececcfb)) ))
-    (( OrderHistoryData__sv_SHIPPINGCOST = jr_str(jr_lit(jls_5e542b0606c9ea00)) ))
-    (( OrderHistoryData__sv_TAX = jr_str(jr_lit(jls_612b3f59dc120b32)) ))
-    (( OrderHistoryData__sv_TOTAL = jr_str(jr_lit(jls_b4643b93c49cad3c)) ))
-    (( OrderHistoryData__sv_CANCELINFO = jr_str(jr_lit(jls_e774964daff00440)) ))
-    (( OrderHistoryData__sv_CANCELTYPE = jr_str(jr_lit(jls_ece0d47ba098f82d)) ))
-    (( OrderHistoryData__sv_STATUS = jr_str(jr_lit(jls_bea58870ad8552f2)) ))
-    (( OrderHistoryData__sv_PREPROCESSINGNAME = jr_str(jr_lit(jls_99cbc7d7f771165d)) ))
-    (( OrderHistoryData__sv_PROCESSINGNAME = jr_str(jr_lit(jls_d141d01be63b9d66)) ))
-    (( OrderHistoryData__sv_CANCELLEDNAME = jr_str(jr_lit(jls_d359e25ebed333d0)) ))
-    (( OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = jr_str(jr_lit(jls_abd858c5f6361cd2)) ))
-    (( OrderHistoryData__sv_SHIPPEDNAME = jr_str(jr_lit(jls_86380e5e3c542583)) ))
-    (( OrderHistoryData__sv_PREPROCESSING = jr_str(jr_lit(jls_7216cce5ea10f33a)) ))
-    (( OrderHistoryData__sv_PROCESSING = jr_str(jr_lit(jls_6a2b10b5ab0aa551)) ))
-    (( OrderHistoryData__sv_CANCELLED = jr_str(jr_lit(jls_f342cb1f3777a8b1)) ))
-    (( OrderHistoryData__sv_PARTIALLYSHIPPED = jr_str(jr_lit(jls_e01e2bfff3bf6180)) ))
-    (( OrderHistoryData__sv_SHIPPED = jr_str(jr_lit(jls_7a9c78b5fc59c6d2)) ))
-    (( OrderHistoryData__sv_SETSTATUS = jr_str(jr_lit(jls_c09b340584a7c765)) ))
+    (( OrderHistoryData__sv_DATEDELTA = jr_p0(jr_str(jr_lit(jls_626b4c65fbe73077))) ))
+    (( OrderHistoryData__sv_DATETYPE = jr_p0(jr_str(jr_lit(jls_e21b9d1486af9eba))) ))
+    (( OrderHistoryData__sv_TYPELONG = jr_p0(jr_str(jr_lit(jls_83be92aa67444a41))) ))
+    (( OrderHistoryData__sv_TYPECAESAR = jr_p0(jr_str(jr_lit(jls_babb3e6e0f7d3965))) ))
+    (( OrderHistoryData__sv_TODATE = jr_p0(jr_str(jr_lit(jls_14868bb4190c304c))) ))
+    (( OrderHistoryData__sv_FROMHOUR = jr_p0(jr_str(jr_lit(jls_cd9f6c7bd068c59c))) ))
+    (( OrderHistoryData__sv_FROMDAY = jr_p0(jr_str(jr_lit(jls_8911fd6941ae3639))) ))
+    (( OrderHistoryData__sv_FROMMONTH = jr_p0(jr_str(jr_lit(jls_b30e538a5ad09c92))) ))
+    (( OrderHistoryData__sv_FROMYEAR = jr_p0(jr_str(jr_lit(jls_7e5710f6d6c28c46))) ))
+    (( OrderHistoryData__sv_TOHOUR = jr_p0(jr_str(jr_lit(jls_8353c5c8805ddaed))) ))
+    (( OrderHistoryData__sv_TODAY = jr_p0(jr_str(jr_lit(jls_331e1cda130d6762))) ))
+    (( OrderHistoryData__sv_TOMONTH = jr_p0(jr_str(jr_lit(jls_e4cf7ca6a60cd570))) ))
+    (( OrderHistoryData__sv_TOYEAR = jr_p0(jr_str(jr_lit(jls_949fdf5b9be30352))) ))
+    (( OrderHistoryData__sv_ORDERHISTORY = jr_p0(jr_str(jr_lit(jls_e36d6735c1afb89f))) ))
+    (( OrderHistoryData__sv_SHIPPEDDATE = jr_p0(jr_str(jr_lit(jls_850c25387cf16e71))) ))
+    (( OrderHistoryData__sv_ORDERDATE = jr_p0(jr_str(jr_lit(jls_94837aaa6e1f39ae))) ))
+    (( OrderHistoryData__sv_TRANSDATE = jr_p0(jr_str(jr_lit(jls_3cfb9d40530b6669))) ))
+    (( OrderHistoryData__sv_CANCELDATE = jr_p0(jr_str(jr_lit(jls_7197bc4bbc2dd093))) ))
+    (( OrderHistoryData__sv_SHIPPEDDATEFORMATTED = jr_p0(jr_str(jr_lit(jls_d684e1a61764e461))) ))
+    (( OrderHistoryData__sv_ORDERDATEFORMATTED = jr_p0(jr_str(jr_lit(jls_0084093bb3ff0e6d))) ))
+    (( OrderHistoryData__sv_TRANSDATEFORMATTED = jr_p0(jr_str(jr_lit(jls_9ef784685c100afd))) ))
+    (( OrderHistoryData__sv_CANCELDATEFORMATTED = jr_p0(jr_str(jr_lit(jls_b6c95177273140f2))) ))
+    (( OrderHistoryData__sv_SUBTOTAL = jr_p0(jr_str(jr_lit(jls_c8000dd29ececcfb))) ))
+    (( OrderHistoryData__sv_SHIPPINGCOST = jr_p0(jr_str(jr_lit(jls_5e542b0606c9ea00))) ))
+    (( OrderHistoryData__sv_TAX = jr_p0(jr_str(jr_lit(jls_612b3f59dc120b32))) ))
+    (( OrderHistoryData__sv_TOTAL = jr_p0(jr_str(jr_lit(jls_b4643b93c49cad3c))) ))
+    (( OrderHistoryData__sv_CANCELINFO = jr_p0(jr_str(jr_lit(jls_e774964daff00440))) ))
+    (( OrderHistoryData__sv_CANCELTYPE = jr_p0(jr_str(jr_lit(jls_ece0d47ba098f82d))) ))
+    (( OrderHistoryData__sv_STATUS = jr_p0(jr_str(jr_lit(jls_bea58870ad8552f2))) ))
+    (( OrderHistoryData__sv_PREPROCESSINGNAME = jr_p0(jr_str(jr_lit(jls_99cbc7d7f771165d))) ))
+    (( OrderHistoryData__sv_PROCESSINGNAME = jr_p0(jr_str(jr_lit(jls_d141d01be63b9d66))) ))
+    (( OrderHistoryData__sv_CANCELLEDNAME = jr_p0(jr_str(jr_lit(jls_d359e25ebed333d0))) ))
+    (( OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = jr_p0(jr_str(jr_lit(jls_abd858c5f6361cd2))) ))
+    (( OrderHistoryData__sv_SHIPPEDNAME = jr_p0(jr_str(jr_lit(jls_86380e5e3c542583))) ))
+    (( OrderHistoryData__sv_PREPROCESSING = jr_p0(jr_str(jr_lit(jls_7216cce5ea10f33a))) ))
+    (( OrderHistoryData__sv_PROCESSING = jr_p0(jr_str(jr_lit(jls_6a2b10b5ab0aa551))) ))
+    (( OrderHistoryData__sv_CANCELLED = jr_p0(jr_str(jr_lit(jls_f342cb1f3777a8b1))) ))
+    (( OrderHistoryData__sv_PARTIALLYSHIPPED = jr_p0(jr_str(jr_lit(jls_e01e2bfff3bf6180))) ))
+    (( OrderHistoryData__sv_SHIPPED = jr_p0(jr_str(jr_lit(jls_7a9c78b5fc59c6d2))) ))
+    (( OrderHistoryData__sv_SETSTATUS = jr_p0(jr_str(jr_lit(jls_c09b340584a7c765))) ))
     (( 0 )); return
 }
 functions -M OrderHistoryData__clinit 0 0

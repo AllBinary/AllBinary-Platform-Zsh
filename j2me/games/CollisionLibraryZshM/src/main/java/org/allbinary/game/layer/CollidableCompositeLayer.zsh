@@ -26,7 +26,7 @@ functions -M CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER 0 0
 CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableCompositeLayer__clinit() ))
-    (( CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = v ))
+    (( CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER 1 1
@@ -36,7 +36,7 @@ CollidableCompositeLayer__clinit() {
     fi
     (( CollidableCompositeLayer__sinit = 1 ))
     (( AllBinaryGameLayer__clinit() ))
-    (( CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M CollidableCompositeLayer__clinit 0 0

@@ -26,7 +26,7 @@ functions -M AndroidMediaPlayerWrapper__sget_NULL_ANDROID_MEDIA_PLAYER_WRAPPER 0
 AndroidMediaPlayerWrapper__sset_NULL_ANDROID_MEDIA_PLAYER_WRAPPER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidMediaPlayerWrapper__clinit() ))
-    (( AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = v ))
+    (( AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidMediaPlayerWrapper__sset_NULL_ANDROID_MEDIA_PLAYER_WRAPPER 1 1
@@ -36,7 +36,7 @@ AndroidMediaPlayerWrapper__clinit() {
     fi
     (( AndroidMediaPlayerWrapper__sinit = 1 ))
     (( BasicPlayer__clinit() ))
-    (( AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = AndroidMediaPlayerWrapper__s_createPlayerWrapper_0() ))
+    (( AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = jr_p0(AndroidMediaPlayerWrapper__s_createPlayerWrapper_0()) ))
     (( 0 )); return
 }
 functions -M AndroidMediaPlayerWrapper__clinit 0 0
@@ -302,7 +302,7 @@ AndroidMediaPlayerWrapper__m_stop_0() {
 functions -M AndroidMediaPlayerWrapper__m_stop_0 1 1
 AndroidMediaPlayerWrapper__m_update_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
-    local -i l_event=0 l_size=0 l_index=0 jfirst_N75913=0 l_listener=0
+    local -i l_event=0 l_size=0 l_index=0 jfirst_N75913=0 jrl_N75913=0 l_listener=0
     (( l_event = p_event ))
     (( jm_putF_3__hSOS__xString_Any_String(AndroidMediaPlayerWrapper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7b964d054b3a6b95)), l_event), this, jgetf_UPDATE(AndroidMediaPlayerWrapper__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -314,7 +314,9 @@ AndroidMediaPlayerWrapper__m_update_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75913 = 1 ))
+    (( jrl_N75913 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75913) ))
         if (( (!jfirst_N75913) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -331,6 +333,7 @@ AndroidMediaPlayerWrapper__m_update_1__pS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75913) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

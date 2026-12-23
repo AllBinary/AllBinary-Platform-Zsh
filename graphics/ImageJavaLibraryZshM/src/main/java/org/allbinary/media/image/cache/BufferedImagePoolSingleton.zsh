@@ -25,7 +25,7 @@ functions -M BufferedImagePoolSingleton__sget_poolInterface 0 0
 BufferedImagePoolSingleton__sset_poolInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BufferedImagePoolSingleton__clinit() ))
-    (( BufferedImagePoolSingleton__sv_poolInterface = v ))
+    (( BufferedImagePoolSingleton__sv_poolInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M BufferedImagePoolSingleton__sset_poolInterface 1 1
@@ -36,7 +36,7 @@ BufferedImagePoolSingleton__clinit() {
     fi
     (( BufferedImagePoolSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( BufferedImagePoolSingleton__sv_poolInterface = 0 ))
+    (( BufferedImagePoolSingleton__sv_poolInterface = jr_p0(0) ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return

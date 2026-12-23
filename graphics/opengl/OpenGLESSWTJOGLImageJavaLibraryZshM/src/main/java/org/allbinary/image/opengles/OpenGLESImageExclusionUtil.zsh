@@ -26,7 +26,7 @@ functions -M OpenGLESImageExclusionUtil__sget_instance 0 0
 OpenGLESImageExclusionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImageExclusionUtil__clinit() ))
-    (( OpenGLESImageExclusionUtil__sv_instance = v ))
+    (( OpenGLESImageExclusionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImageExclusionUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLESImageExclusionUtil__clinit() {
     fi
     (( OpenGLESImageExclusionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImageExclusionUtil__sv_instance = OpenGLESImageExclusionUtil__new_0() ))
+    (( OpenGLESImageExclusionUtil__sv_instance = jr_p0(OpenGLESImageExclusionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESImageExclusionUtil__clinit 0 0
@@ -82,7 +82,7 @@ OpenGLESImageExclusionUtil__new_0() {
 functions -M OpenGLESImageExclusionUtil__new_0 0 0
 OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
-    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70853=0
+    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70853=0 jrl_N70853=0 lk_name=0
     (( l_image = p_image ))
     (( l_imageName = jm_getName_0(l_image) ))
     if (( (jexc != 0) )); then
@@ -102,7 +102,9 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
         (( l_name = 0 ))
         (( l_index = 0 ))
         (( jfirst_N70853 = 1 ))
+        (( jrl_N70853 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70853) ))
             if (( (!jfirst_N70853) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -110,7 +112,8 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_name = jm_get_1__hI__xint(OpenGLESImageExclusionUtil__uget_list(this), l_index) ))
+            (( l_name = jr_lkeep(jm_get_1__hI__xint(OpenGLESImageExclusionUtil__uget_list(this), l_index), jrl_N70853, jrl_N70853, l_name, lk_name) ))
+            (( lk_name = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -120,6 +123,7 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70853) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

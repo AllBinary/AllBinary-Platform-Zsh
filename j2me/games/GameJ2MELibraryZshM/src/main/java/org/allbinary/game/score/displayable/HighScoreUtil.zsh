@@ -26,7 +26,7 @@ functions -M HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND 0 0
 HighScoreUtil__sset_SUBMIT_TEXTBOX_COMMAND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HighScoreUtil__clinit() ))
-    (( HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = v ))
+    (( HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = jr_p0(v) ))
     (( v )); return
 }
 functions -M HighScoreUtil__sset_SUBMIT_TEXTBOX_COMMAND 1 1
@@ -36,7 +36,7 @@ HighScoreUtil__clinit() {
     fi
     (( HighScoreUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = Command__new_4(jr_str(jr_lit(jls_f3b1e21a5ceeeb83)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
+    (( HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = jr_p0(Command__new_4(jr_str(jr_lit(jls_f3b1e21a5ceeeb83)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
     (( 0 )); return
 }
 functions -M HighScoreUtil__clinit 0 0
@@ -126,7 +126,7 @@ HighScoreUtil__m_update_1__pS() {
 functions -M HighScoreUtil__m_update_1__pS 2 2
 HighScoreUtil__m_saveHighScore_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80391=0
+    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80391=0 jrl_N80391=0 lk_highScores=0 lk_highScoresAsString=0
     (( jm_putF_3__hSOS__xString_Any_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -150,7 +150,9 @@ HighScoreUtil__m_saveHighScore_0() {
     (( l_highScoresAsString = 0 ))
     (( l_index = 0 ))
     (( jfirst_N80391 = 1 ))
+    (( jrl_N80391 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80391) ))
         if (( (!jfirst_N80391) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -158,7 +160,8 @@ HighScoreUtil__m_saveHighScore_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index) ))
+        (( l_highScores = jr_lkeep(jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index), jrl_N80391, jrl_N80391, l_highScores, lk_highScores) ))
+        (( lk_highScores = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -166,7 +169,8 @@ HighScoreUtil__m_saveHighScore_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_highScoresAsString = jm_toString_0(l_highScores) ))
+        (( l_highScoresAsString = jr_lkeep(jm_toString_0(l_highScores), jrl_N80391, jrl_N80391, l_highScoresAsString, lk_highScoresAsString) ))
+        (( lk_highScoresAsString = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -175,6 +179,7 @@ HighScoreUtil__m_saveHighScore_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80391) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

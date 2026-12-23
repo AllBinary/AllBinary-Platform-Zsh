@@ -220,7 +220,7 @@ ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 ImageArrayBaseRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75573=0 l_size=0 jfirst_N75777=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75573=0 jrl_N75573=0 l_size=0 jfirst_N75777=0 jrl_N75777=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -231,7 +231,9 @@ ImageArrayBaseRotationAnimation__m_close_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75573 = 1 ))
+    (( jrl_N75573 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75573) ))
         if (( (!jfirst_N75573) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -244,6 +246,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75573) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +256,9 @@ ImageArrayBaseRotationAnimation__m_close_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75777 = 1 ))
+    (( jrl_N75777 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75777) ))
         if (( (!jfirst_N75777) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -266,6 +271,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75777) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -278,7 +284,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
 functions -M ImageArrayBaseRotationAnimation__m_close_0 1 1
 ImageArrayBaseRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N76114=0 l_size=0 jfirst_N76318=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N76114=0 jrl_N76114=0 l_size=0 jfirst_N76318=0 jrl_N76318=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -289,7 +295,9 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76114 = 1 ))
+    (( jrl_N76114 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76114) ))
         if (( (!jfirst_N76114) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -302,6 +310,7 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76114) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -311,7 +320,9 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76318 = 1 ))
+    (( jrl_N76318 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76318) ))
         if (( (!jfirst_N76318) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -324,6 +335,7 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76318) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

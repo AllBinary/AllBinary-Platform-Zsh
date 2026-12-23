@@ -25,7 +25,7 @@ functions -M NullParcelable__sget_NULL_PARCELABLE 0 0
 NullParcelable__sset_NULL_PARCELABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullParcelable__clinit() ))
-    (( NullParcelable__sv_NULL_PARCELABLE = v ))
+    (( NullParcelable__sv_NULL_PARCELABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullParcelable__sset_NULL_PARCELABLE 1 1
@@ -35,7 +35,7 @@ NullParcelable__clinit() {
     fi
     (( NullParcelable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullParcelable__sv_NULL_PARCELABLE = NullParcelable__new_0() ))
+    (( NullParcelable__sv_NULL_PARCELABLE = jr_p0(NullParcelable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullParcelable__clinit 0 0

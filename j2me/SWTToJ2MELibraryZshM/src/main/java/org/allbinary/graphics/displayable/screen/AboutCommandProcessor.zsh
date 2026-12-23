@@ -25,7 +25,7 @@ functions -M AboutCommandProcessor__sget_instance 0 0
 AboutCommandProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AboutCommandProcessor__clinit() ))
-    (( AboutCommandProcessor__sv_instance = v ))
+    (( AboutCommandProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AboutCommandProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ AboutCommandProcessor__clinit() {
     fi
     (( AboutCommandProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( AboutCommandProcessor__sv_instance = AboutCommandProcessor__new_0() ))
+    (( AboutCommandProcessor__sv_instance = jr_p0(AboutCommandProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M AboutCommandProcessor__clinit 0 0

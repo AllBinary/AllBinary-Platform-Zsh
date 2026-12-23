@@ -24,7 +24,7 @@ functions -M LocalPlayerBuildingEventHandler__sget_eventHandler 0 0
 LocalPlayerBuildingEventHandler__sset_eventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LocalPlayerBuildingEventHandler__clinit() ))
-    (( LocalPlayerBuildingEventHandler__sv_eventHandler = v ))
+    (( LocalPlayerBuildingEventHandler__sv_eventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M LocalPlayerBuildingEventHandler__sset_eventHandler 1 1
@@ -34,7 +34,7 @@ LocalPlayerBuildingEventHandler__clinit() {
     fi
     (( LocalPlayerBuildingEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( LocalPlayerBuildingEventHandler__sv_eventHandler = LocalPlayerBuildingEventHandler__new_0() ))
+    (( LocalPlayerBuildingEventHandler__sv_eventHandler = jr_p0(LocalPlayerBuildingEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M LocalPlayerBuildingEventHandler__clinit 0 0

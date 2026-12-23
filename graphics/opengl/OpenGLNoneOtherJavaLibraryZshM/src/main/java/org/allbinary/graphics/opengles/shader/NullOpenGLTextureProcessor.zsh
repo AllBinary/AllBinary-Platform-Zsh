@@ -25,7 +25,7 @@ functions -M NullOpenGLTextureProcessor__sget_instance 0 0
 NullOpenGLTextureProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullOpenGLTextureProcessor__clinit() ))
-    (( NullOpenGLTextureProcessor__sv_instance = v ))
+    (( NullOpenGLTextureProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullOpenGLTextureProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ NullOpenGLTextureProcessor__clinit() {
     fi
     (( NullOpenGLTextureProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullOpenGLTextureProcessor__sv_instance = OpenGLObject3dProcessor__new_0() ))
+    (( NullOpenGLTextureProcessor__sv_instance = jr_p0(OpenGLObject3dProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M NullOpenGLTextureProcessor__clinit 0 0

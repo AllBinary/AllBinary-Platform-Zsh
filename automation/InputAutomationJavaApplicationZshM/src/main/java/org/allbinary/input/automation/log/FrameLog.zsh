@@ -26,7 +26,7 @@ functions -M FrameLog__sget_frameBytes 0 0
 FrameLog__sset_frameBytes() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FrameLog__clinit() ))
-    (( FrameLog__sv_frameBytes = v ))
+    (( FrameLog__sv_frameBytes = jr_p0(v) ))
     (( v )); return
 }
 functions -M FrameLog__sset_frameBytes 1 1
@@ -39,7 +39,7 @@ functions -M FrameLog__sget_info 0 0
 FrameLog__sset_info() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FrameLog__clinit() ))
-    (( FrameLog__sv_info = v ))
+    (( FrameLog__sv_info = jr_p0(v) ))
     (( v )); return
 }
 functions -M FrameLog__sset_info 1 1
@@ -52,7 +52,7 @@ functions -M FrameLog__sget_actions 0 0
 FrameLog__sset_actions() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FrameLog__clinit() ))
-    (( FrameLog__sv_actions = v ))
+    (( FrameLog__sv_actions = jr_p0(v) ))
     (( v )); return
 }
 functions -M FrameLog__sset_actions 1 1
@@ -62,9 +62,9 @@ FrameLog__clinit() {
     fi
     (( FrameLog__sinit = 1 ))
     (( Object__clinit() ))
-    (( FrameLog__sv_frameBytes = jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_5d71473a3180b40a)))) ))
-    (( FrameLog__sv_info = jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_cac4f915f7245bee)))) ))
-    (( FrameLog__sv_actions = jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_6835187f1a1ad303)))) ))
+    (( FrameLog__sv_frameBytes = jr_p0(jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_5d71473a3180b40a))))) ))
+    (( FrameLog__sv_info = jr_p0(jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_cac4f915f7245bee))))) ))
+    (( FrameLog__sv_actions = jr_p0(jm_getBytes_0(jr_newString1(jr_str(jr_lit(jls_6835187f1a1ad303))))) ))
     (( 0 )); return
 }
 functions -M FrameLog__clinit 0 0
@@ -119,7 +119,7 @@ FrameLog__m_addInfo_1__pS() {
 functions -M FrameLog__m_addInfo_1__pS 2 2
 FrameLog__m_addActions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vectorOfStrings=${2/#$jMIN/$jMINX}
-    local -i l_vectorOfStrings=0 l_size=0 l_index=0 jfirst_N68037=0
+    local -i l_vectorOfStrings=0 l_size=0 l_index=0 jfirst_N68037=0 jrl_N68037=0
     (( l_vectorOfStrings = p_vectorOfStrings ))
     (( l_size = jm_size_0(l_vectorOfStrings) ))
     if (( (jexc != 0) )); then
@@ -127,7 +127,9 @@ FrameLog__m_addActions_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68037 = 1 ))
+    (( jrl_N68037 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68037) ))
         if (( (!jfirst_N68037) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -140,6 +142,7 @@ FrameLog__m_addActions_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68037) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

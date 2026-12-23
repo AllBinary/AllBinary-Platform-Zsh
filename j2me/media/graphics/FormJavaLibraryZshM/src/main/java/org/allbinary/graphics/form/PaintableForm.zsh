@@ -12,7 +12,7 @@ functions -M PaintableForm__sget_NULL_PAINTABLE_FORM 0 0
 PaintableForm__sset_NULL_PAINTABLE_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaintableForm__clinit() ))
-    (( PaintableForm__sv_NULL_PAINTABLE_FORM = v ))
+    (( PaintableForm__sv_NULL_PAINTABLE_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaintableForm__sset_NULL_PAINTABLE_FORM 1 1
@@ -22,7 +22,7 @@ PaintableForm__clinit() {
     fi
     (( PaintableForm__sinit = 1 ))
     (( ABCustomForm__clinit() ))
-    (( PaintableForm__sv_NULL_PAINTABLE_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( PaintableForm__sv_NULL_PAINTABLE_FORM = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M PaintableForm__clinit 0 0

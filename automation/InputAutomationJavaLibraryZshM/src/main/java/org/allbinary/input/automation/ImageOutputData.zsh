@@ -25,7 +25,7 @@ functions -M ImageOutputData__sget_SAVE_PATH 0 0
 ImageOutputData__sset_SAVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageOutputData__clinit() ))
-    (( ImageOutputData__sv_SAVE_PATH = v ))
+    (( ImageOutputData__sv_SAVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageOutputData__sset_SAVE_PATH 1 1
@@ -35,7 +35,7 @@ ImageOutputData__clinit() {
     fi
     (( ImageOutputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageOutputData__sv_SAVE_PATH = jm_toString_0(jm_appendchar_1__hC__xchar(jm_append_1__hS__xString(jm_appendchar_1__hC__xchar(jm_append_1__hS__xString(StringMaker__new_0(), System__s_getProperty_1__hS(jr_str(jr_lit(jls_ddcc83a3418ef207)))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())), jr_str(jr_lit(jls_1be97d4a23fe1a2b))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()))) ))
+    (( ImageOutputData__sv_SAVE_PATH = jr_p0(jm_toString_0(jm_appendchar_1__hC__xchar(jm_append_1__hS__xString(jm_appendchar_1__hC__xchar(jm_append_1__hS__xString(StringMaker__new_0(), System__s_getProperty_1__hS(jr_str(jr_lit(jls_ddcc83a3418ef207)))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())), jr_str(jr_lit(jls_1be97d4a23fe1a2b))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())))) ))
     (( 0 )); return
 }
 functions -M ImageOutputData__clinit 0 0

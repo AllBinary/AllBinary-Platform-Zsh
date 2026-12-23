@@ -85,7 +85,7 @@ GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74669=0
+    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74669=0 jrl_N74669=0 lk_item=0 lk_stringComponent=0
     (( l_basicColor = p_basicColor ))
     (( l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(this) ))
     if (( (jexc != 0) )); then
@@ -111,7 +111,9 @@ GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
     (( l_stringComponent = 0 ))
     (( l_index = ji((jm_size_0(l_scrollSelectionForm) - 1)) ))
     (( jfirst_N74669 = 1 ))
+    (( jrl_N74669 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74669) ))
         if (( (!jfirst_N74669) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -119,11 +121,13 @@ GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_item = jm_get_1__hI__xint(l_scrollSelectionForm, l_index) ))
+        (( l_item = jr_lkeep(jm_get_1__hI__xint(l_scrollSelectionForm, l_index), jrl_N74669, jrl_N74669, l_item, lk_item) ))
+        (( lk_item = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_stringComponent = jm_getLabelStringComponent_0(l_item) ))
+        (( l_stringComponent = jr_lkeep(jm_getLabelStringComponent_0(l_item), jrl_N74669, jrl_N74669, l_stringComponent, lk_stringComponent) ))
+        (( lk_stringComponent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -134,6 +138,7 @@ GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N74669) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

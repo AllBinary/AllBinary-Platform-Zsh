@@ -329,6 +329,12 @@ AllBinaryGameCanvas__initFields() {
     (( 0 )); return
 }
 functions -M AllBinaryGameCanvas__initFields 1 1
+AllBinaryGameCanvas__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AllBinaryGameCanvas__oset_localPlayerGameInputList(this, 0) ))
+    (( 0 )); return
+}
+functions -M AllBinaryGameCanvas__odrop 1 1
 AllBinaryGameCanvas__init_5() {
     local -i this=${1/#$jMIN/$jMINX} p_commandListener=${2/#$jMIN/$jMINX} p_gameLayerManager=${3/#$jMIN/$jMINX} p_highScoresFactoryInterface=${4/#$jMIN/$jMINX} p_gameInitializationInterfaceFactoryInterface=${5/#$jMIN/$jMINX} p_buffered=${6/#$jMIN/$jMINX}
     local -i l_commandListener=0 l_gameLayerManager=0 l_highScoresFactoryInterface=0 l_gameInitializationInterfaceFactoryInterface=0 l_buffered=0
@@ -743,7 +749,7 @@ AllBinaryGameCanvas__m_updateMenu_0() {
 functions -M AllBinaryGameCanvas__m_updateMenu_0 1 1
 AllBinaryGameCanvas__m_updateMenu2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_scrollSelectionForm=0 l_gameLimitedCommandTextItemArrayFactory=0 l_commandTextItemArrayFactory=0 l_items=0 l_size=0 l_index=0 jfirst_N113191=0 l_formType=0 l_rectangle=0
+    local -i l_scrollSelectionForm=0 l_gameLimitedCommandTextItemArrayFactory=0 l_commandTextItemArrayFactory=0 l_items=0 l_size=0 l_index=0 jfirst_N113192=0 jrl_N113192=0 l_formType=0 l_rectangle=0
     (( l_scrollSelectionForm = jm_getMenuForm_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -769,12 +775,14 @@ AllBinaryGameCanvas__m_updateMenu2_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N113191 = 1 ))
+    (( jfirst_N113192 = 1 ))
+    (( jrl_N113192 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N113191) )); then
+        (( jr_rnext(jrl_N113192) ))
+        if (( (!jfirst_N113192) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N113191 = 0 ))
+        (( jfirst_N113192 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -783,6 +791,7 @@ AllBinaryGameCanvas__m_updateMenu2_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N113192) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1716,22 +1725,24 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0() {
 functions -M AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0 1 1
 AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N123651=0 l_playerGameInput=0
+    local -i l_index=0 jfirst_N123652=0 jrl_N123652=0 l_playerGameInput=0
     (( jm_putF_3__hSOS__xString_Any_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_45ec409956035912)), this, jr_str(jr_lit(jls_b7633a2b25d1df9b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N123651 = 1 ))
+    (( l_index = ji((jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this))) - 1)) ))
+    (( jfirst_N123652 = 1 ))
+    (( jrl_N123652 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N123651) )); then
+        (( jr_rnext(jrl_N123652) ))
+        if (( (!jfirst_N123652) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N123651 = 0 ))
+        (( jfirst_N123652 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_playerGameInput = jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
+        (( l_playerGameInput = jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1744,6 +1755,7 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N123652) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2004,23 +2016,26 @@ AllBinaryGameCanvas__m_buildGame_1__pI() {
 functions -M AllBinaryGameCanvas__m_buildGame_1__pI 2 2
 AllBinaryGameCanvas__m_buildGame2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_playerGameInput=0 l_index=0 jfirst_N126737=0
-    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this)) ))
+    local -i l_playerGameInput=0 l_index=0 jfirst_N126741=0 jrl_N126741=0 lk_playerGameInput=0
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this))))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_playerGameInput = 0 ))
-    (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N126737 = 1 ))
+    (( l_index = ji((jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this))) - 1)) ))
+    (( jfirst_N126741 = 1 ))
+    (( jrl_N126741 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N126737) )); then
+        (( jr_rnext(jrl_N126741) ))
+        if (( (!jfirst_N126741) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N126737 = 0 ))
+        (( jfirst_N126741 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_playerGameInput = jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
+        (( l_playerGameInput = jr_lkeep(jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)), jrl_N126741, jrl_N126741, l_playerGameInput, lk_playerGameInput) ))
+        (( lk_playerGameInput = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -2037,6 +2052,7 @@ AllBinaryGameCanvas__m_buildGame2_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N126741) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2439,7 +2455,7 @@ AllBinaryGameCanvas__m_notifyDonePainting_0() {
 functions -M AllBinaryGameCanvas__m_notifyDonePainting_0 1 1
 AllBinaryGameCanvas__m_shouldWait_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_features=0 l_openGLImageSpecificFactory=0
+    local -i l_features=0 l_openGLImageSpecificFactory=0 jrl_N132116=0
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -2458,12 +2474,15 @@ AllBinaryGameCanvas__m_shouldWait_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+            (( jrl_N132116 = jr_rdepth() ))
             while (( (jt(jgetf_updating(l_openGLImageSpecificFactory)) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N132116) ))
                 (( Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N132116) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -2564,7 +2583,7 @@ AllBinaryGameCanvas__m_run_0() {
 functions -M AllBinaryGameCanvas__m_run_0 1 1
 AllBinaryGameCanvas__m_run2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_features=0 l_currentDisplayableFactory=0
+    local -i l_features=0 l_currentDisplayableFactory=0 jrl_N133588=0 jrl_N133387=0
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -2613,12 +2632,15 @@ AllBinaryGameCanvas__m_run2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N133588 = jr_rdepth() ))
         while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N133588) ))
             (( jm_run3_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N133588) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -2633,12 +2655,15 @@ AllBinaryGameCanvas__m_run2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N133387 = jr_rdepth() ))
         while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N133387) ))
             (( jm_run3_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N133387) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -2953,19 +2978,22 @@ AllBinaryGameCanvas__m_getRealHighScoresPaintable_0() {
 functions -M AllBinaryGameCanvas__m_getRealHighScoresPaintable_0 1 1
 AllBinaryGameCanvas__m_clearPlayerGameInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_playerGameInput=0 l_index=0 jfirst_N137598=0
+    local -i l_playerGameInput=0 l_index=0 jfirst_N137604=0 jrl_N137604=0 lk_playerGameInput=0
     (( l_playerGameInput = 0 ))
-    (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N137598 = 1 ))
+    (( l_index = ji((jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this))) - 1)) ))
+    (( jfirst_N137604 = 1 ))
+    (( jrl_N137604 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N137598) )); then
+        (( jr_rnext(jrl_N137604) ))
+        if (( (!jfirst_N137604) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N137598 = 0 ))
+        (( jfirst_N137604 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_playerGameInput = jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
+        (( l_playerGameInput = jr_lkeep(jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_get_1__hI__xint(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)), jrl_N137604, jrl_N137604, l_playerGameInput, lk_playerGameInput) ))
+        (( lk_playerGameInput = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -2974,10 +3002,11 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N137604) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_clear_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) ))
+    (( jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_clear_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2988,7 +3017,7 @@ AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    (( jm_add_1__hO__xAny(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput) ))
+    (( jr_opop(jr_opush(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) + jm_add_1__hO__xAny(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

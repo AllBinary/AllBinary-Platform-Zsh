@@ -25,7 +25,7 @@ functions -M TouchButtonsBuilderFactory__sget_NO_TOUCH_BUTTON_BUILDER_FACTORY 0 
 TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonsBuilderFactory__clinit() ))
-    (( TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v ))
+    (( TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY 1 1
@@ -35,7 +35,7 @@ TouchButtonsBuilderFactory__clinit() {
     fi
     (( TouchButtonsBuilderFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = TouchButtonsBuilderFactory__new_0() ))
+    (( TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = jr_p0(TouchButtonsBuilderFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonsBuilderFactory__clinit 0 0

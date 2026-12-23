@@ -25,7 +25,7 @@ functions -M HttpRequestUtil__sget_instance 0 0
 HttpRequestUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HttpRequestUtil__clinit() ))
-    (( HttpRequestUtil__sv_instance = v ))
+    (( HttpRequestUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HttpRequestUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ HttpRequestUtil__clinit() {
     fi
     (( HttpRequestUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( HttpRequestUtil__sv_instance = HttpRequestUtil__new_0() ))
+    (( HttpRequestUtil__sv_instance = jr_p0(HttpRequestUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M HttpRequestUtil__clinit 0 0

@@ -25,7 +25,7 @@ functions -M PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY 0
 PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformBitmapBaseFactory__clinit() ))
-    (( PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = v ))
+    (( PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY 1 1
@@ -35,7 +35,7 @@ PlatformBitmapBaseFactory__clinit() {
     fi
     (( PlatformBitmapBaseFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = PlatformBitmapBaseFactory__new_0() ))
+    (( PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = jr_p0(PlatformBitmapBaseFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformBitmapBaseFactory__clinit 0 0

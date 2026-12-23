@@ -26,7 +26,7 @@ functions -M WeaponProperties__sget_NULL_WEAPON_PROPERTIES 0 0
 WeaponProperties__sset_NULL_WEAPON_PROPERTIES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeaponProperties__clinit() ))
-    (( WeaponProperties__sv_NULL_WEAPON_PROPERTIES = v ))
+    (( WeaponProperties__sv_NULL_WEAPON_PROPERTIES = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeaponProperties__sset_NULL_WEAPON_PROPERTIES 1 1
@@ -52,7 +52,7 @@ functions -M WeaponProperties__sget_DAMAGE 0 0
 WeaponProperties__sset_DAMAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeaponProperties__clinit() ))
-    (( WeaponProperties__sv_DAMAGE = v ))
+    (( WeaponProperties__sv_DAMAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeaponProperties__sset_DAMAGE 1 1
@@ -65,7 +65,7 @@ functions -M WeaponProperties__sget_RANGE 0 0
 WeaponProperties__sset_RANGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeaponProperties__clinit() ))
-    (( WeaponProperties__sv_RANGE = v ))
+    (( WeaponProperties__sv_RANGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeaponProperties__sset_RANGE 1 1
@@ -78,7 +78,7 @@ functions -M WeaponProperties__sget_RELOAD 0 0
 WeaponProperties__sset_RELOAD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeaponProperties__clinit() ))
-    (( WeaponProperties__sv_RELOAD = v ))
+    (( WeaponProperties__sv_RELOAD = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeaponProperties__sset_RELOAD 1 1
@@ -88,11 +88,11 @@ WeaponProperties__clinit() {
     fi
     (( WeaponProperties__sinit = 1 ))
     (( SimpleWeaponProperties__clinit() ))
-    (( WeaponProperties__sv_NULL_WEAPON_PROPERTIES = WeaponProperties__new_5(0, 0, 0, 0, jr_i16(0)) ))
+    (( WeaponProperties__sv_NULL_WEAPON_PROPERTIES = jr_p0(WeaponProperties__new_5(0, 0, 0, 0, jr_i16(0))) ))
     (( WeaponProperties__sv_messageSent = 0 ))
-    (( WeaponProperties__sv_DAMAGE = jr_str(jr_lit(jls_ba1114a747a0d25b)) ))
-    (( WeaponProperties__sv_RANGE = jr_str(jr_lit(jls_00b7a1bba55f008a)) ))
-    (( WeaponProperties__sv_RELOAD = jr_str(jr_lit(jls_1cc07714f884dd5e)) ))
+    (( WeaponProperties__sv_DAMAGE = jr_p0(jr_str(jr_lit(jls_ba1114a747a0d25b))) ))
+    (( WeaponProperties__sv_RANGE = jr_p0(jr_str(jr_lit(jls_00b7a1bba55f008a))) ))
+    (( WeaponProperties__sv_RELOAD = jr_p0(jr_str(jr_lit(jls_1cc07714f884dd5e))) ))
     (( 0 )); return
 }
 functions -M WeaponProperties__clinit 0 0

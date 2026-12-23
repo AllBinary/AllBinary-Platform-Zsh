@@ -26,7 +26,7 @@ functions -M MediaDataFactory__sget_instance 0 0
 MediaDataFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaDataFactory__clinit() ))
-    (( MediaDataFactory__sv_instance = v ))
+    (( MediaDataFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaDataFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ MediaDataFactory__clinit() {
     fi
     (( MediaDataFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaDataFactory__sv_instance = MediaDataFactory__new_0() ))
+    (( MediaDataFactory__sv_instance = jr_p0(MediaDataFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MediaDataFactory__clinit 0 0

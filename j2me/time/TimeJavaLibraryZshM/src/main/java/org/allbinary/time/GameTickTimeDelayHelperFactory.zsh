@@ -25,7 +25,7 @@ functions -M GameTickTimeDelayHelperFactory__sget_instance 0 0
 GameTickTimeDelayHelperFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameTickTimeDelayHelperFactory__clinit() ))
-    (( GameTickTimeDelayHelperFactory__sv_instance = v ))
+    (( GameTickTimeDelayHelperFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameTickTimeDelayHelperFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ GameTickTimeDelayHelperFactory__clinit() {
     fi
     (( GameTickTimeDelayHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1(((-1))) ))
+    (( GameTickTimeDelayHelperFactory__sv_instance = jr_p0(GameTickTimeDelayHelper__new_1(((-1)))) ))
     (( 0 )); return
 }
 functions -M GameTickTimeDelayHelperFactory__clinit 0 0

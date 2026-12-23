@@ -26,7 +26,7 @@ functions -M FileLockUtil__sget_instance 0 0
 FileLockUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLockUtil__clinit() ))
-    (( FileLockUtil__sv_instance = v ))
+    (( FileLockUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLockUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ FileLockUtil__clinit() {
     fi
     (( FileLockUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileLockUtil__sv_instance = FileLockUtil__new_0() ))
+    (( FileLockUtil__sv_instance = jr_p0(FileLockUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FileLockUtil__clinit 0 0
@@ -78,7 +78,7 @@ FileLockUtil__new_0() {
 functions -M FileLockUtil__new_0 0 0
 FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX} p_isReturnOnFailure=${3/#$jMIN/$jMINX}
-    local -i l_vector=0 l_isReturnOnFailure=0 l_fileLockVector=0 l_size=0 l_index=0 jfirst_N69572=0 l_file=0 l_fileLock=0
+    local -i l_vector=0 l_isReturnOnFailure=0 l_fileLockVector=0 l_size=0 l_index=0 jfirst_N69572=0 jrl_N69572=0 l_file=0 l_fileLock=0
     (( l_vector = p_vector ))
     (( l_isReturnOnFailure = p_isReturnOnFailure ))
     (( l_fileLockVector = BasicArrayListD__new_0() ))
@@ -91,7 +91,9 @@ FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69572 = 1 ))
+    (( jrl_N69572 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69572) ))
         if (( (!jfirst_N69572) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -121,9 +123,10 @@ FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_fileLockVector )); return
+            (( jr_rret(l_fileLockVector, jrl_N69572) )); return
         fi
     done
+    (( jr_rpopTo(jrl_N69572) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

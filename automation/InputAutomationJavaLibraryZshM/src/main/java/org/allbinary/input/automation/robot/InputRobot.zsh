@@ -26,7 +26,7 @@ functions -M InputRobot__sget_NAME 0 0
 InputRobot__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputRobot__clinit() ))
-    (( InputRobot__sv_NAME = v ))
+    (( InputRobot__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputRobot__sset_NAME 1 1
@@ -36,7 +36,7 @@ InputRobot__clinit() {
     fi
     (( InputRobot__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputRobot__sv_NAME = jr_str(jr_lit(jls_ebe210bac08c9ceb)) ))
+    (( InputRobot__sv_NAME = jr_p0(jr_str(jr_lit(jls_ebe210bac08c9ceb))) ))
     (( 0 )); return
 }
 functions -M InputRobot__clinit 0 0

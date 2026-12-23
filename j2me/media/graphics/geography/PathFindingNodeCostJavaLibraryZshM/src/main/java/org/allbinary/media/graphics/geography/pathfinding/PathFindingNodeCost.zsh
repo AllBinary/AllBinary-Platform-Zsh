@@ -26,7 +26,7 @@ functions -M PathFindingNodeCost__sget_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY 0
 PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingNodeCost__clinit() ))
-    (( PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = v ))
+    (( PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY 1 1
@@ -36,7 +36,7 @@ PathFindingNodeCost__clinit() {
     fi
     (( PathFindingNodeCost__sinit = 1 ))
     (( PathFindingNode__clinit() ))
-    (( PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_newArray2(0, 0) ))
+    (( PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_p0(jr_newArray2(0, 0)) ))
     (( 0 )); return
 }
 functions -M PathFindingNodeCost__clinit 0 0
@@ -114,7 +114,7 @@ PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost() {
 functions -M PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost 2 2
 PathFindingNodeCost__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_pathFindingNode=0
+    local -i l_stringBuffer=0 l_pathFindingNode=0 jrl_N68039=0 lk_pathFindingNode=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -140,7 +140,9 @@ PathFindingNodeCost__m_toString_0() {
         (( 0 )); return
     fi
     (( l_pathFindingNode = PathFindingNodeCost__uget_parent(this) ))
+    (( jrl_N68039 = jr_rdepth() ))
     while (( jt(jb((l_pathFindingNode != 0))) )); do
+        (( jr_rnext(jrl_N68039) ))
         (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode))) ))
         if (( (jexc != 0) )); then
             break
@@ -149,11 +151,13 @@ PathFindingNodeCost__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_pathFindingNode = jgetf_parent(l_pathFindingNode) ))
+        (( l_pathFindingNode = jr_lkeep(jgetf_parent(l_pathFindingNode), jrl_N68039, jrl_N68039, l_pathFindingNode, lk_pathFindingNode) ))
+        (( lk_pathFindingNode = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68039) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

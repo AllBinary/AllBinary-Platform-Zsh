@@ -25,7 +25,7 @@ functions -M BasketData__sget_BASKET 0 0
 BasketData__sset_BASKET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_BASKET = v ))
+    (( BasketData__sv_BASKET = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_BASKET 1 1
@@ -38,7 +38,7 @@ functions -M BasketData__sget_NAME 0 0
 BasketData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_NAME = v ))
+    (( BasketData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_NAME 1 1
@@ -51,7 +51,7 @@ functions -M BasketData__sget_BASKETREVIEW 0 0
 BasketData__sset_BASKETREVIEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_BASKETREVIEW = v ))
+    (( BasketData__sv_BASKETREVIEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_BASKETREVIEW 1 1
@@ -64,7 +64,7 @@ functions -M BasketData__sget_TOTALWEIGHT 0 0
 BasketData__sset_TOTALWEIGHT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_TOTALWEIGHT = v ))
+    (( BasketData__sv_TOTALWEIGHT = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_TOTALWEIGHT 1 1
@@ -77,7 +77,7 @@ functions -M BasketData__sget_ITEMTOTAL 0 0
 BasketData__sset_ITEMTOTAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_ITEMTOTAL = v ))
+    (( BasketData__sv_ITEMTOTAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_ITEMTOTAL 1 1
@@ -90,7 +90,7 @@ functions -M BasketData__sget_ITEMTOTALINBASKET 0 0
 BasketData__sset_ITEMTOTALINBASKET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_ITEMTOTALINBASKET = v ))
+    (( BasketData__sv_ITEMTOTALINBASKET = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_ITEMTOTALINBASKET 1 1
@@ -103,7 +103,7 @@ functions -M BasketData__sget_SUBTOTAL 0 0
 BasketData__sset_SUBTOTAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_SUBTOTAL = v ))
+    (( BasketData__sv_SUBTOTAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_SUBTOTAL 1 1
@@ -116,7 +116,7 @@ functions -M BasketData__sget_ISEMPTY 0 0
 BasketData__sset_ISEMPTY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_ISEMPTY = v ))
+    (( BasketData__sv_ISEMPTY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_ISEMPTY 1 1
@@ -129,7 +129,7 @@ functions -M BasketData__sget_INSERT 0 0
 BasketData__sset_INSERT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_INSERT = v ))
+    (( BasketData__sv_INSERT = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_INSERT 1 1
@@ -142,7 +142,7 @@ functions -M BasketData__sget_DELETE 0 0
 BasketData__sset_DELETE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_DELETE = v ))
+    (( BasketData__sv_DELETE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_DELETE 1 1
@@ -155,7 +155,7 @@ functions -M BasketData__sget_ADJUST 0 0
 BasketData__sset_ADJUST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketData__clinit() ))
-    (( BasketData__sv_ADJUST = v ))
+    (( BasketData__sv_ADJUST = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketData__sset_ADJUST 1 1
@@ -165,17 +165,17 @@ BasketData__clinit() {
     fi
     (( BasketData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasketData__sv_BASKET = jr_str(jr_lit(jls_13cee7c285971c65)) ))
-    (( BasketData__sv_NAME = jr_str(jr_lit(jls_935d7d391118d1e1)) ))
-    (( BasketData__sv_BASKETREVIEW = jr_str(jr_lit(jls_cb51b9b7cfb44be1)) ))
-    (( BasketData__sv_TOTALWEIGHT = jr_str(jr_lit(jls_3509e74b3d4552a8)) ))
-    (( BasketData__sv_ITEMTOTAL = jr_str(jr_lit(jls_b976e59a746caa30)) ))
-    (( BasketData__sv_ITEMTOTALINBASKET = jr_str(jr_lit(jls_0af4f1e968c1d84e)) ))
-    (( BasketData__sv_SUBTOTAL = jr_str(jr_lit(jls_d70b380a90011a89)) ))
-    (( BasketData__sv_ISEMPTY = jr_str(jr_lit(jls_288fcf7b22b64989)) ))
-    (( BasketData__sv_INSERT = jr_str(jr_lit(jls_8c622eedaf1c4e5b)) ))
-    (( BasketData__sv_DELETE = jr_str(jr_lit(jls_c3bdd7053228f374)) ))
-    (( BasketData__sv_ADJUST = jr_str(jr_lit(jls_1502a84e1a3b8ee3)) ))
+    (( BasketData__sv_BASKET = jr_p0(jr_str(jr_lit(jls_13cee7c285971c65))) ))
+    (( BasketData__sv_NAME = jr_p0(jr_str(jr_lit(jls_935d7d391118d1e1))) ))
+    (( BasketData__sv_BASKETREVIEW = jr_p0(jr_str(jr_lit(jls_cb51b9b7cfb44be1))) ))
+    (( BasketData__sv_TOTALWEIGHT = jr_p0(jr_str(jr_lit(jls_3509e74b3d4552a8))) ))
+    (( BasketData__sv_ITEMTOTAL = jr_p0(jr_str(jr_lit(jls_b976e59a746caa30))) ))
+    (( BasketData__sv_ITEMTOTALINBASKET = jr_p0(jr_str(jr_lit(jls_0af4f1e968c1d84e))) ))
+    (( BasketData__sv_SUBTOTAL = jr_p0(jr_str(jr_lit(jls_d70b380a90011a89))) ))
+    (( BasketData__sv_ISEMPTY = jr_p0(jr_str(jr_lit(jls_288fcf7b22b64989))) ))
+    (( BasketData__sv_INSERT = jr_p0(jr_str(jr_lit(jls_8c622eedaf1c4e5b))) ))
+    (( BasketData__sv_DELETE = jr_p0(jr_str(jr_lit(jls_c3bdd7053228f374))) ))
+    (( BasketData__sv_ADJUST = jr_p0(jr_str(jr_lit(jls_1502a84e1a3b8ee3))) ))
     (( 0 )); return
 }
 functions -M BasketData__clinit 0 0

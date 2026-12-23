@@ -25,7 +25,7 @@ functions -M SpecialAnimation__sget_NULL_SPECIAL_ANIMATION 0 0
 SpecialAnimation__sset_NULL_SPECIAL_ANIMATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpecialAnimation__clinit() ))
-    (( SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = v ))
+    (( SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpecialAnimation__sset_NULL_SPECIAL_ANIMATION 1 1
@@ -35,7 +35,7 @@ SpecialAnimation__clinit() {
     fi
     (( SpecialAnimation__sinit = 1 ))
     (( IndexedAnimation__clinit() ))
-    (( SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = SpecialAnimation__new_1(IndexedAnimationBehavior__new_2(1, 250)) ))
+    (( SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = jr_p0(SpecialAnimation__new_1(IndexedAnimationBehavior__new_2(1, 250))) ))
     (( 0 )); return
 }
 functions -M SpecialAnimation__clinit 0 0

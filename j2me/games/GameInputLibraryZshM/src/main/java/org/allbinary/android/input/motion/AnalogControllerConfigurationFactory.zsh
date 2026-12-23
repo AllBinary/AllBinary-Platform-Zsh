@@ -26,7 +26,7 @@ functions -M AnalogControllerConfigurationFactory__sget_instance 0 0
 AnalogControllerConfigurationFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AnalogControllerConfigurationFactory__clinit() ))
-    (( AnalogControllerConfigurationFactory__sv_instance = v ))
+    (( AnalogControllerConfigurationFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AnalogControllerConfigurationFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AnalogControllerConfigurationFactory__clinit() {
     fi
     (( AnalogControllerConfigurationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0() ))
+    (( AnalogControllerConfigurationFactory__sv_instance = jr_p0(AnalogControllerConfigurationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AnalogControllerConfigurationFactory__clinit 0 0

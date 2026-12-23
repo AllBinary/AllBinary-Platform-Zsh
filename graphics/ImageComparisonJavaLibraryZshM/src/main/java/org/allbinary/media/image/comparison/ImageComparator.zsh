@@ -142,7 +142,7 @@ ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int
 functions -M ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int 6 6
 ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage1=${2/#$jMIN/$jMINX} p_bufferedImage2=${3/#$jMIN/$jMINX} p_frameOne=${4/#$jMIN/$jMINX} p_frameTwo=${5/#$jMIN/$jMINX} p_tolerance=${6/#$jMIN/$jMINX} p_name=${7/#$jMIN/$jMINX}
-    local -i l_bufferedImage1=0 l_bufferedImage2=0 l_frameOne=0 l_frameTwo=0 l_tolerance=0 l_name=0 l_imageComparisonInfo=0 l_indexY=0 jfirst_N70455=0 l_indexX=0 jfirst_N70463=0
+    local -i l_bufferedImage1=0 l_bufferedImage2=0 l_frameOne=0 l_frameTwo=0 l_tolerance=0 l_name=0 l_imageComparisonInfo=0 l_indexY=0 jfirst_N70455=0 jrl_N70455=0 l_indexX=0 jfirst_N70463=0 jrl_N70463=0
     (( l_bufferedImage1 = p_bufferedImage1 ))
     (( l_bufferedImage2 = p_bufferedImage2 ))
     (( l_frameOne = p_frameOne ))
@@ -161,7 +161,9 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
     fi
     (( l_indexY = 0 ))
     (( jfirst_N70455 = 1 ))
+    (( jrl_N70455 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70455) ))
         if (( (!jfirst_N70455) )); then
             (( l_indexY = ji((l_indexY + 1)) ))
         fi
@@ -171,7 +173,9 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
         fi
         (( l_indexX = 0 ))
         (( jfirst_N70463 = 1 ))
+        (( jrl_N70463 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70463) ))
             if (( (!jfirst_N70463) )); then
                 (( l_indexX = ji((l_indexX + 1)) ))
             fi
@@ -189,10 +193,12 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70463) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70455) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

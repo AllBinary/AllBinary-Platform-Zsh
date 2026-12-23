@@ -52,7 +52,7 @@ DomNodeListHelper__new_0() {
 functions -M DomNodeListHelper__new_0 0 0
 DomNodeListHelper__s_getVector_1__pO() {
     local -i p_nodeList=${1/#$jMIN/$jMINX}
-    local -i l_nodeList=0 l_vector=0 l_size=0 l_index=0 jfirst_N67674=0
+    local -i l_nodeList=0 l_vector=0 l_size=0 l_index=0 jfirst_N67674=0 jrl_N67674=0
     (( DomNodeListHelper__clinit() ))
     (( l_nodeList = p_nodeList ))
     (( l_vector = BasicArrayListD__new_0() ))
@@ -65,7 +65,9 @@ DomNodeListHelper__s_getVector_1__pO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67674 = 1 ))
+    (( jrl_N67674 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67674) ))
         if (( (!jfirst_N67674) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -78,6 +80,7 @@ DomNodeListHelper__s_getVector_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67674) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

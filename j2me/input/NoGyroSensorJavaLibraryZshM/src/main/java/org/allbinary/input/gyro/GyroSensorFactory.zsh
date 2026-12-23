@@ -25,7 +25,7 @@ functions -M GyroSensorFactory__sget_allBinaryGyroSensor 0 0
 GyroSensorFactory__sset_allBinaryGyroSensor() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GyroSensorFactory__clinit() ))
-    (( GyroSensorFactory__sv_allBinaryGyroSensor = v ))
+    (( GyroSensorFactory__sv_allBinaryGyroSensor = jr_p0(v) ))
     (( v )); return
 }
 functions -M GyroSensorFactory__sset_allBinaryGyroSensor 1 1
@@ -35,7 +35,7 @@ GyroSensorFactory__clinit() {
     fi
     (( GyroSensorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GyroSensorFactory__sv_allBinaryGyroSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR() ))
+    (( GyroSensorFactory__sv_allBinaryGyroSensor = jr_p0(AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR()) ))
     (( 0 )); return
 }
 functions -M GyroSensorFactory__clinit 0 0

@@ -47,6 +47,12 @@ InputMapping__initFields() {
     (( 0 )); return
 }
 functions -M InputMapping__initFields 1 1
+InputMapping__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InputMapping__oset_mappedList(this, 0) ))
+    (( 0 )); return
+}
+functions -M InputMapping__odrop 1 1
 InputMapping__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -92,7 +98,7 @@ InputMapping__m_removeAll_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_clear_0(InputMapping__uget_mappedList(this)) ))
+    (( jr_opop(jr_opush(InputMapping__uget_mappedList(this)) + jm_clear_0(InputMapping__uget_mappedList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +147,7 @@ InputMapping__m_remove_2__pOO__xInput_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jr_opop(jr_opush(InputMapping__uget_mappedList(this)) + jm_remove_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -225,7 +231,7 @@ InputMapping__m_add_2__pOO__xInput_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jr_opop(jr_opush(InputMapping__uget_mappedList(this)) + jm_add_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -239,7 +245,7 @@ InputMapping__m_isMapped_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_contains_1__hO__xAny(InputMapping__uget_mappedList(this), l_input) )); return
+    (( jr_opop(jr_opush(InputMapping__uget_mappedList(this)) + jm_contains_1__hO__xAny(InputMapping__uget_mappedList(this), l_input)) )); return
     (( 0 )); return
 }
 functions -M InputMapping__m_isMapped_1__pO__xInput 2 2

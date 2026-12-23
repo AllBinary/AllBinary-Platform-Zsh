@@ -26,7 +26,7 @@ functions -M AbSqlTableUtil__sget_instance 0 0
 AbSqlTableUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbSqlTableUtil__clinit() ))
-    (( AbSqlTableUtil__sv_instance = v ))
+    (( AbSqlTableUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbSqlTableUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AbSqlTableUtil__clinit() {
     fi
     (( AbSqlTableUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbSqlTableUtil__sv_instance = AbSqlTableUtil__new_0() ))
+    (( AbSqlTableUtil__sv_instance = jr_p0(AbSqlTableUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AbSqlTableUtil__clinit 0 0

@@ -223,7 +223,7 @@ ClientInformation__m_isSameId_1__pS() {
 functions -M ClientInformation__m_isSameId_1__pS 2 2
 ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N90273=0 l_newServerName=0 l_index2=0 jfirst_N90367=0 l_nextOldServerName=0
+    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N90273=0 jrl_N90273=0 l_newServerName=0 l_index2=0 jfirst_N90367=0 jrl_N90367=0 l_nextOldServerName=0
     (( l_list = p_list ))
     (( l_size = ji((jm_size_0(l_list) - 1)) ))
     if (( (jexc != 0) )); then
@@ -238,7 +238,9 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
     fi
     (( l_index = l_size ))
     (( jfirst_N90273 = 1 ))
+    (( jrl_N90273 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N90273) ))
         if (( (!jfirst_N90273) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -252,7 +254,9 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
         fi
         (( l_index2 = l_currentSize ))
         (( jfirst_N90367 = 1 ))
+        (( jrl_N90367 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N90367) ))
             if (( (!jfirst_N90367) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
@@ -265,15 +269,17 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
                 break
             fi
             if (( (jt(jb((jm_compareTo_2__hSS__xString_String(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0))) && (jexc == 0)) )); then
-                (( 1 )); return
+                (( jr_rret(1, jrl_N90273) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N90367) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N90273) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M WaypointRunnableSelectedLogHelper__sget_instanceC 0 0
 WaypointRunnableSelectedLogHelper__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WaypointRunnableSelectedLogHelper__clinit() ))
-    (( WaypointRunnableSelectedLogHelper__sv_instanceC = v ))
+    (( WaypointRunnableSelectedLogHelper__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M WaypointRunnableSelectedLogHelper__sset_instanceC 1 1
@@ -36,7 +36,7 @@ WaypointRunnableSelectedLogHelper__clinit() {
     fi
     (( WaypointRunnableSelectedLogHelper__sinit = 1 ))
     (( WaypointRunnableLogHelper__clinit() ))
-    (( WaypointRunnableSelectedLogHelper__sv_instanceC = WaypointRunnableSelectedLogHelper__new_0() ))
+    (( WaypointRunnableSelectedLogHelper__sv_instanceC = jr_p0(WaypointRunnableSelectedLogHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M WaypointRunnableSelectedLogHelper__clinit 0 0

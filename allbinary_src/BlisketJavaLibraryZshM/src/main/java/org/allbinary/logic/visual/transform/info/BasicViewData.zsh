@@ -26,7 +26,7 @@ functions -M BasicViewData__sget_instance 0 0
 BasicViewData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicViewData__clinit() ))
-    (( BasicViewData__sv_instance = v ))
+    (( BasicViewData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicViewData__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicViewData__clinit() {
     fi
     (( BasicViewData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicViewData__sv_instance = BasicViewData__new_0() ))
+    (( BasicViewData__sv_instance = jr_p0(BasicViewData__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicViewData__clinit 0 0

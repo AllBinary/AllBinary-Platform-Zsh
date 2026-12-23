@@ -25,7 +25,7 @@ functions -M AdvertisementsEntityFactory__sget_CLASSNAME 0 0
 AdvertisementsEntityFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdvertisementsEntityFactory__clinit() ))
-    (( AdvertisementsEntityFactory__sv_CLASSNAME = v ))
+    (( AdvertisementsEntityFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdvertisementsEntityFactory__sset_CLASSNAME 1 1
@@ -35,7 +35,7 @@ AdvertisementsEntityFactory__clinit() {
     fi
     (( AdvertisementsEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdvertisementsEntityFactory__sv_CLASSNAME = jr_str(jr_lit(jls_e39f0545b02e6b06)) ))
+    (( AdvertisementsEntityFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_e39f0545b02e6b06))) ))
     (( 0 )); return
 }
 functions -M AdvertisementsEntityFactory__clinit 0 0

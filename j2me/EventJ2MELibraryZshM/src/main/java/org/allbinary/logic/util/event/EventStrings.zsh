@@ -26,7 +26,7 @@ functions -M EventStrings__sget_instance 0 0
 EventStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EventStrings__clinit() ))
-    (( EventStrings__sv_instance = v ))
+    (( EventStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EventStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ EventStrings__clinit() {
     fi
     (( EventStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( EventStrings__sv_instance = EventStrings__new_0() ))
+    (( EventStrings__sv_instance = jr_p0(EventStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M EventStrings__clinit 0 0

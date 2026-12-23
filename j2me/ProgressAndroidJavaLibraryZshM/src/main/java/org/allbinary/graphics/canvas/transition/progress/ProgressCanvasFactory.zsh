@@ -25,7 +25,7 @@ functions -M ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN 0 0
 ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProgressCanvasFactory__clinit() ))
-    (( ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = v ))
+    (( ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN 1 1
@@ -35,7 +35,7 @@ ProgressCanvasFactory__clinit() {
     fi
     (( ProgressCanvasFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M ProgressCanvasFactory__clinit 0 0

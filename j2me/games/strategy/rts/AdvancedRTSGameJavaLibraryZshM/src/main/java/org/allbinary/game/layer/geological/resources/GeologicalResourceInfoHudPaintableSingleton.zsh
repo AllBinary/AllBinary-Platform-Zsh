@@ -25,7 +25,7 @@ functions -M GeologicalResourceInfoHudPaintableSingleton__sget_instance 0 0
 GeologicalResourceInfoHudPaintableSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeologicalResourceInfoHudPaintableSingleton__clinit() ))
-    (( GeologicalResourceInfoHudPaintableSingleton__sv_instance = v ))
+    (( GeologicalResourceInfoHudPaintableSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeologicalResourceInfoHudPaintableSingleton__sset_instance 1 1
@@ -35,7 +35,7 @@ GeologicalResourceInfoHudPaintableSingleton__clinit() {
     fi
     (( GeologicalResourceInfoHudPaintableSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeologicalResourceInfoHudPaintableSingleton__sv_instance = GeologicalResourceInfoHudPaintable__new_0() ))
+    (( GeologicalResourceInfoHudPaintableSingleton__sv_instance = jr_p0(GeologicalResourceInfoHudPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M GeologicalResourceInfoHudPaintableSingleton__clinit 0 0

@@ -26,7 +26,7 @@ functions -M AbFileUploadFactory__sget_instance 0 0
 AbFileUploadFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbFileUploadFactory__clinit() ))
-    (( AbFileUploadFactory__sv_instance = v ))
+    (( AbFileUploadFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbFileUploadFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AbFileUploadFactory__clinit() {
     fi
     (( AbFileUploadFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbFileUploadFactory__sv_instance = AbFileUploadFactory__new_0() ))
+    (( AbFileUploadFactory__sv_instance = jr_p0(AbFileUploadFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AbFileUploadFactory__clinit 0 0
@@ -78,7 +78,7 @@ AbFileUploadFactory__new_0() {
 functions -M AbFileUploadFactory__new_0 0 0
 AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
-    local -i l_httpServletRequest=0 l_fileUpload=0 l_iterator=0 l_items=0 l_fileItemStream=0 l_fileItem=0 l_e=0 l_commonStrings=0
+    local -i l_httpServletRequest=0 l_fileUpload=0 l_iterator=0 l_items=0 jrl_N77932=0 l_fileItemStream=0 l_fileItem=0 l_e=0 l_commonStrings=0
     (( l_httpServletRequest = p_httpServletRequest ))
     while true; do
         (( l_fileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0()) ))
@@ -93,7 +93,9 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N77932 = jr_rdepth() ))
         while (( (jt(jm_hasNext_0(l_iterator)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N77932) ))
             (( l_fileItemStream = jm_next_0(l_iterator) ))
             if (( (jexc != 0) )); then
                 break
@@ -111,6 +113,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77932) ))
         if (( (jexc != 0) )); then
             break
         fi

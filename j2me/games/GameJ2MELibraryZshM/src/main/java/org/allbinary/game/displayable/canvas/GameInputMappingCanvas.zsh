@@ -26,7 +26,7 @@ functions -M GameInputMappingCanvas__sget_NAME 0 0
 GameInputMappingCanvas__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingCanvas__clinit() ))
-    (( GameInputMappingCanvas__sv_NAME = v ))
+    (( GameInputMappingCanvas__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingCanvas__sset_NAME 1 1
@@ -39,7 +39,7 @@ functions -M GameInputMappingCanvas__sget_DISPLAY 0 0
 GameInputMappingCanvas__sset_DISPLAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingCanvas__clinit() ))
-    (( GameInputMappingCanvas__sv_DISPLAY = v ))
+    (( GameInputMappingCanvas__sv_DISPLAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingCanvas__sset_DISPLAY 1 1
@@ -52,7 +52,7 @@ functions -M GameInputMappingCanvas__sget_DEFAULT 0 0
 GameInputMappingCanvas__sset_DEFAULT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingCanvas__clinit() ))
-    (( GameInputMappingCanvas__sv_DEFAULT = v ))
+    (( GameInputMappingCanvas__sv_DEFAULT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingCanvas__sset_DEFAULT 1 1
@@ -62,9 +62,9 @@ GameInputMappingCanvas__clinit() {
     fi
     (( GameInputMappingCanvas__sinit = 1 ))
     (( GameCommandCanvas__clinit() ))
-    (( GameInputMappingCanvas__sv_NAME = jr_str(jr_lit(jls_0b1af7e58c9b3e79)) ))
-    (( GameInputMappingCanvas__sv_DISPLAY = Command__new_4(jr_str(jr_lit(jls_b4f7aa0eb4ace89e)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2) ))
-    (( GameInputMappingCanvas__sv_DEFAULT = Command__new_4(jr_str(jr_lit(jls_9448684f2d1baafb)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2) ))
+    (( GameInputMappingCanvas__sv_NAME = jr_p0(jr_str(jr_lit(jls_0b1af7e58c9b3e79))) ))
+    (( GameInputMappingCanvas__sv_DISPLAY = jr_p0(Command__new_4(jr_str(jr_lit(jls_b4f7aa0eb4ace89e)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2)) ))
+    (( GameInputMappingCanvas__sv_DEFAULT = jr_p0(Command__new_4(jr_str(jr_lit(jls_9448684f2d1baafb)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2)) ))
     (( 0 )); return
 }
 functions -M GameInputMappingCanvas__clinit 0 0
@@ -89,6 +89,12 @@ GameInputMappingCanvas__initFields() {
     (( 0 )); return
 }
 functions -M GameInputMappingCanvas__initFields 1 1
+GameInputMappingCanvas__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GameInputMappingCanvas__oset_paintable(this, 0) ))
+    (( 0 )); return
+}
+functions -M GameInputMappingCanvas__odrop 1 1
 GameInputMappingCanvas__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${4/#$jMIN/$jMINX} p_helpPaintable=${5/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commandListener=0 l_allBinaryGameLayerManager=0 l_helpPaintable=0
@@ -117,7 +123,7 @@ GameInputMappingCanvas__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameInputMappingCanvas__uset_paintable(this, ProcessPaintable__new_0()) ))
+    (( GameInputMappingCanvas__oset_paintable(this, ProcessPaintable__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +152,7 @@ GameInputMappingCanvas__m_close_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_0(GameInputMappingCanvas__uget_paintable(this)) ))
+    (( jr_opop(jr_opush(GameInputMappingCanvas__uget_paintable(this)) + jm_process_0(GameInputMappingCanvas__uget_paintable(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -577,7 +583,7 @@ GameInputMappingCanvas__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this), l_graphics) ))
+    (( jr_opop(jr_opush(GameInputMappingCanvas__uget_paintable(this)) + jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this), l_graphics)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

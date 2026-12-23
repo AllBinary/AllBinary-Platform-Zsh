@@ -25,7 +25,7 @@ functions -M UserConfigurationInterfaceFactory__sget_configurationName 0 0
 UserConfigurationInterfaceFactory__sset_configurationName() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserConfigurationInterfaceFactory__clinit() ))
-    (( UserConfigurationInterfaceFactory__sv_configurationName = v ))
+    (( UserConfigurationInterfaceFactory__sv_configurationName = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserConfigurationInterfaceFactory__sset_configurationName 1 1
@@ -35,7 +35,7 @@ UserConfigurationInterfaceFactory__clinit() {
     fi
     (( UserConfigurationInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserConfigurationInterfaceFactory__sv_configurationName = jr_str(jr_lit(jls_ac6a2e84e37f6ead)) ))
+    (( UserConfigurationInterfaceFactory__sv_configurationName = jr_p0(jr_str(jr_lit(jls_ac6a2e84e37f6ead))) ))
     (( 0 )); return
 }
 functions -M UserConfigurationInterfaceFactory__clinit 0 0

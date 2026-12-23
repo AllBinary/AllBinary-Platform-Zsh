@@ -25,7 +25,7 @@ functions -M RaceTrackGameFeature__sget_MINI_MAP 0 0
 RaceTrackGameFeature__sset_MINI_MAP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackGameFeature__clinit() ))
-    (( RaceTrackGameFeature__sv_MINI_MAP = v ))
+    (( RaceTrackGameFeature__sv_MINI_MAP = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackGameFeature__sset_MINI_MAP 1 1
@@ -38,7 +38,7 @@ functions -M RaceTrackGameFeature__sget_AUTO_FINISH_AI 0 0
 RaceTrackGameFeature__sset_AUTO_FINISH_AI() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackGameFeature__clinit() ))
-    (( RaceTrackGameFeature__sv_AUTO_FINISH_AI = v ))
+    (( RaceTrackGameFeature__sv_AUTO_FINISH_AI = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackGameFeature__sset_AUTO_FINISH_AI 1 1
@@ -48,8 +48,8 @@ RaceTrackGameFeature__clinit() {
     fi
     (( RaceTrackGameFeature__sinit = 1 ))
     (( GameFeature__clinit() ))
-    (( RaceTrackGameFeature__sv_MINI_MAP = RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e0afa234270ca3f1))) ))
-    (( RaceTrackGameFeature__sv_AUTO_FINISH_AI = RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e086810e7ffee7b0))) ))
+    (( RaceTrackGameFeature__sv_MINI_MAP = jr_p0(RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e0afa234270ca3f1)))) ))
+    (( RaceTrackGameFeature__sv_AUTO_FINISH_AI = jr_p0(RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e086810e7ffee7b0)))) ))
     (( 0 )); return
 }
 functions -M RaceTrackGameFeature__clinit 0 0

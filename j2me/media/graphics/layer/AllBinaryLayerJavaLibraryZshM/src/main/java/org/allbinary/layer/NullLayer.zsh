@@ -25,7 +25,7 @@ functions -M NullLayer__sget_instance 0 0
 NullLayer__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullLayer__clinit() ))
-    (( NullLayer__sv_instance = v ))
+    (( NullLayer__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullLayer__sset_instance 1 1
@@ -35,7 +35,7 @@ NullLayer__clinit() {
     fi
     (( NullLayer__sinit = 1 ))
     (( Layer__clinit() ))
-    (( NullLayer__sv_instance = NullLayer__new_0() ))
+    (( NullLayer__sv_instance = jr_p0(NullLayer__new_0()) ))
     (( 0 )); return
 }
 functions -M NullLayer__clinit 0 0

@@ -26,7 +26,7 @@ functions -M StoreFrontAdvertisementsStatisticsData__sget_instance 0 0
 StoreFrontAdvertisementsStatisticsData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontAdvertisementsStatisticsData__clinit() ))
-    (( StoreFrontAdvertisementsStatisticsData__sv_instance = v ))
+    (( StoreFrontAdvertisementsStatisticsData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontAdvertisementsStatisticsData__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreFrontAdvertisementsStatisticsData__clinit() {
     fi
     (( StoreFrontAdvertisementsStatisticsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFrontAdvertisementsStatisticsData__sv_instance = StoreFrontAdvertisementsStatisticsData__new_0() ))
+    (( StoreFrontAdvertisementsStatisticsData__sv_instance = jr_p0(StoreFrontAdvertisementsStatisticsData__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreFrontAdvertisementsStatisticsData__clinit 0 0

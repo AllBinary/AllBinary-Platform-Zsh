@@ -25,7 +25,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_TITLE 0 0
 BasicOptionItemData__sset_OPTION_ONE_TITLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TITLE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_TITLE 1 1
@@ -38,7 +38,7 @@ functions -M BasicOptionItemData__sget_DEFAULT_OPTION_ITEM 0 0
 BasicOptionItemData__sset_DEFAULT_OPTION_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = v ))
+    (( BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_DEFAULT_OPTION_ITEM 1 1
@@ -51,7 +51,7 @@ functions -M BasicOptionItemData__sget_DEFAULT_OPTION_VALUE 0 0
 BasicOptionItemData__sset_DEFAULT_OPTION_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = v ))
+    (( BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_DEFAULT_OPTION_VALUE 1 1
@@ -64,7 +64,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_ONE_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_ONE_ITEM 1 1
@@ -77,7 +77,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_ONE_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_ONE_VALUE 1 1
@@ -90,7 +90,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_TWO_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_TWO_ITEM 1 1
@@ -103,7 +103,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_TWO_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_TWO_VALUE 1 1
@@ -116,7 +116,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_THREE_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_THREE_ITEM 1 1
@@ -129,7 +129,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_THREE_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_THREE_VALUE 1 1
@@ -142,7 +142,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_FOUR_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_FOUR_ITEM 1 1
@@ -155,7 +155,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_FOUR_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_FOUR_VALUE 1 1
@@ -168,7 +168,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_FIVE_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_FIVE_ITEM 1 1
@@ -181,7 +181,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_FIVE_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_FIVE_VALUE 1 1
@@ -194,7 +194,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_SIX_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_SIX_ITEM 1 1
@@ -207,7 +207,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_SIX_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_SIX_VALUE 1 1
@@ -220,7 +220,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_SEVEN_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_SEVEN_ITEM 1 1
@@ -233,7 +233,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_SEVEN_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_SEVEN_VALUE 1 1
@@ -246,7 +246,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_EIGHT_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_EIGHT_ITEM 1 1
@@ -259,7 +259,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_EIGHT_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_EIGHT_VALUE 1 1
@@ -272,7 +272,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM 0 0
 BasicOptionItemData__sset_OPTION_ONE_NINE_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_NINE_ITEM 1 1
@@ -285,7 +285,7 @@ functions -M BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE 0 0
 BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemData__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = v ))
+    (( BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE 1 1
@@ -295,27 +295,27 @@ BasicOptionItemData__clinit() {
     fi
     (( BasicOptionItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_str(jr_lit(jls_e97f7fbdecdc9abc)) ))
-    (( BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = jr_str(jr_lit(jls_19644f490bd088ac)) ))
-    (( BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = jr_str(jr_lit(jls_d620b3e6a8b7c542)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = jr_str(jr_lit(jls_a8c2f098c65beafd)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = jr_str(jr_lit(jls_fcca2bfaa3d76119)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = jr_str(jr_lit(jls_48c59b7e8f835047)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = jr_str(jr_lit(jls_6b1e6b5f14f6fb82)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = jr_str(jr_lit(jls_859ba4e2a874c539)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = jr_str(jr_lit(jls_5fa5e8351830ce5b)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = jr_str(jr_lit(jls_8cdcecad48f2f3e7)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = jr_str(jr_lit(jls_ec6de4e9051929d7)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = jr_str(jr_lit(jls_5c8f4e452975bbe3)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = jr_str(jr_lit(jls_a1b1b90841f26b29)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = jr_str(jr_lit(jls_2a685156e9ca30b4)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = jr_str(jr_lit(jls_339e79e4cc5e30db)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = jr_str(jr_lit(jls_66cc3b011db8b1f8)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = jr_str(jr_lit(jls_19e73180a262bd79)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = jr_str(jr_lit(jls_28b52414e6014706)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = jr_str(jr_lit(jls_ab0b96258c8be6ba)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = jr_str(jr_lit(jls_f46a1f76524f6d9e)) ))
-    (( BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = jr_str(jr_lit(jls_7d0ff7532ff708e6)) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_p0(jr_str(jr_lit(jls_e97f7fbdecdc9abc))) ))
+    (( BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = jr_p0(jr_str(jr_lit(jls_19644f490bd088ac))) ))
+    (( BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = jr_p0(jr_str(jr_lit(jls_d620b3e6a8b7c542))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = jr_p0(jr_str(jr_lit(jls_a8c2f098c65beafd))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = jr_p0(jr_str(jr_lit(jls_fcca2bfaa3d76119))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = jr_p0(jr_str(jr_lit(jls_48c59b7e8f835047))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = jr_p0(jr_str(jr_lit(jls_6b1e6b5f14f6fb82))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = jr_p0(jr_str(jr_lit(jls_859ba4e2a874c539))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = jr_p0(jr_str(jr_lit(jls_5fa5e8351830ce5b))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = jr_p0(jr_str(jr_lit(jls_8cdcecad48f2f3e7))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = jr_p0(jr_str(jr_lit(jls_ec6de4e9051929d7))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = jr_p0(jr_str(jr_lit(jls_5c8f4e452975bbe3))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = jr_p0(jr_str(jr_lit(jls_a1b1b90841f26b29))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = jr_p0(jr_str(jr_lit(jls_2a685156e9ca30b4))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = jr_p0(jr_str(jr_lit(jls_339e79e4cc5e30db))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = jr_p0(jr_str(jr_lit(jls_66cc3b011db8b1f8))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = jr_p0(jr_str(jr_lit(jls_19e73180a262bd79))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = jr_p0(jr_str(jr_lit(jls_28b52414e6014706))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = jr_p0(jr_str(jr_lit(jls_ab0b96258c8be6ba))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = jr_p0(jr_str(jr_lit(jls_f46a1f76524f6d9e))) ))
+    (( BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = jr_p0(jr_str(jr_lit(jls_7d0ff7532ff708e6))) ))
     (( 0 )); return
 }
 functions -M BasicOptionItemData__clinit 0 0

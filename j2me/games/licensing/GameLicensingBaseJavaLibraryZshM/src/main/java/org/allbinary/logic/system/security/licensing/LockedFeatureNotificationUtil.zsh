@@ -26,7 +26,7 @@ functions -M LockedFeatureNotificationUtil__sget_instance 0 0
 LockedFeatureNotificationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LockedFeatureNotificationUtil__clinit() ))
-    (( LockedFeatureNotificationUtil__sv_instance = v ))
+    (( LockedFeatureNotificationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LockedFeatureNotificationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ LockedFeatureNotificationUtil__clinit() {
     fi
     (( LockedFeatureNotificationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LockedFeatureNotificationUtil__sv_instance = LockedFeatureNotificationUtil__new_0() ))
+    (( LockedFeatureNotificationUtil__sv_instance = jr_p0(LockedFeatureNotificationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LockedFeatureNotificationUtil__clinit 0 0

@@ -26,7 +26,7 @@ functions -M OpenGLConfiguration__sget_instance 0 0
 OpenGLConfiguration__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLConfiguration__clinit() ))
-    (( OpenGLConfiguration__sv_instance = v ))
+    (( OpenGLConfiguration__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLConfiguration__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLConfiguration__clinit() {
     fi
     (( OpenGLConfiguration__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLConfiguration__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( OpenGLConfiguration__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M OpenGLConfiguration__clinit 0 0

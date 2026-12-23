@@ -11,7 +11,7 @@ functions -M PGUtil__sget_instance 0 0
 PGUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PGUtil__clinit() ))
-    (( PGUtil__sv_instance = v ))
+    (( PGUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PGUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ PGUtil__clinit() {
     fi
     (( PGUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PGUtil__sv_instance = PGUtil__new_0() ))
+    (( PGUtil__sv_instance = jr_p0(PGUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PGUtil__clinit 0 0
@@ -58,7 +58,7 @@ PGUtil__s_getInstance_0() {
 functions -M PGUtil__s_getInstance_0 0 0
 PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_x0=${2/#$jMIN/$jMINX} p_y0=${3/#$jMIN/$jMINX} p_x1=${4/#$jMIN/$jMINX} p_y1=${5/#$jMIN/$jMINX} p_x2=${6/#$jMIN/$jMINX} p_y2=${7/#$jMIN/$jMINX} p_x3=${8/#$jMIN/$jMINX} p_y3=${9/#$jMIN/$jMINX} p_outX=${10/#$jMIN/$jMINX} p_outY=${11/#$jMIN/$jMINX} p_count=${12/#$jMIN/$jMINX} p_maxPoints=${13/#$jMIN/$jMINX}
-    local -i l_x0=0 l_y0=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 l_outX=0 l_outY=0 l_count=0 l_maxPoints=0 l_fixedPoint=0 l_steps=0 l_i=0 jfirst_N65860=0 l_t=0 l_mt=0 l_mt3=0 l_mt2t3=0 l_mtt23=0 l_t3=0 l_x=0 l_y=0
+    local -i l_x0=0 l_y0=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 l_outX=0 l_outY=0 l_count=0 l_maxPoints=0 l_fixedPoint=0 l_steps=0 l_i=0 jfirst_N65860=0 jrl_N65860=0 l_t=0 l_mt=0 l_mt3=0 l_mt2t3=0 l_mtt23=0 l_t3=0 l_x=0 l_y=0
     (( l_x0 = p_x0 ))
     (( l_y0 = p_y0 ))
     (( l_x1 = p_x1 ))
@@ -78,7 +78,9 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
     (( l_steps = 10 ))
     (( l_i = 1 ))
     (( jfirst_N65860 = 1 ))
+    (( jrl_N65860 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N65860) ))
         if (( (!jfirst_N65860) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -135,6 +137,7 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
             break
         fi
     done
+    (( jr_rpopTo(jrl_N65860) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

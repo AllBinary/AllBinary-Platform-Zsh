@@ -26,7 +26,7 @@ functions -M GameOptionsFormFactory__sget_instance 0 0
 GameOptionsFormFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameOptionsFormFactory__clinit() ))
-    (( GameOptionsFormFactory__sv_instance = v ))
+    (( GameOptionsFormFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameOptionsFormFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameOptionsFormFactory__clinit() {
     fi
     (( GameOptionsFormFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameOptionsFormFactory__sv_instance = GameOptionsFormFactory__new_0() ))
+    (( GameOptionsFormFactory__sv_instance = jr_p0(GameOptionsFormFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameOptionsFormFactory__clinit 0 0

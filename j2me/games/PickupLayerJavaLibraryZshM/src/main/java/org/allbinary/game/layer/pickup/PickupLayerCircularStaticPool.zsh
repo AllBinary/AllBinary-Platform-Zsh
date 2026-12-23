@@ -25,7 +25,7 @@ functions -M PickupLayerCircularStaticPool__sget_SINGLETON 0 0
 PickupLayerCircularStaticPool__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PickupLayerCircularStaticPool__clinit() ))
-    (( PickupLayerCircularStaticPool__sv_SINGLETON = v ))
+    (( PickupLayerCircularStaticPool__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M PickupLayerCircularStaticPool__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ PickupLayerCircularStaticPool__clinit() {
     fi
     (( PickupLayerCircularStaticPool__sinit = 1 ))
     (( AllBinaryLayerCircularPool__clinit() ))
-    (( PickupLayerCircularStaticPool__sv_SINGLETON = PickupLayerCircularStaticPool__new_0() ))
+    (( PickupLayerCircularStaticPool__sv_SINGLETON = jr_p0(PickupLayerCircularStaticPool__new_0()) ))
     (( 0 )); return
 }
 functions -M PickupLayerCircularStaticPool__clinit 0 0

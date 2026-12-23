@@ -25,7 +25,7 @@ functions -M UpOrientationInputToGameKeyEventAction__sget_instance 0 0
 UpOrientationInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpOrientationInputToGameKeyEventAction__clinit() ))
-    (( UpOrientationInputToGameKeyEventAction__sv_instance = v ))
+    (( UpOrientationInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpOrientationInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ UpOrientationInputToGameKeyEventAction__clinit() {
     fi
     (( UpOrientationInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( UpOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( UpOrientationInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M UpOrientationInputToGameKeyEventAction__clinit 0 0

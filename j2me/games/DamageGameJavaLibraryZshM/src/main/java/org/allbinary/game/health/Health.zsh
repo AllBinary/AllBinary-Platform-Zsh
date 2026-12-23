@@ -26,7 +26,7 @@ functions -M Health__sget_NULL_HEALTH 0 0
 Health__sset_NULL_HEALTH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Health__clinit() ))
-    (( Health__sv_NULL_HEALTH = v ))
+    (( Health__sv_NULL_HEALTH = jr_p0(v) ))
     (( v )); return
 }
 functions -M Health__sset_NULL_HEALTH 1 1
@@ -39,7 +39,7 @@ functions -M Health__sget_NAME 0 0
 Health__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Health__clinit() ))
-    (( Health__sv_NAME = v ))
+    (( Health__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M Health__sset_NAME 1 1
@@ -52,7 +52,7 @@ functions -M Health__sget_HEALTH_LABEL 0 0
 Health__sset_HEALTH_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Health__clinit() ))
-    (( Health__sv_HEALTH_LABEL = v ))
+    (( Health__sv_HEALTH_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M Health__sset_HEALTH_LABEL 1 1
@@ -65,7 +65,7 @@ functions -M Health__sget_MAX_HEALTH_LABEL 0 0
 Health__sset_MAX_HEALTH_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Health__clinit() ))
-    (( Health__sv_MAX_HEALTH_LABEL = v ))
+    (( Health__sv_MAX_HEALTH_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M Health__sset_MAX_HEALTH_LABEL 1 1
@@ -75,10 +75,10 @@ Health__clinit() {
     fi
     (( Health__sinit = 1 ))
     (( Object__clinit() ))
-    (( Health__sv_NULL_HEALTH = Health__new_1(0) ))
-    (( Health__sv_NAME = jr_str(jr_lit(jls_62537609228b26ce)) ))
-    (( Health__sv_HEALTH_LABEL = jr_str(jr_lit(jls_833e406c3ab23d6e)) ))
-    (( Health__sv_MAX_HEALTH_LABEL = jr_str(jr_lit(jls_32ac30e3e7ff7a88)) ))
+    (( Health__sv_NULL_HEALTH = jr_p0(Health__new_1(0)) ))
+    (( Health__sv_NAME = jr_p0(jr_str(jr_lit(jls_62537609228b26ce))) ))
+    (( Health__sv_HEALTH_LABEL = jr_p0(jr_str(jr_lit(jls_833e406c3ab23d6e))) ))
+    (( Health__sv_MAX_HEALTH_LABEL = jr_p0(jr_str(jr_lit(jls_32ac30e3e7ff7a88))) ))
     (( 0 )); return
 }
 functions -M Health__clinit 0 0

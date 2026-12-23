@@ -65,7 +65,7 @@ BasketView__new_1() {
 functions -M BasketView__new_1 1 1
 BasketView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_inventoryEntity=0 l_basketInterface=0 l_basketNode=0 l_itemsAndNumberInBasket=0 l_numberOfResults=0 l_items=0 l_productArray=0 l_size=0 l_index=0 jfirst_N76518=0 l_product=0 l_itemInterface=0 l_basicItemView=0 l_node=0 l_numberInBasket=0 l_itemPrice=0 l_itemTotal=0 l_totalNumberNode=0 l_totalNumberTextNode=0 l_totalWeightNode=0 l_totalWeightTextNode=0 l_subTotalNode=0 l_subTotalTextNode=0 l_e=0
+    local -i l_document=0 l_inventoryEntity=0 l_basketInterface=0 l_basketNode=0 l_itemsAndNumberInBasket=0 l_numberOfResults=0 l_items=0 l_productArray=0 l_size=0 l_index=0 jfirst_N76518=0 jrl_N76518=0 l_product=0 l_itemInterface=0 l_basicItemView=0 l_node=0 l_numberInBasket=0 l_itemPrice=0 l_itemTotal=0 l_totalNumberNode=0 l_totalNumberTextNode=0 l_totalWeightNode=0 l_totalWeightTextNode=0 l_subTotalNode=0 l_subTotalTextNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_inventoryEntity = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()) ))
@@ -99,7 +99,9 @@ BasketView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N76518 = 1 ))
+        (( jrl_N76518 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76518) ))
             if (( (!jfirst_N76518) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -160,6 +162,7 @@ BasketView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_numberOfResults = ji((l_numberOfResults + 1)) ))
         done
+        (( jr_rpopTo(jrl_N76518) ))
         if (( (jexc != 0) )); then
             break
         fi

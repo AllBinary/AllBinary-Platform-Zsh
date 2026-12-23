@@ -25,7 +25,7 @@ functions -M NullLocationPaintable__sget_instanceC 0 0
 NullLocationPaintable__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullLocationPaintable__clinit() ))
-    (( NullLocationPaintable__sv_instanceC = v ))
+    (( NullLocationPaintable__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullLocationPaintable__sset_instanceC 1 1
@@ -35,7 +35,7 @@ NullLocationPaintable__clinit() {
     fi
     (( NullLocationPaintable__sinit = 1 ))
     (( LocationPaintable__clinit() ))
-    (( NullLocationPaintable__sv_instanceC = NullLocationPaintable__new_0() ))
+    (( NullLocationPaintable__sv_instanceC = jr_p0(NullLocationPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullLocationPaintable__clinit 0 0

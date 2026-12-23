@@ -305,7 +305,7 @@ MirrorImageJPanel_1__new_1() {
 functions -M MirrorImageJPanel_1__new_1 1 1
 MirrorImageJPanel_1__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71694=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71694=0 jrl_N71694=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -321,7 +321,9 @@ MirrorImageJPanel_1__m_run_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71694 = 1 ))
+        (( jrl_N71694 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71694) ))
             if (( (!jfirst_N71694) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -378,6 +380,7 @@ MirrorImageJPanel_1__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71694) ))
         if (( (jexc != 0) )); then
             break
         fi

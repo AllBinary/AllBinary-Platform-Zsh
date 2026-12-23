@@ -25,7 +25,7 @@ functions -M ThreedResources__sget_threedResources 0 0
 ThreedResources__sset_threedResources() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThreedResources__clinit() ))
-    (( ThreedResources__sv_threedResources = v ))
+    (( ThreedResources__sv_threedResources = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThreedResources__sset_threedResources 1 1
@@ -35,7 +35,7 @@ ThreedResources__clinit() {
     fi
     (( ThreedResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThreedResources__sv_threedResources = ThreedResources__new_0() ))
+    (( ThreedResources__sv_threedResources = jr_p0(ThreedResources__new_0()) ))
     (( 0 )); return
 }
 functions -M ThreedResources__clinit 0 0

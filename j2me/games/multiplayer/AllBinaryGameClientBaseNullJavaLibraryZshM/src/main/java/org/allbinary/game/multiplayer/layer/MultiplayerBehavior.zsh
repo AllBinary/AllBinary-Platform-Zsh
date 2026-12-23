@@ -25,7 +25,7 @@ functions -M MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR 0 0
 MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MultiplayerBehavior__clinit() ))
-    (( MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = v ))
+    (( MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR 1 1
@@ -35,7 +35,7 @@ MultiplayerBehavior__clinit() {
     fi
     (( MultiplayerBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = MultiplayerBehavior__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    (( MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = jr_p0(MultiplayerBehavior__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M MultiplayerBehavior__clinit 0 0

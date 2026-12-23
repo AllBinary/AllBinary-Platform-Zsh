@@ -25,7 +25,7 @@ functions -M BufferedImageInfoFactory__sget_hashMap 0 0
 BufferedImageInfoFactory__sset_hashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BufferedImageInfoFactory__clinit() ))
-    (( BufferedImageInfoFactory__sv_hashMap = v ))
+    (( BufferedImageInfoFactory__sv_hashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M BufferedImageInfoFactory__sset_hashMap 1 1
@@ -35,7 +35,7 @@ BufferedImageInfoFactory__clinit() {
     fi
     (( BufferedImageInfoFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BufferedImageInfoFactory__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+    (( BufferedImageInfoFactory__sv_hashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M BufferedImageInfoFactory__clinit 0 0

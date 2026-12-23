@@ -26,7 +26,7 @@ functions -M InitializeCloud__sget_CLOUD 0 0
 InitializeCloud__sset_CLOUD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitializeCloud__clinit() ))
-    (( InitializeCloud__sv_CLOUD = v ))
+    (( InitializeCloud__sv_CLOUD = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitializeCloud__sset_CLOUD 1 1
@@ -39,7 +39,7 @@ functions -M InitializeCloud__sget_CLOUD_UPDATE 0 0
 InitializeCloud__sset_CLOUD_UPDATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitializeCloud__clinit() ))
-    (( InitializeCloud__sv_CLOUD_UPDATE = v ))
+    (( InitializeCloud__sv_CLOUD_UPDATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitializeCloud__sset_CLOUD_UPDATE 1 1
@@ -49,8 +49,8 @@ InitializeCloud__clinit() {
     fi
     (( InitializeCloud__sinit = 1 ))
     (( Object__clinit() ))
-    (( InitializeCloud__sv_CLOUD = jr_str(jr_lit(jls_81cfcf792efa4718)) ))
-    (( InitializeCloud__sv_CLOUD_UPDATE = jr_str(jr_lit(jls_06c4f27ad757b38b)) ))
+    (( InitializeCloud__sv_CLOUD = jr_p0(jr_str(jr_lit(jls_81cfcf792efa4718))) ))
+    (( InitializeCloud__sv_CLOUD_UPDATE = jr_p0(jr_str(jr_lit(jls_06c4f27ad757b38b))) ))
     (( 0 )); return
 }
 functions -M InitializeCloud__clinit 0 0
@@ -86,7 +86,7 @@ InitializeCloud__new_0() {
 functions -M InitializeCloud__new_0 0 0
 InitializeCloud__m_initialize_5__pSZZII() {
     local -i this=${1/#$jMIN/$jMINX} p_cloud=${2/#$jMIN/$jMINX} p_overwriteNewer=${3/#$jMIN/$jMINX} p_overwriteAll=${4/#$jMIN/$jMINX} p_current=${5/#$jMIN/$jMINX} p_total=${6/#$jMIN/$jMINX}
-    local -i l_cloud=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_stringBuffer=0 l_path=0 l_realPath=0 l_file=0 l_fileBasicArrayList=0 l_size=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N71785=0 l_e=0
+    local -i l_cloud=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_stringBuffer=0 l_path=0 l_realPath=0 l_file=0 l_fileBasicArrayList=0 l_size=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N71785=0 jrl_N71785=0 lk_nextFile=0 l_e=0
     (( l_cloud = p_cloud ))
     (( l_overwriteNewer = p_overwriteNewer ))
     (( l_overwriteAll = p_overwriteAll ))
@@ -190,7 +190,9 @@ InitializeCloud__m_initialize_5__pSZZII() {
             (( l_nextFile = 0 ))
             (( l_index = l_start ))
             (( jfirst_N71785 = 1 ))
+            (( jrl_N71785 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N71785) ))
                 if (( (!jfirst_N71785) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -198,7 +200,8 @@ InitializeCloud__m_initialize_5__pSZZII() {
                 if (( (!jt(jb((l_index < l_end)))) )); then
                     break
                 fi
-                (( l_nextFile = jr_keep(jm_get_1__hI__xint(l_fileBasicArrayList, l_index), l_nextFile) ))
+                (( l_nextFile = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_fileBasicArrayList, l_index), l_nextFile), jrl_N71785, jrl_N71785, l_nextFile, lk_nextFile) ))
+                (( lk_nextFile = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -213,6 +216,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
                     fi
                 fi
             done
+            (( jr_rpopTo(jrl_N71785) ))
             if (( (jexc != 0) )); then
                 break
             fi

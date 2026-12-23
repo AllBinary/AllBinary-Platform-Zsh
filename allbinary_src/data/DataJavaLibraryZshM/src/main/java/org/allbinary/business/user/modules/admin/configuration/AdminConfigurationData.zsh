@@ -25,7 +25,7 @@ functions -M AdminConfigurationData__sget_CONTEXTNAME 0 0
 AdminConfigurationData__sset_CONTEXTNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdminConfigurationData__clinit() ))
-    (( AdminConfigurationData__sv_CONTEXTNAME = v ))
+    (( AdminConfigurationData__sv_CONTEXTNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdminConfigurationData__sset_CONTEXTNAME 1 1
@@ -35,7 +35,7 @@ AdminConfigurationData__clinit() {
     fi
     (( AdminConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdminConfigurationData__sv_CONTEXTNAME = jr_str(jr_lit(jls_5444e2084d0869fc)) ))
+    (( AdminConfigurationData__sv_CONTEXTNAME = jr_p0(jr_str(jr_lit(jls_5444e2084d0869fc))) ))
     (( 0 )); return
 }
 functions -M AdminConfigurationData__clinit 0 0

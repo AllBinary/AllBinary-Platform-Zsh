@@ -25,7 +25,7 @@ functions -M NullThread__sget_NULL_THREAD 0 0
 NullThread__sset_NULL_THREAD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullThread__clinit() ))
-    (( NullThread__sv_NULL_THREAD = v ))
+    (( NullThread__sv_NULL_THREAD = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullThread__sset_NULL_THREAD 1 1
@@ -35,7 +35,7 @@ NullThread__clinit() {
     fi
     (( NullThread__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullThread__sv_NULL_THREAD = Thread__new_0() ))
+    (( NullThread__sv_NULL_THREAD = jr_p0(Thread__new_0()) ))
     (( 0 )); return
 }
 functions -M NullThread__clinit 0 0

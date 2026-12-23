@@ -26,7 +26,7 @@ functions -M BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO 0 0
 BasicTerrainInfo__sset_NULL_BASIC_TERRAIN_INFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTerrainInfo__clinit() ))
-    (( BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = v ))
+    (( BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTerrainInfo__sset_NULL_BASIC_TERRAIN_INFO 1 1
@@ -36,7 +36,7 @@ BasicTerrainInfo__clinit() {
     fi
     (( BasicTerrainInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = BasicTerrainInfo__new_1(jgetf_NOT_ANGLE(AngleFactory__s_getInstance_0())) ))
+    (( BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = jr_p0(BasicTerrainInfo__new_1(jgetf_NOT_ANGLE(AngleFactory__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M BasicTerrainInfo__clinit 0 0

@@ -26,7 +26,7 @@ functions -M CommandUriAction__sget_instance 0 0
 CommandUriAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommandUriAction__clinit() ))
-    (( CommandUriAction__sv_instance = v ))
+    (( CommandUriAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommandUriAction__sset_instance 1 1
@@ -36,7 +36,7 @@ CommandUriAction__clinit() {
     fi
     (( CommandUriAction__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommandUriAction__sv_instance = CommandUriAction__new_0() ))
+    (( CommandUriAction__sv_instance = jr_p0(CommandUriAction__new_0()) ))
     (( 0 )); return
 }
 functions -M CommandUriAction__clinit 0 0

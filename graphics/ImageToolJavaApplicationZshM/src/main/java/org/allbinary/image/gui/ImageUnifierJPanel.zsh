@@ -51,6 +51,12 @@ ImageUnifierJPanel__initFields() {
     (( 0 )); return
 }
 functions -M ImageUnifierJPanel__initFields 1 1
+ImageUnifierJPanel__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageUnifierJPanel__oset_icon(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageUnifierJPanel__odrop 1 1
 ImageUnifierJPanel__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX}
     local -i l_imageProcessorInput=0
@@ -85,7 +91,7 @@ ImageUnifierJPanel__new_1() {
 functions -M ImageUnifierJPanel__new_1 1 1
 ImageUnifierJPanel__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_imageProcessorInput=0 l_bufferedImageArray=0 l_defaultListModel=0 l_index=0 jfirst_N72755=0 l_width=0 l_height=0 l_newWidth=0 l_oldRatio=0 l_newHeight=0 l_iconBufferedImage=0 l_e=0
+    local -i l_imageProcessorInput=0 l_bufferedImageArray=0 l_defaultListModel=0 l_index=0 jfirst_N72757=0 jrl_N72757=0 l_width=0 l_height=0 l_newWidth=0 l_oldRatio=0 l_newHeight=0 l_iconBufferedImage=0 l_e=0
     while true; do
         (( l_imageProcessorInput = jm_getImageProcessorInput_0(this) ))
         if (( (jexc != 0) )); then
@@ -95,7 +101,7 @@ ImageUnifierJPanel__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( ImageUnifierJPanel__uset_icon(this, jr_newArray(jr_alen(l_bufferedImageArray))) ))
+        (( ImageUnifierJPanel__oset_icon(this, jr_newArray(jr_alen(l_bufferedImageArray))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,12 +110,14 @@ ImageUnifierJPanel__m_init_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N72755 = 1 ))
+        (( jfirst_N72757 = 1 ))
+        (( jrl_N72757 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N72755) )); then
+            (( jr_rnext(jrl_N72757) ))
+            if (( (!jfirst_N72757) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72755 = 0 ))
+            (( jfirst_N72757 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -143,6 +151,7 @@ ImageUnifierJPanel__m_init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72757) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -172,7 +181,7 @@ ImageUnifierJPanel__m_init_0() {
 functions -M ImageUnifierJPanel__m_init_0 1 1
 ImageUnifierJPanel__m_updateImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_tempBufferedImageArray=0 l_index=0 jfirst_N73805=0 l_indexedImageIcon=0 l_bufferedImage=0 l_totalImages=0 l_averageRatio=0 l_averageRatioString=0 l_e=0
+    local -i l_bufferedImageArray=0 l_tempBufferedImageArray=0 l_index=0 jfirst_N73807=0 jrl_N73807=0 l_indexedImageIcon=0 l_bufferedImage=0 l_totalImages=0 l_averageRatio=0 l_averageRatioString=0 l_e=0
     while true; do
         (( l_bufferedImageArray = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this)) ))
         if (( (jexc != 0) )); then
@@ -183,12 +192,14 @@ ImageUnifierJPanel__m_updateImage_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N73805 = 1 ))
+        (( jfirst_N73807 = 1 ))
+        (( jrl_N73807 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N73805) )); then
+            (( jr_rnext(jrl_N73807) ))
+            if (( (!jfirst_N73807) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73805 = 0 ))
+            (( jfirst_N73807 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -205,6 +216,7 @@ ImageUnifierJPanel__m_updateImage_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73807) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -268,7 +280,7 @@ ImageUnifierJPanel__m_updateImage_0() {
 functions -M ImageUnifierJPanel__m_updateImage_0 1 1
 ImageUnifierJPanel__m_updateImageWithFudgedImages_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_tempBufferedImageArray=0 l_index=0 jfirst_N75124=0 l_indexedImageIcon=0 l_bufferedImage=0 l_totalImages=0 l_averageRatio=0 l_fudgedBufferedImageArray=0 l_e=0
+    local -i l_bufferedImageArray=0 l_tempBufferedImageArray=0 l_index=0 jfirst_N75126=0 jrl_N75126=0 l_indexedImageIcon=0 l_bufferedImage=0 l_totalImages=0 l_averageRatio=0 l_fudgedBufferedImageArray=0 l_e=0
     while true; do
         (( l_bufferedImageArray = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this)) ))
         if (( (jexc != 0) )); then
@@ -279,12 +291,14 @@ ImageUnifierJPanel__m_updateImageWithFudgedImages_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75124 = 1 ))
+        (( jfirst_N75126 = 1 ))
+        (( jrl_N75126 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N75124) )); then
+            (( jr_rnext(jrl_N75126) ))
+            if (( (!jfirst_N75126) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75124 = 0 ))
+            (( jfirst_N75126 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -301,6 +315,7 @@ ImageUnifierJPanel__m_updateImageWithFudgedImages_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75126) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -893,7 +908,7 @@ ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO__xActionEvent() {
 functions -M ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO__xActionEvent 2 2
 ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
-    local -i l_evt=0 l_defaultListModel=0 l_size=0 l_last=0 l_index=0 jfirst_N88251=0 l_indexedImageIcon=0
+    local -i l_evt=0 l_defaultListModel=0 l_size=0 l_last=0 l_index=0 jfirst_N88253=0 jrl_N88253=0 l_indexedImageIcon=0
     (( l_evt = p_evt ))
     (( l_defaultListModel = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)) ))
     if (( (jexc != 0) )); then
@@ -905,12 +920,14 @@ ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent() {
     fi
     (( l_last = ji((l_size - 1)) ))
     (( l_index = l_last ))
-    (( jfirst_N88251 = 1 ))
+    (( jfirst_N88253 = 1 ))
+    (( jrl_N88253 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N88251) )); then
+        (( jr_rnext(jrl_N88253) ))
+        if (( (!jfirst_N88253) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N88251 = 0 ))
+        (( jfirst_N88253 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -923,6 +940,7 @@ ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N88253) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

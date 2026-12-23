@@ -26,7 +26,7 @@ functions -M InputAutomationServiceFactory__sget_inputAutomationServiceFactory 0
 InputAutomationServiceFactory__sset_inputAutomationServiceFactory() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationServiceFactory__clinit() ))
-    (( InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v ))
+    (( InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationServiceFactory__sset_inputAutomationServiceFactory 1 1
@@ -36,7 +36,7 @@ InputAutomationServiceFactory__clinit() {
     fi
     (( InputAutomationServiceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationServiceFactory__sv_inputAutomationServiceFactory = InputAutomationServiceFactory__new_0() ))
+    (( InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jr_p0(InputAutomationServiceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputAutomationServiceFactory__clinit 0 0

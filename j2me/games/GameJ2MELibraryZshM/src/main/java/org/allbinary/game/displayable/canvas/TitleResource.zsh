@@ -25,7 +25,7 @@ functions -M TitleResource__sget_RESOURCE_TITLE 0 0
 TitleResource__sset_RESOURCE_TITLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TitleResource__clinit() ))
-    (( TitleResource__sv_RESOURCE_TITLE = v ))
+    (( TitleResource__sv_RESOURCE_TITLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M TitleResource__sset_RESOURCE_TITLE 1 1
@@ -35,7 +35,7 @@ TitleResource__clinit() {
     fi
     (( TitleResource__sinit = 1 ))
     (( Object__clinit() ))
-    (( TitleResource__sv_RESOURCE_TITLE = jr_str(jr_lit(jls_fa0a9536e8ddb71d)) ))
+    (( TitleResource__sv_RESOURCE_TITLE = jr_p0(jr_str(jr_lit(jls_fa0a9536e8ddb71d))) ))
     (( 0 )); return
 }
 functions -M TitleResource__clinit 0 0

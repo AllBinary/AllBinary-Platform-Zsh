@@ -81,7 +81,7 @@ AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics() {
 functions -M AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics 2 2
 AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_x=0 l_y=0 l_firstColumn=0 l_firstRow=0 l_totalColumns=0 l_totalRows=0 l_x0=0 l_tile=0 l_tileHeight=0 l_tileWidth=0 l_commonSeps=0 l_stringMaker=0 l_rowIndex=0 jfirst_N70710=0 l_columnIndex=0 jfirst_N70749=0
+    local -i l_graphics=0 l_font=0 l_x=0 l_y=0 l_firstColumn=0 l_firstRow=0 l_totalColumns=0 l_totalRows=0 l_x0=0 l_tile=0 l_tileHeight=0 l_tileWidth=0 l_commonSeps=0 l_stringMaker=0 l_rowIndex=0 jfirst_N70710=0 jrl_N70710=0 l_columnIndex=0 jfirst_N70749=0 jrl_N70749=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -133,7 +133,9 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics() {
     fi
     (( l_rowIndex = l_firstRow ))
     (( jfirst_N70710 = 1 ))
+    (( jrl_N70710 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70710) ))
         if (( (!jfirst_N70710) )); then
             (( l_rowIndex = ji((l_rowIndex + 1)) ))
             (( l_y = ji((l_y + l_tileHeight)) ))
@@ -145,7 +147,9 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics() {
         (( l_x = l_x0 ))
         (( l_columnIndex = l_firstColumn ))
         (( jfirst_N70749 = 1 ))
+        (( jrl_N70749 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70749) ))
             if (( (!jfirst_N70749) )); then
                 (( l_columnIndex = ji((l_columnIndex + 1)) ))
                 (( l_x = ji((l_x + l_tileWidth)) ))
@@ -177,10 +181,12 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70749) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70710) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M J2SEUtil__sget_instance 0 0
 J2SEUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( J2SEUtil__clinit() ))
-    (( J2SEUtil__sv_instance = v ))
+    (( J2SEUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M J2SEUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ J2SEUtil__clinit() {
     fi
     (( J2SEUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( J2SEUtil__sv_instance = J2SEUtil__new_0() ))
+    (( J2SEUtil__sv_instance = jr_p0(J2SEUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M J2SEUtil__clinit 0 0

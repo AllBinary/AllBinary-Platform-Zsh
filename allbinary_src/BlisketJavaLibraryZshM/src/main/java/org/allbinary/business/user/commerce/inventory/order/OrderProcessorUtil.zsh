@@ -26,7 +26,7 @@ functions -M OrderProcessorUtil__sget_instance 0 0
 OrderProcessorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrderProcessorUtil__clinit() ))
-    (( OrderProcessorUtil__sv_instance = v ))
+    (( OrderProcessorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrderProcessorUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OrderProcessorUtil__clinit() {
     fi
     (( OrderProcessorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrderProcessorUtil__sv_instance = OrderProcessorUtil__new_0() ))
+    (( OrderProcessorUtil__sv_instance = jr_p0(OrderProcessorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OrderProcessorUtil__clinit 0 0

@@ -26,7 +26,7 @@ functions -M MirrorMotionGestureEventUtil__sget_instance 0 0
 MirrorMotionGestureEventUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MirrorMotionGestureEventUtil__clinit() ))
-    (( MirrorMotionGestureEventUtil__sv_instance = v ))
+    (( MirrorMotionGestureEventUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MirrorMotionGestureEventUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ MirrorMotionGestureEventUtil__clinit() {
     fi
     (( MirrorMotionGestureEventUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MirrorMotionGestureEventUtil__sv_instance = MirrorMotionGestureEventUtil__new_0() ))
+    (( MirrorMotionGestureEventUtil__sv_instance = jr_p0(MirrorMotionGestureEventUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MirrorMotionGestureEventUtil__clinit 0 0

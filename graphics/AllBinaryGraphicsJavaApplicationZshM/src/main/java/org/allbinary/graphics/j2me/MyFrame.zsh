@@ -51,7 +51,7 @@ functions -M MyFrame__sget_PATH 0 0
 MyFrame__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyFrame__clinit() ))
-    (( MyFrame__sv_PATH = v ))
+    (( MyFrame__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyFrame__sset_PATH 1 1
@@ -64,7 +64,7 @@ functions -M MyFrame__sget_SAVE_PATH 0 0
 MyFrame__sset_SAVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyFrame__clinit() ))
-    (( MyFrame__sv_SAVE_PATH = v ))
+    (( MyFrame__sv_SAVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyFrame__sset_SAVE_PATH 1 1
@@ -77,7 +77,7 @@ functions -M MyFrame__sget_TEMPLATE_EXPORT_PATH 0 0
 MyFrame__sset_TEMPLATE_EXPORT_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyFrame__clinit() ))
-    (( MyFrame__sv_TEMPLATE_EXPORT_PATH = v ))
+    (( MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyFrame__sset_TEMPLATE_EXPORT_PATH 1 1
@@ -90,7 +90,7 @@ functions -M MyFrame__sget_statusJLabel 0 0
 MyFrame__sset_statusJLabel() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyFrame__clinit() ))
-    (( MyFrame__sv_statusJLabel = v ))
+    (( MyFrame__sv_statusJLabel = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyFrame__sset_statusJLabel 1 1
@@ -102,9 +102,9 @@ MyFrame__clinit() {
     (( JFrame__clinit() ))
     (( MyFrame__sv_MAXWORKAREAS = 10 ))
     (( MyFrame__sv_numberOfWorkAreas = 0 ))
-    (( MyFrame__sv_PATH = jr_str(jr_lit(jls_418cd3823eb62722)) ))
-    (( MyFrame__sv_SAVE_PATH = jr_concat(MyFrame__sget_PATH(), jr_str(jr_lit(jls_e7604922ddb32786))) ))
-    (( MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_concat(MyFrame__sget_PATH(), jr_str(jr_lit(jls_fe247f8e84bf4bf9))) ))
+    (( MyFrame__sv_PATH = jr_p0(jr_str(jr_lit(jls_418cd3823eb62722))) ))
+    (( MyFrame__sv_SAVE_PATH = jr_p0(jr_concat(MyFrame__sget_PATH(), jr_str(jr_lit(jls_e7604922ddb32786)))) ))
+    (( MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_p0(jr_concat(MyFrame__sget_PATH(), jr_str(jr_lit(jls_fe247f8e84bf4bf9)))) ))
     (( 0 )); return
 }
 functions -M MyFrame__clinit 0 0
@@ -1135,7 +1135,7 @@ MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent() {
 functions -M MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent 2 2
 MyFrame__m_onFiles_1__pA__xFileA() {
     local -i this=${1/#$jMIN/$jMINX} p_files=${2/#$jMIN/$jMINX}
-    local -i l_files=0 l_index=0 jfirst_N91196=0 l_document=0 l_workAreaJPanel=0 l_e=0
+    local -i l_files=0 l_index=0 jfirst_N91196=0 jrl_N91196=0 l_document=0 l_workAreaJPanel=0 l_e=0
     (( l_files = p_files ))
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_181bc4ec2608d079)), jr_strOf(l_files)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
@@ -1144,7 +1144,9 @@ MyFrame__m_onFiles_1__pA__xFileA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N91196 = 1 ))
+        (( jrl_N91196 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N91196) ))
             if (( (!jfirst_N91196) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -1169,6 +1171,7 @@ MyFrame__m_onFiles_1__pA__xFileA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N91196) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1360,14 +1363,16 @@ MyFrame__m_getSelectedWorkArea_0() {
 functions -M MyFrame__m_getSelectedWorkArea_0 1 1
 MyFrame__m_updateSelectedWorkArea_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_numberOfTabs=0 l_index=0 jfirst_N93957=0 l_workAreaJPanel=0
+    local -i l_numberOfTabs=0 l_index=0 jfirst_N93957=0 jrl_N93957=0 l_workAreaJPanel=0
     (( l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N93957 = 1 ))
+    (( jrl_N93957 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N93957) ))
         if (( (!jfirst_N93957) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -1384,6 +1389,7 @@ MyFrame__m_updateSelectedWorkArea_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N93957) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

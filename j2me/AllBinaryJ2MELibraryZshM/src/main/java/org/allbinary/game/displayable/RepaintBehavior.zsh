@@ -26,7 +26,7 @@ functions -M RepaintBehavior__sget_instance 0 0
 RepaintBehavior__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RepaintBehavior__clinit() ))
-    (( RepaintBehavior__sv_instance = v ))
+    (( RepaintBehavior__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RepaintBehavior__sset_instance 1 1
@@ -36,7 +36,7 @@ RepaintBehavior__clinit() {
     fi
     (( RepaintBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( RepaintBehavior__sv_instance = RepaintBehavior__new_0() ))
+    (( RepaintBehavior__sv_instance = jr_p0(RepaintBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M RepaintBehavior__clinit 0 0

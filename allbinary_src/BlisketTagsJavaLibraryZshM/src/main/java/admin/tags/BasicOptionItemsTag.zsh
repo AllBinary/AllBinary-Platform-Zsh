@@ -31,6 +31,12 @@ BasicOptionItemsTag__initFields() {
     (( 0 )); return
 }
 functions -M BasicOptionItemsTag__initFields 1 1
+BasicOptionItemsTag__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasicOptionItemsTag__oset_propertiesHashMap(this, 0) ))
+    (( 0 )); return
+}
+functions -M BasicOptionItemsTag__odrop 1 1
 BasicOptionItemsTag__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TableTag__init_0(this) ))

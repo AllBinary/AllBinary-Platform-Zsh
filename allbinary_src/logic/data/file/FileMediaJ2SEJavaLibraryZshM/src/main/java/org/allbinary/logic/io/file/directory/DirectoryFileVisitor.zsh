@@ -61,7 +61,7 @@ DirectoryFileVisitor__m_accept_1__pO__xFile() {
 functions -M DirectoryFileVisitor__m_accept_1__pO__xFile 2 2
 DirectoryFileVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_file=0 l_index=0 l_aFile=0
+    local -i l_anyType=0 l_file=0 l_index=0 l_aFile=0 jrl_N66988=0
     (( l_anyType = p_anyType ))
     (( l_file = l_anyType ))
     (( l_index = 1 ))
@@ -69,9 +69,12 @@ DirectoryFileVisitor__m_visit_1__pO__xAny() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( (jt(jb((((l_aFile = jm_getParentFile_0(l_aFile))) != 0))) && (jexc == 0)) )); do
+    (( jrl_N66988 = jr_rdepth() ))
+    while (( (jt(jb((((l_aFile = jr_keepAt(jm_getParentFile_0(l_aFile), jrl_N66988))) != 0))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N66988) ))
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N66988) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

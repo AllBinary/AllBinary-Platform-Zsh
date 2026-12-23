@@ -26,7 +26,7 @@ functions -M ErrorData__sget_instance 0 0
 ErrorData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ErrorData__clinit() ))
-    (( ErrorData__sv_instance = v ))
+    (( ErrorData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ErrorData__sset_instance 1 1
@@ -36,7 +36,7 @@ ErrorData__clinit() {
     fi
     (( ErrorData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ErrorData__sv_instance = ErrorData__new_0() ))
+    (( ErrorData__sv_instance = jr_p0(ErrorData__new_0()) ))
     (( 0 )); return
 }
 functions -M ErrorData__clinit 0 0

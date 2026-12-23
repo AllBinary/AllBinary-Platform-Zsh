@@ -26,7 +26,7 @@ functions -M AcceptableResponseUtil__sget_instance 0 0
 AcceptableResponseUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AcceptableResponseUtil__clinit() ))
-    (( AcceptableResponseUtil__sv_instance = v ))
+    (( AcceptableResponseUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AcceptableResponseUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AcceptableResponseUtil__clinit() {
     fi
     (( AcceptableResponseUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0() ))
+    (( AcceptableResponseUtil__sv_instance = jr_p0(AcceptableResponseUtil__new_0()) ))
     (( jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

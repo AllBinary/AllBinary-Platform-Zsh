@@ -26,7 +26,7 @@ functions -M VectorRotationGenerator__sget_instance 0 0
 VectorRotationGenerator__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VectorRotationGenerator__clinit() ))
-    (( VectorRotationGenerator__sv_instance = v ))
+    (( VectorRotationGenerator__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M VectorRotationGenerator__sset_instance 1 1
@@ -36,7 +36,7 @@ VectorRotationGenerator__clinit() {
     fi
     (( VectorRotationGenerator__sinit = 1 ))
     (( Object__clinit() ))
-    (( VectorRotationGenerator__sv_instance = VectorRotationGenerator__new_0() ))
+    (( VectorRotationGenerator__sv_instance = jr_p0(VectorRotationGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M VectorRotationGenerator__clinit 0 0
@@ -94,7 +94,7 @@ VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo() {
 functions -M VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo 2 2
 VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX} p_points=${4/#$jMIN/$jMINX} p_frames=${5/#$jMIN/$jMINX}
-    local -i l_width=0 l_height=0 l_points=0 l_frames=0 l_totalAngle=0 l_angleIncrement=0 l_pointsBasicArrayList=0 l_pointBasicArrayList=0 l_pointFactory=0 l_size=0 l_index=0 jfirst_N69389=0 l_newPoints=0 l_e=0 l_commonStrings=0
+    local -i l_width=0 l_height=0 l_points=0 l_frames=0 l_totalAngle=0 l_angleIncrement=0 l_pointsBasicArrayList=0 l_pointBasicArrayList=0 l_pointFactory=0 l_size=0 l_index=0 jfirst_N69389=0 jrl_N69389=0 jrl_N69636=0 l_newPoints=0 l_e=0 l_commonStrings=0
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_points = p_points ))
@@ -126,7 +126,9 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
         fi
         (( l_index = 0 ))
         (( jfirst_N69389 = 1 ))
+        (( jrl_N69389 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69389) ))
             if (( (!jfirst_N69389) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -139,17 +141,21 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69389) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
+        (( jrl_N69636 = jr_rdepth() ))
         while (( jt(jb((l_index < l_totalAngle))) )); do
+            (( jr_rnext(jrl_N69636) ))
             (( jm_add_1__hO__xAny(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOO__xint_int_BasicArrayList_Angle(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI__xint(VectorRotationGenerator__uget_angleFactory(this), l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_index = ji((l_index + l_angleIncrement)) ))
         done
+        (( jr_rpopTo(jrl_N69636) ))
         if (( (jexc != 0) )); then
             break
         fi

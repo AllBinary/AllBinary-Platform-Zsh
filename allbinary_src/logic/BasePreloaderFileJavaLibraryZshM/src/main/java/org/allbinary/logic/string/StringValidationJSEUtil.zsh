@@ -53,7 +53,7 @@ StringValidationJSEUtil__new_0() {
 functions -M StringValidationJSEUtil__new_0 0 0
 StringValidationJSEUtil__s_isBlank_1__pS() {
     local -i p_string=${1/#$jMIN/$jMINX}
-    local -i l_string=0 l_len=0 l_i=0 jfirst_N66174=0 l_c=0
+    local -i l_string=0 l_len=0 l_i=0 jfirst_N66174=0 jrl_N66174=0 l_c=0
     (( StringValidationJSEUtil__clinit() ))
     (( l_string = p_string ))
     (( l_len = jm_length_0(l_string) ))
@@ -62,7 +62,9 @@ StringValidationJSEUtil__s_isBlank_1__pS() {
     fi
     (( l_i = 0 ))
     (( jfirst_N66174 = 1 ))
+    (( jrl_N66174 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66174) ))
         if (( (!jfirst_N66174) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -75,11 +77,12 @@ StringValidationJSEUtil__s_isBlank_1__pS() {
             break
         fi
         if (( (jt(jb((Character__s_isWhitespace_1__hC(l_c) == 0))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N66174) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66174) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M ThirdPartyStoreFactory__sget_instance 0 0
 ThirdPartyStoreFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThirdPartyStoreFactory__clinit() ))
-    (( ThirdPartyStoreFactory__sv_instance = v ))
+    (( ThirdPartyStoreFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThirdPartyStoreFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ThirdPartyStoreFactory__clinit() {
     fi
     (( ThirdPartyStoreFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThirdPartyStoreFactory__sv_instance = NoThirdPartyStore__new_0() ))
+    (( ThirdPartyStoreFactory__sv_instance = jr_p0(NoThirdPartyStore__new_0()) ))
     (( 0 )); return
 }
 functions -M ThirdPartyStoreFactory__clinit 0 0

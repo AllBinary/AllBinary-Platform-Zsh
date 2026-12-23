@@ -86,7 +86,7 @@ Tokenizer__m_setEndSep_1__pS() {
 functions -M Tokenizer__m_setEndSep_1__pS 2 2
 Tokenizer__m_getInsideSep_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX}
-    local -i l_string=0 l_tokenList=0 l_index=0 l_size=0 l_end=0
+    local -i l_string=0 l_tokenList=0 l_index=0 l_size=0 jrl_N69828=0 l_end=0
     (( l_string = p_string ))
     (( l_tokenList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -97,7 +97,9 @@ Tokenizer__m_getInsideSep_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N69828 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N69828) ))
         (( l_index = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this), l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -123,6 +125,7 @@ Tokenizer__m_getInsideSep_1__pS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69828) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,12 +135,14 @@ Tokenizer__m_getInsideSep_1__pS() {
 functions -M Tokenizer__m_getInsideSep_1__pS 2 2
 Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_tokenVector=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_tokenVector=0 l_index=0 l_end=0
+    local -i l_string=0 l_tokenVector=0 l_index=0 l_end=0 jrl_N70487=0
     (( l_string = p_string ))
     (( l_tokenVector = p_tokenVector ))
     (( l_index = 0 ))
     (( l_end = 0 ))
+    (( jrl_N70487 = jr_rdepth() ))
     while (( (jt(jb((l_index < jm_length_0(l_string)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N70487) ))
         (( l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this), l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -159,6 +164,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70487) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,7 +174,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
 functions -M Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList 3 3
 Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_stringVector=${2/#$jMIN/$jMINX}
-    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N71168=0
+    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N71168=0 jrl_N71168=0 lk_string=0
     (( l_stringVector = p_stringVector ))
     (( l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -185,7 +191,9 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71168 = 1 ))
+    (( jrl_N71168 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71168) ))
         if (( (!jfirst_N71168) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -193,7 +201,8 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index) ))
+        (( l_string = jr_lkeep(jr_aget(jgetf_objectArray(l_stringVector), l_index), jrl_N71168, jrl_N71168, l_string, lk_string) ))
+        (( lk_string = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,6 +217,7 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71168) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

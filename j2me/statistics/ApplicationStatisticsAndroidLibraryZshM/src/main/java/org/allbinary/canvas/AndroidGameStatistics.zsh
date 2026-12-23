@@ -49,7 +49,7 @@ AndroidGameStatistics__initFields() {
 functions -M AndroidGameStatistics__initFields 1 1
 AndroidGameStatistics__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_index=0 jfirst_N66961=0
+    local -i l_stringUtil=0 l_index=0 jfirst_N66961=0 jrl_N66961=0
     (( BaseGameStatistics__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -61,7 +61,9 @@ AndroidGameStatistics__init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66961 = 1 ))
+    (( jrl_N66961 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66961) ))
         if (( (!jfirst_N66961) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -74,6 +76,7 @@ AndroidGameStatistics__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66961) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,14 +127,16 @@ AndroidGameStatistics__m_nextOnDraw_0() {
 functions -M AndroidGameStatistics__m_nextOnDraw_0 1 1
 AndroidGameStatistics__m_toStringArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringArray=0 l_index=0 jfirst_N67554=0 l_totalTime=0
+    local -i l_stringArray=0 l_index=0 jfirst_N67554=0 jrl_N67554=0 l_totalTime=0
     (( l_stringArray = BaseGameStatistics__m_toStringArray_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N67554 = 1 ))
+    (( jrl_N67554 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67554) ))
         if (( (!jfirst_N67554) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -144,6 +149,7 @@ AndroidGameStatistics__m_toStringArray_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67554) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

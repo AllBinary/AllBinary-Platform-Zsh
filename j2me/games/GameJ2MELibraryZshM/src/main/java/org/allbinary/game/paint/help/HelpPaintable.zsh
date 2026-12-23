@@ -85,7 +85,7 @@ HelpPaintable__new_3() {
 functions -M HelpPaintable__new_3 3 3
 HelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_size=0 l_index=0 jfirst_N70573=0
+    local -i l_graphics=0 l_font=0 l_size=0 l_index=0 jfirst_N70573=0 jrl_N70573=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -105,7 +105,9 @@ HelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70573 = 1 ))
+    (( jrl_N70573 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70573) ))
         if (( (!jfirst_N70573) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -118,6 +120,7 @@ HelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70573) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,7 +146,7 @@ HelpPaintable__m_setInputInfoP_1__pA__xStringA() {
 functions -M HelpPaintable__m_setInputInfoP_1__pA__xStringA 2 2
 HelpPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_halfWidth=0 l_size=0 l_index=0 jfirst_N71405=0
+    local -i l_graphics=0 l_halfWidth=0 l_size=0 l_index=0 jfirst_N71405=0 jrl_N71405=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -167,7 +170,9 @@ HelpPaintable__m_paint_1__pO__xGraphics() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71405 = 1 ))
+    (( jrl_N71405 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71405) ))
         if (( (!jfirst_N71405) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -180,6 +185,7 @@ HelpPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71405) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

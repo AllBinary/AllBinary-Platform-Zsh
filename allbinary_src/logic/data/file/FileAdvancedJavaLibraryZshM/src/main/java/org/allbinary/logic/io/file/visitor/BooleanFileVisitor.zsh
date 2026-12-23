@@ -77,7 +77,7 @@ BooleanFileVisitor__m_visit_1__pO__xAny() {
 functions -M BooleanFileVisitor__m_visit_1__pO__xAny 2 2
 BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_list=0 l_size=0 l_nextFileFilterString=0 l_index=0 jfirst_N68463=0
+    local -i l_file=0 l_list=0 l_size=0 l_nextFileFilterString=0 l_index=0 jfirst_N68463=0 jrl_N68463=0 lk_nextFileFilterString=0
     (( l_file = p_file ))
     (( l_list = jm_getFilterStringBasicArrayList_0(this) ))
     if (( (jexc != 0) )); then
@@ -90,7 +90,9 @@ BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     (( l_nextFileFilterString = 0 ))
     (( l_index = 0 ))
     (( jfirst_N68463 = 1 ))
+    (( jrl_N68463 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68463) ))
         if (( (!jfirst_N68463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -98,16 +100,18 @@ BooleanFileVisitor__m_visit_1__pO__xAbFile() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextFileFilterString = jm_get_1__hI__xint(l_list, l_index) ))
+        (( l_nextFileFilterString = jr_lkeep(jm_get_1__hI__xint(l_list, l_index), jrl_N68463, jrl_N68463, l_nextFileFilterString, lk_nextFileFilterString) ))
+        (( lk_nextFileFilterString = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) && (jexc == 0)) )); then
-            (( Boolean__sget_TRUE() )); return
+            (( jr_rret(Boolean__sget_TRUE(), jrl_N68463) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68463) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

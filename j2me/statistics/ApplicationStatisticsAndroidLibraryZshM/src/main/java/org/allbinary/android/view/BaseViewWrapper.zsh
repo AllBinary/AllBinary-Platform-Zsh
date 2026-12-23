@@ -25,7 +25,7 @@ functions -M BaseViewWrapper__sget_NULL_VIEW_WRAPPER 0 0
 BaseViewWrapper__sset_NULL_VIEW_WRAPPER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BaseViewWrapper__clinit() ))
-    (( BaseViewWrapper__sv_NULL_VIEW_WRAPPER = v ))
+    (( BaseViewWrapper__sv_NULL_VIEW_WRAPPER = jr_p0(v) ))
     (( v )); return
 }
 functions -M BaseViewWrapper__sset_NULL_VIEW_WRAPPER 1 1
@@ -35,7 +35,7 @@ BaseViewWrapper__clinit() {
     fi
     (( BaseViewWrapper__sinit = 1 ))
     (( Object__clinit() ))
-    (( BaseViewWrapper__sv_NULL_VIEW_WRAPPER = BaseViewWrapper__new_0() ))
+    (( BaseViewWrapper__sv_NULL_VIEW_WRAPPER = jr_p0(BaseViewWrapper__new_0()) ))
     (( 0 )); return
 }
 functions -M BaseViewWrapper__clinit 0 0

@@ -26,7 +26,7 @@ functions -M SaveGameForm__sget_FORM 0 0
 SaveGameForm__sset_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SaveGameForm__clinit() ))
-    (( SaveGameForm__sv_FORM = v ))
+    (( SaveGameForm__sv_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M SaveGameForm__sset_FORM 1 1
@@ -36,7 +36,7 @@ SaveGameForm__clinit() {
     fi
     (( SaveGameForm__sinit = 1 ))
     (( CommandForm__clinit() ))
-    (( SaveGameForm__sv_FORM = CommandForm__s_getNullCommandForm_0() ))
+    (( SaveGameForm__sv_FORM = jr_p0(CommandForm__s_getNullCommandForm_0()) ))
     (( 0 )); return
 }
 functions -M SaveGameForm__clinit 0 0

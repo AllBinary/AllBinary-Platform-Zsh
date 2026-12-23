@@ -26,7 +26,7 @@ functions -M HealthResources__sget_SINGLETON 0 0
 HealthResources__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HealthResources__clinit() ))
-    (( HealthResources__sv_SINGLETON = v ))
+    (( HealthResources__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M HealthResources__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ HealthResources__clinit() {
     fi
     (( HealthResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( HealthResources__sv_SINGLETON = HealthResources__new_0() ))
+    (( HealthResources__sv_SINGLETON = jr_p0(HealthResources__new_0()) ))
     (( 0 )); return
 }
 functions -M HealthResources__clinit 0 0

@@ -25,7 +25,7 @@ functions -M RectangleCollisionUtil__sget_instance 0 0
 RectangleCollisionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RectangleCollisionUtil__clinit() ))
-    (( RectangleCollisionUtil__sv_instance = v ))
+    (( RectangleCollisionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RectangleCollisionUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ RectangleCollisionUtil__clinit() {
     fi
     (( RectangleCollisionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( RectangleCollisionUtil__sv_instance = RectangleCollisionUtil__new_0() ))
+    (( RectangleCollisionUtil__sv_instance = jr_p0(RectangleCollisionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M RectangleCollisionUtil__clinit 0 0

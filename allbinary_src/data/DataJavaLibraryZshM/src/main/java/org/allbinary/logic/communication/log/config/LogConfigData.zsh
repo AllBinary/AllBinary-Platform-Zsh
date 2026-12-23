@@ -26,7 +26,7 @@ functions -M LogConfigData__sget_instance 0 0
 LogConfigData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigData__clinit() ))
-    (( LogConfigData__sv_instance = v ))
+    (( LogConfigData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigData__sset_instance 1 1
@@ -36,7 +36,7 @@ LogConfigData__clinit() {
     fi
     (( LogConfigData__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogConfigData__sv_instance = LogConfigData__new_0() ))
+    (( LogConfigData__sv_instance = jr_p0(LogConfigData__new_0()) ))
     (( 0 )); return
 }
 functions -M LogConfigData__clinit 0 0

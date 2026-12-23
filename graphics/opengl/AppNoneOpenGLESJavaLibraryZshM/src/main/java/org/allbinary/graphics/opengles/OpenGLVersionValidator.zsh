@@ -26,7 +26,7 @@ functions -M OpenGLVersionValidator__sget_instance 0 0
 OpenGLVersionValidator__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLVersionValidator__clinit() ))
-    (( OpenGLVersionValidator__sv_instance = v ))
+    (( OpenGLVersionValidator__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLVersionValidator__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLVersionValidator__clinit() {
     fi
     (( OpenGLVersionValidator__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLVersionValidator__sv_instance = OpenGLVersionValidator__new_0() ))
+    (( OpenGLVersionValidator__sv_instance = jr_p0(OpenGLVersionValidator__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLVersionValidator__clinit 0 0

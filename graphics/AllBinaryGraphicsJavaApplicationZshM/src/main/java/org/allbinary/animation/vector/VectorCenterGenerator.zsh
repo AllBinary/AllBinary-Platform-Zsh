@@ -86,7 +86,7 @@ VectorCenterGenerator__new_0() {
 functions -M VectorCenterGenerator__new_0 0 0
 VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N70078=0 l_item=0 l_max=0 l_middle=0 l_commonLabels=0 l_s=0 l_currentMiddleX=0 l_currentMiddleY=0
+    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N70078=0 jrl_N70078=0 l_item=0 l_max=0 l_middle=0 l_commonLabels=0 l_s=0 l_currentMiddleX=0 l_currentMiddleY=0
     (( l_hashMap = p_hashMap ))
     (( l_graphicItemArray = jm_toArray_0(jm_keySet_0(l_hashMap)) ))
     if (( (jexc != 0) )); then
@@ -98,7 +98,9 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70078 = 1 ))
+    (( jrl_N70078 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70078) ))
         if (( (!jfirst_N70078) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -119,6 +121,7 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70078) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +177,7 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
 functions -M VectorCenterGenerator__m_calculate_1__pO__xHashMap 2 2
 VectorCenterGenerator__m_transform_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N71895=0 l_item=0 l_list=0 l_newPoints=0
+    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N71895=0 jrl_N71895=0 l_item=0 l_list=0 l_newPoints=0
     (( l_hashMap = p_hashMap ))
     (( jm_calculate_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
@@ -194,7 +197,9 @@ VectorCenterGenerator__m_transform_1__pO__xHashMap() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71895 = 1 ))
+    (( jrl_N71895 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71895) ))
         if (( (!jfirst_N71895) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -223,6 +228,7 @@ VectorCenterGenerator__m_transform_1__pO__xHashMap() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71895) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -231,7 +237,7 @@ VectorCenterGenerator__m_transform_1__pO__xHashMap() {
 functions -M VectorCenterGenerator__m_transform_1__pO__xHashMap 2 2
 VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX}
-    local -i l_pointVector=0 l_size=0 l_index=0 jfirst_N72412=0 l_point=0 l_e=0
+    local -i l_pointVector=0 l_size=0 l_index=0 jfirst_N72412=0 jrl_N72412=0 l_point=0 l_e=0
     (( l_pointVector = p_pointVector ))
     while true; do
         (( l_size = jm_size_0(l_pointVector) ))
@@ -240,7 +246,9 @@ VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72412 = 1 ))
+        (( jrl_N72412 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72412) ))
             if (( (!jfirst_N72412) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -285,6 +293,7 @@ VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72412) ))
         if (( (jexc != 0) )); then
             break
         fi

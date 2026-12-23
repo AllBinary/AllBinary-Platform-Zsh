@@ -26,7 +26,7 @@ functions -M ImageRotationUtil__sget_instance 0 0
 ImageRotationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageRotationUtil__clinit() ))
-    (( ImageRotationUtil__sv_instance = v ))
+    (( ImageRotationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageRotationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageRotationUtil__clinit() {
     fi
     (( ImageRotationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageRotationUtil__sv_instance = ImageRotationUtil__new_0() ))
+    (( ImageRotationUtil__sv_instance = jr_p0(ImageRotationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageRotationUtil__clinit 0 0

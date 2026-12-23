@@ -26,7 +26,7 @@ functions -M PathFindingNodeCostInfoData__sget_instance 0 0
 PathFindingNodeCostInfoData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingNodeCostInfoData__clinit() ))
-    (( PathFindingNodeCostInfoData__sv_instance = v ))
+    (( PathFindingNodeCostInfoData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingNodeCostInfoData__sset_instance 1 1
@@ -36,7 +36,7 @@ PathFindingNodeCostInfoData__clinit() {
     fi
     (( PathFindingNodeCostInfoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathFindingNodeCostInfoData__sv_instance = PathFindingNodeCostInfoData__new_0() ))
+    (( PathFindingNodeCostInfoData__sv_instance = jr_p0(PathFindingNodeCostInfoData__new_0()) ))
     (( 0 )); return
 }
 functions -M PathFindingNodeCostInfoData__clinit 0 0

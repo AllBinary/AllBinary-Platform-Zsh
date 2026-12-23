@@ -25,7 +25,7 @@ functions -M JavaHelpSetNotifier__sget_vector 0 0
 JavaHelpSetNotifier__sset_vector() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JavaHelpSetNotifier__clinit() ))
-    (( JavaHelpSetNotifier__sv_vector = v ))
+    (( JavaHelpSetNotifier__sv_vector = jr_p0(v) ))
     (( v )); return
 }
 functions -M JavaHelpSetNotifier__sset_vector 1 1
@@ -35,7 +35,7 @@ JavaHelpSetNotifier__clinit() {
     fi
     (( JavaHelpSetNotifier__sinit = 1 ))
     (( Object__clinit() ))
-    (( JavaHelpSetNotifier__sv_vector = BasicArrayListD__new_0() ))
+    (( JavaHelpSetNotifier__sv_vector = jr_p0(BasicArrayListD__new_0()) ))
     (( 0 )); return
 }
 functions -M JavaHelpSetNotifier__clinit 0 0
@@ -73,7 +73,7 @@ JavaHelpSetNotifier__s_get_0() {
 functions -M JavaHelpSetNotifier__s_get_0 0 0
 JavaHelpSetNotifier__s_isNotified_1__pO() {
     local -i p_helpSet=${1/#$jMIN/$jMINX}
-    local -i l_helpSet=0 l_isNotified=0 l_url=0 l_size=0 l_urlArray=0 l_i=0 jfirst_N67213=0 l_nextURL=0
+    local -i l_helpSet=0 l_isNotified=0 l_url=0 l_size=0 l_urlArray=0 l_i=0 jfirst_N67213=0 jrl_N67213=0 l_nextURL=0
     (( JavaHelpSetNotifier__clinit() ))
     (( l_helpSet = p_helpSet ))
     (( l_isNotified = 0 ))
@@ -91,7 +91,9 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67213 = 1 ))
+    (( jrl_N67213 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67213) ))
         if (( (!jfirst_N67213) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -109,6 +111,7 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67213) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

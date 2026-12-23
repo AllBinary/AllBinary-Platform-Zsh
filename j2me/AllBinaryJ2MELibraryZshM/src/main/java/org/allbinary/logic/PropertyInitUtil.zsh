@@ -25,7 +25,7 @@ functions -M PropertyInitUtil__sget_instance 0 0
 PropertyInitUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PropertyInitUtil__clinit() ))
-    (( PropertyInitUtil__sv_instance = v ))
+    (( PropertyInitUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PropertyInitUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ PropertyInitUtil__clinit() {
     fi
     (( PropertyInitUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PropertyInitUtil__sv_instance = PropertyInitUtil__new_0() ))
+    (( PropertyInitUtil__sv_instance = jr_p0(PropertyInitUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PropertyInitUtil__clinit 0 0

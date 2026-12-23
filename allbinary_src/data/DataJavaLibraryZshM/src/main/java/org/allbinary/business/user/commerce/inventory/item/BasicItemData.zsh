@@ -26,7 +26,7 @@ functions -M BasicItemData__sget_instance 0 0
 BasicItemData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicItemData__clinit() ))
-    (( BasicItemData__sv_instance = v ))
+    (( BasicItemData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicItemData__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicItemData__clinit() {
     fi
     (( BasicItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicItemData__sv_instance = BasicItemData__new_0() ))
+    (( BasicItemData__sv_instance = jr_p0(BasicItemData__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicItemData__clinit 0 0

@@ -301,11 +301,13 @@ AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnim
 functions -M AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2 2
 AutoCompoundRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N72012=0
+    local -i l_gl=0 l_index=0 jfirst_N72012=0 jrl_N72012=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N72012 = 1 ))
+    (( jrl_N72012 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72012) ))
         (( jfirst_N72012 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -315,6 +317,7 @@ AutoCompoundRotationAnimation__m_set_1__pO__xGL() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72012) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY
 PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformTextureBaseFactory__clinit() ))
-    (( PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = v ))
+    (( PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY 1 1
@@ -36,7 +36,7 @@ PlatformTextureBaseFactory__clinit() {
     fi
     (( PlatformTextureBaseFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = PlatformTextureBaseFactory__new_0() ))
+    (( PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = jr_p0(PlatformTextureBaseFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformTextureBaseFactory__clinit 0 0

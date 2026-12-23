@@ -26,7 +26,7 @@ functions -M PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE 0 0
 PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformBitmapBase__clinit() ))
-    (( PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = v ))
+    (( PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE 1 1
@@ -36,7 +36,7 @@ PlatformBitmapBase__clinit() {
     fi
     (( PlatformBitmapBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = PlatformBitmapBase__new_0() ))
+    (( PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = jr_p0(PlatformBitmapBase__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformBitmapBase__clinit 0 0

@@ -26,7 +26,7 @@ functions -M CompositeShaderUpdater__sget_instanceC 0 0
 CompositeShaderUpdater__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CompositeShaderUpdater__clinit() ))
-    (( CompositeShaderUpdater__sv_instanceC = v ))
+    (( CompositeShaderUpdater__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M CompositeShaderUpdater__sset_instanceC 1 1
@@ -36,7 +36,7 @@ CompositeShaderUpdater__clinit() {
     fi
     (( CompositeShaderUpdater__sinit = 1 ))
     (( ShaderUpdater__clinit() ))
-    (( CompositeShaderUpdater__sv_instanceC = CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())) ))
+    (( CompositeShaderUpdater__sv_instanceC = jr_p0(CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M CompositeShaderUpdater__clinit 0 0

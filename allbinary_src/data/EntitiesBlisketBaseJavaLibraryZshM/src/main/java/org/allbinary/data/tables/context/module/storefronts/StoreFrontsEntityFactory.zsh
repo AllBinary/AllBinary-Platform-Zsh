@@ -26,7 +26,7 @@ functions -M StoreFrontsEntityFactory__sget_instance 0 0
 StoreFrontsEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsEntityFactory__clinit() ))
-    (( StoreFrontsEntityFactory__sv_instance = v ))
+    (( StoreFrontsEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreFrontsEntityFactory__clinit() {
     fi
     (( StoreFrontsEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFrontsEntityFactory__sv_instance = StoreFrontsEntityFactory__new_0() ))
+    (( StoreFrontsEntityFactory__sv_instance = jr_p0(StoreFrontsEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreFrontsEntityFactory__clinit 0 0

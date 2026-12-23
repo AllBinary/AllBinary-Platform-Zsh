@@ -26,7 +26,7 @@ functions -M AbeFactory__sget_instance 0 0
 AbeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeFactory__clinit() ))
-    (( AbeFactory__sv_instance = v ))
+    (( AbeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AbeFactory__clinit() {
     fi
     (( AbeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbeFactory__sv_instance = AbeFactory__new_0() ))
+    (( AbeFactory__sv_instance = jr_p0(AbeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AbeFactory__clinit 0 0

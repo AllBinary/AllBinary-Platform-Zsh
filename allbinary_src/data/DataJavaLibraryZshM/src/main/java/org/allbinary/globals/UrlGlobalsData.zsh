@@ -25,7 +25,7 @@ functions -M UrlGlobalsData__sget_NAME 0 0
 UrlGlobalsData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UrlGlobalsData__clinit() ))
-    (( UrlGlobalsData__sv_NAME = v ))
+    (( UrlGlobalsData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UrlGlobalsData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M UrlGlobalsData__sget_WEBAPPPATH 0 0
 UrlGlobalsData__sset_WEBAPPPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UrlGlobalsData__clinit() ))
-    (( UrlGlobalsData__sv_WEBAPPPATH = v ))
+    (( UrlGlobalsData__sv_WEBAPPPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M UrlGlobalsData__sset_WEBAPPPATH 1 1
@@ -51,7 +51,7 @@ functions -M UrlGlobalsData__sget_TESTINGMODE 0 0
 UrlGlobalsData__sset_TESTINGMODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UrlGlobalsData__clinit() ))
-    (( UrlGlobalsData__sv_TESTINGMODE = v ))
+    (( UrlGlobalsData__sv_TESTINGMODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UrlGlobalsData__sset_TESTINGMODE 1 1
@@ -64,7 +64,7 @@ functions -M UrlGlobalsData__sget_TESTINGHTMLPATH 0 0
 UrlGlobalsData__sset_TESTINGHTMLPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UrlGlobalsData__clinit() ))
-    (( UrlGlobalsData__sv_TESTINGHTMLPATH = v ))
+    (( UrlGlobalsData__sv_TESTINGHTMLPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M UrlGlobalsData__sset_TESTINGHTMLPATH 1 1
@@ -77,7 +77,7 @@ functions -M UrlGlobalsData__sget_MAINPATH 0 0
 UrlGlobalsData__sset_MAINPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UrlGlobalsData__clinit() ))
-    (( UrlGlobalsData__sv_MAINPATH = v ))
+    (( UrlGlobalsData__sv_MAINPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M UrlGlobalsData__sset_MAINPATH 1 1
@@ -87,11 +87,11 @@ UrlGlobalsData__clinit() {
     fi
     (( UrlGlobalsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UrlGlobalsData__sv_NAME = jr_str(jr_lit(jls_27b9e39c2cb286ad)) ))
-    (( UrlGlobalsData__sv_WEBAPPPATH = jr_str(jr_lit(jls_b5977dbf076845b3)) ))
-    (( UrlGlobalsData__sv_TESTINGMODE = jr_str(jr_lit(jls_e978078da24744d5)) ))
-    (( UrlGlobalsData__sv_TESTINGHTMLPATH = jr_str(jr_lit(jls_bb2204d7bf7416ed)) ))
-    (( UrlGlobalsData__sv_MAINPATH = jr_str(jr_lit(jls_6be8e540dc92ca98)) ))
+    (( UrlGlobalsData__sv_NAME = jr_p0(jr_str(jr_lit(jls_27b9e39c2cb286ad))) ))
+    (( UrlGlobalsData__sv_WEBAPPPATH = jr_p0(jr_str(jr_lit(jls_b5977dbf076845b3))) ))
+    (( UrlGlobalsData__sv_TESTINGMODE = jr_p0(jr_str(jr_lit(jls_e978078da24744d5))) ))
+    (( UrlGlobalsData__sv_TESTINGHTMLPATH = jr_p0(jr_str(jr_lit(jls_bb2204d7bf7416ed))) ))
+    (( UrlGlobalsData__sv_MAINPATH = jr_p0(jr_str(jr_lit(jls_6be8e540dc92ca98))) ))
     (( 0 )); return
 }
 functions -M UrlGlobalsData__clinit 0 0

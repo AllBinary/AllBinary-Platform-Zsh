@@ -39,6 +39,12 @@ NonPlayerTopViewCharacterBehavior__initFields() {
     (( 0 )); return
 }
 functions -M NonPlayerTopViewCharacterBehavior__initFields 1 1
+NonPlayerTopViewCharacterBehavior__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( NonPlayerTopViewCharacterBehavior__oset_geographicMapBehavior(this, 0) ))
+    (( 0 )); return
+}
+functions -M NonPlayerTopViewCharacterBehavior__odrop 1 1
 NonPlayerTopViewCharacterBehavior__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TopViewCharacterBehavior__init_0(this) ))
@@ -94,7 +100,7 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_D
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition) ))
+        (( jr_opop(jr_opush(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this)) + jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

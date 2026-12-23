@@ -25,7 +25,7 @@ functions -M MIDPUtil__sget_instance 0 0
 MIDPUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MIDPUtil__clinit() ))
-    (( MIDPUtil__sv_instance = v ))
+    (( MIDPUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MIDPUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ MIDPUtil__clinit() {
     fi
     (( MIDPUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MIDPUtil__sv_instance = MIDPUtil__new_0() ))
+    (( MIDPUtil__sv_instance = jr_p0(MIDPUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MIDPUtil__clinit 0 0

@@ -52,7 +52,7 @@ TouchButtonAndroidResources__new_0() {
 functions -M TouchButtonAndroidResources__new_0 0 0
 TouchButtonAndroidResources__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_resourceUtil=0 l_androidResources=0 l_RESOURCE_STRING_ARRAY=0 l_RESOURCE_ARRAY=0 l_index=0 jfirst_N70792=0
+    local -i l_resourceUtil=0 l_androidResources=0 l_RESOURCE_STRING_ARRAY=0 l_RESOURCE_ARRAY=0 l_index=0 jfirst_N70792=0 jrl_N70792=0
     (( l_resourceUtil = ResourceUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -156,7 +156,9 @@ TouchButtonAndroidResources__m_init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70792 = 1 ))
+    (( jrl_N70792 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70792) ))
         if (( (!jfirst_N70792) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -169,6 +171,7 @@ TouchButtonAndroidResources__m_init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70792) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

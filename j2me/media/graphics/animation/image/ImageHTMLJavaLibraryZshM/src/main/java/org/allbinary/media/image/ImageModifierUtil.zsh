@@ -25,7 +25,7 @@ functions -M ImageModifierUtil__sget_instance 0 0
 ImageModifierUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageModifierUtil__clinit() ))
-    (( ImageModifierUtil__sv_instance = v ))
+    (( ImageModifierUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageModifierUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageModifierUtil__clinit() {
     fi
     (( ImageModifierUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageModifierUtil__sv_instance = ImageModifierUtil__new_0() ))
+    (( ImageModifierUtil__sv_instance = jr_p0(ImageModifierUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageModifierUtil__clinit 0 0

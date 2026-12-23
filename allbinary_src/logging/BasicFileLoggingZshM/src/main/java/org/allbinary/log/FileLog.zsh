@@ -25,7 +25,7 @@ functions -M FileLog__sget_stringUtil 0 0
 FileLog__sset_stringUtil() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_stringUtil = v ))
+    (( FileLog__sv_stringUtil = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_stringUtil 1 1
@@ -50,7 +50,7 @@ functions -M FileLog__sget_logPath 0 0
 FileLog__sset_logPath() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_logPath = v ))
+    (( FileLog__sv_logPath = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_logPath 1 1
@@ -63,7 +63,7 @@ functions -M FileLog__sget_extension 0 0
 FileLog__sset_extension() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_extension = v ))
+    (( FileLog__sv_extension = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_extension 1 1
@@ -76,7 +76,7 @@ functions -M FileLog__sget_fileName 0 0
 FileLog__sset_fileName() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_fileName = v ))
+    (( FileLog__sv_fileName = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_fileName 1 1
@@ -89,7 +89,7 @@ functions -M FileLog__sget_backupFileName 0 0
 FileLog__sset_backupFileName() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_backupFileName = v ))
+    (( FileLog__sv_backupFileName = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_backupFileName 1 1
@@ -102,7 +102,7 @@ functions -M FileLog__sget_ORG_ALLBINARY 0 0
 FileLog__sset_ORG_ALLBINARY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_ORG_ALLBINARY = v ))
+    (( FileLog__sv_ORG_ALLBINARY = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_ORG_ALLBINARY 1 1
@@ -128,7 +128,7 @@ functions -M FileLog__sget_logFile 0 0
 FileLog__sset_logFile() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_logFile = v ))
+    (( FileLog__sv_logFile = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_logFile 1 1
@@ -141,7 +141,7 @@ functions -M FileLog__sget_logFileBak 0 0
 FileLog__sset_logFileBak() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_logFileBak = v ))
+    (( FileLog__sv_logFileBak = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_logFileBak 1 1
@@ -154,7 +154,7 @@ functions -M FileLog__sget_fileOut 0 0
 FileLog__sset_fileOut() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileLog__clinit() ))
-    (( FileLog__sv_fileOut = v ))
+    (( FileLog__sv_fileOut = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileLog__sset_fileOut 1 1
@@ -177,15 +177,15 @@ FileLog__clinit() {
     fi
     (( FileLog__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileLog__sv_stringUtil = StringUtil__s_getInstance_0() ))
+    (( FileLog__sv_stringUtil = jr_p0(StringUtil__s_getInstance_0()) ))
     (( FileLog__sv_logLength = 33000000 ))
-    (( FileLog__sv_logPath = jr_str(jr_lit(jls_a2abd92ff60a30eb)) ))
-    (( FileLog__sv_extension = jr_newString1(jr_str(jr_lit(jls_330d61c3141e0f4a))) ))
-    (( FileLog__sv_fileName = jr_newString1(jr_concat(jr_str(jr_lit(jls_8aff6c35ce671f5b)), FileLog__sget_extension())) ))
-    (( FileLog__sv_backupFileName = jm_concat_1__hS(FileLog__sget_fileName(), jr_str(jr_lit(jls_d97d3d6d2cc1135b))) ))
-    (( FileLog__sv_ORG_ALLBINARY = jr_str(jr_lit(jls_d167195c8da661db)) ))
+    (( FileLog__sv_logPath = jr_p0(jr_str(jr_lit(jls_a2abd92ff60a30eb))) ))
+    (( FileLog__sv_extension = jr_p0(jr_newString1(jr_str(jr_lit(jls_330d61c3141e0f4a)))) ))
+    (( FileLog__sv_fileName = jr_p0(jr_newString1(jr_concat(jr_str(jr_lit(jls_8aff6c35ce671f5b)), FileLog__sget_extension()))) ))
+    (( FileLog__sv_backupFileName = jr_p0(jm_concat_1__hS(FileLog__sget_fileName(), jr_str(jr_lit(jls_d97d3d6d2cc1135b)))) ))
+    (( FileLog__sv_ORG_ALLBINARY = jr_p0(jr_str(jr_lit(jls_d167195c8da661db))) ))
     (( FileLog__sv_firstTime = 1 ))
-    (( FileLog__sv_logFile = File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName()) ))
+    (( FileLog__sv_logFile = jr_p0(File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName())) ))
     (( 0 )); return
 }
 functions -M FileLog__clinit 0 0
@@ -266,7 +266,7 @@ FileLog__s_createLogFile_0() {
 }
 functions -M FileLog__s_createLogFile_0 0 0
 FileLog__s_createLogFileBackup_0() {
-    local -i l_stringMaker=0 l_line=0 l_tmpOut=0 l_tmpIn=0 l_e=0
+    local -i l_stringMaker=0 jrl_N69345=0 l_line=0 l_tmpOut=0 l_tmpIn=0 jrl_N69830=0 lk_line=0 l_e=0
     (( FileLog__clinit() ))
     while true; do
         (( l_stringMaker = StringMaker__new_0() ))
@@ -277,7 +277,9 @@ FileLog__s_createLogFileBackup_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N69345 = jr_rdepth() ))
         while (( (jt(jm_isFile_0(FileLog__sget_logFileBak())) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N69345) ))
             (( FileLog__sset_backupIndex(ji((FileLog__sget_backupIndex() + 1))) ))
             (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
@@ -288,6 +290,7 @@ FileLog__s_createLogFileBackup_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69345) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -303,8 +306,11 @@ FileLog__s_createLogFileBackup_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N69830 = jr_rdepth() ))
         while (( (jt(jm_ready_0(l_tmpIn)) && (jexc == 0)) )); do
-            (( l_line = jr_keep(jm_readLine_0(l_tmpIn), l_line) ))
+            (( jr_rnext(jrl_N69830) ))
+            (( l_line = jr_lkeep(jr_keep(jm_readLine_0(l_tmpIn), l_line), jrl_N69830, jrl_N69830, l_line, lk_line) ))
+            (( lk_line = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -317,6 +323,7 @@ FileLog__s_createLogFileBackup_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69830) ))
         if (( (jexc != 0) )); then
             break
         fi

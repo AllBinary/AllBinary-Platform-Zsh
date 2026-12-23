@@ -25,7 +25,7 @@ functions -M PlatformKeyFactory__sget_instance 0 0
 PlatformKeyFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformKeyFactory__clinit() ))
-    (( PlatformKeyFactory__sv_instance = v ))
+    (( PlatformKeyFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformKeyFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ PlatformKeyFactory__clinit() {
     fi
     (( PlatformKeyFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( PlatformKeyFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M PlatformKeyFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M InputAutomationConfiguration__sget_FILENAME 0 0
 InputAutomationConfiguration__sset_FILENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationConfiguration__clinit() ))
-    (( InputAutomationConfiguration__sv_FILENAME = v ))
+    (( InputAutomationConfiguration__sv_FILENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationConfiguration__sset_FILENAME 1 1
@@ -36,7 +36,7 @@ InputAutomationConfiguration__clinit() {
     fi
     (( InputAutomationConfiguration__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationConfiguration__sv_FILENAME = jr_str(jr_lit(jls_fd19ca9d314bc768)) ))
+    (( InputAutomationConfiguration__sv_FILENAME = jr_p0(jr_str(jr_lit(jls_fd19ca9d314bc768))) ))
     (( 0 )); return
 }
 functions -M InputAutomationConfiguration__clinit 0 0

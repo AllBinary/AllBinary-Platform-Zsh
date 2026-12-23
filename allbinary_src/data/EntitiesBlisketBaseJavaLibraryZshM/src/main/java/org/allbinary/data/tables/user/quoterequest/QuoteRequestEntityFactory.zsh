@@ -26,7 +26,7 @@ functions -M QuoteRequestEntityFactory__sget_instance 0 0
 QuoteRequestEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( QuoteRequestEntityFactory__clinit() ))
-    (( QuoteRequestEntityFactory__sv_instance = v ))
+    (( QuoteRequestEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M QuoteRequestEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ QuoteRequestEntityFactory__clinit() {
     fi
     (( QuoteRequestEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( QuoteRequestEntityFactory__sv_instance = QuoteRequestEntityFactory__new_0() ))
+    (( QuoteRequestEntityFactory__sv_instance = jr_p0(QuoteRequestEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M QuoteRequestEntityFactory__clinit 0 0

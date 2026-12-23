@@ -26,7 +26,7 @@ functions -M PlatformInputMappingFactory__sget_instance 0 0
 PlatformInputMappingFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformInputMappingFactory__clinit() ))
-    (( PlatformInputMappingFactory__sv_instance = v ))
+    (( PlatformInputMappingFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformInputMappingFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PlatformInputMappingFactory__clinit() {
     fi
     (( PlatformInputMappingFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformInputMappingFactory__sv_instance = PlatformInputMappingFactory__new_0() ))
+    (( PlatformInputMappingFactory__sv_instance = jr_p0(PlatformInputMappingFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformInputMappingFactory__clinit 0 0

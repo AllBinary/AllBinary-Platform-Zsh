@@ -226,7 +226,7 @@ MultipleScrollSelectionHorizontalForm__m_getStartIndex_0() {
 functions -M MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 1 1
 MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_item=0 l_index=0 jfirst_N77910=0 l_e=0
+    local -i l_graphics=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_item=0 l_index=0 jfirst_N77910=0 jrl_N77910=0 lk_item=0 l_e=0
     (( l_graphics = p_graphics ))
     while true; do
         (( jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics) ))
@@ -254,7 +254,9 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
         (( l_item = 0 ))
         (( l_index = l_start ))
         (( jfirst_N77910 = 1 ))
+        (( jrl_N77910 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77910) ))
             if (( (!jfirst_N77910) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -262,7 +264,8 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_item = jr_keep(jm_get_1__hI__xint(this, l_index), l_item) ))
+            (( l_item = jr_lkeep(jr_keep(jm_get_1__hI__xint(this, l_index), l_item), jrl_N77910, jrl_N77910, l_item, lk_item) ))
+            (( lk_item = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -284,6 +287,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77910) ))
         if (( (jexc != 0) )); then
             break
         fi

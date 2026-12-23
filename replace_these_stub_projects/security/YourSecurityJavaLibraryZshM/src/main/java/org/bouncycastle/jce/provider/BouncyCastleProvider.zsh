@@ -11,7 +11,7 @@ functions -M BouncyCastleProvider__sget_info 0 0
 BouncyCastleProvider__sset_info() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BouncyCastleProvider__clinit() ))
-    (( BouncyCastleProvider__sv_info = v ))
+    (( BouncyCastleProvider__sv_info = jr_p0(v) ))
     (( v )); return
 }
 functions -M BouncyCastleProvider__sset_info 1 1
@@ -24,7 +24,7 @@ functions -M BouncyCastleProvider__sget_PROVIDER_NAME 0 0
 BouncyCastleProvider__sset_PROVIDER_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BouncyCastleProvider__clinit() ))
-    (( BouncyCastleProvider__sv_PROVIDER_NAME = v ))
+    (( BouncyCastleProvider__sv_PROVIDER_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BouncyCastleProvider__sset_PROVIDER_NAME 1 1
@@ -34,8 +34,8 @@ BouncyCastleProvider__clinit() {
     fi
     (( BouncyCastleProvider__sinit = 1 ))
     (( Provider__clinit() ))
-    (( BouncyCastleProvider__sv_info = jr_str(jr_lit(jls_07843aca2f2efb12)) ))
-    (( BouncyCastleProvider__sv_PROVIDER_NAME = jr_str(jr_lit(jls_5e728a810da31f59)) ))
+    (( BouncyCastleProvider__sv_info = jr_p0(jr_str(jr_lit(jls_07843aca2f2efb12))) ))
+    (( BouncyCastleProvider__sv_PROVIDER_NAME = jr_p0(jr_str(jr_lit(jls_5e728a810da31f59))) ))
     (( 0 )); return
 }
 functions -M BouncyCastleProvider__clinit 0 0

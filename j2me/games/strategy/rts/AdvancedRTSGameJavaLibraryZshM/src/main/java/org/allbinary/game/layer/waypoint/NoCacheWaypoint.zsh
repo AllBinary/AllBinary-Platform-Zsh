@@ -91,7 +91,7 @@ NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
 functions -M NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
 NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79793=0
+    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79793=0 jrl_N79793=0 lk_endGeographicMapCellPosition=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
     (( l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this)) ))
     if (( (jexc != 0) )); then
@@ -104,7 +104,9 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(l_endList) - 1)) ))
         (( jfirst_N79793 = 1 ))
+        (( jrl_N79793 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79793) ))
             if (( (!jfirst_N79793) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -112,7 +114,8 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_endGeographicMapCellPosition = jm_get_1__hI__xint(l_endList, l_index) ))
+            (( l_endGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_endList, l_index), jrl_N79793, jrl_N79793, l_endGeographicMapCellPosition, lk_endGeographicMapCellPosition) ))
+            (( lk_endGeographicMapCellPosition = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -120,6 +123,7 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79793) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -230,7 +234,7 @@ NoCacheWaypoint__m_reset_0() {
 functions -M NoCacheWaypoint__m_reset_0 1 1
 NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 jrl_N81873=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
         (( 0 )); return
@@ -246,7 +250,9 @@ NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N81873 = jr_rdepth() ))
         while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N81873) ))
             (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
@@ -270,6 +276,7 @@ NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N81873) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

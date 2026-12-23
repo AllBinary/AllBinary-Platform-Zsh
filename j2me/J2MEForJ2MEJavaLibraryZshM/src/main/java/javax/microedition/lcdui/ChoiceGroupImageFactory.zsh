@@ -26,7 +26,7 @@ functions -M ChoiceGroupImageFactory__sget_instance 0 0
 ChoiceGroupImageFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ChoiceGroupImageFactory__clinit() ))
-    (( ChoiceGroupImageFactory__sv_instance = v ))
+    (( ChoiceGroupImageFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ChoiceGroupImageFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ChoiceGroupImageFactory__clinit() {
     fi
     (( ChoiceGroupImageFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ChoiceGroupImageFactory__sv_instance = ChoiceGroupImageFactory__new_0() ))
+    (( ChoiceGroupImageFactory__sv_instance = jr_p0(ChoiceGroupImageFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ChoiceGroupImageFactory__clinit 0 0

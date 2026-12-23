@@ -26,7 +26,7 @@ functions -M DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME 0 0
 DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DesktopBundle__clinit() ))
-    (( DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = v ))
+    (( DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME 1 1
@@ -36,7 +36,7 @@ DesktopBundle__clinit() {
     fi
     (( DesktopBundle__sinit = 1 ))
     (( Object__clinit() ))
-    (( DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_str(jr_lit(jls_0178681a146824b2)) ))
+    (( DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_p0(jr_str(jr_lit(jls_0178681a146824b2))) ))
     (( 0 )); return
 }
 functions -M DesktopBundle__clinit 0 0
@@ -47,7 +47,7 @@ DesktopBundle__initFields() {
 functions -M DesktopBundle__initFields 1 1
 DesktopBundle__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_bundleContext=0 l_bundleArray=0 l_index=0 jfirst_N67302=0 l_bundle=0 l_symbolicName=0 l_textJDialog=0
+    local -i l_bundleContext=0 l_bundleArray=0 l_index=0 jfirst_N67302=0 jrl_N67302=0 l_bundle=0 l_symbolicName=0 l_textJDialog=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -64,7 +64,9 @@ DesktopBundle__init_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N67302 = 1 ))
+        (( jrl_N67302 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67302) ))
             if (( (!jfirst_N67302) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -86,6 +88,7 @@ DesktopBundle__init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67302) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

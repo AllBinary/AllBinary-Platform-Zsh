@@ -12,7 +12,7 @@ functions -M ScreenInfo__sget_instance 0 0
 ScreenInfo__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScreenInfo__clinit() ))
-    (( ScreenInfo__sv_instance = v ))
+    (( ScreenInfo__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScreenInfo__sset_instance 1 1
@@ -22,7 +22,7 @@ ScreenInfo__clinit() {
     fi
     (( ScreenInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( ScreenInfo__sv_instance = ScreenInfo__new_0() ))
+    (( ScreenInfo__sv_instance = jr_p0(ScreenInfo__new_0()) ))
     (( 0 )); return
 }
 functions -M ScreenInfo__clinit 0 0

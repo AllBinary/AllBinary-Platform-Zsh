@@ -57,7 +57,7 @@ NumberOnOwnGroupSequenceAIFactory__new_0() {
 functions -M NumberOnOwnGroupSequenceAIFactory__new_0 0 0
 NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_artificialIntelligenceInterface=${3/#$jMIN/$jMINX} p_ownerLayerInterface=${4/#$jMIN/$jMINX} p_gameInput=${5/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71297=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72214=0
+    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71297=0 jrl_N71297=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72214=0 jrl_N72214=0
     (( l_hashtable = p_hashtable ))
     (( l_artificialIntelligenceInterface = p_artificialIntelligenceInterface ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
@@ -72,7 +72,9 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     fi
     (( l_index = 0 ))
     (( jfirst_N71297 = 1 ))
+    (( jrl_N71297 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71297) ))
         if (( (!jfirst_N71297) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -92,6 +94,7 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71297) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +152,9 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     fi
     (( l_index = 0 ))
     (( jfirst_N72214 = 1 ))
+    (( jrl_N72214 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72214) ))
         if (( (!jfirst_N72214) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -162,6 +167,7 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72214) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

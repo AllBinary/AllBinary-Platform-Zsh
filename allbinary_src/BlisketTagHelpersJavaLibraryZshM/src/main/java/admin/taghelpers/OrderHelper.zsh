@@ -35,6 +35,12 @@ OrderHelper__initFields() {
     (( 0 )); return
 }
 functions -M OrderHelper__initFields 1 1
+OrderHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( OrderHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M OrderHelper__odrop 1 1
 OrderHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_propertiesHashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_propertiesHashMap=0 l_pageContext=0 l_storeName=0
@@ -63,7 +69,7 @@ OrderHelper__init_2() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OrderHelper__uset_weblisketSession(this, WeblisketSession__new_2(OrderHelper__uget_propertiesHashMap(this), OrderHelper__uget_pageContext(this))) ))
+    (( OrderHelper__oset_weblisketSession(this, WeblisketSession__new_2(OrderHelper__uget_propertiesHashMap(this), OrderHelper__uget_pageContext(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +93,7 @@ OrderHelper__m_setPaymentGateway_0() {
     local -i l_paymentGatewayBoolean=0 l_orderInterface=0 l_requestPaymentGateway=0 l_paymentGatewayEntityInterface=0 l_paymentTypeVector=0 l_paymentType=0 l_paymentGatewayInterface=0 l_paymentGateway=0 l_stringBuffer=0 l_e=0 l_ex=0
     while true; do
         (( l_paymentGatewayBoolean = Boolean__sget_FALSE() ))
-        (( l_orderInterface = jm_getOrder_0(OrderHelper__uget_weblisketSession(this)) ))
+        (( l_orderInterface = jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getOrder_0(OrderHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -96,7 +102,7 @@ OrderHelper__m_setPaymentGateway_0() {
             break
         fi
         if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway))) && (jexc == 0)) )); then
-            (( jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway) ))
+            (( jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -112,7 +118,7 @@ OrderHelper__m_setPaymentGateway_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_paymentTypeVector = jm_findPaymentTypeVectorByStore_1__hS__xString(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this))) ))
+        (( l_paymentTypeVector = jm_findPaymentTypeVectorByStore_1__hS__xString(l_paymentGatewayEntityInterface, jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,7 +127,7 @@ OrderHelper__m_setPaymentGateway_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType) ))
+            (( l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getStoreName_0(OrderHelper__uget_weblisketSession(this))), l_paymentType) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -129,7 +135,7 @@ OrderHelper__m_setPaymentGateway_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_paymentGateway) ))
+            (( jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_paymentGateway)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -185,7 +191,7 @@ OrderHelper__m_setPaymentGateway_0() {
                 (( 0 )); return
             fi
             while true; do
-                (( l_orderInterface = jm_getOrder_0(OrderHelper__uget_weblisketSession(this)) ))
+                (( l_orderInterface = jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getOrder_0(OrderHelper__uget_weblisketSession(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -235,7 +241,7 @@ OrderHelper__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_order=0 l_result=0 l_e=0 l_stringBuffer=0 l_ex=0 l_error=0
     while true; do
-        (( l_order = jm_getOrder_0(OrderHelper__uget_weblisketSession(this)) ))
+        (( l_order = jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getOrder_0(OrderHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -243,7 +249,7 @@ OrderHelper__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order) ))
+        (( l_result = jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getUserName_0(OrderHelper__uget_weblisketSession(this))), l_order) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -270,7 +276,7 @@ OrderHelper__m_process_0() {
             (( 0 )); return
         fi
         while true; do
-            (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(jr_opop(jr_opush(OrderHelper__uget_weblisketSession(this)) + jm_getOrder_0(OrderHelper__uget_weblisketSession(this))))) ))
             if (( (jexc != 0) )); then
                 break
             fi

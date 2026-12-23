@@ -25,7 +25,7 @@ functions -M MESSAGES__sget_CONTACTADMIN 0 0
 MESSAGES__sset_CONTACTADMIN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MESSAGES__clinit() ))
-    (( MESSAGES__sv_CONTACTADMIN = v ))
+    (( MESSAGES__sv_CONTACTADMIN = jr_p0(v) ))
     (( v )); return
 }
 functions -M MESSAGES__sset_CONTACTADMIN 1 1
@@ -35,7 +35,7 @@ MESSAGES__clinit() {
     fi
     (( MESSAGES__sinit = 1 ))
     (( Object__clinit() ))
-    (( MESSAGES__sv_CONTACTADMIN = jr_str(jr_lit(jls_398f2bdae55b1769)) ))
+    (( MESSAGES__sv_CONTACTADMIN = jr_p0(jr_str(jr_lit(jls_398f2bdae55b1769))) ))
     (( 0 )); return
 }
 functions -M MESSAGES__clinit 0 0

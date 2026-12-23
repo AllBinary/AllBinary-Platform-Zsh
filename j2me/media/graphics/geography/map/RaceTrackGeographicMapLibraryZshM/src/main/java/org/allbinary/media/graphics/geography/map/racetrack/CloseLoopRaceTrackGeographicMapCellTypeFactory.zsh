@@ -25,7 +25,7 @@ functions -M CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC 0 0
 CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit() ))
-    (( CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v ))
+    (( CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC 1 1
@@ -35,7 +35,7 @@ CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit() {
     fi
     (( CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit = 1 ))
     (( RaceTrackGeographicMapCellTypeFactory__clinit() ))
-    (( CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0() ))
+    (( CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_p0(CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit 0 0

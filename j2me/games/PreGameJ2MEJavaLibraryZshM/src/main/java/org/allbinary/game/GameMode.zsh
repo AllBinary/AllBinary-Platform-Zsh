@@ -26,7 +26,7 @@ functions -M GameMode__sget_NONE 0 0
 GameMode__sset_NONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameMode__clinit() ))
-    (( GameMode__sv_NONE = v ))
+    (( GameMode__sv_NONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameMode__sset_NONE 1 1
@@ -39,7 +39,7 @@ functions -M GameMode__sget_SERVER 0 0
 GameMode__sset_SERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameMode__clinit() ))
-    (( GameMode__sv_SERVER = v ))
+    (( GameMode__sv_SERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameMode__sset_SERVER 1 1
@@ -52,7 +52,7 @@ functions -M GameMode__sget_CLIENT 0 0
 GameMode__sset_CLIENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameMode__clinit() ))
-    (( GameMode__sv_CLIENT = v ))
+    (( GameMode__sv_CLIENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameMode__sset_CLIENT 1 1
@@ -62,9 +62,9 @@ GameMode__clinit() {
     fi
     (( GameMode__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameMode__sv_NONE = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())) ))
-    (( GameMode__sv_SERVER = GameMode__new_1(jr_str(jr_lit(jls_07fd75c35aeb713c))) ))
-    (( GameMode__sv_CLIENT = GameMode__new_1(jr_str(jr_lit(jls_a52266148c79232c))) ))
+    (( GameMode__sv_NONE = jr_p0(GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()))) ))
+    (( GameMode__sv_SERVER = jr_p0(GameMode__new_1(jr_str(jr_lit(jls_07fd75c35aeb713c)))) ))
+    (( GameMode__sv_CLIENT = jr_p0(GameMode__new_1(jr_str(jr_lit(jls_a52266148c79232c)))) ))
     (( 0 )); return
 }
 functions -M GameMode__clinit 0 0

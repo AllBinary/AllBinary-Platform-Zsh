@@ -26,7 +26,7 @@ functions -M GameInputMotionEventProcessorAPI5__sget_instance 0 0
 GameInputMotionEventProcessorAPI5__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMotionEventProcessorAPI5__clinit() ))
-    (( GameInputMotionEventProcessorAPI5__sv_instance = v ))
+    (( GameInputMotionEventProcessorAPI5__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMotionEventProcessorAPI5__sset_instance 1 1
@@ -36,7 +36,7 @@ GameInputMotionEventProcessorAPI5__clinit() {
     fi
     (( GameInputMotionEventProcessorAPI5__sinit = 1 ))
     (( BaseGameInputMotionEventProcessor__clinit() ))
-    (( GameInputMotionEventProcessorAPI5__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameInputMotionEventProcessorAPI5__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameInputMotionEventProcessorAPI5__clinit 0 0
@@ -53,6 +53,12 @@ GameInputMotionEventProcessorAPI5__initFields() {
     (( 0 )); return
 }
 functions -M GameInputMotionEventProcessorAPI5__initFields 1 1
+GameInputMotionEventProcessorAPI5__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GameInputMotionEventProcessorAPI5__oset_motionRecognizerArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M GameInputMotionEventProcessorAPI5__odrop 1 1
 GameInputMotionEventProcessorAPI5__s_getInstance_0() {
     (( GameInputMotionEventProcessorAPI5__clinit() ))
     if (( (jt(jb((GameInputMotionEventProcessorAPI5__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -69,7 +75,7 @@ GameInputMotionEventProcessorAPI5__s_getInstance_0() {
 functions -M GameInputMotionEventProcessorAPI5__s_getInstance_0 0 0
 GameInputMotionEventProcessorAPI5__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N69680=0
+    local -i l_size=0 l_index=0 jfirst_N69682=0 jrl_N69682=0
     (( BaseGameInputMotionEventProcessor__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -79,18 +85,20 @@ GameInputMotionEventProcessorAPI5__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameInputMotionEventProcessorAPI5__uset_motionRecognizerArray(this, jr_newArray(l_size)) ))
+    (( GameInputMotionEventProcessorAPI5__oset_motionRecognizerArray(this, jr_newArray(l_size)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( GameInputMotionEventProcessorAPI5__uset_TOTAL_MINUS_ONE(this, l_size) ))
     (( l_index = 0 ))
-    (( jfirst_N69680 = 1 ))
+    (( jfirst_N69682 = 1 ))
+    (( jrl_N69682 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69680) )); then
+        (( jr_rnext(jrl_N69682) ))
+        if (( (!jfirst_N69682) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69680 = 0 ))
+        (( jfirst_N69682 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -99,6 +107,7 @@ GameInputMotionEventProcessorAPI5__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69682) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,7 +144,7 @@ GameInputMotionEventProcessorAPI5__m_isValid_1__pI() {
 functions -M GameInputMotionEventProcessorAPI5__m_isValid_1__pI 2 2
 GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionEvent=${2/#$jMIN/$jMINX}
-    local -i l_motionEvent=0 l_action=0 l_total=0 l_message=0 l_totalMinusOne=0 l_pointerIndex=0 jfirst_N72038=0 l_pointerId=0 l_scalableListener=0 l_x=0 l_y=0 jfirst_N71315=0 jfirst_N70600=0 l_e=0
+    local -i l_motionEvent=0 l_action=0 l_total=0 l_message=0 l_totalMinusOne=0 l_pointerIndex=0 jfirst_N72040=0 jrl_N72040=0 l_pointerId=0 l_scalableListener=0 l_x=0 l_y=0 jfirst_N71317=0 jrl_N71317=0 jfirst_N70602=0 jrl_N70602=0 l_e=0
     (( l_motionEvent = p_motionEvent ))
     while true; do
         (( l_action = jm_getAction_0(l_motionEvent) ))
@@ -163,12 +172,14 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
         (( l_totalMinusOne = ji((l_total - 1)) ))
         if (( jt(jb((l_action == MotionEvent__sget_ACTION_DOWN()))) )); then
             (( l_pointerIndex = l_totalMinusOne ))
-            (( jfirst_N72038 = 1 ))
+            (( jfirst_N72040 = 1 ))
+            (( jrl_N72040 = jr_rdepth() ))
             while true; do
-                if (( (!jfirst_N72038) )); then
+                (( jr_rnext(jrl_N72040) ))
+                if (( (!jfirst_N72040) )); then
                     (( l_pointerIndex = ji((l_pointerIndex - 1)) ))
                 fi
-                (( jfirst_N72038 = 0 ))
+                (( jfirst_N72040 = 0 ))
                 if (( (!jt(jb((l_pointerIndex >= 0)))) )); then
                     break
                 fi
@@ -197,17 +208,20 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N72040) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((jt(jb((l_action == MotionEvent__sget_ACTION_UP()))) || jt(jb((l_action == MotionEvent__sget_ACTION_CANCEL())))))) )); then
             (( l_pointerIndex = l_totalMinusOne ))
-            (( jfirst_N71315 = 1 ))
+            (( jfirst_N71317 = 1 ))
+            (( jrl_N71317 = jr_rdepth() ))
             while true; do
-                if (( (!jfirst_N71315) )); then
+                (( jr_rnext(jrl_N71317) ))
+                if (( (!jfirst_N71317) )); then
                     (( l_pointerIndex = ji((l_pointerIndex - 1)) ))
                 fi
-                (( jfirst_N71315 = 0 ))
+                (( jfirst_N71317 = 0 ))
                 if (( (!jt(jb((l_pointerIndex >= 0)))) )); then
                     break
                 fi
@@ -236,17 +250,20 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N71317) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((l_action == MotionEvent__sget_ACTION_MOVE()))) )); then
             (( l_pointerIndex = l_totalMinusOne ))
-            (( jfirst_N70600 = 1 ))
+            (( jfirst_N70602 = 1 ))
+            (( jrl_N70602 = jr_rdepth() ))
             while true; do
-                if (( (!jfirst_N70600) )); then
+                (( jr_rnext(jrl_N70602) ))
+                if (( (!jfirst_N70602) )); then
                     (( l_pointerIndex = ji((l_pointerIndex - 1)) ))
                 fi
-                (( jfirst_N70600 = 0 ))
+                (( jfirst_N70602 = 0 ))
                 if (( (!jt(jb((l_pointerIndex >= 0)))) )); then
                     break
                 fi
@@ -275,6 +292,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N70602) ))
             if (( (jexc != 0) )); then
                 break
             fi

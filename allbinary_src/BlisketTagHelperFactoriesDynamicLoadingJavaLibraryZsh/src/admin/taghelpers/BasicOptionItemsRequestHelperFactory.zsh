@@ -25,7 +25,7 @@ functions -M BasicOptionItemsRequestHelperFactory__sget_CLASSNAME 0 0
 BasicOptionItemsRequestHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemsRequestHelperFactory__clinit() ))
-    (( BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = v ))
+    (( BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemsRequestHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BasicOptionItemsRequestHelperFactory__sget_FACTORYNAME 0 0
 BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicOptionItemsRequestHelperFactory__clinit() ))
-    (( BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = v ))
+    (( BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BasicOptionItemsRequestHelperFactory__clinit() {
     fi
     (( BasicOptionItemsRequestHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_b883fe0023b0a843)) ))
-    (( BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_2423ded3f8f6ff08)) ))
+    (( BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_b883fe0023b0a843))) ))
+    (( BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_2423ded3f8f6ff08))) ))
     (( 0 )); return
 }
 functions -M BasicOptionItemsRequestHelperFactory__clinit 0 0

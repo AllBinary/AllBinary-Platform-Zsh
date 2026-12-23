@@ -25,7 +25,7 @@ functions -M ScreenRepaintProcessorFactory__sget_instance 0 0
 ScreenRepaintProcessorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScreenRepaintProcessorFactory__clinit() ))
-    (( ScreenRepaintProcessorFactory__sv_instance = v ))
+    (( ScreenRepaintProcessorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScreenRepaintProcessorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ScreenRepaintProcessorFactory__clinit() {
     fi
     (( ScreenRepaintProcessorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ScreenRepaintProcessorFactory__sv_instance = ScreenRepaintProcessorFactory__new_0() ))
+    (( ScreenRepaintProcessorFactory__sv_instance = jr_p0(ScreenRepaintProcessorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ScreenRepaintProcessorFactory__clinit 0 0

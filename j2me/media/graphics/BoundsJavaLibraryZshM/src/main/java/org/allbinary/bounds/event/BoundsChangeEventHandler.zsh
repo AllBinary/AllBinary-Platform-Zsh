@@ -25,7 +25,7 @@ functions -M BoundsChangeEventHandler__sget_SINGLETON 0 0
 BoundsChangeEventHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BoundsChangeEventHandler__clinit() ))
-    (( BoundsChangeEventHandler__sv_SINGLETON = v ))
+    (( BoundsChangeEventHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M BoundsChangeEventHandler__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ BoundsChangeEventHandler__clinit() {
     fi
     (( BoundsChangeEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( BoundsChangeEventHandler__sv_SINGLETON = BoundsChangeEventHandler__new_0() ))
+    (( BoundsChangeEventHandler__sv_SINGLETON = jr_p0(BoundsChangeEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M BoundsChangeEventHandler__clinit 0 0

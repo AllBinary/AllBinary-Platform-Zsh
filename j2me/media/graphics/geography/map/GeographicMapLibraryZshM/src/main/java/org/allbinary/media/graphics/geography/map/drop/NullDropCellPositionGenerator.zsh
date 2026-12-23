@@ -25,7 +25,7 @@ functions -M NullDropCellPositionGenerator__sget_instance 0 0
 NullDropCellPositionGenerator__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullDropCellPositionGenerator__clinit() ))
-    (( NullDropCellPositionGenerator__sv_instance = v ))
+    (( NullDropCellPositionGenerator__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullDropCellPositionGenerator__sset_instance 1 1
@@ -35,7 +35,7 @@ NullDropCellPositionGenerator__clinit() {
     fi
     (( NullDropCellPositionGenerator__sinit = 1 ))
     (( BaseDropCellPositionGenerator__clinit() ))
-    (( NullDropCellPositionGenerator__sv_instance = NullDropCellPositionGenerator__new_0() ))
+    (( NullDropCellPositionGenerator__sv_instance = jr_p0(NullDropCellPositionGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M NullDropCellPositionGenerator__clinit 0 0

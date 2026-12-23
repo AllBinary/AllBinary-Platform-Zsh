@@ -25,7 +25,7 @@ functions -M DynamicObjectData__sget_NAME 0 0
 DynamicObjectData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DynamicObjectData__clinit() ))
-    (( DynamicObjectData__sv_NAME = v ))
+    (( DynamicObjectData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DynamicObjectData__sset_NAME 1 1
@@ -35,7 +35,7 @@ DynamicObjectData__clinit() {
     fi
     (( DynamicObjectData__sinit = 1 ))
     (( Object__clinit() ))
-    (( DynamicObjectData__sv_NAME = jr_str(jr_lit(jls_7cdf378ba6fb351b)) ))
+    (( DynamicObjectData__sv_NAME = jr_p0(jr_str(jr_lit(jls_7cdf378ba6fb351b))) ))
     (( 0 )); return
 }
 functions -M DynamicObjectData__clinit 0 0

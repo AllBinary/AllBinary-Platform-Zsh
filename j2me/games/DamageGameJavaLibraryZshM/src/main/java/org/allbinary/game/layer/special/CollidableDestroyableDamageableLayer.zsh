@@ -26,7 +26,7 @@ functions -M CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYA
 CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableDestroyableDamageableLayer__clinit() ))
-    (( CollidableDestroyableDamageableLayer__sv_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER = v ))
+    (( CollidableDestroyableDamageableLayer__sv_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER 1 1
@@ -39,7 +39,7 @@ functions -M CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION 0 0
 CollidableDestroyableDamageableLayer__sset_READYFOREXPLOSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableDestroyableDamageableLayer__clinit() ))
-    (( CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = v ))
+    (( CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableDestroyableDamageableLayer__sset_READYFOREXPLOSION 1 1
@@ -49,8 +49,8 @@ CollidableDestroyableDamageableLayer__clinit() {
     fi
     (( CollidableDestroyableDamageableLayer__sinit = 1 ))
     (( CollidableCompositeLayer__clinit() ))
-    (( CollidableDestroyableDamageableLayer__sv_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = jr_str(jr_lit(jls_78cf3b64e807af84)) ))
+    (( CollidableDestroyableDamageableLayer__sv_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = jr_p0(jr_str(jr_lit(jls_78cf3b64e807af84))) ))
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__clinit 0 0
@@ -431,7 +431,7 @@ CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0() {
 functions -M CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 1 1
 CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82370=0 l_pickupBehavior=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82370=0 jrl_N82370=0 l_pickupBehavior=0
     (( l_stringBuffer = p_stringBuffer ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -459,7 +459,9 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     fi
     (( l_index = 0 ))
     (( jfirst_N82370 = 1 ))
+    (( jrl_N82370 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82370) ))
         if (( (!jfirst_N82370) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -476,6 +478,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82370) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

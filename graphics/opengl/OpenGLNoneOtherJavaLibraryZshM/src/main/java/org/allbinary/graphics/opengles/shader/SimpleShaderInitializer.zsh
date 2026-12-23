@@ -25,7 +25,7 @@ functions -M SimpleShaderInitializer__sget_instanceC 0 0
 SimpleShaderInitializer__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SimpleShaderInitializer__clinit() ))
-    (( SimpleShaderInitializer__sv_instanceC = v ))
+    (( SimpleShaderInitializer__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M SimpleShaderInitializer__sset_instanceC 1 1
@@ -35,7 +35,7 @@ SimpleShaderInitializer__clinit() {
     fi
     (( SimpleShaderInitializer__sinit = 1 ))
     (( ShaderInitializer__clinit() ))
-    (( SimpleShaderInitializer__sv_instanceC = SimpleShaderInitializer__new_0() ))
+    (( SimpleShaderInitializer__sv_instanceC = jr_p0(SimpleShaderInitializer__new_0()) ))
     (( 0 )); return
 }
 functions -M SimpleShaderInitializer__clinit 0 0

@@ -26,7 +26,7 @@ functions -M LazyImageRotationAnimation__sget_SET_REAL_ANIMATION 0 0
 LazyImageRotationAnimation__sset_SET_REAL_ANIMATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LazyImageRotationAnimation__clinit() ))
-    (( LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = v ))
+    (( LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M LazyImageRotationAnimation__sset_SET_REAL_ANIMATION 1 1
@@ -36,7 +36,7 @@ LazyImageRotationAnimation__clinit() {
     fi
     (( LazyImageRotationAnimation__sinit = 1 ))
     (( RotationAnimation__clinit() ))
-    (( LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_str(jr_lit(jls_34e8e23b50443b41)) ))
+    (( LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_p0(jr_str(jr_lit(jls_34e8e23b50443b41))) ))
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__clinit 0 0

@@ -25,7 +25,7 @@ functions -M NullEventListener__sget_NULL_EVENT_LISTENER 0 0
 NullEventListener__sset_NULL_EVENT_LISTENER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullEventListener__clinit() ))
-    (( NullEventListener__sv_NULL_EVENT_LISTENER = v ))
+    (( NullEventListener__sv_NULL_EVENT_LISTENER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullEventListener__sset_NULL_EVENT_LISTENER 1 1
@@ -35,7 +35,7 @@ NullEventListener__clinit() {
     fi
     (( NullEventListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullEventListener__sv_NULL_EVENT_LISTENER = NullEventListener__new_0() ))
+    (( NullEventListener__sv_NULL_EVENT_LISTENER = jr_p0(NullEventListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NullEventListener__clinit 0 0

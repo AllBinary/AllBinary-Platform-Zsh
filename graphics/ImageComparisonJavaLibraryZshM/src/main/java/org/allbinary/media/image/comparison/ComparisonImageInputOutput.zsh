@@ -26,7 +26,7 @@ functions -M ComparisonImageInputOutput__sget_ROOT_NAME 0 0
 ComparisonImageInputOutput__sset_ROOT_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ComparisonImageInputOutput__clinit() ))
-    (( ComparisonImageInputOutput__sv_ROOT_NAME = v ))
+    (( ComparisonImageInputOutput__sv_ROOT_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ComparisonImageInputOutput__sset_ROOT_NAME 1 1
@@ -36,7 +36,7 @@ ComparisonImageInputOutput__clinit() {
     fi
     (( ComparisonImageInputOutput__sinit = 1 ))
     (( Object__clinit() ))
-    (( ComparisonImageInputOutput__sv_ROOT_NAME = jr_str(jr_lit(jls_7174b3a5dd4abb22)) ))
+    (( ComparisonImageInputOutput__sv_ROOT_NAME = jr_p0(jr_str(jr_lit(jls_7174b3a5dd4abb22))) ))
     (( 0 )); return
 }
 functions -M ComparisonImageInputOutput__clinit 0 0

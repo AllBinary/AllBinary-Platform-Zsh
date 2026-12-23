@@ -71,6 +71,13 @@ DiveAndDirectionalTrackingAI__initFields() {
     (( 0 )); return
 }
 functions -M DiveAndDirectionalTrackingAI__initFields 1 1
+DiveAndDirectionalTrackingAI__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DiveAndDirectionalTrackingAI__oset_timeDelayHelper(this, 0) ))
+    (( DiveAndDirectionalTrackingAI__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M DiveAndDirectionalTrackingAI__odrop 1 1
 DiveAndDirectionalTrackingAI__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayerInterface=${2/#$jMIN/$jMINX} p_artificialIntelligenceInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX} p_visitor=${5/#$jMIN/$jMINX}
     local -i l_ownerLayerInterface=0 l_artificialIntelligenceInterface=0 l_gameInput=0 l_visitor=0 l_directionalCompositeInterface=0 l_velocityInterfaceCompositeInterface=0
@@ -155,7 +162,7 @@ DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             (( 0 )); return
         fi
     fi
-    (( jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this)) ))
+    (( jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_list(this)) + jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,12 +187,12 @@ DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_lastTrackingEvent=0 l_layerInterface=0 l_ownerLayerInterface=0 l_groupArray=0 l_ownerGroupArray=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_directionFactory=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( (jt(jb((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_list(this)) + jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this))) == 0))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_lastTrackingEvent = jm_removeAt_1__hI__xint(DiveAndDirectionalTrackingAI__uget_list(this), 0) ))
+    (( l_lastTrackingEvent = jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_list(this)) + jm_removeAt_1__hI__xint(DiveAndDirectionalTrackingAI__uget_list(this), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -465,7 +472,7 @@ DiveAndDirectionalTrackingAI__m_attack_0() {
 functions -M DiveAndDirectionalTrackingAI__m_attack_0 1 1
 DiveAndDirectionalTrackingAI__m_drop_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL__xlong(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this))))) && (jexc == 0)) )); then
         (( DiveAndDirectionalTrackingAI__uset_initialDropped(this, 1) ))
         (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
         if (( (jexc != 0) )); then
@@ -540,7 +547,7 @@ DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_trackingEvent=${2/#$jMIN/$jMINX}
     local -i l_trackingEvent=0
     (( l_trackingEvent = p_trackingEvent ))
-    (( jm_add_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent) ))
+    (( jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_list(this)) + jm_add_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -560,7 +567,7 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this)) ))
+        (( jr_opop(jr_opush(DiveAndDirectionalTrackingAI__uget_list(this)) + jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

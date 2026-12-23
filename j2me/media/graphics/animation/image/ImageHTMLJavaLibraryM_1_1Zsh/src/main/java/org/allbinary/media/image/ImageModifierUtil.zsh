@@ -43,6 +43,12 @@ ImageModifierUtil__initFields() {
     (( 0 )); return
 }
 functions -M ImageModifierUtil__initFields 1 1
+ImageModifierUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageModifierUtil__oset_alphaArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageModifierUtil__odrop 1 1
 ImageModifierUtil__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -187,13 +193,13 @@ ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float() {
 functions -M ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float 3 3
 ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
-    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N74973=0
+    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N74975=0 jrl_N74975=0
     (( l_originalImageArray = p_originalImageArray ))
     (( l_size = jr_alen(l_originalImageArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size)) ))
+    (( ImageModifierUtil__oset_alphaArray(this, jr_newArray(l_size)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,12 +208,14 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74973 = 1 ))
+    (( jfirst_N74975 = 1 ))
+    (( jrl_N74975 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74973) )); then
+        (( jr_rnext(jrl_N74975) ))
+        if (( (!jfirst_N74975) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74973 = 0 ))
+        (( jfirst_N74975 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -220,6 +228,7 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74975) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -306,18 +315,20 @@ ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage() {
 functions -M ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage 5 5
 ImageModifierUtil__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N77106=0
+    local -i l_size=0 l_index=0 jfirst_N77108=0 jrl_N77108=0
     (( l_size = jr_alen(ImageModifierUtil__uget_alphaArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77106 = 1 ))
+    (( jfirst_N77108 = 1 ))
+    (( jrl_N77108 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N77106) )); then
+        (( jr_rnext(jrl_N77108) ))
+        if (( (!jfirst_N77108) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77106 = 0 ))
+        (( jfirst_N77108 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -326,6 +337,7 @@ ImageModifierUtil__m_reset_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77108) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

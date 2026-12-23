@@ -26,7 +26,7 @@ functions -M CpuInfo__sget_PROCESSOR 0 0
 CpuInfo__sset_PROCESSOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_PROCESSOR = v ))
+    (( CpuInfo__sv_PROCESSOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_PROCESSOR 1 1
@@ -39,7 +39,7 @@ functions -M CpuInfo__sget_VENDORID 0 0
 CpuInfo__sset_VENDORID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_VENDORID = v ))
+    (( CpuInfo__sv_VENDORID = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_VENDORID 1 1
@@ -52,7 +52,7 @@ functions -M CpuInfo__sget_CPUFAMILY 0 0
 CpuInfo__sset_CPUFAMILY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_CPUFAMILY = v ))
+    (( CpuInfo__sv_CPUFAMILY = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_CPUFAMILY 1 1
@@ -65,7 +65,7 @@ functions -M CpuInfo__sget_MODEL 0 0
 CpuInfo__sset_MODEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_MODEL = v ))
+    (( CpuInfo__sv_MODEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_MODEL 1 1
@@ -78,7 +78,7 @@ functions -M CpuInfo__sget_MODELNAME 0 0
 CpuInfo__sset_MODELNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_MODELNAME = v ))
+    (( CpuInfo__sv_MODELNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_MODELNAME 1 1
@@ -91,7 +91,7 @@ functions -M CpuInfo__sget_STEPPING 0 0
 CpuInfo__sset_STEPPING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_STEPPING = v ))
+    (( CpuInfo__sv_STEPPING = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_STEPPING 1 1
@@ -104,7 +104,7 @@ functions -M CpuInfo__sget_CPUMHZ 0 0
 CpuInfo__sset_CPUMHZ() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_CPUMHZ = v ))
+    (( CpuInfo__sv_CPUMHZ = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_CPUMHZ 1 1
@@ -117,7 +117,7 @@ functions -M CpuInfo__sget_CACHESIZE 0 0
 CpuInfo__sset_CACHESIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_CACHESIZE = v ))
+    (( CpuInfo__sv_CACHESIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_CACHESIZE 1 1
@@ -130,7 +130,7 @@ functions -M CpuInfo__sget_FDIVBUG 0 0
 CpuInfo__sset_FDIVBUG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_FDIVBUG = v ))
+    (( CpuInfo__sv_FDIVBUG = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_FDIVBUG 1 1
@@ -143,7 +143,7 @@ functions -M CpuInfo__sget_HLTBUG 0 0
 CpuInfo__sset_HLTBUG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_HLTBUG = v ))
+    (( CpuInfo__sv_HLTBUG = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_HLTBUG 1 1
@@ -156,7 +156,7 @@ functions -M CpuInfo__sget_F00FBUG 0 0
 CpuInfo__sset_F00FBUG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_F00FBUG = v ))
+    (( CpuInfo__sv_F00FBUG = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_F00FBUG 1 1
@@ -169,7 +169,7 @@ functions -M CpuInfo__sget_COMABUG 0 0
 CpuInfo__sset_COMABUG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_COMABUG = v ))
+    (( CpuInfo__sv_COMABUG = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_COMABUG 1 1
@@ -182,7 +182,7 @@ functions -M CpuInfo__sget_FPU 0 0
 CpuInfo__sset_FPU() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_FPU = v ))
+    (( CpuInfo__sv_FPU = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_FPU 1 1
@@ -195,7 +195,7 @@ functions -M CpuInfo__sget_FPUEXCEPTION 0 0
 CpuInfo__sset_FPUEXCEPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_FPUEXCEPTION = v ))
+    (( CpuInfo__sv_FPUEXCEPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_FPUEXCEPTION 1 1
@@ -208,7 +208,7 @@ functions -M CpuInfo__sget_CPUIDLEVEL 0 0
 CpuInfo__sset_CPUIDLEVEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_CPUIDLEVEL = v ))
+    (( CpuInfo__sv_CPUIDLEVEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_CPUIDLEVEL 1 1
@@ -221,7 +221,7 @@ functions -M CpuInfo__sget_WP 0 0
 CpuInfo__sset_WP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_WP = v ))
+    (( CpuInfo__sv_WP = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_WP 1 1
@@ -234,7 +234,7 @@ functions -M CpuInfo__sget_FLAGS 0 0
 CpuInfo__sset_FLAGS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_FLAGS = v ))
+    (( CpuInfo__sv_FLAGS = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_FLAGS 1 1
@@ -247,7 +247,7 @@ functions -M CpuInfo__sget_BOGOMIPS 0 0
 CpuInfo__sset_BOGOMIPS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CpuInfo__clinit() ))
-    (( CpuInfo__sv_BOGOMIPS = v ))
+    (( CpuInfo__sv_BOGOMIPS = jr_p0(v) ))
     (( v )); return
 }
 functions -M CpuInfo__sset_BOGOMIPS 1 1
@@ -257,24 +257,24 @@ CpuInfo__clinit() {
     fi
     (( CpuInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( CpuInfo__sv_PROCESSOR = CpuInfo__new_1(jr_str(jr_lit(jls_cdc6507ffb1b757b))) ))
-    (( CpuInfo__sv_VENDORID = CpuInfo__new_1(jr_str(jr_lit(jls_bd42b1397723de12))) ))
-    (( CpuInfo__sv_CPUFAMILY = CpuInfo__new_1(jr_str(jr_lit(jls_7e068621b582f4e2))) ))
-    (( CpuInfo__sv_MODEL = CpuInfo__new_1(jr_str(jr_lit(jls_a21485df61f442c2))) ))
-    (( CpuInfo__sv_MODELNAME = CpuInfo__new_1(jr_str(jr_lit(jls_ba2134432ff738cc))) ))
-    (( CpuInfo__sv_STEPPING = CpuInfo__new_1(jr_str(jr_lit(jls_7de22bfdb127a5da))) ))
-    (( CpuInfo__sv_CPUMHZ = CpuInfo__new_1(jr_str(jr_lit(jls_f5dc2ac594cf407d))) ))
-    (( CpuInfo__sv_CACHESIZE = CpuInfo__new_1(jr_str(jr_lit(jls_25e4b4d58de1203e))) ))
-    (( CpuInfo__sv_FDIVBUG = CpuInfo__new_1(jr_str(jr_lit(jls_311226505a962925))) ))
-    (( CpuInfo__sv_HLTBUG = CpuInfo__new_1(jr_str(jr_lit(jls_98517335ce93f043))) ))
-    (( CpuInfo__sv_F00FBUG = CpuInfo__new_1(jr_str(jr_lit(jls_b73895979b914f4f))) ))
-    (( CpuInfo__sv_COMABUG = CpuInfo__new_1(jr_str(jr_lit(jls_29fc5fc6d525c297))) ))
-    (( CpuInfo__sv_FPU = CpuInfo__new_1(jr_str(jr_lit(jls_0d34ced1ff65e81d))) ))
-    (( CpuInfo__sv_FPUEXCEPTION = CpuInfo__new_1(jr_str(jr_lit(jls_29d2baff3e9827c9))) ))
-    (( CpuInfo__sv_CPUIDLEVEL = CpuInfo__new_1(jr_str(jr_lit(jls_25e4b4d58de1203e))) ))
-    (( CpuInfo__sv_WP = CpuInfo__new_1(jr_str(jr_lit(jls_228ba5e0f938357f))) ))
-    (( CpuInfo__sv_FLAGS = CpuInfo__new_1(jr_str(jr_lit(jls_b0065623cc6388a4))) ))
-    (( CpuInfo__sv_BOGOMIPS = CpuInfo__new_1(jr_str(jr_lit(jls_2b6e1213f679298c))) ))
+    (( CpuInfo__sv_PROCESSOR = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_cdc6507ffb1b757b)))) ))
+    (( CpuInfo__sv_VENDORID = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_bd42b1397723de12)))) ))
+    (( CpuInfo__sv_CPUFAMILY = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_7e068621b582f4e2)))) ))
+    (( CpuInfo__sv_MODEL = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_a21485df61f442c2)))) ))
+    (( CpuInfo__sv_MODELNAME = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_ba2134432ff738cc)))) ))
+    (( CpuInfo__sv_STEPPING = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_7de22bfdb127a5da)))) ))
+    (( CpuInfo__sv_CPUMHZ = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_f5dc2ac594cf407d)))) ))
+    (( CpuInfo__sv_CACHESIZE = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_25e4b4d58de1203e)))) ))
+    (( CpuInfo__sv_FDIVBUG = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_311226505a962925)))) ))
+    (( CpuInfo__sv_HLTBUG = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_98517335ce93f043)))) ))
+    (( CpuInfo__sv_F00FBUG = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_b73895979b914f4f)))) ))
+    (( CpuInfo__sv_COMABUG = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_29fc5fc6d525c297)))) ))
+    (( CpuInfo__sv_FPU = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_0d34ced1ff65e81d)))) ))
+    (( CpuInfo__sv_FPUEXCEPTION = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_29d2baff3e9827c9)))) ))
+    (( CpuInfo__sv_CPUIDLEVEL = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_25e4b4d58de1203e)))) ))
+    (( CpuInfo__sv_WP = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_228ba5e0f938357f)))) ))
+    (( CpuInfo__sv_FLAGS = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_b0065623cc6388a4)))) ))
+    (( CpuInfo__sv_BOGOMIPS = jr_p0(CpuInfo__new_1(jr_str(jr_lit(jls_2b6e1213f679298c)))) ))
     (( 0 )); return
 }
 functions -M CpuInfo__clinit 0 0

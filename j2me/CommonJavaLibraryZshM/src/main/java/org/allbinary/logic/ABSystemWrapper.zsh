@@ -25,7 +25,7 @@ functions -M ABSystemWrapper__sget_instance 0 0
 ABSystemWrapper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABSystemWrapper__clinit() ))
-    (( ABSystemWrapper__sv_instance = v ))
+    (( ABSystemWrapper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABSystemWrapper__sset_instance 1 1
@@ -35,7 +35,7 @@ ABSystemWrapper__clinit() {
     fi
     (( ABSystemWrapper__sinit = 1 ))
     (( Object__clinit() ))
-    (( ABSystemWrapper__sv_instance = ABSystemWrapper__new_0() ))
+    (( ABSystemWrapper__sv_instance = jr_p0(ABSystemWrapper__new_0()) ))
     (( 0 )); return
 }
 functions -M ABSystemWrapper__clinit 0 0

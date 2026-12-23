@@ -26,7 +26,7 @@ functions -M GPoint__sget_POINT_LABEL 0 0
 GPoint__sset_POINT_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GPoint__clinit() ))
-    (( GPoint__sv_POINT_LABEL = v ))
+    (( GPoint__sv_POINT_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M GPoint__sset_POINT_LABEL 1 1
@@ -36,7 +36,7 @@ GPoint__clinit() {
     fi
     (( GPoint__sinit = 1 ))
     (( Object__clinit() ))
-    (( GPoint__sv_POINT_LABEL = jr_str(jr_lit(jls_dedbd8b2c5c4ecd6)) ))
+    (( GPoint__sv_POINT_LABEL = jr_p0(jr_str(jr_lit(jls_dedbd8b2c5c4ecd6))) ))
     (( 0 )); return
 }
 functions -M GPoint__clinit 0 0

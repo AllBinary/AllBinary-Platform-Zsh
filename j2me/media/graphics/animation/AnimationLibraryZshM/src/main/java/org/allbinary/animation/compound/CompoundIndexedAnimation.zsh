@@ -238,11 +238,13 @@ CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA() {
 functions -M CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2 2
 CompoundIndexedAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N70469=0
+    local -i l_gl=0 l_index=0 jfirst_N70469=0 jrl_N70469=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N70469 = 1 ))
+    (( jrl_N70469 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70469) ))
         (( jfirst_N70469 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -252,6 +254,7 @@ CompoundIndexedAnimation__m_set_1__pO__xGL() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70469) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

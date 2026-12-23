@@ -187,7 +187,7 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
 functions -M GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int 4 4
 GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80418=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80418=0 jrl_N80418=0 lk_anyType=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -204,7 +204,9 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     (( l_anyType = 0 ))
     (( l_index = 0 ))
     (( jfirst_N80418 = 1 ))
+    (( jrl_N80418 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80418) ))
         if (( (!jfirst_N80418) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -212,7 +214,8 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_anyType = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N80418, jrl_N80418, l_anyType, lk_anyType) ))
+        (( lk_anyType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -225,6 +228,7 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80418) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

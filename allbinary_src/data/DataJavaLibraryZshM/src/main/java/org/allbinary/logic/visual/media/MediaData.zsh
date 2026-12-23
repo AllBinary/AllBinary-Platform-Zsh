@@ -26,7 +26,7 @@ functions -M MediaData__sget_hashMap 0 0
 MediaData__sset_hashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaData__clinit() ))
-    (( MediaData__sv_hashMap = v ))
+    (( MediaData__sv_hashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaData__sset_hashMap 1 1
@@ -36,7 +36,7 @@ MediaData__clinit() {
     fi
     (( MediaData__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaData__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+    (( MediaData__sv_hashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M MediaData__clinit 0 0

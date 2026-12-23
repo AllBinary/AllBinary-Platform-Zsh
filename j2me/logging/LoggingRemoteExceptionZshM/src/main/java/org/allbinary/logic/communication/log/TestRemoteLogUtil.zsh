@@ -25,7 +25,7 @@ functions -M TestRemoteLogUtil__sget_PATH 0 0
 TestRemoteLogUtil__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TestRemoteLogUtil__clinit() ))
-    (( TestRemoteLogUtil__sv_PATH = v ))
+    (( TestRemoteLogUtil__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M TestRemoteLogUtil__sset_PATH 1 1
@@ -35,7 +35,7 @@ TestRemoteLogUtil__clinit() {
     fi
     (( TestRemoteLogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TestRemoteLogUtil__sv_PATH = jr_str(jr_lit(jls_448cecc07ca08f6e)) ))
+    (( TestRemoteLogUtil__sv_PATH = jr_p0(jr_str(jr_lit(jls_448cecc07ca08f6e))) ))
     (( 0 )); return
 }
 functions -M TestRemoteLogUtil__clinit 0 0

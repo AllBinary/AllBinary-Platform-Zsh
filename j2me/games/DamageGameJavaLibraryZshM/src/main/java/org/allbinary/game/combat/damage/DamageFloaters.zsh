@@ -25,7 +25,7 @@ functions -M DamageFloaters__sget_SINGLETON 0 0
 DamageFloaters__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DamageFloaters__clinit() ))
-    (( DamageFloaters__sv_SINGLETON = v ))
+    (( DamageFloaters__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M DamageFloaters__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ DamageFloaters__clinit() {
     fi
     (( DamageFloaters__sinit = 1 ))
     (( Paintable__clinit() ))
-    (( DamageFloaters__sv_SINGLETON = DamageFloaters__new_0() ))
+    (( DamageFloaters__sv_SINGLETON = jr_p0(DamageFloaters__new_0()) ))
     (( 0 )); return
 }
 functions -M DamageFloaters__clinit 0 0

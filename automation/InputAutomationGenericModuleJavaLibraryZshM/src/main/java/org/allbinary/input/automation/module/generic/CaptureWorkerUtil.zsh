@@ -58,7 +58,7 @@ CaptureWorkerUtil__new_0() {
 functions -M CaptureWorkerUtil__new_0 0 0
 CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
     local -i p_vector=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68418=0 l_profileActionConditionInterface=0
+    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68418=0 jrl_N68418=0 l_profileActionConditionInterface=0
     (( CaptureWorkerUtil__clinit() ))
     (( l_vector = p_vector ))
     (( l_frame = p_frame ))
@@ -80,7 +80,9 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68418 = 1 ))
+    (( jrl_N68418 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68418) ))
         if (( (!jfirst_N68418) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -103,6 +105,7 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
             :
         fi
     done
+    (( jr_rpopTo(jrl_N68418) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

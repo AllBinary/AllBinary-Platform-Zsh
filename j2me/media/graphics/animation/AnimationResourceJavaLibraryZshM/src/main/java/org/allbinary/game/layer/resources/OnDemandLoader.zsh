@@ -99,7 +99,7 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
 functions -M OnDemandLoader__m_init_3__pOIS__xImageCache_int_String 4 4
 OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_loadingString=${3/#$jMIN/$jMINX}
-    local -i l_imageCache=0 l_loadingString=0 l_index=0 l_portion=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N70915=0
+    local -i l_imageCache=0 l_loadingString=0 l_index=0 l_portion=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N70915=0 jrl_N70915=0 lk_onDemandResources=0
     (( l_imageCache = p_imageCache ))
     (( l_loadingString = p_loadingString ))
     (( l_index = 0 ))
@@ -107,12 +107,15 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
     (( l_onDemandResources = 0 ))
     (( l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this)) ))
     (( jfirst_N70915 = 1 ))
+    (( jrl_N70915 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70915) ))
         (( jfirst_N70915 = 0 ))
         if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_onDemandResources = jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex) ))
+        (( l_onDemandResources = jr_lkeep(jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex), jrl_N70915, jrl_N70915, l_onDemandResources, lk_onDemandResources) ))
+        (( lk_onDemandResources = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -123,6 +126,7 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N70915) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +135,7 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
 functions -M OnDemandLoader__m_initAll_2__pOS__xImageCache_String 3 3
 OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String() {
     local -i this=${1/#$jMIN/$jMINX} p_layerPlacementInterfaceBasicArrayListFactoryInterface=${2/#$jMIN/$jMINX} p_imageCache=${3/#$jMIN/$jMINX} p_level=${4/#$jMIN/$jMINX} p_loadingString=${5/#$jMIN/$jMINX}
-    local -i l_layerPlacementInterfaceBasicArrayListFactoryInterface=0 l_imageCache=0 l_level=0 l_loadingString=0 l_commonStrings=0 l_portion=0 l_index=0 l_onDemandArray=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N71641=0
+    local -i l_layerPlacementInterfaceBasicArrayListFactoryInterface=0 l_imageCache=0 l_level=0 l_loadingString=0 l_commonStrings=0 l_portion=0 l_index=0 l_onDemandArray=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N71641=0 jrl_N71641=0 lk_onDemandResources=0
     (( l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface ))
     (( l_imageCache = p_imageCache ))
     (( l_level = p_level ))
@@ -153,12 +157,15 @@ OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFact
     (( l_onDemandResources = 0 ))
     (( l_onDemandIndex = jr_alen(l_onDemandArray) ))
     (( jfirst_N71641 = 1 ))
+    (( jrl_N71641 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71641) ))
         (( jfirst_N71641 = 0 ))
         if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_onDemandResources = jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex)) ))
+        (( l_onDemandResources = jr_lkeep(jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex)), jrl_N71641, jrl_N71641, l_onDemandResources, lk_onDemandResources) ))
+        (( lk_onDemandResources = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -169,6 +176,7 @@ OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFact
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71641) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

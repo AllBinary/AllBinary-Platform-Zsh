@@ -26,7 +26,7 @@ functions -M AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER 0 0
 AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryGameLayerManager__clinit() ))
-    (( AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = v ))
+    (( AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER 1 1
@@ -39,7 +39,7 @@ functions -M AllBinaryGameLayerManager__sget_ID 0 0
 AllBinaryGameLayerManager__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryGameLayerManager__clinit() ))
-    (( AllBinaryGameLayerManager__sv_ID = v ))
+    (( AllBinaryGameLayerManager__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryGameLayerManager__sset_ID 1 1
@@ -49,8 +49,8 @@ AllBinaryGameLayerManager__clinit() {
     fi
     (( AllBinaryGameLayerManager__sinit = 1 ))
     (( AllBinaryLayerManager__clinit() ))
-    (( AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( AllBinaryGameLayerManager__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 22) ))
+    (( AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( AllBinaryGameLayerManager__sv_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 22)) ))
     (( 0 )); return
 }
 functions -M AllBinaryGameLayerManager__clinit 0 0
@@ -181,7 +181,7 @@ AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo() {
 functions -M AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo 2 2
 AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_layerProcessorInterfaceArray=0 l_size=0 l_index=0 jfirst_N71493=0
+    local -i l_list=0 l_layerProcessorInterfaceArray=0 l_size=0 l_index=0 jfirst_N71493=0 jrl_N71493=0
     (( l_list = p_list ))
     (( l_layerProcessorInterfaceArray = jr_newArray(jm_size_0(l_list)) ))
     if (( (jexc != 0) )); then
@@ -193,7 +193,9 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71493 = 1 ))
+    (( jrl_N71493 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71493) ))
         if (( (!jfirst_N71493) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -206,6 +208,7 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71493) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

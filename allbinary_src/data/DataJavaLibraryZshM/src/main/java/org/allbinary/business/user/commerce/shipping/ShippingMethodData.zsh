@@ -25,7 +25,7 @@ functions -M ShippingMethodData__sget_DESCRIPTION 0 0
 ShippingMethodData__sset_DESCRIPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodData__clinit() ))
-    (( ShippingMethodData__sv_DESCRIPTION = v ))
+    (( ShippingMethodData__sv_DESCRIPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodData__sset_DESCRIPTION 1 1
@@ -38,7 +38,7 @@ functions -M ShippingMethodData__sget_DEFAULT 0 0
 ShippingMethodData__sset_DEFAULT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodData__clinit() ))
-    (( ShippingMethodData__sv_DEFAULT = v ))
+    (( ShippingMethodData__sv_DEFAULT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodData__sset_DEFAULT 1 1
@@ -51,7 +51,7 @@ functions -M ShippingMethodData__sget_NAME 0 0
 ShippingMethodData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodData__clinit() ))
-    (( ShippingMethodData__sv_NAME = v ))
+    (( ShippingMethodData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodData__sset_NAME 1 1
@@ -64,7 +64,7 @@ functions -M ShippingMethodData__sget_GROUP 0 0
 ShippingMethodData__sset_GROUP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodData__clinit() ))
-    (( ShippingMethodData__sv_GROUP = v ))
+    (( ShippingMethodData__sv_GROUP = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodData__sset_GROUP 1 1
@@ -77,7 +77,7 @@ functions -M ShippingMethodData__sget_COST 0 0
 ShippingMethodData__sset_COST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodData__clinit() ))
-    (( ShippingMethodData__sv_COST = v ))
+    (( ShippingMethodData__sv_COST = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodData__sset_COST 1 1
@@ -87,11 +87,11 @@ ShippingMethodData__clinit() {
     fi
     (( ShippingMethodData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShippingMethodData__sv_DESCRIPTION = jr_str(jr_lit(jls_dba6caab51d0f0a6)) ))
-    (( ShippingMethodData__sv_DEFAULT = jr_str(jr_lit(jls_71a17878572d0c9b)) ))
-    (( ShippingMethodData__sv_NAME = jr_str(jr_lit(jls_7fd19a0652ec2d45)) ))
-    (( ShippingMethodData__sv_GROUP = jr_str(jr_lit(jls_aa429d5a3a08ebe4)) ))
-    (( ShippingMethodData__sv_COST = jr_str(jr_lit(jls_1fb884a8ece3fe56)) ))
+    (( ShippingMethodData__sv_DESCRIPTION = jr_p0(jr_str(jr_lit(jls_dba6caab51d0f0a6))) ))
+    (( ShippingMethodData__sv_DEFAULT = jr_p0(jr_str(jr_lit(jls_71a17878572d0c9b))) ))
+    (( ShippingMethodData__sv_NAME = jr_p0(jr_str(jr_lit(jls_7fd19a0652ec2d45))) ))
+    (( ShippingMethodData__sv_GROUP = jr_p0(jr_str(jr_lit(jls_aa429d5a3a08ebe4))) ))
+    (( ShippingMethodData__sv_COST = jr_p0(jr_str(jr_lit(jls_1fb884a8ece3fe56))) ))
     (( 0 )); return
 }
 functions -M ShippingMethodData__clinit 0 0

@@ -96,7 +96,7 @@ KeylessBasicArrayListCache__m_get_0() {
 functions -M KeylessBasicArrayListCache__m_get_0 1 1
 KeylessBasicArrayListCache__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_basicArrayList=0 l_index=0 jfirst_N68494=0
+    local -i l_basicArrayList=0 l_index=0 jfirst_N68494=0 jrl_N68494=0 lk_basicArrayList=0
     (( IndexedBasicArrayListCache__m_clear_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -104,7 +104,9 @@ KeylessBasicArrayListCache__m_clear_0() {
     (( l_basicArrayList = 0 ))
     (( l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)) ))
     (( jfirst_N68494 = 1 ))
+    (( jrl_N68494 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68494) ))
         if (( (!jfirst_N68494) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -112,7 +114,8 @@ KeylessBasicArrayListCache__m_clear_0() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)) ))
+        (( l_basicArrayList = jr_lkeep((jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)), jrl_N68494, jrl_N68494, l_basicArrayList, lk_basicArrayList) ))
+        (( lk_basicArrayList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,6 +124,7 @@ KeylessBasicArrayListCache__m_clear_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68494) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +133,7 @@ KeylessBasicArrayListCache__m_clear_0() {
 functions -M KeylessBasicArrayListCache__m_clear_0 1 1
 KeylessBasicArrayListCache__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_S_LABEL=0 l_basicArrayList=0 l_index=0 jfirst_N68961=0
+    local -i l_stringBuffer=0 l_S_LABEL=0 l_basicArrayList=0 l_index=0 jfirst_N68961=0 jrl_N68961=0 lk_basicArrayList=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -146,7 +150,9 @@ KeylessBasicArrayListCache__m_log_0() {
     (( l_basicArrayList = 0 ))
     (( l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)) ))
     (( jfirst_N68961 = 1 ))
+    (( jrl_N68961 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68961) ))
         if (( (!jfirst_N68961) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -158,7 +164,8 @@ KeylessBasicArrayListCache__m_log_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)) ))
+        (( l_basicArrayList = jr_lkeep((jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)), jrl_N68961, jrl_N68961, l_basicArrayList, lk_basicArrayList) ))
+        (( lk_basicArrayList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -167,6 +174,7 @@ KeylessBasicArrayListCache__m_log_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68961) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

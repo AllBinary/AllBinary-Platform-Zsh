@@ -39,6 +39,12 @@ BasketHelper__initFields() {
     (( 0 )); return
 }
 functions -M BasketHelper__initFields 1 1
+BasketHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasketHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M BasketHelper__odrop 1 1
 BasketHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_storeName=0
@@ -61,7 +67,7 @@ BasketHelper__init_2() {
             (( 0 )); return
         fi
     fi
-    (( BasketHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( BasketHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +90,7 @@ BasketHelper__m_isBasketEmpty_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_basket=0 l_e=0
     while true; do
-        (( l_basket = jm_getBasket_0(jm_getOrder_0(BasketHelper__uget_weblisketSession(this))) ))
+        (( l_basket = jm_getBasket_0(jr_opop(jr_opush(BasketHelper__uget_weblisketSession(this)) + jm_getOrder_0(BasketHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi

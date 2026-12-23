@@ -26,7 +26,7 @@ functions -M ImageJ2SERotationUtil__sget_instance 0 0
 ImageJ2SERotationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageJ2SERotationUtil__clinit() ))
-    (( ImageJ2SERotationUtil__sv_instance = v ))
+    (( ImageJ2SERotationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageJ2SERotationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageJ2SERotationUtil__clinit() {
     fi
     (( ImageJ2SERotationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageJ2SERotationUtil__sv_instance = ImageJ2SERotationUtil__new_0() ))
+    (( ImageJ2SERotationUtil__sv_instance = jr_p0(ImageJ2SERotationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageJ2SERotationUtil__clinit 0 0
@@ -167,7 +167,7 @@ ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int() 
 functions -M ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int 4 4
 ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_numberOfFrames=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_arc=0 l_size=0 l_index=0 jfirst_N73217=0 l_radians=0
+    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_arc=0 l_size=0 l_index=0 jfirst_N73217=0 jrl_N73217=0 l_radians=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_numberOfFrames = p_numberOfFrames ))
     (( l_totalAngle = p_totalAngle ))
@@ -182,7 +182,9 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73217 = 1 ))
+    (( jrl_N73217 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73217) ))
         if (( (!jfirst_N73217) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -199,6 +201,7 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73217) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +211,7 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
 functions -M ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int 4 4
 ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N74256=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N74256=0 jrl_N74256=0 lk_nextBufferedImage=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = 9 ))
     (( l_rows = 0 ))
@@ -245,7 +248,9 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
     (( l_nextBufferedImage = 0 ))
     (( l_index = 0 ))
     (( jfirst_N74256 = 1 ))
+    (( jrl_N74256 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74256) ))
         if (( (!jfirst_N74256) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -257,7 +262,8 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
             (( l_rowIndex = ji((l_rowIndex + 1)) ))
             (( l_columnIndex = 0 ))
         fi
-        (( l_nextBufferedImage = jr_aget(l_bufferedImageArray, l_index) ))
+        (( l_nextBufferedImage = jr_lkeep(jr_aget(l_bufferedImageArray, l_index), jrl_N74256, jrl_N74256, l_nextBufferedImage, lk_nextBufferedImage) ))
+        (( lk_nextBufferedImage = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -267,6 +273,7 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
         fi
         (( l_columnIndex = ji((l_columnIndex + 1)) ))
     done
+    (( jr_rpopTo(jrl_N74256) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

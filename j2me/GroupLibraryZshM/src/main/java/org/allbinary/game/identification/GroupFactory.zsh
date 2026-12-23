@@ -26,7 +26,7 @@ functions -M GroupFactory__sget_instance 0 0
 GroupFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GroupFactory__clinit() ))
-    (( GroupFactory__sv_instance = v ))
+    (( GroupFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GroupFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GroupFactory__clinit() {
     fi
     (( GroupFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GroupFactory__sv_instance = GroupFactory__new_0() ))
+    (( GroupFactory__sv_instance = jr_p0(GroupFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GroupFactory__clinit 0 0
@@ -61,6 +61,12 @@ GroupFactory__initFields() {
     (( 0 )); return
 }
 functions -M GroupFactory__initFields 1 1
+GroupFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GroupFactory__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M GroupFactory__odrop 1 1
 GroupFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -117,7 +123,7 @@ GroupFactory__m_getNextGroupByName_1__pS() {
 functions -M GroupFactory__m_getNextGroupByName_1__pS 2 2
 GroupFactory__m_init_2__pIA__xshort_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_groups=${2/#$jMIN/$jMINX} p_nameArray=${3/#$jMIN/$jMINX}
-    local -i l_groups=0 l_nameArray=0 l_stringMaker=0 l_stringUtil=0 l_TEAM=0 l_size=0 l_name=0
+    local -i l_groups=0 l_nameArray=0 l_stringMaker=0 l_stringUtil=0 l_TEAM=0 l_size=0 l_name=0 jrl_N70440=0 lk_name=0
     (( l_groups = p_groups ))
     (( l_nameArray = p_nameArray ))
     (( l_stringMaker = StringMaker__new_0() ))
@@ -129,23 +135,27 @@ GroupFactory__m_init_2__pIA__xshort_StringA() {
         (( 0 )); return
     fi
     (( l_TEAM = jr_str(jr_lit(jls_c421f4ced73caa42)) ))
-    (( jm_clear_0(GroupFactory__uget_list(this)) ))
+    (( jr_opop(jr_opush(GroupFactory__uget_list(this)) + jm_clear_0(GroupFactory__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( GroupFactory__uset_index(this, 0) ))
-    (( l_size = jm_size_0(GroupFactory__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(GroupFactory__uget_list(this)) + jm_size_0(GroupFactory__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_name = 0 ))
+    (( jrl_N70440 = jr_rdepth() ))
     while (( jt(jb((l_size < l_groups))) )); do
-        (( l_name = jgetf_EMPTY_STRING(l_stringUtil) ))
+        (( jr_rnext(jrl_N70440) ))
+        (( l_name = jr_lkeep(jgetf_EMPTY_STRING(l_stringUtil), jrl_N70440, jrl_N70440, l_name, lk_name) ))
+        (( lk_name = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((l_size < jr_alen(l_nameArray)))) && (jexc == 0)) )); then
-            (( l_name = jr_aget(l_nameArray, l_size) ))
+            (( l_name = jr_lkeep(jr_aget(l_nameArray, l_size), jrl_N70440, jrl_N70440, l_name, lk_name) ))
+            (( lk_name = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,17 +166,19 @@ GroupFactory__m_init_2__pIA__xshort_StringA() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_name = jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, l_TEAM), l_size)) ))
+            (( l_name = jr_lkeep(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, l_TEAM), l_size)), jrl_N70440, jrl_N70440, l_name, lk_name) ))
+            (( lk_name = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_add_1__hO__xAny(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3)))))) ))
+        (( jr_opop(jr_opush(GroupFactory__uget_list(this)) + jm_add_1__hO__xAny(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_size = ji((l_size + 1)) ))
     done
+    (( jr_rpopTo(jrl_N70440) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M ZipFileUtil__sget_instance 0 0
 ZipFileUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ZipFileUtil__clinit() ))
-    (( ZipFileUtil__sv_instance = v ))
+    (( ZipFileUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ZipFileUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ZipFileUtil__clinit() {
     fi
     (( ZipFileUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ZipFileUtil__sv_instance = ZipFileUtil__new_0() ))
+    (( ZipFileUtil__sv_instance = jr_p0(ZipFileUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ZipFileUtil__clinit 0 0
@@ -81,7 +81,7 @@ ZipFileUtil__s_getInstance_0() {
 functions -M ZipFileUtil__s_getInstance_0 0 0
 ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_outFilename=${2/#$jMIN/$jMINX} p_fileBasicArrayList=${3/#$jMIN/$jMINX}
-    local -i l_outFilename=0 l_fileBasicArrayList=0 l_zipFile=0 l_outputStream=0 l_streamUtil=0 l_stringBuffer=0 l_byteArray=0 l_fileInputStream=0 l_size=0 l_current=0 l_i=0 jfirst_N72531=0 l_file=0 l_e=0
+    local -i l_outFilename=0 l_fileBasicArrayList=0 l_zipFile=0 l_outputStream=0 l_streamUtil=0 l_stringBuffer=0 l_byteArray=0 l_fileInputStream=0 l_size=0 l_current=0 l_i=0 jfirst_N72531=0 jrl_N72531=0 l_file=0 lk_fileInputStream=0 l_e=0
     (( l_outFilename = p_outFilename ))
     (( l_fileBasicArrayList = p_fileBasicArrayList ))
     while true; do
@@ -125,7 +125,9 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
         (( l_current = 0 ))
         (( l_i = 0 ))
         (( jfirst_N72531 = 1 ))
+        (( jrl_N72531 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72531) ))
             if (( (!jfirst_N72531) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -163,7 +165,8 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                     break
                 fi
                 while true; do
-                    (( l_fileInputStream = jr_keep(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file), l_fileInputStream) ))
+                    (( l_fileInputStream = jr_lkeep(jr_keep(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file), l_fileInputStream), jrl_N72531, jrl_N72531, l_fileInputStream, lk_fileInputStream) ))
+                    (( lk_fileInputStream = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -201,6 +204,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
             fi
             (( l_current = ji((l_current + 1)) ))
         done
+        (( jr_rpopTo(jrl_N72531) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -226,7 +230,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
 functions -M ZipFileUtil__m_create_2__pSO__xString_BasicArrayList 3 3
 ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_zipFile=${3/#$jMIN/$jMINX} p_fileName=${4/#$jMIN/$jMINX}
-    local -i l_path=0 l_zipFile=0 l_fileName=0 l_buffer=0 l_inputStream=0 l_zipEntry=0 l_stringBuffer=0 l_fileUtil=0 l_entryName=0 l_entryFile=0 l_dataOutputStream=0 jsave_N73669=0
+    local -i l_path=0 l_zipFile=0 l_fileName=0 l_buffer=0 l_inputStream=0 l_zipEntry=0 l_stringBuffer=0 l_fileUtil=0 jrl_N73934=0 l_entryName=0 l_entryFile=0 l_dataOutputStream=0 jsave_N73669=0
     (( l_path = p_path ))
     (( l_zipFile = p_zipFile ))
     (( l_fileName = p_fileName ))
@@ -249,7 +253,9 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( (jt(jb((((l_zipEntry = jr_keep(jm_getNextEntry_0(l_inputStream), l_zipEntry))) != 0))) && (jexc == 0)) )); do
+        (( jrl_N73934 = jr_rdepth() ))
+        while (( (jt(jb((((l_zipEntry = jr_keepAt(jr_keep(jm_getNextEntry_0(l_inputStream), l_zipEntry), jrl_N73934))) != 0))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N73934) ))
             (( l_entryName = jm_getName_0(l_zipEntry) ))
             if (( (jexc != 0) )); then
                 break
@@ -317,6 +323,7 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73934) ))
         if (( (jexc != 0) )); then
             break
         fi

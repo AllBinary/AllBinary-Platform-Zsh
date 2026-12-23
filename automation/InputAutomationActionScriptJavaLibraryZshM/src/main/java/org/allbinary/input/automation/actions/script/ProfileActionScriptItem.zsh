@@ -26,7 +26,7 @@ functions -M ProfileActionScriptItem__sget_EDIT 0 0
 ProfileActionScriptItem__sset_EDIT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_EDIT = v ))
+    (( ProfileActionScriptItem__sv_EDIT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_EDIT 1 1
@@ -39,7 +39,7 @@ functions -M ProfileActionScriptItem__sget_DELETE 0 0
 ProfileActionScriptItem__sset_DELETE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_DELETE = v ))
+    (( ProfileActionScriptItem__sv_DELETE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_DELETE 1 1
@@ -52,7 +52,7 @@ functions -M ProfileActionScriptItem__sget_NEW_CONDITION 0 0
 ProfileActionScriptItem__sset_NEW_CONDITION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_CONDITION = v ))
+    (( ProfileActionScriptItem__sv_NEW_CONDITION = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_CONDITION 1 1
@@ -65,7 +65,7 @@ functions -M ProfileActionScriptItem__sget_NEW_INPUT 0 0
 ProfileActionScriptItem__sset_NEW_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_INPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_INPUT 1 1
@@ -78,7 +78,7 @@ functions -M ProfileActionScriptItem__sget_NEW_OUTPUT 0 0
 ProfileActionScriptItem__sset_NEW_OUTPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_OUTPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_OUTPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_OUTPUT 1 1
@@ -91,7 +91,7 @@ functions -M ProfileActionScriptItem__sget_NEW_COLOR_AT 0 0
 ProfileActionScriptItem__sset_NEW_COLOR_AT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_COLOR_AT = v ))
+    (( ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_COLOR_AT 1 1
@@ -104,7 +104,7 @@ functions -M ProfileActionScriptItem__sget_NEW_TIME_INTERVAL 0 0
 ProfileActionScriptItem__sset_NEW_TIME_INTERVAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = v ))
+    (( ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_TIME_INTERVAL 1 1
@@ -117,7 +117,7 @@ functions -M ProfileActionScriptItem__sget_NEW_ALWAYS 0 0
 ProfileActionScriptItem__sset_NEW_ALWAYS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_ALWAYS = v ))
+    (( ProfileActionScriptItem__sv_NEW_ALWAYS = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_ALWAYS 1 1
@@ -130,7 +130,7 @@ functions -M ProfileActionScriptItem__sget_NEW_KEY_INPUT 0 0
 ProfileActionScriptItem__sset_NEW_KEY_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_KEY_INPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_KEY_INPUT 1 1
@@ -143,7 +143,7 @@ functions -M ProfileActionScriptItem__sget_NEW_MOUSE_INPUT 0 0
 ProfileActionScriptItem__sset_NEW_MOUSE_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_MOUSE_INPUT 1 1
@@ -156,7 +156,7 @@ functions -M ProfileActionScriptItem__sget_NEW_JOYSTICK_INPUT 0 0
 ProfileActionScriptItem__sset_NEW_JOYSTICK_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_JOYSTICK_INPUT 1 1
@@ -169,7 +169,7 @@ functions -M ProfileActionScriptItem__sget_NEW_IMAGE_OUTPUT 0 0
 ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__clinit() ))
-    (( ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = v ))
+    (( ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT 1 1
@@ -179,18 +179,18 @@ ProfileActionScriptItem__clinit() {
     fi
     (( ProfileActionScriptItem__sinit = 1 ))
     (( DefaultMutableTreeNode__clinit() ))
-    (( ProfileActionScriptItem__sv_EDIT = jr_str(jr_lit(jls_f525d889371896f4)) ))
-    (( ProfileActionScriptItem__sv_DELETE = jr_str(jr_lit(jls_c4e50c49ffe8a0da)) ))
-    (( ProfileActionScriptItem__sv_NEW_CONDITION = jr_str(jr_lit(jls_18b25902b6521c92)) ))
-    (( ProfileActionScriptItem__sv_NEW_INPUT = jr_str(jr_lit(jls_c9675efb303e82aa)) ))
-    (( ProfileActionScriptItem__sv_NEW_OUTPUT = jr_str(jr_lit(jls_e88b00e519f3399e)) ))
-    (( ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_str(jr_lit(jls_0de050993b210280)) ))
-    (( ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_str(jr_lit(jls_c83670e45545a236)) ))
-    (( ProfileActionScriptItem__sv_NEW_ALWAYS = jr_str(jr_lit(jls_dc553c9a523be9f8)) ))
-    (( ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_str(jr_lit(jls_28bbc23337821f47)) ))
-    (( ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_str(jr_lit(jls_1723e9ef9740eb03)) ))
-    (( ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_str(jr_lit(jls_a482f0a3c4116c97)) ))
-    (( ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_str(jr_lit(jls_8769790bd895387c)) ))
+    (( ProfileActionScriptItem__sv_EDIT = jr_p0(jr_str(jr_lit(jls_f525d889371896f4))) ))
+    (( ProfileActionScriptItem__sv_DELETE = jr_p0(jr_str(jr_lit(jls_c4e50c49ffe8a0da))) ))
+    (( ProfileActionScriptItem__sv_NEW_CONDITION = jr_p0(jr_str(jr_lit(jls_18b25902b6521c92))) ))
+    (( ProfileActionScriptItem__sv_NEW_INPUT = jr_p0(jr_str(jr_lit(jls_c9675efb303e82aa))) ))
+    (( ProfileActionScriptItem__sv_NEW_OUTPUT = jr_p0(jr_str(jr_lit(jls_e88b00e519f3399e))) ))
+    (( ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_p0(jr_str(jr_lit(jls_0de050993b210280))) ))
+    (( ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_p0(jr_str(jr_lit(jls_c83670e45545a236))) ))
+    (( ProfileActionScriptItem__sv_NEW_ALWAYS = jr_p0(jr_str(jr_lit(jls_dc553c9a523be9f8))) ))
+    (( ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_p0(jr_str(jr_lit(jls_28bbc23337821f47))) ))
+    (( ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_p0(jr_str(jr_lit(jls_1723e9ef9740eb03))) ))
+    (( ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_p0(jr_str(jr_lit(jls_a482f0a3c4116c97))) ))
+    (( ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_p0(jr_str(jr_lit(jls_8769790bd895387c))) ))
     (( 0 )); return
 }
 functions -M ProfileActionScriptItem__clinit 0 0

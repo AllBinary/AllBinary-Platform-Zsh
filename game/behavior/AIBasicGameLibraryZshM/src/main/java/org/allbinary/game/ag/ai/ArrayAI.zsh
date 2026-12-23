@@ -60,7 +60,7 @@ ArrayAI__new_3() {
 functions -M ArrayAI__new_3 3 3
 ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_size=0 l_index=0 jfirst_N70236=0
+    local -i l_allBinaryLayerManager=0 l_size=0 l_index=0 jfirst_N70236=0 jrl_N70236=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this)) ))
     if (( (jexc != 0) )); then
@@ -68,7 +68,9 @@ ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70236 = 1 ))
+    (( jrl_N70236 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70236) ))
         if (( (!jfirst_N70236) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -81,6 +83,7 @@ ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70236) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

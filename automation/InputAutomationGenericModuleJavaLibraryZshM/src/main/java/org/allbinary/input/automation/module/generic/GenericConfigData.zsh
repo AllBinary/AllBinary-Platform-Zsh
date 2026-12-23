@@ -25,7 +25,7 @@ functions -M GenericConfigData__sget_RELATIVE_PATH 0 0
 GenericConfigData__sset_RELATIVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_RELATIVE_PATH = v ))
+    (( GenericConfigData__sv_RELATIVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_RELATIVE_PATH 1 1
@@ -38,7 +38,7 @@ functions -M GenericConfigData__sget_CONFIG_PATH 0 0
 GenericConfigData__sset_CONFIG_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_CONFIG_PATH = v ))
+    (( GenericConfigData__sv_CONFIG_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_CONFIG_PATH 1 1
@@ -51,7 +51,7 @@ functions -M GenericConfigData__sget_MODULE_RELATIVE_PATH 0 0
 GenericConfigData__sset_MODULE_RELATIVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_MODULE_RELATIVE_PATH = v ))
+    (( GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_MODULE_RELATIVE_PATH 1 1
@@ -64,7 +64,7 @@ functions -M GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH 0 0
 GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = v ))
+    (( GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH 1 1
@@ -77,7 +77,7 @@ functions -M GenericConfigData__sget_MMO_GAME_MODULE_RELATIVE_PATH 0 0
 GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = v ))
+    (( GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH 1 1
@@ -90,7 +90,7 @@ functions -M GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH 0 0
 GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericConfigData__clinit() ))
-    (( GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = v ))
+    (( GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH 1 1
@@ -100,12 +100,12 @@ GenericConfigData__clinit() {
     fi
     (( GenericConfigData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericConfigData__sv_RELATIVE_PATH = jr_str(jr_lit(jls_75cee90185b1b7ee)) ))
-    (( GenericConfigData__sv_CONFIG_PATH = jr_str(jr_lit(jls_e641243d45ed79b0)) ))
-    (( GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_concat(jr_concat(GenericConfigData__sget_RELATIVE_PATH(), GenericConfigData__sget_CONFIG_PATH()), jr_str(jr_lit(jls_efb098d0e7bfb0ac))) ))
-    (( GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_MODULE_RELATIVE_PATH(), jr_str(jr_lit(jls_af520a379cef692d))) ))
-    (( GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH(), jr_str(jr_lit(jls_2f84ed625ef87095))) ))
-    (( GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_str(jr_lit(jls_6ffeac516b48c8a8)) ))
+    (( GenericConfigData__sv_RELATIVE_PATH = jr_p0(jr_str(jr_lit(jls_75cee90185b1b7ee))) ))
+    (( GenericConfigData__sv_CONFIG_PATH = jr_p0(jr_str(jr_lit(jls_e641243d45ed79b0))) ))
+    (( GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_p0(jr_concat(jr_concat(GenericConfigData__sget_RELATIVE_PATH(), GenericConfigData__sget_CONFIG_PATH()), jr_str(jr_lit(jls_efb098d0e7bfb0ac)))) ))
+    (( GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_p0(jr_concat(GenericConfigData__sget_MODULE_RELATIVE_PATH(), jr_str(jr_lit(jls_af520a379cef692d)))) ))
+    (( GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_p0(jr_concat(GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH(), jr_str(jr_lit(jls_2f84ed625ef87095)))) ))
+    (( GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_p0(jr_str(jr_lit(jls_6ffeac516b48c8a8))) ))
     (( 0 )); return
 }
 functions -M GenericConfigData__clinit 0 0

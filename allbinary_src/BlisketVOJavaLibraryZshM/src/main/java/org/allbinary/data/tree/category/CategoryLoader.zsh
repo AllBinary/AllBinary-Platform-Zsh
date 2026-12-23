@@ -315,14 +315,16 @@ CategoryLoader__m_getAll_1__pO__xDocument() {
 functions -M CategoryLoader__m_getAll_1__pO__xDocument 2 2
 CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_parentCategoryInterface=${2/#$jMIN/$jMINX} p_categoryNodeList=${3/#$jMIN/$jMINX}
-    local -i l_parentCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N76074=0 l_categoryNode=0 l_categoryInterface=0 l_e=0
+    local -i l_parentCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N76074=0 jrl_N76074=0 l_categoryNode=0 l_categoryInterface=0 l_e=0
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_categoryNodeList = p_categoryNodeList ))
     while true; do
         if (( jt(jb((l_categoryNodeList != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N76074 = 1 ))
+            (( jrl_N76074 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N76074) ))
                 if (( (!jfirst_N76074) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -347,6 +349,7 @@ CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N76074) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -375,14 +378,16 @@ CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList() {
 functions -M CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList 3 3
 CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_loadedCategoryInterface=${2/#$jMIN/$jMINX} p_categoryNodeList=${3/#$jMIN/$jMINX}
-    local -i l_loadedCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N76846=0 l_categoryNode=0 l_categoryPropertiesInterface=0 l_e=0
+    local -i l_loadedCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N76846=0 jrl_N76846=0 l_categoryNode=0 l_categoryPropertiesInterface=0 l_e=0
     (( l_loadedCategoryInterface = p_loadedCategoryInterface ))
     (( l_categoryNodeList = p_categoryNodeList ))
     while true; do
         if (( jt(jb((l_categoryNodeList != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N76846 = 1 ))
+            (( jrl_N76846 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N76846) ))
                 if (( (!jfirst_N76846) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -407,6 +412,7 @@ CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N76846) ))
             if (( (jexc != 0) )); then
                 break
             fi

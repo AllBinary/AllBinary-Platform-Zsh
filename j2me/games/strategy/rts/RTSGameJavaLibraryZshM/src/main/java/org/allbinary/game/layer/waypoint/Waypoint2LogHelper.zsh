@@ -25,7 +25,7 @@ functions -M Waypoint2LogHelper__sget_instance 0 0
 Waypoint2LogHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Waypoint2LogHelper__clinit() ))
-    (( Waypoint2LogHelper__sv_instance = v ))
+    (( Waypoint2LogHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M Waypoint2LogHelper__sset_instance 1 1
@@ -35,7 +35,7 @@ Waypoint2LogHelper__clinit() {
     fi
     (( Waypoint2LogHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( Waypoint2LogHelper__sv_instance = Waypoint2LogHelper__new_0() ))
+    (( Waypoint2LogHelper__sv_instance = jr_p0(Waypoint2LogHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M Waypoint2LogHelper__clinit 0 0

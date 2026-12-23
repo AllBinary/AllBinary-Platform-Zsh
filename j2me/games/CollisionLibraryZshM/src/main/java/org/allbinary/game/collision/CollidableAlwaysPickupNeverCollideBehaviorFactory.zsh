@@ -26,7 +26,7 @@ functions -M CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC 0
 CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit() ))
-    (( CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v ))
+    (( CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC 1 1
@@ -36,7 +36,7 @@ CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit() {
     fi
     (( CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1 ))
     (( CollidableBaseBehaviorFactory__clinit() ))
-    (( CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0() ))
+    (( CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = jr_p0(CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit 0 0

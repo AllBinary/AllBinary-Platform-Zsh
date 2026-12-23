@@ -26,7 +26,7 @@ functions -M AbeLicenseInterfaceFactory__sget_SINGLETON 0 0
 AbeLicenseInterfaceFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeLicenseInterfaceFactory__clinit() ))
-    (( AbeLicenseInterfaceFactory__sv_SINGLETON = v ))
+    (( AbeLicenseInterfaceFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeLicenseInterfaceFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ AbeLicenseInterfaceFactory__clinit() {
     fi
     (( AbeLicenseInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbeLicenseInterfaceFactory__sv_SINGLETON = AbeLicenseInterfaceFactory__new_0() ))
+    (( AbeLicenseInterfaceFactory__sv_SINGLETON = jr_p0(AbeLicenseInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AbeLicenseInterfaceFactory__clinit 0 0

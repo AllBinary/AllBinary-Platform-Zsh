@@ -26,7 +26,7 @@ functions -M GameFeatureItemStateListener__sget_toggleList 0 0
 GameFeatureItemStateListener__sset_toggleList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameFeatureItemStateListener__clinit() ))
-    (( GameFeatureItemStateListener__sv_toggleList = v ))
+    (( GameFeatureItemStateListener__sv_toggleList = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameFeatureItemStateListener__sset_toggleList 1 1
@@ -36,7 +36,7 @@ GameFeatureItemStateListener__clinit() {
     fi
     (( GameFeatureItemStateListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameFeatureItemStateListener__sv_toggleList = BasicArrayListD__new_0() ))
+    (( GameFeatureItemStateListener__sv_toggleList = jr_p0(BasicArrayListD__new_0()) ))
     (( 0 )); return
 }
 functions -M GameFeatureItemStateListener__clinit 0 0

@@ -25,7 +25,7 @@ functions -M TransformInfoHttpStoreFactory__sget_instance 0 0
 TransformInfoHttpStoreFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfoHttpStoreFactory__clinit() ))
-    (( TransformInfoHttpStoreFactory__sv_instance = v ))
+    (( TransformInfoHttpStoreFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfoHttpStoreFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ TransformInfoHttpStoreFactory__clinit() {
     fi
     (( TransformInfoHttpStoreFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformInfoHttpStoreFactory__sv_instance = TransformInfoHttpStoreFactory__new_0() ))
+    (( TransformInfoHttpStoreFactory__sv_instance = jr_p0(TransformInfoHttpStoreFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformInfoHttpStoreFactory__clinit 0 0

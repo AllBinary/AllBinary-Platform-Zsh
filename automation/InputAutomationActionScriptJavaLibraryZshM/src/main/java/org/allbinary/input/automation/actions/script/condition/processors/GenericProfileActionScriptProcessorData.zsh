@@ -25,7 +25,7 @@ functions -M GenericProfileActionScriptProcessorData__sget_NAME 0 0
 GenericProfileActionScriptProcessorData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptProcessorData__clinit() ))
-    (( GenericProfileActionScriptProcessorData__sv_NAME = v ))
+    (( GenericProfileActionScriptProcessorData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptProcessorData__sset_NAME 1 1
@@ -35,7 +35,7 @@ GenericProfileActionScriptProcessorData__clinit() {
     fi
     (( GenericProfileActionScriptProcessorData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileActionScriptProcessorData__sv_NAME = jr_str(jr_lit(jls_33b9703899c27638)) ))
+    (( GenericProfileActionScriptProcessorData__sv_NAME = jr_p0(jr_str(jr_lit(jls_33b9703899c27638))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionScriptProcessorData__clinit 0 0

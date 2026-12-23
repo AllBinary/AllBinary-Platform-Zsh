@@ -11,7 +11,7 @@ functions -M AndroidAPI9KeyFactory__sget_instance 0 0
 AndroidAPI9KeyFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidAPI9KeyFactory__clinit() ))
-    (( AndroidAPI9KeyFactory__sv_instance = v ))
+    (( AndroidAPI9KeyFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidAPI9KeyFactory__sset_instance 1 1
@@ -21,7 +21,7 @@ AndroidAPI9KeyFactory__clinit() {
     fi
     (( AndroidAPI9KeyFactory__sinit = 1 ))
     (( AndroidKeyFactory__clinit() ))
-    (( AndroidAPI9KeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( AndroidAPI9KeyFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M AndroidAPI9KeyFactory__clinit 0 0

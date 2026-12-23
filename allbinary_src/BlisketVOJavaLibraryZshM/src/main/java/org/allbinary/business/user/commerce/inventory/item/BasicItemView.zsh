@@ -72,7 +72,7 @@ BasicItemView__new_2() {
 functions -M BasicItemView__new_2 2 2
 BasicItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_EMPTY_STRING=0 l_stringUtil=0 l_keySet=0 l_node=0 l_nameArray=0 l_size2=0 l_index=0 jfirst_N72167=0 l_name=0 l_value=0 l_totalNode=0 l_size=0 jfirst_N72749=0 l_domNodeInterface=0 l_customNode=0
+    local -i l_document=0 l_hashMap=0 l_EMPTY_STRING=0 l_stringUtil=0 l_keySet=0 l_node=0 l_nameArray=0 l_size2=0 l_index=0 jfirst_N72167=0 jrl_N72167=0 l_name=0 l_value=0 l_totalNode=0 l_size=0 jfirst_N72749=0 jrl_N72749=0 l_domNodeInterface=0 l_customNode=0
     (( l_document = p_document ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
@@ -116,7 +116,9 @@ BasicItemView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72167 = 1 ))
+    (( jrl_N72167 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72167) ))
         if (( (!jfirst_N72167) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -141,6 +143,7 @@ BasicItemView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72167) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,7 +161,9 @@ BasicItemView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72749 = 1 ))
+    (( jrl_N72749 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72749) ))
         if (( (!jfirst_N72749) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -179,6 +184,7 @@ BasicItemView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72749) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

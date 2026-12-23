@@ -70,7 +70,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny() {
 functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny 2 2
 InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceInterface=${2/#$jMIN/$jMINX}
-    local -i l_osgiServiceInterface=0 l_inputAutomationRobotServiceInterface=0 l_inputRobotInterfaceArray=0 l_index=0 jfirst_N68997=0 l_e=0
+    local -i l_osgiServiceInterface=0 l_inputAutomationRobotServiceInterface=0 l_inputRobotInterfaceArray=0 l_index=0 jfirst_N68997=0 jrl_N68997=0 l_e=0
     (( l_osgiServiceInterface = p_osgiServiceInterface ))
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
@@ -84,7 +84,9 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
         fi
         (( l_index = 0 ))
         (( jfirst_N68997 = 1 ))
+        (( jrl_N68997 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68997) ))
             if (( (!jfirst_N68997) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -101,6 +103,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68997) ))
         if (( (jexc != 0) )); then
             break
         fi

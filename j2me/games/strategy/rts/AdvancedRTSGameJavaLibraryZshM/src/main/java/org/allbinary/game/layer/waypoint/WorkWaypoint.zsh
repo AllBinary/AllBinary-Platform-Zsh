@@ -25,7 +25,7 @@ functions -M WorkWaypoint__sget_ID 0 0
 WorkWaypoint__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkWaypoint__clinit() ))
-    (( WorkWaypoint__sv_ID = v ))
+    (( WorkWaypoint__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkWaypoint__sset_ID 1 1
@@ -35,7 +35,7 @@ WorkWaypoint__clinit() {
     fi
     (( WorkWaypoint__sinit = 1 ))
     (( Waypoint__clinit() ))
-    (( WorkWaypoint__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 25) ))
+    (( WorkWaypoint__sv_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 25)) ))
     (( 0 )); return
 }
 functions -M WorkWaypoint__clinit 0 0
@@ -70,7 +70,7 @@ WorkWaypoint__new_1() {
 functions -M WorkWaypoint__new_1 1 1
 WorkWaypoint__m_visit_1__pO__xUnitLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79416=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79416=0 jrl_N79416=0 lk_geologicalGeographicMapCellPosition=0 lk_geologicalResource=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0 jrl_N80112=0 lk_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
         (( 0 )); return
@@ -91,16 +91,20 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
         (( l_geologicalResource = 0 ))
         (( l_index = jm_size_0(l_occupyList) ))
         (( jfirst_N79416 = 1 ))
+        (( jrl_N79416 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79416) ))
             (( jfirst_N79416 = 0 ))
             if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_geologicalGeographicMapCellPosition = jm_get_1__hI__xint(l_occupyList, l_index) ))
+            (( l_geologicalGeographicMapCellPosition = jr_lkeep(jm_get_1__hI__xint(l_occupyList, l_index), jrl_N79416, jrl_N79416, l_geologicalGeographicMapCellPosition, lk_geologicalGeographicMapCellPosition) ))
+            (( lk_geologicalGeographicMapCellPosition = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_geologicalResource = jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition) ))
+            (( l_geologicalResource = jr_lkeep(jm_getGeologicalResource_0(l_geologicalGeographicMapCellPosition), jrl_N79416, jrl_N79416, l_geologicalResource, lk_geologicalResource) ))
+            (( lk_geologicalResource = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -122,6 +126,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79416) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -143,8 +148,11 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                 (( 0 )); return
             fi
             (( l_rtsLayer = 0 ))
+            (( jrl_N80112 = jr_rdepth() ))
             while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
-                (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
+                (( jr_rnext(jrl_N80112) ))
+                (( l_rtsLayer = jr_lkeep(jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0), jrl_N80112, jrl_N80112, l_rtsLayer, lk_rtsLayer) ))
+                (( lk_rtsLayer = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -163,6 +171,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N80112) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

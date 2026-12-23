@@ -25,7 +25,7 @@ functions -M TransformInfoRequestHelperFactory__sget_CLASSNAME 0 0
 TransformInfoRequestHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfoRequestHelperFactory__clinit() ))
-    (( TransformInfoRequestHelperFactory__sv_CLASSNAME = v ))
+    (( TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfoRequestHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M TransformInfoRequestHelperFactory__sget_FACTORYNAME 0 0
 TransformInfoRequestHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfoRequestHelperFactory__clinit() ))
-    (( TransformInfoRequestHelperFactory__sv_FACTORYNAME = v ))
+    (( TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfoRequestHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ TransformInfoRequestHelperFactory__clinit() {
     fi
     (( TransformInfoRequestHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_2efc41a224e5ccb5)) ))
-    (( TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_4468a9d218456df1)) ))
+    (( TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_2efc41a224e5ccb5))) ))
+    (( TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_4468a9d218456df1))) ))
     (( 0 )); return
 }
 functions -M TransformInfoRequestHelperFactory__clinit 0 0

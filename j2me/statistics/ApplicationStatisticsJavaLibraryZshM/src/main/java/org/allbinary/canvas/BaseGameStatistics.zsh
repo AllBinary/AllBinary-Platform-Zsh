@@ -79,6 +79,12 @@ BaseGameStatistics__initFields() {
     (( 0 )); return
 }
 functions -M BaseGameStatistics__initFields 1 1
+BaseGameStatistics__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BaseGameStatistics__oset_updateDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M BaseGameStatistics__odrop 1 1
 BaseGameStatistics__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -168,7 +174,7 @@ BaseGameStatistics__m_to2DCharArray_0() {
         (( 0 )); return
     fi
     (( l_totalTime = (jlshr(l_totalTime, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this))) ))
-    if (( (jt(jb((jt(jb((l_totalTime > 0))) && jt(jm_isTime_1__hL__xlong(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((l_totalTime > 0))) && jt(jr_opop(jr_opush(BaseGameStatistics__uget_updateDelayHelper(this)) + jm_isTime_1__hL__xlong(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)))))))) && (jexc == 0)) )); then
         (( l_framesPerSec = ji((jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

@@ -26,7 +26,7 @@ functions -M FileListFetcher__sget_instance 0 0
 FileListFetcher__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileListFetcher__clinit() ))
-    (( FileListFetcher__sv_instance = v ))
+    (( FileListFetcher__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileListFetcher__sset_instance 1 1
@@ -36,7 +36,7 @@ FileListFetcher__clinit() {
     fi
     (( FileListFetcher__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileListFetcher__sv_instance = FileListFetcher__new_0() ))
+    (( FileListFetcher__sv_instance = jr_p0(FileListFetcher__new_0()) ))
     (( 0 )); return
 }
 functions -M FileListFetcher__clinit 0 0
@@ -108,7 +108,7 @@ FileListFetcher__m_getFiles_1__pS() {
 functions -M FileListFetcher__m_getFiles_1__pS 2 2
 FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_includeExtensions=${3/#$jMIN/$jMINX}
-    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N69382=0 l_visitorFileFilter=0 l_files=0 l_e=0
+    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N69382=0 jrl_N69382=0 l_visitorFileFilter=0 l_files=0 l_e=0
     (( l_path = p_path ))
     (( l_includeExtensions = p_includeExtensions ))
     while true; do
@@ -122,7 +122,9 @@ FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N69382 = 1 ))
+        (( jrl_N69382 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69382) ))
             if (( (!jfirst_N69382) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -135,6 +137,7 @@ FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69382) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -259,7 +262,7 @@ FileListFetcher__m_getFiles_3__pSSS() {
 functions -M FileListFetcher__m_getFiles_3__pSSS 4 4
 FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_includeExtensions=${3/#$jMIN/$jMINX}
-    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N71215=0 l_visitorFileFilter=0 l_files=0 l_e=0
+    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N71215=0 jrl_N71215=0 l_visitorFileFilter=0 l_files=0 l_e=0
     (( l_path = p_path ))
     (( l_includeExtensions = p_includeExtensions ))
     while true; do
@@ -273,7 +276,9 @@ FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71215 = 1 ))
+        (( jrl_N71215 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71215) ))
             if (( (!jfirst_N71215) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -286,6 +291,7 @@ FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71215) ))
         if (( (jexc != 0) )); then
             break
         fi

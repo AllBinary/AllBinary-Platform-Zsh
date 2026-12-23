@@ -26,7 +26,7 @@ functions -M CloudStreamUtil__sget_instance 0 0
 CloudStreamUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CloudStreamUtil__clinit() ))
-    (( CloudStreamUtil__sv_instance = v ))
+    (( CloudStreamUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CloudStreamUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ CloudStreamUtil__clinit() {
     fi
     (( CloudStreamUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( CloudStreamUtil__sv_instance = CloudStreamUtil__new_0() ))
+    (( CloudStreamUtil__sv_instance = jr_p0(CloudStreamUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M CloudStreamUtil__clinit 0 0

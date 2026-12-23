@@ -26,7 +26,7 @@ functions -M ForwardData__sget_instance 0 0
 ForwardData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ForwardData__clinit() ))
-    (( ForwardData__sv_instance = v ))
+    (( ForwardData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ForwardData__sset_instance 1 1
@@ -36,7 +36,7 @@ ForwardData__clinit() {
     fi
     (( ForwardData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ForwardData__sv_instance = ForwardData__new_0() ))
+    (( ForwardData__sv_instance = jr_p0(ForwardData__new_0()) ))
     (( 0 )); return
 }
 functions -M ForwardData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M PrimitiveLongSingleton__sget_instance 0 0
 PrimitiveLongSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PrimitiveLongSingleton__clinit() ))
-    (( PrimitiveLongSingleton__sv_instance = v ))
+    (( PrimitiveLongSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PrimitiveLongSingleton__sset_instance 1 1
@@ -36,7 +36,7 @@ PrimitiveLongSingleton__clinit() {
     fi
     (( PrimitiveLongSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( PrimitiveLongSingleton__sv_instance = PrimitiveLongSingleton__new_0() ))
+    (( PrimitiveLongSingleton__sv_instance = jr_p0(PrimitiveLongSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M PrimitiveLongSingleton__clinit 0 0
@@ -93,12 +93,14 @@ PrimitiveLongSingleton__s_getInstance_0() {
 functions -M PrimitiveLongSingleton__s_getInstance_0 0 0
 PrimitiveLongSingleton__m_getNumberFromChar_1__pC() {
     local -i this=${1/#$jMIN/$jMINX} p_numberAsChar=${2/#$jMIN/$jMINX}
-    local -i l_numberAsChar=0 l_size=0 l_index=0 jfirst_N66835=0
+    local -i l_numberAsChar=0 l_size=0 l_index=0 jfirst_N66835=0 jrl_N66835=0
     (( l_numberAsChar = p_numberAsChar ))
     (( l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this)) ))
     (( l_index = 0 ))
     (( jfirst_N66835 = 1 ))
+    (( jrl_N66835 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66835) ))
         if (( (!jfirst_N66835) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -107,11 +109,12 @@ PrimitiveLongSingleton__m_getNumberFromChar_1__pC() {
             break
         fi
         if (( (jt(jb((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar))) && (jexc == 0)) )); then
-            (( jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index) )); return
+            (( jr_rret(jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index), jrl_N66835) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66835) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

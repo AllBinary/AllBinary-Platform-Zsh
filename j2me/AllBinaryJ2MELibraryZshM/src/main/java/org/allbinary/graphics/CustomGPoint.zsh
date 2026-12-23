@@ -26,7 +26,7 @@ functions -M CustomGPoint__sget_NULL_CUSTOM_POINT 0 0
 CustomGPoint__sset_NULL_CUSTOM_POINT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CustomGPoint__clinit() ))
-    (( CustomGPoint__sv_NULL_CUSTOM_POINT = v ))
+    (( CustomGPoint__sv_NULL_CUSTOM_POINT = jr_p0(v) ))
     (( v )); return
 }
 functions -M CustomGPoint__sset_NULL_CUSTOM_POINT 1 1
@@ -36,7 +36,7 @@ CustomGPoint__clinit() {
     fi
     (( CustomGPoint__sinit = 1 ))
     (( GPoint__clinit() ))
-    (( CustomGPoint__sv_NULL_CUSTOM_POINT = CustomGPoint__new_3(0, 0, 0) ))
+    (( CustomGPoint__sv_NULL_CUSTOM_POINT = jr_p0(CustomGPoint__new_3(0, 0, 0)) ))
     (( 0 )); return
 }
 functions -M CustomGPoint__clinit 0 0

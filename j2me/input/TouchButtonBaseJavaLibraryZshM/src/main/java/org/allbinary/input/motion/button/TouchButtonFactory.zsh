@@ -26,7 +26,7 @@ functions -M TouchButtonFactory__sget_SINGLETON 0 0
 TouchButtonFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonFactory__clinit() ))
-    (( TouchButtonFactory__sv_SINGLETON = v ))
+    (( TouchButtonFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ TouchButtonFactory__clinit() {
     fi
     (( TouchButtonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TouchButtonFactory__sv_SINGLETON = TouchButtonFactory__new_0() ))
+    (( TouchButtonFactory__sv_SINGLETON = jr_p0(TouchButtonFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonFactory__clinit 0 0

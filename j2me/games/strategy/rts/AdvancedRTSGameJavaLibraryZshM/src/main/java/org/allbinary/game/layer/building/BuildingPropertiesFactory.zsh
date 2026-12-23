@@ -26,7 +26,7 @@ functions -M BuildingPropertiesFactory__sget_instance 0 0
 BuildingPropertiesFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BuildingPropertiesFactory__clinit() ))
-    (( BuildingPropertiesFactory__sv_instance = v ))
+    (( BuildingPropertiesFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BuildingPropertiesFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BuildingPropertiesFactory__clinit() {
     fi
     (( BuildingPropertiesFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BuildingPropertiesFactory__sv_instance = BuildingPropertiesFactory__new_0() ))
+    (( BuildingPropertiesFactory__sv_instance = jr_p0(BuildingPropertiesFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BuildingPropertiesFactory__clinit 0 0

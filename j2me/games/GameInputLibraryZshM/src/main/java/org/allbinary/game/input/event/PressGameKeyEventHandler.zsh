@@ -26,7 +26,7 @@ functions -M PressGameKeyEventHandler__sget_instance 0 0
 PressGameKeyEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PressGameKeyEventHandler__clinit() ))
-    (( PressGameKeyEventHandler__sv_instance = v ))
+    (( PressGameKeyEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PressGameKeyEventHandler__sset_instance 1 1
@@ -36,7 +36,7 @@ PressGameKeyEventHandler__clinit() {
     fi
     (( PressGameKeyEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( PressGameKeyEventHandler__sv_instance = PressGameKeyEventHandler__new_0() ))
+    (( PressGameKeyEventHandler__sv_instance = jr_p0(PressGameKeyEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M PressGameKeyEventHandler__clinit 0 0
@@ -49,6 +49,12 @@ PressGameKeyEventHandler__initFields() {
     (( 0 )); return
 }
 functions -M PressGameKeyEventHandler__initFields 1 1
+PressGameKeyEventHandler__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PressGameKeyEventHandler__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M PressGameKeyEventHandler__odrop 1 1
 PressGameKeyEventHandler__s_getInstance_0() {
     (( PressGameKeyEventHandler__clinit() ))
     (( PressGameKeyEventHandler__sget_instance() )); return
@@ -80,8 +86,8 @@ PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_playerGameInput) ))
+    if (( (jt(jnot(jr_opop(jr_opush(PressGameKeyEventHandler__uget_list(this)) + jm_contains_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(PressGameKeyEventHandler__uget_list(this)) + jm_add_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -93,7 +99,7 @@ PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput() {
 functions -M PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput 2 2
 PressGameKeyEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(PressGameKeyEventHandler__uget_list(this)) ))
+    (( jr_opop(jr_opush(PressGameKeyEventHandler__uget_list(this)) + jm_clear_0(PressGameKeyEventHandler__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +114,7 @@ PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(PressGameKeyEventHandler__uget_list(this)) + jm_remove_1__hO__xAny(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,12 +127,14 @@ PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68999=0 l_playerGameInput=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N69004=0 jrl_N69004=0 l_playerGameInput=0 l_e=0
     (( l_eventObject = p_eventObject ))
-    (( l_index = jm_size_0(PressGameKeyEventHandler__uget_list(this)) ))
-    (( jfirst_N68999 = 1 ))
+    (( l_index = jr_opop(jr_opush(PressGameKeyEventHandler__uget_list(this)) + jm_size_0(PressGameKeyEventHandler__uget_list(this))) ))
+    (( jfirst_N69004 = 1 ))
+    (( jrl_N69004 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68999 = 0 ))
+        (( jr_rnext(jrl_N69004) ))
+        (( jfirst_N69004 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -153,6 +161,7 @@ PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69004) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

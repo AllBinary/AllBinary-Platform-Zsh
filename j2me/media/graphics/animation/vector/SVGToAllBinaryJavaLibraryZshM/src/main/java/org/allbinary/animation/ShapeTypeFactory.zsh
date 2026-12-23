@@ -26,7 +26,7 @@ functions -M ShapeTypeFactory__sget_instance 0 0
 ShapeTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShapeTypeFactory__clinit() ))
-    (( ShapeTypeFactory__sv_instance = v ))
+    (( ShapeTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShapeTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ShapeTypeFactory__clinit() {
     fi
     (( ShapeTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShapeTypeFactory__sv_instance = ShapeTypeFactory__new_0() ))
+    (( ShapeTypeFactory__sv_instance = jr_p0(ShapeTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ShapeTypeFactory__clinit 0 0

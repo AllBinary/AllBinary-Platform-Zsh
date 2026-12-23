@@ -25,7 +25,7 @@ functions -M ProcessPaintableSingletonFactory__sget_SINGLETON 0 0
 ProcessPaintableSingletonFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ProcessPaintableSingletonFactory__clinit() ))
-    (( ProcessPaintableSingletonFactory__sv_SINGLETON = v ))
+    (( ProcessPaintableSingletonFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M ProcessPaintableSingletonFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ ProcessPaintableSingletonFactory__clinit() {
     fi
     (( ProcessPaintableSingletonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ProcessPaintableSingletonFactory__sv_SINGLETON = ProcessPaintable__new_0() ))
+    (( ProcessPaintableSingletonFactory__sv_SINGLETON = jr_p0(ProcessPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M ProcessPaintableSingletonFactory__clinit 0 0

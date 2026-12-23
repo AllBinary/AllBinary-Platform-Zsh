@@ -11,7 +11,7 @@ functions -M NullCanvas__sget_NULL_CANVAS 0 0
 NullCanvas__sset_NULL_CANVAS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullCanvas__clinit() ))
-    (( NullCanvas__sv_NULL_CANVAS = v ))
+    (( NullCanvas__sv_NULL_CANVAS = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullCanvas__sset_NULL_CANVAS 1 1
@@ -21,7 +21,7 @@ NullCanvas__clinit() {
     fi
     (( NullCanvas__sinit = 1 ))
     (( Canvas__clinit() ))
-    (( NullCanvas__sv_NULL_CANVAS = NullCanvas__new_0() ))
+    (( NullCanvas__sv_NULL_CANVAS = jr_p0(NullCanvas__new_0()) ))
     (( 0 )); return
 }
 functions -M NullCanvas__clinit 0 0

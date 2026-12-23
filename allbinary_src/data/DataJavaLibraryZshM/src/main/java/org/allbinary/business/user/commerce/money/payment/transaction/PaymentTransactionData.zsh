@@ -25,7 +25,7 @@ functions -M PaymentTransactionData__sget_NAME 0 0
 PaymentTransactionData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentTransactionData__clinit() ))
-    (( PaymentTransactionData__sv_NAME = v ))
+    (( PaymentTransactionData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentTransactionData__sset_NAME 1 1
@@ -35,7 +35,7 @@ PaymentTransactionData__clinit() {
     fi
     (( PaymentTransactionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentTransactionData__sv_NAME = jr_str(jr_lit(jls_e7eddad01b00ccec)) ))
+    (( PaymentTransactionData__sv_NAME = jr_p0(jr_str(jr_lit(jls_e7eddad01b00ccec))) ))
     (( 0 )); return
 }
 functions -M PaymentTransactionData__clinit 0 0

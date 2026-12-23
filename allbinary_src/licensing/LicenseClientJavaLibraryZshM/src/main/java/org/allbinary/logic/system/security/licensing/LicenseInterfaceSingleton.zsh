@@ -25,7 +25,7 @@ functions -M LicenseInterfaceSingleton__sget_licenseInterface 0 0
 LicenseInterfaceSingleton__sset_licenseInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseInterfaceSingleton__clinit() ))
-    (( LicenseInterfaceSingleton__sv_licenseInterface = v ))
+    (( LicenseInterfaceSingleton__sv_licenseInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseInterfaceSingleton__sset_licenseInterface 1 1
@@ -35,7 +35,7 @@ LicenseInterfaceSingleton__clinit() {
     fi
     (( LicenseInterfaceSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( LicenseInterfaceSingleton__sv_licenseInterface = AbeNoLicense__s_getInstance_0() ))
+    (( LicenseInterfaceSingleton__sv_licenseInterface = jr_p0(AbeNoLicense__s_getInstance_0()) ))
     (( 0 )); return
 }
 functions -M LicenseInterfaceSingleton__clinit 0 0

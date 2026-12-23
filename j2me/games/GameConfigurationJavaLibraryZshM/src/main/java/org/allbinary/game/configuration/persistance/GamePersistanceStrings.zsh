@@ -26,7 +26,7 @@ functions -M GamePersistanceStrings__sget_instance 0 0
 GamePersistanceStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GamePersistanceStrings__clinit() ))
-    (( GamePersistanceStrings__sv_instance = v ))
+    (( GamePersistanceStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GamePersistanceStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ GamePersistanceStrings__clinit() {
     fi
     (( GamePersistanceStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( GamePersistanceStrings__sv_instance = GamePersistanceStrings__new_0() ))
+    (( GamePersistanceStrings__sv_instance = jr_p0(GamePersistanceStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M GamePersistanceStrings__clinit 0 0

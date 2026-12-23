@@ -11,7 +11,7 @@ functions -M Constants__sget_BUNDLE_SYMBOLICNAME 0 0
 Constants__sset_BUNDLE_SYMBOLICNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Constants__clinit() ))
-    (( Constants__sv_BUNDLE_SYMBOLICNAME = v ))
+    (( Constants__sv_BUNDLE_SYMBOLICNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M Constants__sset_BUNDLE_SYMBOLICNAME 1 1
@@ -20,7 +20,7 @@ Constants__clinit() {
         (( 0 )); return
     fi
     (( Constants__sinit = 1 ))
-    (( Constants__sv_BUNDLE_SYMBOLICNAME = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
+    (( Constants__sv_BUNDLE_SYMBOLICNAME = jr_p0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M Constants__clinit 0 0

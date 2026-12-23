@@ -102,7 +102,7 @@ FeaturedResourceFactory__new_0() {
 functions -M FeaturedResourceFactory__new_0 0 0
 FeaturedResourceFactory__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
-    local -i l_level=0 l_size=0 l_index=0 jfirst_N69019=0 l_featureInterface=0 l_isLoadingLevel=0 l_isFeature=0 l_features=0 l_graphicsFeatureFactory=0 l_stringBuffer=0
+    local -i l_level=0 l_size=0 l_index=0 jfirst_N69019=0 jrl_N69019=0 l_featureInterface=0 l_isLoadingLevel=0 l_isFeature=0 l_features=0 l_graphicsFeatureFactory=0 l_stringBuffer=0
     (( l_level = p_level ))
     (( l_size = jm_size_0(FeaturedResourceFactory__uget_list(this)) ))
     if (( (jexc != 0) )); then
@@ -110,7 +110,9 @@ FeaturedResourceFactory__m_init_1__pI() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69019 = 1 ))
+    (( jrl_N69019 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69019) ))
         if (( (!jfirst_N69019) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -141,6 +143,7 @@ FeaturedResourceFactory__m_init_1__pI() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N69019) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

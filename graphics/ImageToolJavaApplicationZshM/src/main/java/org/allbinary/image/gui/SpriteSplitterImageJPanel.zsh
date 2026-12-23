@@ -87,7 +87,7 @@ SpriteSplitterImageJPanel__m_process_0() {
 functions -M SpriteSplitterImageJPanel__m_process_0 1 1
 SpriteSplitterImageJPanel__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_animationStringArray2=0 l_index=0 jfirst_N73573=0 l_animationStringArray=0 jfirst_N73970=0 l_jPanel1Layout=0 l_jPanel2Layout=0 l_layout=0
+    local -i l_size=0 l_animationStringArray2=0 l_index=0 jfirst_N73573=0 jrl_N73573=0 l_animationStringArray=0 jfirst_N73970=0 jrl_N73970=0 l_jPanel1Layout=0 l_jPanel2Layout=0 l_layout=0
     (( SpriteSplitterImageJPanel__uset_writeOverOriginalJCheckBox(this, JCheckBox__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -139,7 +139,9 @@ SpriteSplitterImageJPanel__m_initComponents_0() {
     fi
     (( l_index = 1 ))
     (( jfirst_N73573 = 1 ))
+    (( jrl_N73573 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73573) ))
         if (( (!jfirst_N73573) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -152,6 +154,7 @@ SpriteSplitterImageJPanel__m_initComponents_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73573) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -173,7 +176,9 @@ SpriteSplitterImageJPanel__m_initComponents_0() {
     fi
     (( l_index = 1 ))
     (( jfirst_N73970 = 1 ))
+    (( jrl_N73970 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73970) ))
         if (( (!jfirst_N73970) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -186,6 +191,7 @@ SpriteSplitterImageJPanel__m_initComponents_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73970) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

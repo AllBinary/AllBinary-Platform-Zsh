@@ -25,7 +25,7 @@ functions -M CustomItemData__sget_PACKAGE 0 0
 CustomItemData__sset_PACKAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CustomItemData__clinit() ))
-    (( CustomItemData__sv_PACKAGE = v ))
+    (( CustomItemData__sv_PACKAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CustomItemData__sset_PACKAGE 1 1
@@ -35,7 +35,7 @@ CustomItemData__clinit() {
     fi
     (( CustomItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( CustomItemData__sv_PACKAGE = jr_str(jr_lit(jls_c98c0a385c8269b5)) ))
+    (( CustomItemData__sv_PACKAGE = jr_p0(jr_str(jr_lit(jls_c98c0a385c8269b5))) ))
     (( 0 )); return
 }
 functions -M CustomItemData__clinit 0 0

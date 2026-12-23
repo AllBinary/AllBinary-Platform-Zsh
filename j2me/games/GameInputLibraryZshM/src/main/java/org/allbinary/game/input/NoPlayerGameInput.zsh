@@ -25,7 +25,7 @@ functions -M NoPlayerGameInput__sget_SINGLETON 0 0
 NoPlayerGameInput__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoPlayerGameInput__clinit() ))
-    (( NoPlayerGameInput__sv_SINGLETON = v ))
+    (( NoPlayerGameInput__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoPlayerGameInput__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoPlayerGameInput__clinit() {
     fi
     (( NoPlayerGameInput__sinit = 1 ))
     (( PlayerGameInput__clinit() ))
-    (( NoPlayerGameInput__sv_SINGLETON = NoPlayerGameInput__new_0() ))
+    (( NoPlayerGameInput__sv_SINGLETON = jr_p0(NoPlayerGameInput__new_0()) ))
     (( 0 )); return
 }
 functions -M NoPlayerGameInput__clinit 0 0

@@ -26,7 +26,7 @@ functions -M BufferedWriterUtil__sget_instance 0 0
 BufferedWriterUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BufferedWriterUtil__clinit() ))
-    (( BufferedWriterUtil__sv_instance = v ))
+    (( BufferedWriterUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BufferedWriterUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ BufferedWriterUtil__clinit() {
     fi
     (( BufferedWriterUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BufferedWriterUtil__sv_instance = BufferedWriterUtil__new_0() ))
+    (( BufferedWriterUtil__sv_instance = jr_p0(BufferedWriterUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BufferedWriterUtil__clinit 0 0

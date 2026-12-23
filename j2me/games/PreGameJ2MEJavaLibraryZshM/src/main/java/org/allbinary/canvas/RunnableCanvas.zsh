@@ -374,7 +374,7 @@ RunnableCanvas__m_processGameSleep_1__pL() {
 functions -M RunnableCanvas__m_processGameSleep_1__pL 2 2
 RunnableCanvas__m_processLoopSleep_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringMaker=0 l_currentTimeMillis=0 l_elapsedTime=0 l_wait=0
+    local -i l_stringMaker=0 l_currentTimeMillis=0 jrl_N81971=0 l_elapsedTime=0 l_wait=0
     (( jm_process_0(RunnableCanvas__uget_runnableCanvasRefreshHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -397,7 +397,9 @@ RunnableCanvas__m_processLoopSleep_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+            (( jrl_N81971 = jr_rdepth() ))
             while (( (jt(jb((jt(jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))))) && jt(jnot(jm_isSingleThread_0(this)))))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N81971) ))
                 (( jm_processSleep_0(this) ))
                 if (( (jexc != 0) )); then
                     break
@@ -411,11 +413,13 @@ RunnableCanvas__m_processLoopSleep_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                    (( jr_rpopTo(jrl_N81971) ))
                     (( 0 )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N81971) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

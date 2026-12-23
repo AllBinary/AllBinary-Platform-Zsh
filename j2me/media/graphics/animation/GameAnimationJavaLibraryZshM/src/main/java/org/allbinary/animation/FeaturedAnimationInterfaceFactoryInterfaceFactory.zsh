@@ -25,7 +25,7 @@ functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE 0 
 FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() ))
-    (( FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = v ))
+    (( FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE 1 1
@@ -35,7 +35,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() {
     fi
     (( FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit = 1 ))
     (( FeaturedResourceFactory__clinit() ))
-    (( FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0() ))
+    (( FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jr_p0(FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit 0 0
@@ -81,7 +81,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS() {
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS 2 2
 FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_resource=0 l_x=0 l_y=0 l_pointFactory=0 l_list=0 l_scale=0 l_size=0 l_index=0 jfirst_N69238=0 l_featureInterface=0 l_rectangle=0
+    local -i l_resource=0 l_x=0 l_y=0 l_pointFactory=0 l_list=0 l_scale=0 l_size=0 l_index=0 jfirst_N69238=0 jrl_N69238=0 l_featureInterface=0 l_rectangle=0
     (( l_resource = p_resource ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -103,7 +103,9 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69238 = 1 ))
+    (( jrl_N69238 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69238) ))
         if (( (!jfirst_N69238) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -121,12 +123,13 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
                 break
             fi
             if (( jt(jb((l_rectangle != RectangleFactory__sget_SINGLETON()))) )); then
-                (( Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1))) )); return
+                (( jr_rret(Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1))), jrl_N69238) )); return
             fi
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69238) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,7 +158,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS() {
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS 2 2
 FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
-    local -i l_resource=0 l_list=0 l_resourceTypeAvailableList=0 l_size=0 l_featureInterface=0 l_animationInterfaceFactoryInterface=0 l_index=0 jfirst_N70377=0 l_NO_ANIMATION_AVAILABLE_FROM=0 l_FOR_FACTORIES=0 l_FOR_RESOURCE=0 l_HAS_KEY=0 l_RESOURCES_LABEL=0 l_stringBuffer=0 l_size2=0 jfirst_N71852=0 jfirst_N72144=0 jfirst_N70812=0 l_result=0
+    local -i l_resource=0 l_list=0 l_resourceTypeAvailableList=0 l_size=0 l_featureInterface=0 l_animationInterfaceFactoryInterface=0 l_index=0 jfirst_N70377=0 jrl_N70377=0 lk_featureInterface=0 lk_animationInterfaceFactoryInterface=0 l_NO_ANIMATION_AVAILABLE_FROM=0 l_FOR_FACTORIES=0 l_FOR_RESOURCE=0 l_HAS_KEY=0 l_RESOURCES_LABEL=0 l_stringBuffer=0 l_size2=0 jfirst_N71852=0 jrl_N71852=0 jfirst_N72144=0 jrl_N72144=0 jfirst_N70812=0 jrl_N70812=0 l_result=0
     (( l_resource = p_resource ))
     (( l_list = jm_getList_0(this) ))
     if (( (jexc != 0) )); then
@@ -173,7 +176,9 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
     (( l_animationInterfaceFactoryInterface = 0 ))
     (( l_index = 0 ))
     (( jfirst_N70377 = 1 ))
+    (( jrl_N70377 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70377) ))
         if (( (!jfirst_N70377) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -181,7 +186,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_featureInterface = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N70377, jrl_N70377, l_featureInterface, lk_featureInterface) ))
+        (( lk_featureInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -190,17 +196,19 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS__xString(l_featureInterface, l_resource) ))
+            (( l_animationInterfaceFactoryInterface = jr_lkeep(jm_getBasicAnimationInterfaceFactoryInstance_1__hS__xString(l_featureInterface, l_resource), jrl_N70377, jrl_N70377, l_animationInterfaceFactoryInterface, lk_animationInterfaceFactoryInterface) ))
+            (( lk_animationInterfaceFactoryInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()))) )); then
-                (( l_animationInterfaceFactoryInterface )); return
+                (( jr_rret(l_animationInterfaceFactoryInterface, jrl_N70377) )); return
             fi
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70377) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -240,7 +248,9 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         fi
         (( l_index = 0 ))
         (( jfirst_N71852 = 1 ))
+        (( jrl_N71852 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71852) ))
             if (( (!jfirst_N71852) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -257,6 +267,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71852) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -270,7 +281,9 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         fi
         (( l_index = 0 ))
         (( jfirst_N72144 = 1 ))
+        (( jrl_N72144 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72144) ))
             if (( (!jfirst_N72144) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -282,7 +295,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index) ))
+            (( l_featureInterface = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N72144, jrl_N72144, l_featureInterface, lk_featureInterface) ))
+            (( lk_featureInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -307,6 +321,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72144) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -323,7 +338,9 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         fi
         (( l_index = 0 ))
         (( jfirst_N70812 = 1 ))
+        (( jrl_N70812 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70812) ))
             if (( (!jfirst_N70812) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -331,7 +348,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index) ))
+            (( l_featureInterface = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N70812, jrl_N70812, l_featureInterface, lk_featureInterface) ))
+            (( lk_featureInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -344,6 +362,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70812) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

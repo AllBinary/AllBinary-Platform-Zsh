@@ -25,7 +25,7 @@ functions -M UserEmailEventsConfigurationData__sget_NAME 0 0
 UserEmailEventsConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventsConfigurationData__clinit() ))
-    (( UserEmailEventsConfigurationData__sv_NAME = v ))
+    (( UserEmailEventsConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventsConfigurationData__sset_NAME 1 1
@@ -35,7 +35,7 @@ UserEmailEventsConfigurationData__clinit() {
     fi
     (( UserEmailEventsConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserEmailEventsConfigurationData__sv_NAME = jr_str(jr_lit(jls_5dd46dcc56dee40b)) ))
+    (( UserEmailEventsConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_5dd46dcc56dee40b))) ))
     (( 0 )); return
 }
 functions -M UserEmailEventsConfigurationData__clinit 0 0

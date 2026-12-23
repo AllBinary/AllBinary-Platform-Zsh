@@ -26,7 +26,7 @@ functions -M ToolFactory__sget_instance 0 0
 ToolFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ToolFactory__clinit() ))
-    (( ToolFactory__sv_instance = v ))
+    (( ToolFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ToolFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ToolFactory__clinit() {
     fi
     (( ToolFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ToolFactory__sv_instance = ToolFactory__new_0() ))
+    (( ToolFactory__sv_instance = jr_p0(ToolFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ToolFactory__clinit 0 0

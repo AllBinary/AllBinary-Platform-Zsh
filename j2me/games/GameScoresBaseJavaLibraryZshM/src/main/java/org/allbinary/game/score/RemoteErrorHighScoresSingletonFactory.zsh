@@ -25,7 +25,7 @@ functions -M RemoteErrorHighScoresSingletonFactory__sget_SINGLETON 0 0
 RemoteErrorHighScoresSingletonFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RemoteErrorHighScoresSingletonFactory__clinit() ))
-    (( RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = v ))
+    (( RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RemoteErrorHighScoresSingletonFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ RemoteErrorHighScoresSingletonFactory__clinit() {
     fi
     (( RemoteErrorHighScoresSingletonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_c37edea184794ec7)), jgetf_PERIODS(CommonStrings__s_getInstance_0())) ))
+    (( RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = jr_p0(HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_c37edea184794ec7)), jgetf_PERIODS(CommonStrings__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M RemoteErrorHighScoresSingletonFactory__clinit 0 0

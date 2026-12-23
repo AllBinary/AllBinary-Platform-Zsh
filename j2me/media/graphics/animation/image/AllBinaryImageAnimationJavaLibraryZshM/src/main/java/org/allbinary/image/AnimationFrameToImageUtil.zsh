@@ -25,7 +25,7 @@ functions -M AnimationFrameToImageUtil__sget_instance 0 0
 AnimationFrameToImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AnimationFrameToImageUtil__clinit() ))
-    (( AnimationFrameToImageUtil__sv_instance = v ))
+    (( AnimationFrameToImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AnimationFrameToImageUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ AnimationFrameToImageUtil__clinit() {
     fi
     (( AnimationFrameToImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AnimationFrameToImageUtil__sv_instance = AnimationFrameToImageUtil__new_0() ))
+    (( AnimationFrameToImageUtil__sv_instance = jr_p0(AnimationFrameToImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AnimationFrameToImageUtil__clinit 0 0

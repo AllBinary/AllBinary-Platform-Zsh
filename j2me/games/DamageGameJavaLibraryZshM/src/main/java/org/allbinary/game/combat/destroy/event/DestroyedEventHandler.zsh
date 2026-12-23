@@ -26,7 +26,7 @@ functions -M DestroyedEventHandler__sget_instance 0 0
 DestroyedEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DestroyedEventHandler__clinit() ))
-    (( DestroyedEventHandler__sv_instance = v ))
+    (( DestroyedEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DestroyedEventHandler__sset_instance 1 1
@@ -36,7 +36,7 @@ DestroyedEventHandler__clinit() {
     fi
     (( DestroyedEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( DestroyedEventHandler__sv_instance = DestroyedEventHandler__new_0() ))
+    (( DestroyedEventHandler__sv_instance = jr_p0(DestroyedEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M DestroyedEventHandler__clinit 0 0
@@ -49,6 +49,12 @@ DestroyedEventHandler__initFields() {
     (( 0 )); return
 }
 functions -M DestroyedEventHandler__initFields 1 1
+DestroyedEventHandler__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DestroyedEventHandler__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M DestroyedEventHandler__odrop 1 1
 DestroyedEventHandler__s_getInstance_0() {
     (( DestroyedEventHandler__clinit() ))
     (( DestroyedEventHandler__sget_instance() )); return
@@ -80,8 +86,8 @@ DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLaye
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) ))
+    if (( (jt(jnot(jr_opop(jr_opush(DestroyedEventHandler__uget_list(this)) + jm_contains_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(DestroyedEventHandler__uget_list(this)) + jm_add_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -93,7 +99,7 @@ DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLaye
 functions -M DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer 2 2
 DestroyedEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(DestroyedEventHandler__uget_list(this)) ))
+    (( jr_opop(jr_opush(DestroyedEventHandler__uget_list(this)) + jm_clear_0(DestroyedEventHandler__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +114,7 @@ DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(DestroyedEventHandler__uget_list(this)) + jm_remove_1__hO__xAny(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,12 +127,14 @@ DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N74405=0 l_collidableDestroyableDamageableLayer=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N74410=0 jrl_N74410=0 l_collidableDestroyableDamageableLayer=0 l_e=0
     (( l_eventObject = p_eventObject ))
-    (( l_index = jm_size_0(DestroyedEventHandler__uget_list(this)) ))
-    (( jfirst_N74405 = 1 ))
+    (( l_index = jr_opop(jr_opush(DestroyedEventHandler__uget_list(this)) + jm_size_0(DestroyedEventHandler__uget_list(this))) ))
+    (( jfirst_N74410 = 1 ))
+    (( jrl_N74410 = jr_rdepth() ))
     while true; do
-        (( jfirst_N74405 = 0 ))
+        (( jr_rnext(jrl_N74410) ))
+        (( jfirst_N74410 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -153,6 +161,7 @@ DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74410) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M PtsDamageFloaters__sget_basicColorArrayIndexer 0 0
 PtsDamageFloaters__sset_basicColorArrayIndexer() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PtsDamageFloaters__clinit() ))
-    (( PtsDamageFloaters__sv_basicColorArrayIndexer = v ))
+    (( PtsDamageFloaters__sv_basicColorArrayIndexer = jr_p0(v) ))
     (( v )); return
 }
 functions -M PtsDamageFloaters__sset_basicColorArrayIndexer 1 1
@@ -36,7 +36,7 @@ PtsDamageFloaters__clinit() {
     fi
     (( PtsDamageFloaters__sinit = 1 ))
     (( DamageFloaters__clinit() ))
-    (( PtsDamageFloaters__sv_basicColorArrayIndexer = BasicColorArrayIndexer__new_1(jr_arrayOfN(4, jgetf_WHITE(BasicColorFactory__s_getInstance_0()), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_YELLOW(BasicColorFactory__s_getInstance_0()), jgetf_BLUE(BasicColorFactory__s_getInstance_0()))) ))
+    (( PtsDamageFloaters__sv_basicColorArrayIndexer = jr_p0(BasicColorArrayIndexer__new_1(jr_arrayOfN(4, jgetf_WHITE(BasicColorFactory__s_getInstance_0()), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_YELLOW(BasicColorFactory__s_getInstance_0()), jgetf_BLUE(BasicColorFactory__s_getInstance_0())))) ))
     (( 0 )); return
 }
 functions -M PtsDamageFloaters__clinit 0 0
@@ -69,9 +69,17 @@ PtsDamageFloaters__initFields() {
     (( 0 )); return
 }
 functions -M PtsDamageFloaters__initFields 1 1
+PtsDamageFloaters__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PtsDamageFloaters__oset_lastDamage(this, 0) ))
+    (( PtsDamageFloaters__oset_lastDamageString(this, 0) ))
+    (( PtsDamageFloaters__oset_lastDamageStringSizeArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M PtsDamageFloaters__odrop 1 1
 PtsDamageFloaters__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
-    local -i l_layerInterface=0 l_CHAR_ARRAY=0 l_index=0 jfirst_N70746=0
+    local -i l_layerInterface=0 l_CHAR_ARRAY=0 l_index=0 jfirst_N70747=0 jrl_N70747=0
     (( l_layerInterface = p_layerInterface ))
     (( DamageFloaters__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -88,12 +96,14 @@ PtsDamageFloaters__init_1() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1)) ))
-    (( jfirst_N70746 = 1 ))
+    (( jfirst_N70747 = 1 ))
+    (( jrl_N70747 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70746) )); then
+        (( jr_rnext(jrl_N70747) ))
+        if (( (!jfirst_N70747) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N70746 = 0 ))
+        (( jfirst_N70747 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -102,6 +112,7 @@ PtsDamageFloaters__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70747) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +160,7 @@ PtsDamageFloaters__m_add_1__pI() {
 functions -M PtsDamageFloaters__m_add_1__pI 2 2
 PtsDamageFloaters__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N71529=0 l_delta=0
+    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N71530=0 jrl_N71530=0 l_delta=0
     (( l_graphics = p_graphics ))
     (( l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -164,12 +175,14 @@ PtsDamageFloaters__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1)) ))
-    (( jfirst_N71529 = 1 ))
+    (( jfirst_N71530 = 1 ))
+    (( jrl_N71530 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71529) )); then
+        (( jr_rnext(jrl_N71530) ))
+        if (( (!jfirst_N71530) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71529 = 0 ))
+        (( jfirst_N71530 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -195,6 +208,7 @@ PtsDamageFloaters__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71530) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

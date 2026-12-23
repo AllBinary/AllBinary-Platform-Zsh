@@ -25,7 +25,7 @@ functions -M AllBinaryMediaManagerShutdown__sget_instance 0 0
 AllBinaryMediaManagerShutdown__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryMediaManagerShutdown__clinit() ))
-    (( AllBinaryMediaManagerShutdown__sv_instance = v ))
+    (( AllBinaryMediaManagerShutdown__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryMediaManagerShutdown__sset_instance 1 1
@@ -35,7 +35,7 @@ AllBinaryMediaManagerShutdown__clinit() {
     fi
     (( AllBinaryMediaManagerShutdown__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryMediaManagerShutdown__sv_instance = AllBinaryMediaManagerShutdown__new_0() ))
+    (( AllBinaryMediaManagerShutdown__sv_instance = jr_p0(AllBinaryMediaManagerShutdown__new_0()) ))
     (( 0 )); return
 }
 functions -M AllBinaryMediaManagerShutdown__clinit 0 0

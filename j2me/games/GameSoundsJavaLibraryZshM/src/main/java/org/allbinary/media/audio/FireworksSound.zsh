@@ -25,7 +25,7 @@ functions -M FireworksSound__sget_soundInterface 0 0
 FireworksSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FireworksSound__clinit() ))
-    (( FireworksSound__sv_soundInterface = v ))
+    (( FireworksSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M FireworksSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ FireworksSound__clinit() {
     fi
     (( FireworksSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( FireworksSound__sv_soundInterface = FireworksSound__new_0() ))
+    (( FireworksSound__sv_soundInterface = jr_p0(FireworksSound__new_0()) ))
     (( 0 )); return
 }
 functions -M FireworksSound__clinit 0 0

@@ -26,7 +26,7 @@ functions -M AngleInfo__sget_ANGLE 0 0
 AngleInfo__sset_ANGLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AngleInfo__clinit() ))
-    (( AngleInfo__sv_ANGLE = v ))
+    (( AngleInfo__sv_ANGLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AngleInfo__sset_ANGLE 1 1
@@ -36,7 +36,7 @@ AngleInfo__clinit() {
     fi
     (( AngleInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( AngleInfo__sv_ANGLE = jr_str(jr_lit(jls_b48cf3f7748ecd83)) ))
+    (( AngleInfo__sv_ANGLE = jr_p0(jr_str(jr_lit(jls_b48cf3f7748ecd83))) ))
     (( 0 )); return
 }
 functions -M AngleInfo__clinit 0 0

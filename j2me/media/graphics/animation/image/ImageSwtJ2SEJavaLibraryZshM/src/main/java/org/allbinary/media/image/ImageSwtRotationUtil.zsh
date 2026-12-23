@@ -26,7 +26,7 @@ functions -M ImageSwtRotationUtil__sget_instance 0 0
 ImageSwtRotationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageSwtRotationUtil__clinit() ))
-    (( ImageSwtRotationUtil__sv_instance = v ))
+    (( ImageSwtRotationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageSwtRotationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageSwtRotationUtil__clinit() {
     fi
     (( ImageSwtRotationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageSwtRotationUtil__sv_instance = ImageSwtRotationUtil__new_0() ))
+    (( ImageSwtRotationUtil__sv_instance = jr_p0(ImageSwtRotationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageSwtRotationUtil__clinit 0 0
@@ -158,7 +158,7 @@ ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphi
 functions -M ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int 5 5
 ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_numberOfFrames=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_angle=0 l_size=0 l_index=0 jfirst_N76748=0
+    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_angle=0 l_size=0 l_index=0 jfirst_N76748=0 jrl_N76748=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_numberOfFrames = p_numberOfFrames ))
     (( l_totalAngle = p_totalAngle ))
@@ -173,7 +173,9 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76748 = 1 ))
+    (( jrl_N76748 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76748) ))
         if (( (!jfirst_N76748) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -190,6 +192,7 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76748) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -199,7 +202,7 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
 functions -M ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int 4 4
 ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_imageData=0 l_bufferedImage=0 l_gc=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N77909=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_imageData=0 l_bufferedImage=0 l_gc=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N77909=0 jrl_N77909=0 lk_nextBufferedImage=0 lk_imageData=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = 9 ))
     (( l_rows = 0 ))
@@ -248,7 +251,9 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
     (( l_nextBufferedImage = 0 ))
     (( l_index = 0 ))
     (( jfirst_N77909 = 1 ))
+    (( jrl_N77909 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77909) ))
         if (( (!jfirst_N77909) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -260,11 +265,13 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
             (( l_rowIndex = ji((l_rowIndex + 1)) ))
             (( l_columnIndex = 0 ))
         fi
-        (( l_nextBufferedImage = jr_aget(l_bufferedImageArray, l_index) ))
+        (( l_nextBufferedImage = jr_lkeep(jr_aget(l_bufferedImageArray, l_index), jrl_N77909, jrl_N77909, l_nextBufferedImage, lk_nextBufferedImage) ))
+        (( lk_nextBufferedImage = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageData = jm_getImageData_0(l_nextBufferedImage) ))
+        (( l_imageData = jr_lkeep(jm_getImageData_0(l_nextBufferedImage), jrl_N77909, jrl_N77909, l_imageData, lk_imageData) ))
+        (( lk_imageData = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -274,6 +281,7 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
         fi
         (( l_columnIndex = ji((l_columnIndex + 1)) ))
     done
+    (( jr_rpopTo(jrl_N77909) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

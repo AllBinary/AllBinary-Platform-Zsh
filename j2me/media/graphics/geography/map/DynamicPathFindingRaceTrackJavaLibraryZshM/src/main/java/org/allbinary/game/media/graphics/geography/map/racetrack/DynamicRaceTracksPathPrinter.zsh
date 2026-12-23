@@ -57,14 +57,16 @@ DynamicRaceTracksPathPrinter__new_0() {
 functions -M DynamicRaceTracksPathPrinter__new_0 0 0
 DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackGeographicMapInterfaceFactoryInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_size=${4/#$jMIN/$jMINX}
-    local -i l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_pathFindingInfo=0 l_size=0 l_index=0 jfirst_N70587=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
+    local -i l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_pathFindingInfo=0 l_size=0 l_index=0 jfirst_N70587=0 jrl_N70587=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
     (( l_raceTrackGeographicMapInterfaceFactoryInterface = p_raceTrackGeographicMapInterfaceFactoryInterface ))
     (( l_pathFindingInfo = p_pathFindingInfo ))
     (( l_size = p_size ))
     while true; do
         (( l_index = 0 ))
         (( jfirst_N70587 = 1 ))
+        (( jrl_N70587 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70587) ))
             if (( (!jfirst_N70587) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -89,6 +91,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapIn
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70587) ))
         if (( (jexc != 0) )); then
             break
         fi

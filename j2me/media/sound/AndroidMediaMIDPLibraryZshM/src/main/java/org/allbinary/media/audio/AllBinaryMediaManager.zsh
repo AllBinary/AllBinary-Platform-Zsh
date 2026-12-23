@@ -25,7 +25,7 @@ functions -M AllBinaryMediaManager__sget_THIS 0 0
 AllBinaryMediaManager__sset_THIS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryMediaManager__clinit() ))
-    (( AllBinaryMediaManager__sv_THIS = v ))
+    (( AllBinaryMediaManager__sv_THIS = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryMediaManager__sset_THIS 1 1
@@ -48,7 +48,7 @@ AllBinaryMediaManager__clinit() {
     fi
     (( AllBinaryMediaManager__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryMediaManager__sv_THIS = jr_str(jr_lit(jls_a7724c5eab0b9fa3)) ))
+    (( AllBinaryMediaManager__sv_THIS = jr_p0(jr_str(jr_lit(jls_a7724c5eab0b9fa3))) ))
     (( AllBinaryMediaManager__sv_mostUsedTotal = 0 ))
     (( 0 )); return
 }
@@ -141,7 +141,7 @@ AllBinaryMediaManager__s_init_1__pO() {
 functions -M AllBinaryMediaManager__s_init_1__pO 1 1
 AllBinaryMediaManager__s_shutdown_1__pO() {
     local -i p_soundsFactoryInterface=${1/#$jMIN/$jMINX}
-    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76433=0
+    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76433=0 jrl_N76433=0 lk_player=0 lk_player2=0 lk_androidMediaPlayerWrapper=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_soundsFactoryInterface = p_soundsFactoryInterface ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -170,7 +170,9 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
         (( l_androidMediaPlayerWrapper = 0 ))
         (( l_i = 0 ))
         (( jfirst_N76433 = 1 ))
+        (( jrl_N76433 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76433) ))
             if (( (!jfirst_N76433) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -179,17 +181,20 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
                 break
             fi
             if (( (jt(jb((jr_aget(l_soundInterfaceArray, l_i) != 0))) && (jexc == 0)) )); then
-                (( l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_i)) ))
+                (( l_player = jr_lkeep(jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_i)), jrl_N76433, jrl_N76433, l_player, lk_player) ))
+                (( lk_player = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( jt(jb((l_player != 0))) )); then
-                    (( l_player2 = jm_getPlayerP_0((l_player)) ))
+                    (( l_player2 = jr_lkeep(jm_getPlayerP_0((l_player)), jrl_N76433, jrl_N76433, l_player2, lk_player2) ))
+                    (( lk_player2 = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                     if (( jt(jb(jisa(jclass(l_player2), jcid_AndroidMediaPlayerWrapper))) )); then
-                        (( l_androidMediaPlayerWrapper = l_player2 ))
+                        (( l_androidMediaPlayerWrapper = jr_lkeep(l_player2, jrl_N76433, jrl_N76433, l_androidMediaPlayerWrapper, lk_androidMediaPlayerWrapper) ))
+                        (( lk_androidMediaPlayerWrapper = jr_lktag ))
                         (( jm_waitForMediaPlayer_1__hO__xMediaPlayer(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper)) ))
                         if (( (jexc != 0) )); then
                             break
@@ -205,6 +210,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76433) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

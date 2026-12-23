@@ -26,7 +26,7 @@ functions -M UnitWaypointStrings__sget_instance 0 0
 UnitWaypointStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitWaypointStrings__clinit() ))
-    (( UnitWaypointStrings__sv_instance = v ))
+    (( UnitWaypointStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitWaypointStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ UnitWaypointStrings__clinit() {
     fi
     (( UnitWaypointStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0() ))
+    (( UnitWaypointStrings__sv_instance = jr_p0(UnitWaypointStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M UnitWaypointStrings__clinit 0 0

@@ -25,7 +25,7 @@ functions -M MouseActionScriptInputData__sget_NAME 0 0
 MouseActionScriptInputData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInputData__clinit() ))
-    (( MouseActionScriptInputData__sv_NAME = v ))
+    (( MouseActionScriptInputData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseActionScriptInputData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M MouseActionScriptInputData__sget_BUTTONS 0 0
 MouseActionScriptInputData__sset_BUTTONS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInputData__clinit() ))
-    (( MouseActionScriptInputData__sv_BUTTONS = v ))
+    (( MouseActionScriptInputData__sv_BUTTONS = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseActionScriptInputData__sset_BUTTONS 1 1
@@ -51,7 +51,7 @@ functions -M MouseActionScriptInputData__sget_MOVE 0 0
 MouseActionScriptInputData__sset_MOVE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInputData__clinit() ))
-    (( MouseActionScriptInputData__sv_MOVE = v ))
+    (( MouseActionScriptInputData__sv_MOVE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseActionScriptInputData__sset_MOVE 1 1
@@ -64,7 +64,7 @@ functions -M MouseActionScriptInputData__sget_MOVE_X 0 0
 MouseActionScriptInputData__sset_MOVE_X() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInputData__clinit() ))
-    (( MouseActionScriptInputData__sv_MOVE_X = v ))
+    (( MouseActionScriptInputData__sv_MOVE_X = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseActionScriptInputData__sset_MOVE_X 1 1
@@ -77,7 +77,7 @@ functions -M MouseActionScriptInputData__sget_MOVE_Y 0 0
 MouseActionScriptInputData__sset_MOVE_Y() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInputData__clinit() ))
-    (( MouseActionScriptInputData__sv_MOVE_Y = v ))
+    (( MouseActionScriptInputData__sv_MOVE_Y = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseActionScriptInputData__sset_MOVE_Y 1 1
@@ -87,11 +87,11 @@ MouseActionScriptInputData__clinit() {
     fi
     (( MouseActionScriptInputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( MouseActionScriptInputData__sv_NAME = jr_str(jr_lit(jls_c6326eec446e2878)) ))
-    (( MouseActionScriptInputData__sv_BUTTONS = jr_str(jr_lit(jls_2e310e28bef9ea69)) ))
-    (( MouseActionScriptInputData__sv_MOVE = jr_str(jr_lit(jls_18f65c8211363b33)) ))
-    (( MouseActionScriptInputData__sv_MOVE_X = jr_str(jr_lit(jls_820ec66857c8de49)) ))
-    (( MouseActionScriptInputData__sv_MOVE_Y = jr_str(jr_lit(jls_773c5fd90087d534)) ))
+    (( MouseActionScriptInputData__sv_NAME = jr_p0(jr_str(jr_lit(jls_c6326eec446e2878))) ))
+    (( MouseActionScriptInputData__sv_BUTTONS = jr_p0(jr_str(jr_lit(jls_2e310e28bef9ea69))) ))
+    (( MouseActionScriptInputData__sv_MOVE = jr_p0(jr_str(jr_lit(jls_18f65c8211363b33))) ))
+    (( MouseActionScriptInputData__sv_MOVE_X = jr_p0(jr_str(jr_lit(jls_820ec66857c8de49))) ))
+    (( MouseActionScriptInputData__sv_MOVE_Y = jr_p0(jr_str(jr_lit(jls_773c5fd90087d534))) ))
     (( 0 )); return
 }
 functions -M MouseActionScriptInputData__clinit 0 0

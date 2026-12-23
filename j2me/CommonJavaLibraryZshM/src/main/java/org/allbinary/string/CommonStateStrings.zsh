@@ -26,7 +26,7 @@ functions -M CommonStateStrings__sget_instance 0 0
 CommonStateStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommonStateStrings__clinit() ))
-    (( CommonStateStrings__sv_instance = v ))
+    (( CommonStateStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommonStateStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ CommonStateStrings__clinit() {
     fi
     (( CommonStateStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommonStateStrings__sv_instance = CommonStateStrings__new_0() ))
+    (( CommonStateStrings__sv_instance = jr_p0(CommonStateStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M CommonStateStrings__clinit 0 0

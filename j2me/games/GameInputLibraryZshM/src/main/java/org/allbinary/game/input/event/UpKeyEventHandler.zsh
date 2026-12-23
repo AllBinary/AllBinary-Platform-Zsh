@@ -26,7 +26,7 @@ functions -M UpKeyEventHandler__sget_instance 0 0
 UpKeyEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpKeyEventHandler__clinit() ))
-    (( UpKeyEventHandler__sv_instance = v ))
+    (( UpKeyEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpKeyEventHandler__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M UpKeyEventHandler__sget_instanceArray 0 0
 UpKeyEventHandler__sset_instanceArray() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpKeyEventHandler__clinit() ))
-    (( UpKeyEventHandler__sv_instanceArray = v ))
+    (( UpKeyEventHandler__sv_instanceArray = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpKeyEventHandler__sset_instanceArray 1 1
@@ -49,8 +49,8 @@ UpKeyEventHandler__clinit() {
     fi
     (( UpKeyEventHandler__sinit = 1 ))
     (( UpKeyEventHandlerBase__clinit() ))
-    (( UpKeyEventHandler__sv_instance = UpKeyEventHandler__new_0() ))
-    (( UpKeyEventHandler__sv_instanceArray = jr_arrayOfN(6, UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0()) ))
+    (( UpKeyEventHandler__sv_instance = jr_p0(UpKeyEventHandler__new_0()) ))
+    (( UpKeyEventHandler__sv_instanceArray = jr_p0(jr_arrayOfN(6, UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0(), UpKeyEventHandlerBase__new_0())) ))
     (( 0 )); return
 }
 functions -M UpKeyEventHandler__clinit 0 0
@@ -112,14 +112,16 @@ UpKeyEventHandler__new_0() {
 functions -M UpKeyEventHandler__new_0 0 0
 UpKeyEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67493=0
+    local -i l_index=0 jfirst_N67493=0 jrl_N67493=0
     (( UpKeyEventHandlerBase__m_removeAllListeners_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(UpKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N67493 = 1 ))
+    (( jrl_N67493 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67493) ))
         if (( (!jfirst_N67493) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -132,6 +134,7 @@ UpKeyEventHandler__m_removeAllListeners_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67493) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,7 +143,7 @@ UpKeyEventHandler__m_removeAllListeners_0() {
 functions -M UpKeyEventHandler__m_removeAllListeners_0 1 1
 UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67729=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67729=0 jrl_N67729=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
@@ -148,7 +151,9 @@ UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface
     fi
     (( l_index = ji((jr_alen(UpKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N67729 = 1 ))
+    (( jrl_N67729 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67729) ))
         if (( (!jfirst_N67729) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -161,6 +166,7 @@ UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67729) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +175,7 @@ UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface
 functions -M UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2 2
 UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67999=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67999=0 jrl_N67999=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
@@ -177,7 +183,9 @@ UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     fi
     (( l_index = ji((jr_alen(UpKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N67999 = 1 ))
+    (( jrl_N67999 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67999) ))
         if (( (!jfirst_N67999) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -190,6 +198,7 @@ UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67999) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

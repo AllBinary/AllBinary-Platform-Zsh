@@ -25,7 +25,7 @@ functions -M EarlySoundsFactory__sget_instance 0 0
 EarlySoundsFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EarlySoundsFactory__clinit() ))
-    (( EarlySoundsFactory__sv_instance = v ))
+    (( EarlySoundsFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EarlySoundsFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ EarlySoundsFactory__clinit() {
     fi
     (( EarlySoundsFactory__sinit = 1 ))
     (( BaseSoundsFactory__clinit() ))
-    (( EarlySoundsFactory__sv_instance = EarlySoundsFactory__new_0() ))
+    (( EarlySoundsFactory__sv_instance = jr_p0(EarlySoundsFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M EarlySoundsFactory__clinit 0 0

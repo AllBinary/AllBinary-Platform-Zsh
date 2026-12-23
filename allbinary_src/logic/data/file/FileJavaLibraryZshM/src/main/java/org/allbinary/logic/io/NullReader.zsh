@@ -25,7 +25,7 @@ functions -M NullReader__sget_NULL_READER 0 0
 NullReader__sset_NULL_READER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullReader__clinit() ))
-    (( NullReader__sv_NULL_READER = v ))
+    (( NullReader__sv_NULL_READER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullReader__sset_NULL_READER 1 1
@@ -35,7 +35,7 @@ NullReader__clinit() {
     fi
     (( NullReader__sinit = 1 ))
     (( Reader__clinit() ))
-    (( NullReader__sv_NULL_READER = NullReader__new_0() ))
+    (( NullReader__sv_NULL_READER = jr_p0(NullReader__new_0()) ))
     (( 0 )); return
 }
 functions -M NullReader__clinit 0 0

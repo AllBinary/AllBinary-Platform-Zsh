@@ -25,7 +25,7 @@ functions -M MotionGestureConfigurationFactory__sget_config 0 0
 MotionGestureConfigurationFactory__sset_config() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MotionGestureConfigurationFactory__clinit() ))
-    (( MotionGestureConfigurationFactory__sv_config = v ))
+    (( MotionGestureConfigurationFactory__sv_config = jr_p0(v) ))
     (( v )); return
 }
 functions -M MotionGestureConfigurationFactory__sset_config 1 1
@@ -35,7 +35,7 @@ MotionGestureConfigurationFactory__clinit() {
     fi
     (( MotionGestureConfigurationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MotionGestureConfigurationFactory__sv_config = MotionGestureConfiguration__new_0() ))
+    (( MotionGestureConfigurationFactory__sv_config = jr_p0(MotionGestureConfiguration__new_0()) ))
     (( 0 )); return
 }
 functions -M MotionGestureConfigurationFactory__clinit 0 0

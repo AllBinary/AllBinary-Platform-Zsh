@@ -26,7 +26,7 @@ functions -M RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP 0 0
 RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RelativeRelationship__clinit() ))
-    (( RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = v ))
+    (( RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = jr_p0(v) ))
     (( v )); return
 }
 functions -M RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP 1 1
@@ -36,7 +36,7 @@ RelativeRelationship__clinit() {
     fi
     (( RelativeRelationship__sinit = 1 ))
     (( Object__clinit() ))
-    (( RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) ))
+    (( RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = jr_p0(RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M RelativeRelationship__clinit 0 0

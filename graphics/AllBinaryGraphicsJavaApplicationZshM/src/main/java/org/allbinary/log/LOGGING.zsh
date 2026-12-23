@@ -26,7 +26,7 @@ functions -M LOGGING__sget_logging 0 0
 LOGGING__sset_logging() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_logging = v ))
+    (( LOGGING__sv_logging = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_logging 1 1
@@ -39,7 +39,7 @@ functions -M LOGGING__sget_GRAPHICSPAINT 0 0
 LOGGING__sset_GRAPHICSPAINT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_GRAPHICSPAINT = v ))
+    (( LOGGING__sv_GRAPHICSPAINT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_GRAPHICSPAINT 1 1
@@ -52,7 +52,7 @@ functions -M LOGGING__sget_GRAPHICSCREATION 0 0
 LOGGING__sset_GRAPHICSCREATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_GRAPHICSCREATION = v ))
+    (( LOGGING__sv_GRAPHICSCREATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_GRAPHICSCREATION 1 1
@@ -65,7 +65,7 @@ functions -M LOGGING__sget_GRAPHICSDELETION 0 0
 LOGGING__sset_GRAPHICSDELETION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_GRAPHICSDELETION = v ))
+    (( LOGGING__sv_GRAPHICSDELETION = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_GRAPHICSDELETION 1 1
@@ -78,7 +78,7 @@ functions -M LOGGING__sget_LOADINGERROR 0 0
 LOGGING__sset_LOADINGERROR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_LOADINGERROR = v ))
+    (( LOGGING__sv_LOADINGERROR = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_LOADINGERROR 1 1
@@ -91,7 +91,7 @@ functions -M LOGGING__sget_MENUEVENT 0 0
 LOGGING__sset_MENUEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_MENUEVENT = v ))
+    (( LOGGING__sv_MENUEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_MENUEVENT 1 1
@@ -104,7 +104,7 @@ functions -M LOGGING__sget_MOUSEEVENT 0 0
 LOGGING__sset_MOUSEEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_MOUSEEVENT = v ))
+    (( LOGGING__sv_MOUSEEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_MOUSEEVENT 1 1
@@ -117,7 +117,7 @@ functions -M LOGGING__sget_KEYEVENT 0 0
 LOGGING__sset_KEYEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_KEYEVENT = v ))
+    (( LOGGING__sv_KEYEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_KEYEVENT 1 1
@@ -130,7 +130,7 @@ functions -M LOGGING__sget_ACTIONEVENT 0 0
 LOGGING__sset_ACTIONEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_ACTIONEVENT = v ))
+    (( LOGGING__sv_ACTIONEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_ACTIONEVENT 1 1
@@ -143,7 +143,7 @@ functions -M LOGGING__sget_ADJUSTMENTEVENT 0 0
 LOGGING__sset_ADJUSTMENTEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_ADJUSTMENTEVENT = v ))
+    (( LOGGING__sv_ADJUSTMENTEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_ADJUSTMENTEVENT 1 1
@@ -156,7 +156,7 @@ functions -M LOGGING__sget_COMPONENTEVENT 0 0
 LOGGING__sset_COMPONENTEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_COMPONENTEVENT = v ))
+    (( LOGGING__sv_COMPONENTEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_COMPONENTEVENT 1 1
@@ -169,7 +169,7 @@ functions -M LOGGING__sget_CONTAINEREVENT 0 0
 LOGGING__sset_CONTAINEREVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_CONTAINEREVENT = v ))
+    (( LOGGING__sv_CONTAINEREVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_CONTAINEREVENT 1 1
@@ -182,7 +182,7 @@ functions -M LOGGING__sget_FOCUSEVENT 0 0
 LOGGING__sset_FOCUSEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_FOCUSEVENT = v ))
+    (( LOGGING__sv_FOCUSEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_FOCUSEVENT 1 1
@@ -195,7 +195,7 @@ functions -M LOGGING__sget_HIERARCHYEVENT 0 0
 LOGGING__sset_HIERARCHYEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_HIERARCHYEVENT = v ))
+    (( LOGGING__sv_HIERARCHYEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_HIERARCHYEVENT 1 1
@@ -208,7 +208,7 @@ functions -M LOGGING__sget_INPUTEVENT 0 0
 LOGGING__sset_INPUTEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_INPUTEVENT = v ))
+    (( LOGGING__sv_INPUTEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_INPUTEVENT 1 1
@@ -221,7 +221,7 @@ functions -M LOGGING__sget_INVOCATIONEVENT 0 0
 LOGGING__sset_INVOCATIONEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_INVOCATIONEVENT = v ))
+    (( LOGGING__sv_INVOCATIONEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_INVOCATIONEVENT 1 1
@@ -234,7 +234,7 @@ functions -M LOGGING__sget_ITEMEVENT 0 0
 LOGGING__sset_ITEMEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_ITEMEVENT = v ))
+    (( LOGGING__sv_ITEMEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_ITEMEVENT 1 1
@@ -247,7 +247,7 @@ functions -M LOGGING__sget_PAINTEVENT 0 0
 LOGGING__sset_PAINTEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_PAINTEVENT = v ))
+    (( LOGGING__sv_PAINTEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_PAINTEVENT 1 1
@@ -260,7 +260,7 @@ functions -M LOGGING__sget_TEXTEVENT 0 0
 LOGGING__sset_TEXTEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_TEXTEVENT = v ))
+    (( LOGGING__sv_TEXTEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_TEXTEVENT 1 1
@@ -273,7 +273,7 @@ functions -M LOGGING__sget_WINDOWEVENT 0 0
 LOGGING__sset_WINDOWEVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LOGGING__clinit() ))
-    (( LOGGING__sv_WINDOWEVENT = v ))
+    (( LOGGING__sv_WINDOWEVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M LOGGING__sset_WINDOWEVENT 1 1
@@ -283,26 +283,26 @@ LOGGING__clinit() {
     fi
     (( LOGGING__sinit = 1 ))
     (( Object__clinit() ))
-    (( LOGGING__sv_logging = BasicArrayListD__new_0() ))
-    (( LOGGING__sv_GRAPHICSPAINT = LOGGING__new_1(jr_str(jr_lit(jls_4ba80c6d2c204c70))) ))
-    (( LOGGING__sv_GRAPHICSCREATION = LOGGING__new_1(jr_str(jr_lit(jls_aff97b3089c037ec))) ))
-    (( LOGGING__sv_GRAPHICSDELETION = LOGGING__new_1(jr_str(jr_lit(jls_e891c2cb98489816))) ))
-    (( LOGGING__sv_LOADINGERROR = LOGGING__new_1(jr_str(jr_lit(jls_24567674b93b26bf))) ))
-    (( LOGGING__sv_MENUEVENT = LOGGING__new_1(jr_str(jr_lit(jls_f46de245cab3e166))) ))
-    (( LOGGING__sv_MOUSEEVENT = LOGGING__new_1(jr_str(jr_lit(jls_481486b60a285c99))) ))
-    (( LOGGING__sv_KEYEVENT = LOGGING__new_1(jr_str(jr_lit(jls_df97b5b0f97bd545))) ))
-    (( LOGGING__sv_ACTIONEVENT = LOGGING__new_1(jr_str(jr_lit(jls_5644bf1433814a50))) ))
-    (( LOGGING__sv_ADJUSTMENTEVENT = LOGGING__new_1(jr_str(jr_lit(jls_c59fd6c00ccc93dc))) ))
-    (( LOGGING__sv_COMPONENTEVENT = LOGGING__new_1(jr_str(jr_lit(jls_6bafbccfe1d35336))) ))
-    (( LOGGING__sv_CONTAINEREVENT = LOGGING__new_1(jr_str(jr_lit(jls_654926ab01eff28b))) ))
-    (( LOGGING__sv_FOCUSEVENT = LOGGING__new_1(jr_str(jr_lit(jls_9511020c3b827cd0))) ))
-    (( LOGGING__sv_HIERARCHYEVENT = LOGGING__new_1(jr_str(jr_lit(jls_c752d22a6e92be60))) ))
-    (( LOGGING__sv_INPUTEVENT = LOGGING__new_1(jr_str(jr_lit(jls_2527e67f849d9f70))) ))
-    (( LOGGING__sv_INVOCATIONEVENT = LOGGING__new_1(jr_str(jr_lit(jls_6d7c51e74fd9b622))) ))
-    (( LOGGING__sv_ITEMEVENT = LOGGING__new_1(jr_str(jr_lit(jls_6080cfc68517e122))) ))
-    (( LOGGING__sv_PAINTEVENT = LOGGING__new_1(jr_str(jr_lit(jls_15552dbacb79171b))) ))
-    (( LOGGING__sv_TEXTEVENT = LOGGING__new_1(jr_str(jr_lit(jls_d1349669c7e37886))) ))
-    (( LOGGING__sv_WINDOWEVENT = LOGGING__new_1(jr_str(jr_lit(jls_f488503f6d39da44))) ))
+    (( LOGGING__sv_logging = jr_p0(BasicArrayListD__new_0()) ))
+    (( LOGGING__sv_GRAPHICSPAINT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_4ba80c6d2c204c70)))) ))
+    (( LOGGING__sv_GRAPHICSCREATION = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_aff97b3089c037ec)))) ))
+    (( LOGGING__sv_GRAPHICSDELETION = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_e891c2cb98489816)))) ))
+    (( LOGGING__sv_LOADINGERROR = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_24567674b93b26bf)))) ))
+    (( LOGGING__sv_MENUEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_f46de245cab3e166)))) ))
+    (( LOGGING__sv_MOUSEEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_481486b60a285c99)))) ))
+    (( LOGGING__sv_KEYEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_df97b5b0f97bd545)))) ))
+    (( LOGGING__sv_ACTIONEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_5644bf1433814a50)))) ))
+    (( LOGGING__sv_ADJUSTMENTEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_c59fd6c00ccc93dc)))) ))
+    (( LOGGING__sv_COMPONENTEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_6bafbccfe1d35336)))) ))
+    (( LOGGING__sv_CONTAINEREVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_654926ab01eff28b)))) ))
+    (( LOGGING__sv_FOCUSEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_9511020c3b827cd0)))) ))
+    (( LOGGING__sv_HIERARCHYEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_c752d22a6e92be60)))) ))
+    (( LOGGING__sv_INPUTEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_2527e67f849d9f70)))) ))
+    (( LOGGING__sv_INVOCATIONEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_6d7c51e74fd9b622)))) ))
+    (( LOGGING__sv_ITEMEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_6080cfc68517e122)))) ))
+    (( LOGGING__sv_PAINTEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_15552dbacb79171b)))) ))
+    (( LOGGING__sv_TEXTEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_d1349669c7e37886)))) ))
+    (( LOGGING__sv_WINDOWEVENT = jr_p0(LOGGING__new_1(jr_str(jr_lit(jls_f488503f6d39da44)))) ))
     (( 0 )); return
 }
 functions -M LOGGING__clinit 0 0

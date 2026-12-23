@@ -26,7 +26,7 @@ functions -M RemoteHighScoresData__sget_SINGLETON 0 0
 RemoteHighScoresData__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RemoteHighScoresData__clinit() ))
-    (( RemoteHighScoresData__sv_SINGLETON = v ))
+    (( RemoteHighScoresData__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RemoteHighScoresData__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ RemoteHighScoresData__clinit() {
     fi
     (( RemoteHighScoresData__sinit = 1 ))
     (( Object__clinit() ))
-    (( RemoteHighScoresData__sv_SINGLETON = RemoteHighScoresData__new_0() ))
+    (( RemoteHighScoresData__sv_SINGLETON = jr_p0(RemoteHighScoresData__new_0()) ))
     (( 0 )); return
 }
 functions -M RemoteHighScoresData__clinit 0 0

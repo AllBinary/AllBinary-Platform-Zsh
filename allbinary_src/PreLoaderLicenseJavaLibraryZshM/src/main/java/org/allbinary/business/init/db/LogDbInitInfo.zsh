@@ -25,7 +25,7 @@ functions -M LogDbInitInfo__sget_INITFILE 0 0
 LogDbInitInfo__sset_INITFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogDbInitInfo__clinit() ))
-    (( LogDbInitInfo__sv_INITFILE = v ))
+    (( LogDbInitInfo__sv_INITFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogDbInitInfo__sset_INITFILE 1 1
@@ -35,7 +35,7 @@ LogDbInitInfo__clinit() {
     fi
     (( LogDbInitInfo__sinit = 1 ))
     (( DbInitInfo__clinit() ))
-    (( LogDbInitInfo__sv_INITFILE = jr_str(jr_lit(jls_9a37b3bb6579bc52)) ))
+    (( LogDbInitInfo__sv_INITFILE = jr_p0(jr_str(jr_lit(jls_9a37b3bb6579bc52))) ))
     (( 0 )); return
 }
 functions -M LogDbInitInfo__clinit 0 0

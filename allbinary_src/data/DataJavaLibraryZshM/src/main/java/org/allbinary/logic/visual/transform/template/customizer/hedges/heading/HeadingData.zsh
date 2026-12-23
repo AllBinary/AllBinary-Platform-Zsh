@@ -25,7 +25,7 @@ functions -M HeadingData__sget_NAME 0 0
 HeadingData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HeadingData__clinit() ))
-    (( HeadingData__sv_NAME = v ))
+    (( HeadingData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M HeadingData__sset_NAME 1 1
@@ -35,7 +35,7 @@ HeadingData__clinit() {
     fi
     (( HeadingData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HeadingData__sv_NAME = jr_str(jr_lit(jls_c83a2d287301081b)) ))
+    (( HeadingData__sv_NAME = jr_p0(jr_str(jr_lit(jls_c83a2d287301081b))) ))
     (( 0 )); return
 }
 functions -M HeadingData__clinit 0 0

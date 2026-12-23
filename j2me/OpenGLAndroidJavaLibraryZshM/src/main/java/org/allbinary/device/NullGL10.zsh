@@ -25,7 +25,7 @@ functions -M NullGL10__sget_NULL_GL10 0 0
 NullGL10__sset_NULL_GL10() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullGL10__clinit() ))
-    (( NullGL10__sv_NULL_GL10 = v ))
+    (( NullGL10__sv_NULL_GL10 = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullGL10__sset_NULL_GL10 1 1
@@ -35,7 +35,7 @@ NullGL10__clinit() {
     fi
     (( NullGL10__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullGL10__sv_NULL_GL10 = NullGL10__new_0() ))
+    (( NullGL10__sv_NULL_GL10 = jr_p0(NullGL10__new_0()) ))
     (( 0 )); return
 }
 functions -M NullGL10__clinit 0 0

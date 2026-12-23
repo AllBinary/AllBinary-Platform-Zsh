@@ -26,7 +26,7 @@ functions -M SimpleFileUtil__sget_instance 0 0
 SimpleFileUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SimpleFileUtil__clinit() ))
-    (( SimpleFileUtil__sv_instance = v ))
+    (( SimpleFileUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SimpleFileUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ SimpleFileUtil__clinit() {
     fi
     (( SimpleFileUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( SimpleFileUtil__sv_instance = SimpleFileUtil__new_0() ))
+    (( SimpleFileUtil__sv_instance = jr_p0(SimpleFileUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M SimpleFileUtil__clinit 0 0
@@ -125,7 +125,7 @@ SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA() {
 functions -M SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA 4 4
 SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_max=${3/#$jMIN/$jMINX} p_byteArray1=${4/#$jMIN/$jMINX} p_includeReturnLine=${5/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_max=0 l_byteArray1=0 l_includeReturnLine=0 l_stringList=0 l_byteArray=0 l_outputStream2=0 l_e=0 l_size=0 l_index=0 l_startIndex=0 l_returnLine=0 l_s=0
+    local -i l_inputStream=0 l_max=0 l_byteArray1=0 l_includeReturnLine=0 l_stringList=0 l_byteArray=0 l_outputStream2=0 l_e=0 l_size=0 l_index=0 l_startIndex=0 l_returnLine=0 jrl_N72842=0 jrl_N72885=0 l_s=0
     (( l_inputStream = p_inputStream ))
     (( l_max = p_max ))
     (( l_byteArray1 = p_byteArray1 ))
@@ -181,11 +181,16 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
     (( l_index = 0 ))
     (( l_startIndex = 0 ))
     (( l_returnLine = 0 ))
+    (( jrl_N72842 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N72842) ))
         (( l_startIndex = l_index ))
+        (( jrl_N72885 = jr_rdepth() ))
         while (( (jt(jb((jt(jb((l_index < ji((l_size - 1))))) && jt(jb((jr_aget(l_byteArray, l_index) != jr_i8(10))))))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N72885) ))
             (( l_index = ji((l_index + 1)) ))
         done
+        (( jr_rpopTo(jrl_N72885) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,6 +213,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N72842) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -217,7 +223,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
 functions -M SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int 5 5
 SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
     local -i this=${1/#$jMIN/$jMINX} p_stringArray=${2/#$jMIN/$jMINX}
-    local -i l_stringArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N73687=0
+    local -i l_stringArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N73687=0 jrl_N73687=0
     (( l_stringArray = p_stringArray ))
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -229,7 +235,9 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73687 = 1 ))
+    (( jrl_N73687 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73687) ))
         if (( (!jfirst_N73687) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -242,6 +250,7 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73687) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

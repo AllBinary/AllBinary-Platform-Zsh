@@ -79,6 +79,12 @@ UnitWaypointBehavior__initFields() {
     (( 0 )); return
 }
 functions -M UnitWaypointBehavior__initFields 1 1
+UnitWaypointBehavior__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( UnitWaypointBehavior__oset_repeatedToLong(this, 0) ))
+    (( 0 )); return
+}
+functions -M UnitWaypointBehavior__odrop 1 1
 UnitWaypointBehavior__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_fakeWaypoint=${3/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_fakeWaypoint=0
@@ -411,7 +417,7 @@ UnitWaypointBehavior__m_needToMove_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jt(jm_isTrackingWaypoint_0(this)) || jt(jb((UnitWaypointBehavior__uget_sensorAction(this) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()))))))) || jt((jb((jt(jb((UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getCurrentTargetDistance_0(this) >= ji((UnitWaypointBehavior__uget_longWeaponRange(this) + jm_getHalfHeight_0(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this)))))))))))))) && (jexc == 0)) )); then
-        (( jm_setStartTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this)) ))
+        (( jr_opop(jr_opush(UnitWaypointBehavior__uget_repeatedToLong(this)) + jm_setStartTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -419,7 +425,7 @@ UnitWaypointBehavior__m_needToMove_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(UnitWaypointBehavior__uget_repeatedToLong(this)) + jm_isTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this)))) && (jexc == 0)) )); then
         (( l_message = jr_concat(jr_str(jr_lit(jls_0344e57d5b939c6c)), jm_getMovementLogicAsString_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

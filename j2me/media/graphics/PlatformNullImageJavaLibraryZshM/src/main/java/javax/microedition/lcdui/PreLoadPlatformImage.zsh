@@ -25,7 +25,7 @@ functions -M PreLoadPlatformImage__sget_instance 0 0
 PreLoadPlatformImage__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PreLoadPlatformImage__clinit() ))
-    (( PreLoadPlatformImage__sv_instance = v ))
+    (( PreLoadPlatformImage__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PreLoadPlatformImage__sset_instance 1 1
@@ -35,7 +35,7 @@ PreLoadPlatformImage__clinit() {
     fi
     (( PreLoadPlatformImage__sinit = 1 ))
     (( PlatformImage__clinit() ))
-    (( PreLoadPlatformImage__sv_instance = PreLoadPlatformImage__new_0() ))
+    (( PreLoadPlatformImage__sv_instance = jr_p0(PreLoadPlatformImage__new_0()) ))
     (( 0 )); return
 }
 functions -M PreLoadPlatformImage__clinit 0 0

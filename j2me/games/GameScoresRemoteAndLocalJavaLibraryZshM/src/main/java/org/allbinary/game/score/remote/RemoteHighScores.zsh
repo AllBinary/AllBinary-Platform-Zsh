@@ -26,7 +26,7 @@ functions -M RemoteHighScores__sget_hashTable 0 0
 RemoteHighScores__sset_hashTable() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RemoteHighScores__clinit() ))
-    (( RemoteHighScores__sv_hashTable = v ))
+    (( RemoteHighScores__sv_hashTable = jr_p0(v) ))
     (( v )); return
 }
 functions -M RemoteHighScores__sset_hashTable 1 1
@@ -36,7 +36,7 @@ RemoteHighScores__clinit() {
     fi
     (( RemoteHighScores__sinit = 1 ))
     (( HighScores__clinit() ))
-    (( RemoteHighScores__sv_hashTable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
+    (( RemoteHighScores__sv_hashTable = jr_p0(jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M RemoteHighScores__clinit 0 0
@@ -178,7 +178,7 @@ RemoteHighScores__m_addHighScore_1__pO__xHighScore() {
 functions -M RemoteHighScores__m_addHighScore_1__pO__xHighScore 2 2
 RemoteHighScores__m_update_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N73149=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0
+    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N73149=0 jrl_N73149=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0 jrl_N72895=0 lk_nextElement=0
     (( l_hashtable = p_hashtable ))
     (( jm_clear_0(jm_getList_0(this)) ))
     if (( (jexc != 0) )); then
@@ -195,7 +195,9 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
         fi
         (( l_index = 0 ))
         (( jfirst_N73149 = 1 ))
+        (( jrl_N73149 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73149) ))
             if (( (!jfirst_N73149) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -228,6 +230,7 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73149) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -245,8 +248,11 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
             (( 0 )); return
         fi
         (( l_nextElement = 0 ))
+        (( jrl_N72895 = jr_rdepth() ))
         while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-            (( l_nextElement = jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) ))
+            (( jr_rnext(jrl_N72895) ))
+            (( l_nextElement = jr_lkeep(jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration), jrl_N72895, jrl_N72895, l_nextElement, lk_nextElement) ))
+            (( lk_nextElement = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -255,6 +261,7 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72895) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

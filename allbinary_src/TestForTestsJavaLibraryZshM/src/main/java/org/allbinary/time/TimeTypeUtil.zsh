@@ -12,7 +12,7 @@ functions -M TimeTypeUtil__sget_instance 0 0
 TimeTypeUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeTypeUtil__clinit() ))
-    (( TimeTypeUtil__sv_instance = v ))
+    (( TimeTypeUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeTypeUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ TimeTypeUtil__clinit() {
     fi
     (( TimeTypeUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TimeTypeUtil__sv_instance = TimeTypeUtil__new_0() ))
+    (( TimeTypeUtil__sv_instance = jr_p0(TimeTypeUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TimeTypeUtil__clinit 0 0

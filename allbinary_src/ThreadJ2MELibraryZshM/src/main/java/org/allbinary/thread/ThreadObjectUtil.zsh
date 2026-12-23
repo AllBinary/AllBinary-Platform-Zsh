@@ -12,7 +12,7 @@ functions -M ThreadObjectUtil__sget_instance 0 0
 ThreadObjectUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThreadObjectUtil__clinit() ))
-    (( ThreadObjectUtil__sv_instance = v ))
+    (( ThreadObjectUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThreadObjectUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ ThreadObjectUtil__clinit() {
     fi
     (( ThreadObjectUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThreadObjectUtil__sv_instance = ThreadObjectUtil__new_0() ))
+    (( ThreadObjectUtil__sv_instance = jr_p0(ThreadObjectUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ThreadObjectUtil__clinit 0 0

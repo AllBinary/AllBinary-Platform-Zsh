@@ -26,7 +26,7 @@ functions -M DemoLimitedCommandTextItemArrayFactory__sget_instance 0 0
 DemoLimitedCommandTextItemArrayFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DemoLimitedCommandTextItemArrayFactory__clinit() ))
-    (( DemoLimitedCommandTextItemArrayFactory__sv_instance = v ))
+    (( DemoLimitedCommandTextItemArrayFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DemoLimitedCommandTextItemArrayFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ DemoLimitedCommandTextItemArrayFactory__clinit() {
     fi
     (( DemoLimitedCommandTextItemArrayFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DemoLimitedCommandTextItemArrayFactory__sv_instance = DemoLimitedCommandTextItemArrayFactory__new_0() ))
+    (( DemoLimitedCommandTextItemArrayFactory__sv_instance = jr_p0(DemoLimitedCommandTextItemArrayFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DemoLimitedCommandTextItemArrayFactory__clinit 0 0

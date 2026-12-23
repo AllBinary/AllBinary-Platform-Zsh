@@ -26,7 +26,7 @@ functions -M OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES 0 0
 OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OnDemandResources__clinit() ))
-    (( OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = v ))
+    (( OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jr_p0(v) ))
     (( v )); return
 }
 functions -M OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES 1 1
@@ -36,7 +36,7 @@ OnDemandResources__clinit() {
     fi
     (( OnDemandResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = OnDemandResources__new_0() ))
+    (( OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jr_p0(OnDemandResources__new_0()) ))
     (( 0 )); return
 }
 functions -M OnDemandResources__clinit 0 0

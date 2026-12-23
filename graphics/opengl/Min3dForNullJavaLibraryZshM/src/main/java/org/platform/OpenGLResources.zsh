@@ -11,7 +11,7 @@ functions -M OpenGLResources__sget_instance 0 0
 OpenGLResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLResources__clinit() ))
-    (( OpenGLResources__sv_instance = v ))
+    (( OpenGLResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLResources__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLResources__clinit() {
     fi
     (( OpenGLResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLResources__sv_instance = OpenGLResources__new_0() ))
+    (( OpenGLResources__sv_instance = jr_p0(OpenGLResources__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLResources__clinit 0 0

@@ -26,7 +26,7 @@ functions -M HttpFileUploadUtil__sget_instance 0 0
 HttpFileUploadUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HttpFileUploadUtil__clinit() ))
-    (( HttpFileUploadUtil__sv_instance = v ))
+    (( HttpFileUploadUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HttpFileUploadUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ HttpFileUploadUtil__clinit() {
     fi
     (( HttpFileUploadUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( HttpFileUploadUtil__sv_instance = HttpFileUploadUtil__new_0() ))
+    (( HttpFileUploadUtil__sv_instance = jr_p0(HttpFileUploadUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M HttpFileUploadUtil__clinit 0 0

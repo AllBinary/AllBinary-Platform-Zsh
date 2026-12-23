@@ -142,12 +142,14 @@ BasicCrypt__m_decrypt_1__pA__xbyteA() {
 functions -M BasicCrypt__m_decrypt_1__pA__xbyteA 2 2
 BasicCrypt__m_mutilate_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_value=0 l_index=0 jfirst_N67850=0
+    local -i l_array=0 l_value=0 l_index=0 jfirst_N67850=0 jrl_N67850=0 lk_array=0
     (( l_array = p_array ))
     (( l_value = 0 ))
     (( l_index = 0 ))
     (( jfirst_N67850 = 1 ))
+    (( jrl_N67850 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67850) ))
         if (( (!jfirst_N67850) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,11 +161,13 @@ BasicCrypt__m_mutilate_1__pA__xbyteA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value) ))
+        (( l_array = jr_lkeep(jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value), jrl_N67850, jrl_N67850, l_array, lk_array) ))
+        (( lk_array = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67850) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

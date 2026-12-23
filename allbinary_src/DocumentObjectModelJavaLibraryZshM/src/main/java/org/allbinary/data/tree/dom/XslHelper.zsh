@@ -26,7 +26,7 @@ functions -M XslHelper__sget_instance 0 0
 XslHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( XslHelper__clinit() ))
-    (( XslHelper__sv_instance = v ))
+    (( XslHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M XslHelper__sset_instance 1 1
@@ -36,7 +36,7 @@ XslHelper__clinit() {
     fi
     (( XslHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( XslHelper__sv_instance = XslHelper__new_0() ))
+    (( XslHelper__sv_instance = jr_p0(XslHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M XslHelper__clinit 0 0
@@ -361,7 +361,7 @@ functions -M Processor__sget_QUIXSLT_FACTORY_PROPERTY 0 0
 Processor__sset_QUIXSLT_FACTORY_PROPERTY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_QUIXSLT_FACTORY_PROPERTY = v ))
+    (( Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_QUIXSLT_FACTORY_PROPERTY 1 1
@@ -374,7 +374,7 @@ functions -M Processor__sget_GAE 0 0
 Processor__sset_GAE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_GAE = v ))
+    (( Processor__sv_GAE = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_GAE 1 1
@@ -387,7 +387,7 @@ functions -M Processor__sget_JAXP 0 0
 Processor__sset_JAXP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_JAXP = v ))
+    (( Processor__sv_JAXP = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_JAXP 1 1
@@ -400,7 +400,7 @@ functions -M Processor__sget_JDK_XSLTC 0 0
 Processor__sset_JDK_XSLTC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_JDK_XSLTC = v ))
+    (( Processor__sv_JDK_XSLTC = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_JDK_XSLTC 1 1
@@ -413,7 +413,7 @@ functions -M Processor__sget_SAXON 0 0
 Processor__sset_SAXON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_SAXON = v ))
+    (( Processor__sv_SAXON = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_SAXON 1 1
@@ -426,7 +426,7 @@ functions -M Processor__sget_XALAN 0 0
 Processor__sset_XALAN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_XALAN = v ))
+    (( Processor__sv_XALAN = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_XALAN 1 1
@@ -439,7 +439,7 @@ functions -M Processor__sget_QUIXSLT 0 0
 Processor__sset_QUIXSLT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_QUIXSLT = v ))
+    (( Processor__sv_QUIXSLT = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_QUIXSLT 1 1
@@ -449,13 +449,13 @@ Processor__clinit() {
     fi
     (( Processor__sinit = 1 ))
     (( Object__clinit() ))
-    (( Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str(jr_lit(jls_176c4c69c40289aa)) ))
-    (( Processor__sv_GAE = Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_b274066182a3e418)), jr_str(jr_lit(jls_0220020c94875557))) ))
-    (( Processor__sv_JAXP = Processor__new_2(jr_str(jr_lit(jls_1aebdd1dfcccfc07)), jr_unsupported_0()) ))
-    (( Processor__sv_JDK_XSLTC = Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_908d1e7109e6a80f)), jr_str(jr_lit(jls_dec199e8979de457))) ))
-    (( Processor__sv_SAXON = Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_de4ec1f36bbac833)), jr_str(jr_lit(jls_9b23ec96c32063aa))) ))
-    (( Processor__sv_XALAN = Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_36223348070d4c13)), jr_str(jr_lit(jls_8f7e6c9094ce30ac))) ))
-    (( Processor__sv_QUIXSLT = Processor__new_2(jr_str(jr_lit(jls_0fc16a544f94881d)), jr_unsupported_0()) ))
+    (( Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_p0(jr_str(jr_lit(jls_176c4c69c40289aa))) ))
+    (( Processor__sv_GAE = jr_p0(Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_b274066182a3e418)), jr_str(jr_lit(jls_0220020c94875557)))) ))
+    (( Processor__sv_JAXP = jr_p0(Processor__new_2(jr_str(jr_lit(jls_1aebdd1dfcccfc07)), jr_unsupported_0())) ))
+    (( Processor__sv_JDK_XSLTC = jr_p0(Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_908d1e7109e6a80f)), jr_str(jr_lit(jls_dec199e8979de457)))) ))
+    (( Processor__sv_SAXON = jr_p0(Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_de4ec1f36bbac833)), jr_str(jr_lit(jls_9b23ec96c32063aa)))) ))
+    (( Processor__sv_XALAN = jr_p0(Processor__s_named_2__hSS__xString_String(jr_str(jr_lit(jls_36223348070d4c13)), jr_str(jr_lit(jls_8f7e6c9094ce30ac)))) ))
+    (( Processor__sv_QUIXSLT = jr_p0(Processor__new_2(jr_str(jr_lit(jls_0fc16a544f94881d)), jr_unsupported_0())) ))
     (( 0 )); return
 }
 functions -M Processor__clinit 0 0

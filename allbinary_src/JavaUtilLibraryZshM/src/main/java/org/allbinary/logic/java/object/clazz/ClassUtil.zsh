@@ -67,7 +67,7 @@ ClassUtil__s_viewAll_2__pOS__xAny_String() {
 functions -M ClassUtil__s_viewAll_2__pOS__xAny_String 2 2
 ClassUtil__s_viewAll_2__pOS__xClass_String() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67372=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67372=0 jrl_N67372=0
     (( ClassUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -122,7 +122,9 @@ ClassUtil__s_viewAll_2__pOS__xClass_String() {
         fi
         (( l_index = 0 ))
         (( jfirst_N67372 = 1 ))
+        (( jrl_N67372 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67372) ))
             if (( (!jfirst_N67372) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -143,6 +145,7 @@ ClassUtil__s_viewAll_2__pOS__xClass_String() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67372) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

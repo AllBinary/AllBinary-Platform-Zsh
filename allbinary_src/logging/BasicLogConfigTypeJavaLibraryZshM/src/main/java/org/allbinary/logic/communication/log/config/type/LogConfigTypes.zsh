@@ -25,7 +25,7 @@ functions -M LogConfigTypes__sget_LOGGING 0 0
 LogConfigTypes__sset_LOGGING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigTypes__clinit() ))
-    (( LogConfigTypes__sv_LOGGING = v ))
+    (( LogConfigTypes__sv_LOGGING = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigTypes__sset_LOGGING 1 1
@@ -35,7 +35,7 @@ LogConfigTypes__clinit() {
     fi
     (( LogConfigTypes__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0() ))
+    (( LogConfigTypes__sv_LOGGING = jr_p0(BasicArrayListD__new_0()) ))
     (( 0 )); return
 }
 functions -M LogConfigTypes__clinit 0 0

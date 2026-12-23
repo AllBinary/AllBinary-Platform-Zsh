@@ -181,11 +181,13 @@ TitleAnimation__m_getFrame_0() {
 functions -M TitleAnimation__m_getFrame_0 1 1
 TitleAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_frame=0 l_index=0 jfirst_N71600=0
+    local -i l_frame=0 l_index=0 jfirst_N71600=0 jrl_N71600=0
     (( l_frame = p_frame ))
     (( l_index = 0 ))
     (( jfirst_N71600 = 1 ))
+    (( jrl_N71600 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71600) ))
         if (( (!jfirst_N71600) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -198,6 +200,7 @@ TitleAnimation__m_setFrame_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71600) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -233,10 +236,12 @@ TitleAnimation__m_reset_0() {
 functions -M TitleAnimation__m_reset_0 1 1
 TitleAnimation__m_previousFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N72052=0
+    local -i l_index=0 jfirst_N72052=0 jrl_N72052=0
     (( l_index = 0 ))
     (( jfirst_N72052 = 1 ))
+    (( jrl_N72052 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72052) ))
         if (( (!jfirst_N72052) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -249,6 +254,7 @@ TitleAnimation__m_previousFrame_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72052) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -275,7 +281,7 @@ TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int() {
 functions -M TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int 5 5
 TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_ax=${3/#$jMIN/$jMINX} p_ay=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_ax=0 l_ay=0 l_x=0 l_deltaX=0 l_deltaY=0 l_index=0 jfirst_N72723=0
+    local -i l_graphics=0 l_ax=0 l_ay=0 l_x=0 l_deltaX=0 l_deltaY=0 l_index=0 jfirst_N72723=0 jrl_N72723=0
     (( l_graphics = p_graphics ))
     (( l_ax = p_ax ))
     (( l_ay = p_ay ))
@@ -290,7 +296,9 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_deltaY = 0 ))
     (( l_index = 0 ))
     (( jfirst_N72723 = 1 ))
+    (( jrl_N72723 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72723) ))
         if (( (!jfirst_N72723) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -319,6 +327,7 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72723) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

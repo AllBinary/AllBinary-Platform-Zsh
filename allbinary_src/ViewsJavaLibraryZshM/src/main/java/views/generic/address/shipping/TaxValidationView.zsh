@@ -56,7 +56,7 @@ TaxValidationView__new_1() {
 functions -M TaxValidationView__new_1 1 1
 TaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N73741=0 l_aStreetAddress=0
+    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N73741=0 jrl_N73741=0 l_aStreetAddress=0
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -74,7 +74,9 @@ TaxValidationView__m_isValid_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73741 = 1 ))
+    (( jrl_N73741 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73741) ))
         if (( (!jfirst_N73741) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -88,11 +90,12 @@ TaxValidationView__m_isValid_0() {
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0))) && (jexc == 0)) )); then
             (( TaxValidationView__uset_streetAddress(this, l_aStreetAddress) ))
-            (( Boolean__sget_TRUE() )); return
+            (( jr_rret(Boolean__sget_TRUE(), jrl_N73741) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73741) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

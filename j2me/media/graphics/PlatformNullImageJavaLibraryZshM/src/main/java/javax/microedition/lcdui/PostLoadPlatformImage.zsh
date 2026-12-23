@@ -25,7 +25,7 @@ functions -M PostLoadPlatformImage__sget_instance 0 0
 PostLoadPlatformImage__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PostLoadPlatformImage__clinit() ))
-    (( PostLoadPlatformImage__sv_instance = v ))
+    (( PostLoadPlatformImage__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PostLoadPlatformImage__sset_instance 1 1
@@ -35,7 +35,7 @@ PostLoadPlatformImage__clinit() {
     fi
     (( PostLoadPlatformImage__sinit = 1 ))
     (( PlatformImage__clinit() ))
-    (( PostLoadPlatformImage__sv_instance = PostLoadPlatformImage__new_0() ))
+    (( PostLoadPlatformImage__sv_instance = jr_p0(PostLoadPlatformImage__new_0()) ))
     (( 0 )); return
 }
 functions -M PostLoadPlatformImage__clinit 0 0

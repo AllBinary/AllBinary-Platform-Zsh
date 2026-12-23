@@ -65,7 +65,7 @@ EmulatorCustomRenderer__new_0() {
 functions -M EmulatorCustomRenderer__new_0 0 0
 EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_eglConfig=${3/#$jMIN/$jMINX}
-    local -i l_gl=0 l_eglConfig=0 l_initEmulatorFactory=0 l_WAIT_FOR_EMULATOR=0 l_e=0
+    local -i l_gl=0 l_eglConfig=0 l_initEmulatorFactory=0 l_WAIT_FOR_EMULATOR=0 jrl_N71405=0 l_e=0
     (( l_gl = p_gl ))
     (( l_eglConfig = p_eglConfig ))
     (( jm_putF_3__hSOS__xString_Any_String(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
@@ -79,7 +79,9 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     if (( (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) && (jexc == 0)) )); then
         while true; do
             (( l_WAIT_FOR_EMULATOR = jr_str(jr_lit(jls_278ed6056ee3897b)) ))
+            (( jrl_N71405 = jr_rdepth() ))
             while (( (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N71405) ))
                 (( PreLogUtil__s_put_3__hSOS__xString_Any_String(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -89,6 +91,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N71405) ))
             if (( (jexc != 0) )); then
                 break
             fi

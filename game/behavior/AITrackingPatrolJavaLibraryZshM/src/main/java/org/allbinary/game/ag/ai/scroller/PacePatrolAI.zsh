@@ -35,6 +35,12 @@ PacePatrolAI__initFields() {
     (( 0 )); return
 }
 functions -M PacePatrolAI__initFields 1 1
+PacePatrolAI__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PacePatrolAI__oset_trackingList(this, 0) ))
+    (( 0 )); return
+}
+functions -M PacePatrolAI__odrop 1 1
 PacePatrolAI__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0
@@ -50,7 +56,7 @@ PacePatrolAI__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PacePatrolAI__uset_trackingList(this, BasicArrayListD__new_0()) ))
+    (( PacePatrolAI__oset_trackingList(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +134,7 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
 functions -M PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_directionFactory=0 l_ownerLayerInterface=0 l_direction=0 l_lastTrackingEvent=0 l_lastTrackingLayerInterface=0 l_directionCompositeInterface=0 l_size=0 l_index=0 jfirst_N79612=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_absXDistance=0 l_absYDistance=0
+    local -i l_directionFactory=0 l_ownerLayerInterface=0 l_direction=0 l_lastTrackingEvent=0 l_lastTrackingLayerInterface=0 l_directionCompositeInterface=0 l_size=0 l_index=0 jfirst_N79615=0 jrl_N79615=0 lk_lastTrackingEvent=0 lk_lastTrackingLayerInterface=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_absXDistance=0 l_absYDistance=0 lk_directionCompositeInterface=0 lk_direction=0
     (( l_directionFactory = DirectionFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -144,25 +150,29 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
     (( l_lastTrackingEvent = 0 ))
     (( l_lastTrackingLayerInterface = 0 ))
     (( l_directionCompositeInterface = 0 ))
-    (( l_size = jm_size_0(PacePatrolAI__uget_trackingList(this)) ))
+    (( l_size = jr_opop(jr_opush(PacePatrolAI__uget_trackingList(this)) + jm_size_0(PacePatrolAI__uget_trackingList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79612 = 1 ))
+    (( jfirst_N79615 = 1 ))
+    (( jrl_N79615 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N79612) )); then
+        (( jr_rnext(jrl_N79615) ))
+        if (( (!jfirst_N79615) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79612 = 0 ))
+        (( jfirst_N79615 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_lastTrackingEvent = jm_get_1__hI__xint(PacePatrolAI__uget_trackingList(this), 0) ))
+        (( l_lastTrackingEvent = jr_lkeep(jr_opop(jr_opush(PacePatrolAI__uget_trackingList(this)) + jm_get_1__hI__xint(PacePatrolAI__uget_trackingList(this), 0)), jrl_N79615, jrl_N79615, l_lastTrackingEvent, lk_lastTrackingEvent) ))
+        (( lk_lastTrackingEvent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_lastTrackingLayerInterface = jm_getLayerInterface_0(l_lastTrackingEvent) ))
+        (( l_lastTrackingLayerInterface = jr_lkeep(jm_getLayerInterface_0(l_lastTrackingEvent), jrl_N79615, jrl_N79615, l_lastTrackingLayerInterface, lk_lastTrackingLayerInterface) ))
+        (( lk_lastTrackingLayerInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,19 +202,22 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
         fi
         if (( jt(jb((l_absYDistance <= 100))) )); then
             if (( (jt(jb((l_absXDistance < jidiv(PacePatrolAI__u_getFiringDistance_0(this), 2)))) && (jexc == 0)) )); then
-                (( l_directionCompositeInterface = jm_getOwnerLayerInterface_0(this) ))
+                (( l_directionCompositeInterface = jr_lkeep(jm_getOwnerLayerInterface_0(this), jrl_N79615, jrl_N79615, l_directionCompositeInterface, lk_directionCompositeInterface) ))
+                (( lk_directionCompositeInterface = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jb((jt(jb((l_xDistance < 0))) && jt(jb((jm_getDirection_0(l_directionCompositeInterface) == jgetf_RIGHT(l_directionFactory))))))) && (jexc == 0)) )); then
-                    (( l_direction = jgetf_RIGHT(l_directionFactory) ))
+                    (( l_direction = jr_lkeep(jgetf_RIGHT(l_directionFactory), jrl_N79615, jrl_N79615, l_direction, lk_direction) ))
+                    (( lk_direction = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 elif (( (jt(jb((jt(jb((l_xDistance > 0))) && jt(jb((jm_getDirection_0(l_directionCompositeInterface) == jgetf_LEFT(l_directionFactory))))))) && (jexc == 0)) )); then
-                    (( l_direction = jgetf_LEFT(l_directionFactory) ))
+                    (( l_direction = jr_lkeep(jgetf_LEFT(l_directionFactory), jrl_N79615, jrl_N79615, l_direction, lk_direction) ))
+                    (( lk_direction = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -216,6 +229,7 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N79615) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -243,11 +257,11 @@ PacePatrolAI__m_onMovement_1__pO__xTrackingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_trackingEvent=${2/#$jMIN/$jMINX}
     local -i l_trackingEvent=0
     (( l_trackingEvent = p_trackingEvent ))
-    (( jm_clear_0(PacePatrolAI__uget_trackingList(this)) ))
+    (( jr_opop(jr_opush(PacePatrolAI__uget_trackingList(this)) + jm_clear_0(PacePatrolAI__uget_trackingList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(PacePatrolAI__uget_trackingList(this), l_trackingEvent) ))
+    (( jr_opop(jr_opush(PacePatrolAI__uget_trackingList(this)) + jm_add_1__hO__xAny(PacePatrolAI__uget_trackingList(this), l_trackingEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

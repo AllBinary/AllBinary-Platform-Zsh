@@ -26,7 +26,7 @@ functions -M AbeHttpRequestInfoData__sget_instance 0 0
 AbeHttpRequestInfoData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbeHttpRequestInfoData__clinit() ))
-    (( AbeHttpRequestInfoData__sv_instance = v ))
+    (( AbeHttpRequestInfoData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbeHttpRequestInfoData__sset_instance 1 1
@@ -36,7 +36,7 @@ AbeHttpRequestInfoData__clinit() {
     fi
     (( AbeHttpRequestInfoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbeHttpRequestInfoData__sv_instance = AbeHttpRequestInfoData__new_0() ))
+    (( AbeHttpRequestInfoData__sv_instance = jr_p0(AbeHttpRequestInfoData__new_0()) ))
     (( 0 )); return
 }
 functions -M AbeHttpRequestInfoData__clinit 0 0

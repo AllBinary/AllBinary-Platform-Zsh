@@ -41,7 +41,7 @@ UserEmailEventsConfigurationView__initFields() {
 functions -M UserEmailEventsConfigurationView__initFields 1 1
 UserEmailEventsConfigurationView__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_childNodeList=0 l_emailEventConfigurationNodeVector=0 l_size=0 l_index=0 jfirst_N71051=0 l_userEmailConfigurationNode=0 l_userEmailEventConfigurationView=0
+    local -i l_node=0 l_childNodeList=0 l_emailEventConfigurationNodeVector=0 l_size=0 l_index=0 jfirst_N71051=0 jrl_N71051=0 l_userEmailConfigurationNode=0 l_userEmailEventConfigurationView=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -66,7 +66,9 @@ UserEmailEventsConfigurationView__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71051 = 1 ))
+    (( jrl_N71051 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71051) ))
         if (( (!jfirst_N71051) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -87,6 +89,7 @@ UserEmailEventsConfigurationView__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71051) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +141,7 @@ UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0()
 functions -M UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0 1 1
 UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_userEmailConfigurationMapping=0 l_node=0 l_emailEventHashMap=0 l_set=0 l_eventNameArray=0 l_size=0 l_index=0 jfirst_N72025=0 l_eventName=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventConfigurationView=0
+    local -i l_document=0 l_userEmailConfigurationMapping=0 l_node=0 l_emailEventHashMap=0 l_set=0 l_eventNameArray=0 l_size=0 l_index=0 jfirst_N72025=0 jrl_N72025=0 l_eventName=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventConfigurationView=0
     (( l_document = p_document ))
     (( l_userEmailConfigurationMapping = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -174,7 +177,9 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72025 = 1 ))
+    (( jrl_N72025 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72025) ))
         if (( (!jfirst_N72025) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -199,6 +204,7 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72025) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

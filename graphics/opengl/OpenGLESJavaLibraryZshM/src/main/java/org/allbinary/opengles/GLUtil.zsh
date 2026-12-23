@@ -26,7 +26,7 @@ functions -M GLUtil__sget_instance 0 0
 GLUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GLUtil__clinit() ))
-    (( GLUtil__sv_instance = v ))
+    (( GLUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GLUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GLUtil__clinit() {
     fi
     (( GLUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GLUtil__sv_instance = GLUtil__new_0() ))
+    (( GLUtil__sv_instance = jr_p0(GLUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GLUtil__clinit 0 0
@@ -162,7 +162,7 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD() {
 functions -M GLUtil__m_makeFloatBuffer4_4__pDDDD 5 5
 GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     local -i this=${1/#$jMIN/$jMINX} p_byteBuffer=${2/#$jMIN/$jMINX}
-    local -i l_byteBuffer=0 l_b=0 l_buffer=0 l_unsigned=0 l_v=0
+    local -i l_byteBuffer=0 l_b=0 l_buffer=0 l_unsigned=0 l_v=0 jrl_N67252=0
     (( l_byteBuffer = p_byteBuffer ))
     (( l_b = ByteBuffer__s_allocateDirect_1__hI(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)))) ))
     if (( (jexc != 0) )); then
@@ -178,7 +178,9 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     fi
     (( l_unsigned = 0 ))
     (( l_v = 0 ))
+    (( jrl_N67252 = jr_rdepth() ))
     while (( (jt(jm_hasRemaining_0(l_byteBuffer)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N67252) ))
         (( l_unsigned = (((jm_get_0(l_byteBuffer)) & 255)) ))
         if (( (jexc != 0) )); then
             break
@@ -189,6 +191,7 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67252) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +214,7 @@ GLUtil__m_position_2__pOI__xBuffer_int() {
 functions -M GLUtil__m_position_2__pOI__xBuffer_int 3 3
 GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_uvs=${2/#$jMIN/$jMINX} p_angleDegrees=${3/#$jMIN/$jMINX} p_pivotU=${4/#$jMIN/$jMINX} p_pivotV=${5/#$jMIN/$jMINX}
-    local -i l_uvs=0 l_angleDegrees=0 l_pivotU=0 l_pivotV=0 l_angleRad=0 l_cosA=0 l_sinA=0 l_i=0 jfirst_N67877=0 l_u=0 l_v=0 l_du=0 l_dv=0 l_ru=0 l_rv=0
+    local -i l_uvs=0 l_angleDegrees=0 l_pivotU=0 l_pivotV=0 l_angleRad=0 l_cosA=0 l_sinA=0 l_i=0 jfirst_N67877=0 jrl_N67877=0 l_u=0 l_v=0 l_du=0 l_dv=0 l_ru=0 l_rv=0
     (( l_uvs = p_uvs ))
     (( l_angleDegrees = p_angleDegrees ))
     (( l_pivotU = p_pivotU ))
@@ -230,7 +233,9 @@ GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67877 = 1 ))
+    (( jrl_N67877 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67877) ))
         if (( (!jfirst_N67877) )); then
             (( l_i = ji((l_i + 2)) ))
         fi
@@ -259,6 +264,7 @@ GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67877) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

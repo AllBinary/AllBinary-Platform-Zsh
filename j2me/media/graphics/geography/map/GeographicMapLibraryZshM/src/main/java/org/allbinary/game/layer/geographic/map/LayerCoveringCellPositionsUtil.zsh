@@ -26,7 +26,7 @@ functions -M LayerCoveringCellPositionsUtil__sget_instance 0 0
 LayerCoveringCellPositionsUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerCoveringCellPositionsUtil__clinit() ))
-    (( LayerCoveringCellPositionsUtil__sv_instance = v ))
+    (( LayerCoveringCellPositionsUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerCoveringCellPositionsUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ LayerCoveringCellPositionsUtil__clinit() {
     fi
     (( LayerCoveringCellPositionsUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LayerCoveringCellPositionsUtil__sv_instance = LayerCoveringCellPositionsUtil__new_0() ))
+    (( LayerCoveringCellPositionsUtil__sv_instance = jr_p0(LayerCoveringCellPositionsUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LayerCoveringCellPositionsUtil__clinit 0 0

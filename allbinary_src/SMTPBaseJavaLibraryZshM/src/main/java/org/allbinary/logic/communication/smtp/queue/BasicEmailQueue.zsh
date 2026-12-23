@@ -26,7 +26,7 @@ functions -M BasicEmailQueue__sget_instance 0 0
 BasicEmailQueue__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicEmailQueue__clinit() ))
-    (( BasicEmailQueue__sv_instance = v ))
+    (( BasicEmailQueue__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicEmailQueue__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M BasicEmailQueue__sget_basicEmailQueue 0 0
 BasicEmailQueue__sset_basicEmailQueue() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicEmailQueue__clinit() ))
-    (( BasicEmailQueue__sv_basicEmailQueue = v ))
+    (( BasicEmailQueue__sv_basicEmailQueue = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicEmailQueue__sset_basicEmailQueue 1 1
@@ -49,7 +49,7 @@ BasicEmailQueue__clinit() {
     fi
     (( BasicEmailQueue__sinit = 1 ))
     (( BasicQueue__clinit() ))
-    (( BasicEmailQueue__sv_instance = BasicEmailQueue__new_0() ))
+    (( BasicEmailQueue__sv_instance = jr_p0(BasicEmailQueue__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicEmailQueue__clinit 0 0
@@ -149,14 +149,16 @@ BasicEmailQueue__m_post_1__pO__xEmailInterface() {
 functions -M BasicEmailQueue__m_post_1__pO__xEmailInterface 2 2
 BasicEmailQueue__m_processAllUnsent_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N69280=0 l_emailInterface=0
+    local -i l_size=0 l_index=0 jfirst_N69280=0 jrl_N69280=0 l_emailInterface=0
     (( l_size = jm_size_0(BasicEmailQueue__uget_queueVector(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N69280 = 1 ))
+    (( jrl_N69280 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69280) ))
         if (( (!jfirst_N69280) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -181,6 +183,7 @@ BasicEmailQueue__m_processAllUnsent_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69280) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

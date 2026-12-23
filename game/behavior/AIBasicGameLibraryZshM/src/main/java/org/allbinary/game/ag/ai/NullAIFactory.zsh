@@ -25,7 +25,7 @@ functions -M NullAIFactory__sget_NULL_AI 0 0
 NullAIFactory__sset_NULL_AI() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAIFactory__clinit() ))
-    (( NullAIFactory__sv_NULL_AI = v ))
+    (( NullAIFactory__sv_NULL_AI = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAIFactory__sset_NULL_AI 1 1
@@ -35,7 +35,7 @@ NullAIFactory__clinit() {
     fi
     (( NullAIFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAIFactory__sv_NULL_AI = NullAI__new_0() ))
+    (( NullAIFactory__sv_NULL_AI = jr_p0(NullAI__new_0()) ))
     (( 0 )); return
 }
 functions -M NullAIFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M FontFamilyData__sget_instance 0 0
 FontFamilyData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FontFamilyData__clinit() ))
-    (( FontFamilyData__sv_instance = v ))
+    (( FontFamilyData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FontFamilyData__sset_instance 1 1
@@ -36,7 +36,7 @@ FontFamilyData__clinit() {
     fi
     (( FontFamilyData__sinit = 1 ))
     (( Object__clinit() ))
-    (( FontFamilyData__sv_instance = FontFamilyData__new_0() ))
+    (( FontFamilyData__sv_instance = jr_p0(FontFamilyData__new_0()) ))
     (( 0 )); return
 }
 functions -M FontFamilyData__clinit 0 0

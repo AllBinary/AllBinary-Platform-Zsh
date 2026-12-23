@@ -94,7 +94,7 @@ HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA() {
 functions -M HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA 2 2
 HighScoresHelper2__m_selectHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_highScores=0 l_index=0
+    local -i l_highScores=0 l_index=0 jrl_N67235=0 lk_highScores=0
     if (( (jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0))) && (jexc == 0)) )); then
         (( jm_setSelectedHighScores_1__hO__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -113,13 +113,17 @@ HighScoresHelper2__m_selectHighScores_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
+    (( jrl_N67235 = jr_rdepth() ))
     while (( (jt(jb((jt(jb((jm_getTotal_0(l_highScores) < 1))) && jt(jb((l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)))))))) && (jexc == 0)) )); do
-        (( l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this))) ))
+        (( jr_rnext(jrl_N67235) ))
+        (( l_highScores = jr_lkeep(jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this))), jrl_N67235, jrl_N67235, l_highScores, lk_highScores) ))
+        (( lk_highScores = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N67235) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

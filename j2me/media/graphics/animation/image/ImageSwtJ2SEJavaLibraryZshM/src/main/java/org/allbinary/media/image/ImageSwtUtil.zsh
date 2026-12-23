@@ -25,7 +25,7 @@ functions -M ImageSwtUtil__sget_instance 0 0
 ImageSwtUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageSwtUtil__clinit() ))
-    (( ImageSwtUtil__sv_instance = v ))
+    (( ImageSwtUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageSwtUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageSwtUtil__clinit() {
     fi
     (( ImageSwtUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageSwtUtil__sv_instance = ImageSwtUtil__new_0() ))
+    (( ImageSwtUtil__sv_instance = jr_p0(ImageSwtUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageSwtUtil__clinit 0 0

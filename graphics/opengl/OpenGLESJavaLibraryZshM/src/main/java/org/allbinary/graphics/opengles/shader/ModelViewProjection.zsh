@@ -25,7 +25,7 @@ functions -M ModelViewProjection__sget_instance 0 0
 ModelViewProjection__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ModelViewProjection__clinit() ))
-    (( ModelViewProjection__sv_instance = v ))
+    (( ModelViewProjection__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ModelViewProjection__sset_instance 1 1
@@ -35,7 +35,7 @@ ModelViewProjection__clinit() {
     fi
     (( ModelViewProjection__sinit = 1 ))
     (( Object__clinit() ))
-    (( ModelViewProjection__sv_instance = ModelViewProjection__new_0() ))
+    (( ModelViewProjection__sv_instance = jr_p0(ModelViewProjection__new_0()) ))
     (( 0 )); return
 }
 functions -M ModelViewProjection__clinit 0 0

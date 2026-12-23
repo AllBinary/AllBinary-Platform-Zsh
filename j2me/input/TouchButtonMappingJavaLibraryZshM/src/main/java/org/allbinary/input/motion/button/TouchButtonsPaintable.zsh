@@ -70,7 +70,7 @@ TouchButtonsPaintable__new_1() {
 functions -M TouchButtonsPaintable__new_1 1 1
 TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_list=0 l_touchButton=0 l_index=0 jfirst_N69031=0 jfirst_N69225=0
+    local -i l_graphics=0 l_list=0 l_touchButton=0 l_index=0 jfirst_N69031=0 jrl_N69031=0 lk_touchButton=0 jfirst_N69225=0 jrl_N69225=0
     (( l_graphics = p_graphics ))
     (( l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this)) ))
     if (( (jexc != 0) )); then
@@ -83,12 +83,15 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
     (( l_touchButton = 0 ))
     (( l_index = jm_size_0(l_list) ))
     (( jfirst_N69031 = 1 ))
+    (( jrl_N69031 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69031) ))
         (( jfirst_N69031 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_touchButton = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N69031, jrl_N69031, l_touchButton, lk_touchButton) ))
+        (( lk_touchButton = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -97,17 +100,21 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69031) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jm_size_0(l_list) ))
     (( jfirst_N69225 = 1 ))
+    (( jrl_N69225 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69225) ))
         (( jfirst_N69225 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_touchButton = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N69225, jrl_N69225, l_touchButton, lk_touchButton) ))
+        (( lk_touchButton = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,6 +123,7 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69225) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

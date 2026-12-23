@@ -26,7 +26,7 @@ functions -M AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR 
 AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryOrientationSensor__clinit() ))
-    (( AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = v ))
+    (( AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR 1 1
@@ -36,7 +36,7 @@ AllBinaryOrientationSensor__clinit() {
     fi
     (( AllBinaryOrientationSensor__sinit = 1 ))
     (( AllBinarySensor__clinit() ))
-    (( AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = AllBinaryOrientationSensor__new_0() ))
+    (( AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = jr_p0(AllBinaryOrientationSensor__new_0()) ))
     (( 0 )); return
 }
 functions -M AllBinaryOrientationSensor__clinit 0 0

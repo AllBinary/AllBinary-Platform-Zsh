@@ -106,7 +106,7 @@ LicenseServerInitFileUtil__m_init_0() {
 functions -M LicenseServerInitFileUtil__m_init_0 1 1
 LicenseServerInitFileUtil__m_write_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_fileOutputStream=0 l_resourceUtil=0 l_filePath=0 l_inputStream=0 l_fileStreamFactory=0 l_b=0 l_index=0 l_e=0 jsave_N72539=0
+    local -i l_fileOutputStream=0 l_resourceUtil=0 l_filePath=0 l_inputStream=0 l_fileStreamFactory=0 l_b=0 l_index=0 jrl_N73050=0 l_e=0 jsave_N72539=0
     (( l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this) ))
     while true; do
         (( l_resourceUtil = ResourceUtil__s_getInstance_0() ))
@@ -135,7 +135,9 @@ LicenseServerInitFileUtil__m_write_0() {
         fi
         (( l_b = 0 ))
         (( l_index = 0 ))
+        (( jrl_N73050 = jr_rdepth() ))
         while (( jt(1) )); do
+            (( jr_rnext(jrl_N73050) ))
             (( l_b = jr_keep(jm_read_0(l_inputStream), l_b) ))
             if (( (jexc != 0) )); then
                 break
@@ -149,6 +151,7 @@ LicenseServerInitFileUtil__m_write_0() {
             fi
             (( l_index = ji((l_index + 1)) ))
         done
+        (( jr_rpopTo(jrl_N73050) ))
         if (( (jexc != 0) )); then
             break
         fi

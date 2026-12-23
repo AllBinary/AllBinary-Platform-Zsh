@@ -81,7 +81,7 @@ StringMaker__m_appendchar_1__pC() {
 functions -M StringMaker__m_appendchar_1__pC 2 2
 StringMaker__m_appendCharArray_3__pAII__xcharA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_charArray=${2/#$jMIN/$jMINX} p_start=${3/#$jMIN/$jMINX} p_end=${4/#$jMIN/$jMINX}
-    local -i l_charArray=0 l_start=0 l_end=0 l_index=0 jfirst_N67417=0
+    local -i l_charArray=0 l_start=0 l_end=0 l_index=0 jfirst_N67417=0 jrl_N67417=0
     (( l_charArray = p_charArray ))
     (( l_start = p_start ))
     (( l_end = p_end ))
@@ -91,7 +91,9 @@ StringMaker__m_appendCharArray_3__pAII__xcharA_int_int() {
     fi
     (( l_index = l_start ))
     (( jfirst_N67417 = 1 ))
+    (( jrl_N67417 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67417) ))
         if (( (!jfirst_N67417) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -104,6 +106,7 @@ StringMaker__m_appendCharArray_3__pAII__xcharA_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67417) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

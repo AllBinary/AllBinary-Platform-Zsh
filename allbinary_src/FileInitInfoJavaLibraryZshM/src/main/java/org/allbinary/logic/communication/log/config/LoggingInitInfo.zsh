@@ -25,7 +25,7 @@ functions -M LoggingInitInfo__sget_INITFILENAME 0 0
 LoggingInitInfo__sset_INITFILENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LoggingInitInfo__clinit() ))
-    (( LoggingInitInfo__sv_INITFILENAME = v ))
+    (( LoggingInitInfo__sv_INITFILENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M LoggingInitInfo__sset_INITFILENAME 1 1
@@ -38,7 +38,7 @@ functions -M LoggingInitInfo__sget_PACKAGE 0 0
 LoggingInitInfo__sset_PACKAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LoggingInitInfo__clinit() ))
-    (( LoggingInitInfo__sv_PACKAGE = v ))
+    (( LoggingInitInfo__sv_PACKAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M LoggingInitInfo__sset_PACKAGE 1 1
@@ -51,7 +51,7 @@ functions -M LoggingInitInfo__sget_logConfigInfoList 0 0
 LoggingInitInfo__sset_logConfigInfoList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LoggingInitInfo__clinit() ))
-    (( LoggingInitInfo__sv_logConfigInfoList = v ))
+    (( LoggingInitInfo__sv_logConfigInfoList = jr_p0(v) ))
     (( v )); return
 }
 functions -M LoggingInitInfo__sset_logConfigInfoList 1 1
@@ -74,9 +74,9 @@ LoggingInitInfo__clinit() {
     fi
     (( LoggingInitInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( LoggingInitInfo__sv_INITFILENAME = jr_str(jr_lit(jls_cd9209f701d8b067)) ))
-    (( LoggingInitInfo__sv_PACKAGE = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()) ))
-    (( LoggingInitInfo__sv_logConfigInfoList = 0 ))
+    (( LoggingInitInfo__sv_INITFILENAME = jr_p0(jr_str(jr_lit(jls_cd9209f701d8b067))) ))
+    (( LoggingInitInfo__sv_PACKAGE = jr_p0(jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+    (( LoggingInitInfo__sv_logConfigInfoList = jr_p0(0) ))
     (( LoggingInitInfo__sv_hasRead = 0 ))
     (( 0 )); return
 }
@@ -152,7 +152,7 @@ LoggingInitInfo__s_write_0() {
 }
 functions -M LoggingInitInfo__s_write_0 0 0
 LoggingInitInfo__s_read_0() {
-    local -i l_document=0 l_logConfigsNodeList=0 l_logConfigsNode=0 l_logConfigNodeVector=0 l_size=0 l_i=0 jfirst_N73218=0 l_node=0 l_logConfigInfo=0 l_e=0
+    local -i l_document=0 l_logConfigsNodeList=0 l_logConfigsNode=0 l_logConfigNodeVector=0 l_size=0 l_i=0 jfirst_N73218=0 jrl_N73218=0 l_node=0 l_logConfigInfo=0 l_e=0
     (( LoggingInitInfo__clinit() ))
     while true; do
         (( l_document = LoggingInitInfo__s_getDoc_0() ))
@@ -181,7 +181,9 @@ LoggingInitInfo__s_read_0() {
         fi
         (( l_i = 0 ))
         (( jfirst_N73218 = 1 ))
+        (( jrl_N73218 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73218) ))
             if (( (!jfirst_N73218) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -202,6 +204,7 @@ LoggingInitInfo__s_read_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73218) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -283,7 +286,7 @@ LoggingInitInfo__s_get_0() {
 }
 functions -M LoggingInitInfo__s_get_0 0 0
 LoggingInitInfo__s_getTypeNameList_0() {
-    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74273=0 l_logConfigInfo=0 l_logTypeVector=0
+    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74273=0 jrl_N74273=0 l_logConfigInfo=0 l_logTypeVector=0
     (( LoggingInitInfo__clinit() ))
     (( LoggingInitInfo__s_updateIfNeeded_0() ))
     if (( (jexc != 0) )); then
@@ -299,7 +302,9 @@ LoggingInitInfo__s_getTypeNameList_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74273 = 1 ))
+    (( jrl_N74273 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74273) ))
         if (( (!jfirst_N74273) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -324,6 +329,7 @@ LoggingInitInfo__s_getTypeNameList_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74273) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -332,7 +338,7 @@ LoggingInitInfo__s_getTypeNameList_0() {
 }
 functions -M LoggingInitInfo__s_getTypeNameList_0 0 0
 LoggingInitInfo__s_getTypeList_0() {
-    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74765=0 l_logConfigInfo=0 l_logTypeVector=0
+    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74765=0 jrl_N74765=0 l_logConfigInfo=0 l_logTypeVector=0
     (( LoggingInitInfo__clinit() ))
     (( LoggingInitInfo__s_updateIfNeeded_0() ))
     if (( (jexc != 0) )); then
@@ -348,7 +354,9 @@ LoggingInitInfo__s_getTypeList_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74765 = 1 ))
+    (( jrl_N74765 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74765) ))
         if (( (!jfirst_N74765) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -373,6 +381,7 @@ LoggingInitInfo__s_getTypeList_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74765) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M PaintableToImageUtil__sget_instance 0 0
 PaintableToImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaintableToImageUtil__clinit() ))
-    (( PaintableToImageUtil__sv_instance = v ))
+    (( PaintableToImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaintableToImageUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ PaintableToImageUtil__clinit() {
     fi
     (( PaintableToImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaintableToImageUtil__sv_instance = PaintableToImageUtil__new_0() ))
+    (( PaintableToImageUtil__sv_instance = jr_p0(PaintableToImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PaintableToImageUtil__clinit 0 0

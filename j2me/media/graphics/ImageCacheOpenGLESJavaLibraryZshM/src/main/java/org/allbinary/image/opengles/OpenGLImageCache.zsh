@@ -55,6 +55,13 @@ OpenGLImageCache__initFields() {
     (( 0 )); return
 }
 functions -M OpenGLImageCache__initFields 1 1
+OpenGLImageCache__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( OpenGLImageCache__oset_lock(this, 0) ))
+    (( OpenGLImageCache__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M OpenGLImageCache__odrop 1 1
 OpenGLImageCache__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageCache__init_0(this) ))
@@ -86,16 +93,18 @@ OpenGLImageCache__m_addListener_1__pO__xAny() {
 functions -M OpenGLImageCache__m_addListener_1__pO__xAny 2 2
 OpenGLImageCache__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N77648=0 l_openGLESImage=0
+    local -i l_gl=0 l_index=0 jfirst_N77649=0 jrl_N77649=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     (( OpenGLImageCache__uset_gl(this, l_gl) ))
-    (( l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1)) ))
-    (( jfirst_N77648 = 1 ))
+    (( l_index = ji((jr_opop(jr_opush(OpenGLImageCache__uget_list(this)) + jm_size_0(OpenGLImageCache__uget_list(this))) - 1)) ))
+    (( jfirst_N77649 = 1 ))
+    (( jrl_N77649 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N77648) )); then
+        (( jr_rnext(jrl_N77649) ))
+        if (( (!jfirst_N77649) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77648 = 0 ))
+        (( jfirst_N77649 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -110,6 +119,7 @@ OpenGLImageCache__m_update_1__pO__xGL10() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N77649) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -118,7 +128,7 @@ OpenGLImageCache__m_update_1__pO__xGL10() {
 functions -M OpenGLImageCache__m_update_1__pO__xGL10 2 2
 OpenGLImageCache__m_createImage_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_caller=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_caller=0 l_width=0 l_height=0 l_textureSize=0 l_image2=0 l_image=0
+    local -i l_caller=0 l_width=0 l_height=0 l_textureSize=0 jrl_N78121=0 l_image2=0 l_image=0
     (( l_caller = p_caller ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -126,9 +136,12 @@ OpenGLImageCache__m_createImage_3__pSII() {
     if (( jt(jb((l_height > l_width))) )); then
         (( l_textureSize = l_height ))
     fi
+    (( jrl_N78121 = jr_rdepth() ))
     while (( jt(jb(((jirem(l_textureSize, 4)) != 0))) )); do
+        (( jr_rnext(jrl_N78121) ))
         (( l_textureSize = ji((l_textureSize + 1)) ))
     done
+    (( jr_rpopTo(jrl_N78121) ))
     (( l_width = l_textureSize ))
     (( l_height = l_textureSize ))
     (( l_image2 = jm_get_3__hSII__xString_int_int(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height) ))
@@ -140,7 +153,7 @@ OpenGLImageCache__m_createImage_3__pSII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jr_opop(jr_opush(OpenGLImageCache__uget_list(this)) + jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,7 +176,7 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jr_opop(jr_opush(OpenGLImageCache__uget_list(this)) + jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -183,7 +196,7 @@ OpenGLImageCache__m_init_1__pO__xImage() {
     local -i l_image=0 l_e=0
     (( l_image = p_image ))
     while true; do
-        if (( (jt(jm_contains_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image)) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(OpenGLImageCache__uget_list(this)) + jm_contains_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image))) && (jexc == 0)) )); then
             (( jthrow(RuntimeException__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -191,7 +204,7 @@ OpenGLImageCache__m_init_1__pO__xImage() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jr_opop(jr_opush(OpenGLImageCache__uget_list(this)) + jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image)) ))
         if (( (jexc != 0) )); then
             break
         fi

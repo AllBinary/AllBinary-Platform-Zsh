@@ -57,7 +57,7 @@ DemoCanvasBasicStartInputProcessor__new_2() {
 functions -M DemoCanvasBasicStartInputProcessor__new_2 2 2
 DemoCanvasBasicStartInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_gameKeyEvent=0 l_index=0 jfirst_N76865=0
+    local -i l_list=0 l_size=0 l_gameKeyEvent=0 l_index=0 jfirst_N76865=0 jrl_N76865=0 lk_gameKeyEvent=0
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -69,7 +69,9 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0() {
     (( l_gameKeyEvent = 0 ))
     (( l_index = 0 ))
     (( jfirst_N76865 = 1 ))
+    (( jrl_N76865 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76865) ))
         if (( (!jfirst_N76865) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -77,7 +79,8 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_gameKeyEvent = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N76865, jrl_N76865, l_gameKeyEvent, lk_gameKeyEvent) ))
+        (( lk_gameKeyEvent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -86,6 +89,7 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76865) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

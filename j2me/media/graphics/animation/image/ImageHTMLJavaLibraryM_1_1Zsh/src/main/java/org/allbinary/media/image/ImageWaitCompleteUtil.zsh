@@ -97,7 +97,7 @@ ImageWaitCompleteUtil__m_handleTimeout_1__pS() {
 functions -M ImageWaitCompleteUtil__m_handleTimeout_1__pS 2 2
 ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_timeDelayHelper=${4/#$jMIN/$jMINX}
-    local -i l_image=0 l_name=0 l_timeDelayHelper=0 l_playnImage=0 l_playnCoreImage=0
+    local -i l_image=0 l_name=0 l_timeDelayHelper=0 l_playnImage=0 l_playnCoreImage=0 jrl_N73473=0
     (( l_image = p_image ))
     (( l_name = p_name ))
     (( l_timeDelayHelper = p_timeDelayHelper ))
@@ -106,7 +106,9 @@ ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N73473 = jr_rdepth() ))
     while (( (jt(jb((jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jb((jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N73473) ))
         if (( (jt(jm_isTimeTNT_0(l_timeDelayHelper)) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_aa0d66a9c9ecbb82)), l_name))) ))
             if (( (jexc != 0) )); then
@@ -116,6 +118,7 @@ ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73473) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +135,7 @@ ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
 functions -M ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper 4 4
 ImageWaitCompleteUtil__m_waitForAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N74167=0
+    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N74167=0 jrl_N74167=0
     (( jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_allTimeDelayHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -155,7 +158,9 @@ ImageWaitCompleteUtil__m_waitForAll_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74167 = 1 ))
+    (( jrl_N74167 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74167) ))
         if (( (!jfirst_N74167) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -168,6 +173,7 @@ ImageWaitCompleteUtil__m_waitForAll_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74167) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

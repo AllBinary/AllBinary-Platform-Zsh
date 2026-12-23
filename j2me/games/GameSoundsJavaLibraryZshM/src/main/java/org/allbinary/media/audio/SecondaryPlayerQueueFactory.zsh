@@ -25,7 +25,7 @@ functions -M SecondaryPlayerQueueFactory__sget_SINGLETON 0 0
 SecondaryPlayerQueueFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SecondaryPlayerQueueFactory__clinit() ))
-    (( SecondaryPlayerQueueFactory__sv_SINGLETON = v ))
+    (( SecondaryPlayerQueueFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M SecondaryPlayerQueueFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ SecondaryPlayerQueueFactory__clinit() {
     fi
     (( SecondaryPlayerQueueFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SecondaryPlayerQueueFactory__sv_SINGLETON = PlayerQueue__new_1(4) ))
+    (( SecondaryPlayerQueueFactory__sv_SINGLETON = jr_p0(PlayerQueue__new_1(4)) ))
     (( 0 )); return
 }
 functions -M SecondaryPlayerQueueFactory__clinit 0 0

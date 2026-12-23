@@ -26,7 +26,7 @@ functions -M HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFacto
 HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HealPickedUpLayerInterfaceFactory__clinit() ))
-    (( HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v ))
+    (( HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface 1 1
@@ -36,7 +36,7 @@ HealPickedUpLayerInterfaceFactory__clinit() {
     fi
     (( HealPickedUpLayerInterfaceFactory__sinit = 1 ))
     (( PickedUpLayerInterfaceFactory__clinit() ))
-    (( HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY() ))
+    (( HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()) ))
     (( 0 )); return
 }
 functions -M HealPickedUpLayerInterfaceFactory__clinit 0 0
@@ -49,6 +49,12 @@ HealPickedUpLayerInterfaceFactory__initFields() {
     (( 0 )); return
 }
 functions -M HealPickedUpLayerInterfaceFactory__initFields 1 1
+HealPickedUpLayerInterfaceFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HealPickedUpLayerInterfaceFactory__oset_pool(this, 0) ))
+    (( 0 )); return
+}
+functions -M HealPickedUpLayerInterfaceFactory__odrop 1 1
 HealPickedUpLayerInterfaceFactory__s_init_0() {
     (( HealPickedUpLayerInterfaceFactory__clinit() ))
     (( HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0()) ))
@@ -95,7 +101,7 @@ HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
-    (( jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface) ))
+    (( jr_opop(jr_opush(HealPickedUpLayerInterfaceFactory__uget_pool(this)) + jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

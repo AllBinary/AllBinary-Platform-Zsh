@@ -80,7 +80,7 @@ ShippingMethods__m_get_0() {
 functions -M ShippingMethods__m_get_0 1 1
 ShippingMethods__m_getShippingInterface_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
-    local -i l_name=0 l_shipping=0 l_size=0 l_index=0 jfirst_N70534=0 l_error=0
+    local -i l_name=0 l_shipping=0 l_size=0 l_index=0 jfirst_N70534=0 jrl_N70534=0 lk_shipping=0 l_error=0
     (( l_name = p_name ))
     (( l_shipping = 0 ))
     (( l_size = jm_size_0(ShippingMethods__uget_shippingVector(this)) ))
@@ -89,7 +89,9 @@ ShippingMethods__m_getShippingInterface_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70534 = 1 ))
+    (( jrl_N70534 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70534) ))
         if (( (!jfirst_N70534) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -97,16 +99,18 @@ ShippingMethods__m_getShippingInterface_1__pS() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_shipping = jm_get_1__hI__xint(ShippingMethods__uget_shippingVector(this), l_index) ))
+        (( l_shipping = jr_lkeep(jm_get_1__hI__xint(ShippingMethods__uget_shippingVector(this), l_index), jrl_N70534, jrl_N70534, l_shipping, lk_shipping) ))
+        (( lk_shipping = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0))) && (jexc == 0)) )); then
-            (( l_shipping )); return
+            (( jr_rret(l_shipping, jrl_N70534) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70534) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

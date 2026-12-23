@@ -228,7 +228,7 @@ LogConfig__m_getDoc_0() {
 functions -M LogConfig__m_getDoc_0 1 1
 LogConfig__m_getTypeVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logKeyVector=0 l_document=0 l_logConfigTypesNodeList=0 l_logConfigTypesNode=0 l_logConfigTypeNodeVector=0 l_size=0 l_i=0 jfirst_N74693=0 l_node=0 l_logType=0
+    local -i l_logKeyVector=0 l_document=0 l_logConfigTypesNodeList=0 l_logConfigTypesNode=0 l_logConfigTypeNodeVector=0 l_size=0 l_i=0 jfirst_N74693=0 jrl_N74693=0 l_node=0 l_logType=0
     (( l_logKeyVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -255,7 +255,9 @@ LogConfig__m_getTypeVector_0() {
     fi
     (( l_i = 0 ))
     (( jfirst_N74693 = 1 ))
+    (( jrl_N74693 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74693) ))
         if (( (!jfirst_N74693) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -276,6 +278,7 @@ LogConfig__m_getTypeVector_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74693) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

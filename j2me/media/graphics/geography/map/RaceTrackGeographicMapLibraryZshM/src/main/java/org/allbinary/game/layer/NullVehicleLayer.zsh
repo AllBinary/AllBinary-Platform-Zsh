@@ -25,7 +25,7 @@ functions -M NullVehicleLayer__sget_NULL_VEHICLE_LAYER 0 0
 NullVehicleLayer__sset_NULL_VEHICLE_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullVehicleLayer__clinit() ))
-    (( NullVehicleLayer__sv_NULL_VEHICLE_LAYER = v ))
+    (( NullVehicleLayer__sv_NULL_VEHICLE_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullVehicleLayer__sset_NULL_VEHICLE_LAYER 1 1
@@ -35,7 +35,7 @@ NullVehicleLayer__clinit() {
     fi
     (( NullVehicleLayer__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullVehicleLayer__sv_NULL_VEHICLE_LAYER = NullVehicleLayer__new_0() ))
+    (( NullVehicleLayer__sv_NULL_VEHICLE_LAYER = jr_p0(NullVehicleLayer__new_0()) ))
     (( 0 )); return
 }
 functions -M NullVehicleLayer__clinit 0 0

@@ -26,7 +26,7 @@ functions -M ImageUtil__sget_instance 0 0
 ImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageUtil__clinit() ))
-    (( ImageUtil__sv_instance = v ))
+    (( ImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageUtil__clinit() {
     fi
     (( ImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageUtil__sv_instance = ImageUtil__new_0() ))
+    (( ImageUtil__sv_instance = jr_p0(ImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageUtil__clinit 0 0
@@ -126,7 +126,7 @@ ImageUtil__m_create_2__pII() {
 functions -M ImageUtil__m_create_2__pII 3 3
 ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90060=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90060=0 jrl_N90060=0 lk_bufferedImage=0 lk_imageData=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
@@ -142,7 +142,9 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
     (( l_imageData = 0 ))
     (( l_index = 0 ))
     (( jfirst_N90060 = 1 ))
+    (( jrl_N90060 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N90060) ))
         if (( (!jfirst_N90060) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -150,11 +152,13 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_bufferedImage = jr_aget(l_bufferedImageArray, l_index) ))
+        (( l_bufferedImage = jr_lkeep(jr_aget(l_bufferedImageArray, l_index), jrl_N90060, jrl_N90060, l_bufferedImage, lk_bufferedImage) ))
+        (( lk_bufferedImage = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageData = jm_getImageData_0(l_bufferedImage) ))
+        (( l_imageData = jr_lkeep(jm_getImageData_0(l_bufferedImage), jrl_N90060, jrl_N90060, l_imageData, lk_imageData) ))
+        (( lk_imageData = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -171,6 +175,7 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N90060) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,7 +185,7 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
 functions -M ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean 4 4
 ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90842=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90842=0 jrl_N90842=0 lk_bufferedImage=0 lk_imageData=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
@@ -196,7 +201,9 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
     (( l_imageData = 0 ))
     (( l_index = 0 ))
     (( jfirst_N90842 = 1 ))
+    (( jrl_N90842 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N90842) ))
         if (( (!jfirst_N90842) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -204,11 +211,13 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_bufferedImage = jr_aget(l_bufferedImageArray, l_index) ))
+        (( l_bufferedImage = jr_lkeep(jr_aget(l_bufferedImageArray, l_index), jrl_N90842, jrl_N90842, l_bufferedImage, lk_bufferedImage) ))
+        (( lk_bufferedImage = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageData = jm_getImageData_0(l_bufferedImage) ))
+        (( l_imageData = jr_lkeep(jm_getImageData_0(l_bufferedImage), jrl_N90842, jrl_N90842, l_imageData, lk_imageData) ))
+        (( lk_imageData = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -225,6 +234,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N90842) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -234,7 +244,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
 functions -M ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean 4 4
 ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_scale=${5/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N91540=0
+    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N91540=0 jrl_N91540=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -249,7 +259,9 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean()
     fi
     (( l_index = 0 ))
     (( jfirst_N91540 = 1 ))
+    (( jrl_N91540 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N91540) ))
         if (( (!jfirst_N91540) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -262,6 +274,7 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean()
             break
         fi
     done
+    (( jr_rpopTo(jrl_N91540) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

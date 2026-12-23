@@ -25,7 +25,7 @@ functions -M EchoResponseTypeThreeData__sget_NAME 0 0
 EchoResponseTypeThreeData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EchoResponseTypeThreeData__clinit() ))
-    (( EchoResponseTypeThreeData__sv_NAME = v ))
+    (( EchoResponseTypeThreeData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M EchoResponseTypeThreeData__sset_NAME 1 1
@@ -35,7 +35,7 @@ EchoResponseTypeThreeData__clinit() {
     fi
     (( EchoResponseTypeThreeData__sinit = 1 ))
     (( Object__clinit() ))
-    (( EchoResponseTypeThreeData__sv_NAME = jr_str(jr_lit(jls_a87c518d43dfefd2)) ))
+    (( EchoResponseTypeThreeData__sv_NAME = jr_p0(jr_str(jr_lit(jls_a87c518d43dfefd2))) ))
     (( 0 )); return
 }
 functions -M EchoResponseTypeThreeData__clinit 0 0

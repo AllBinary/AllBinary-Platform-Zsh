@@ -26,7 +26,7 @@ functions -M UserName__sget_instance 0 0
 UserName__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserName__clinit() ))
-    (( UserName__sv_instance = v ))
+    (( UserName__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserName__sset_instance 1 1
@@ -36,7 +36,7 @@ UserName__clinit() {
     fi
     (( UserName__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserName__sv_instance = UserName__new_0() ))
+    (( UserName__sv_instance = jr_p0(UserName__new_0()) ))
     (( 0 )); return
 }
 functions -M UserName__clinit 0 0

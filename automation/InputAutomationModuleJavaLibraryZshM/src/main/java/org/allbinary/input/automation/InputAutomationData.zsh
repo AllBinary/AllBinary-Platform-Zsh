@@ -25,7 +25,7 @@ functions -M InputAutomationData__sget_NAME 0 0
 InputAutomationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationData__clinit() ))
-    (( InputAutomationData__sv_NAME = v ))
+    (( InputAutomationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M InputAutomationData__sget_INSTALLATION 0 0
 InputAutomationData__sset_INSTALLATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationData__clinit() ))
-    (( InputAutomationData__sv_INSTALLATION = v ))
+    (( InputAutomationData__sv_INSTALLATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationData__sset_INSTALLATION 1 1
@@ -48,8 +48,8 @@ InputAutomationData__clinit() {
     fi
     (( InputAutomationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationData__sv_NAME = jr_str(jr_lit(jls_71fd257c38cf6923)) ))
-    (( InputAutomationData__sv_INSTALLATION = jr_str(jr_lit(jls_f101778bce5ac581)) ))
+    (( InputAutomationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_71fd257c38cf6923))) ))
+    (( InputAutomationData__sv_INSTALLATION = jr_p0(jr_str(jr_lit(jls_f101778bce5ac581))) ))
     (( 0 )); return
 }
 functions -M InputAutomationData__clinit 0 0

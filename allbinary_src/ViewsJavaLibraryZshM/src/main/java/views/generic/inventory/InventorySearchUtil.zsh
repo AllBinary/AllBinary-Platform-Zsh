@@ -26,7 +26,7 @@ functions -M InventorySearchUtil__sget_instance 0 0
 InventorySearchUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventorySearchUtil__clinit() ))
-    (( InventorySearchUtil__sv_instance = v ))
+    (( InventorySearchUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventorySearchUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ InventorySearchUtil__clinit() {
     fi
     (( InventorySearchUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( InventorySearchUtil__sv_instance = InventorySearchUtil__new_0() ))
+    (( InventorySearchUtil__sv_instance = jr_p0(InventorySearchUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M InventorySearchUtil__clinit 0 0
@@ -89,7 +89,7 @@ InventorySearchUtil__s_getInstance_0() {
 functions -M InventorySearchUtil__s_getInstance_0 0 0
 InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_searchRequest=${2/#$jMIN/$jMINX}
-    local -i l_searchRequest=0 l_inventoryEntityInterface=0 l_storeFrontInterface=0 l_inventorySearchUtil=0 l_column=0 l_subStoreVector=0 l_size=0 l_index=0 jfirst_N79263=0 l_subStore=0 l_substoreIdColumn=0
+    local -i l_searchRequest=0 l_inventoryEntityInterface=0 l_storeFrontInterface=0 l_inventorySearchUtil=0 l_column=0 l_subStoreVector=0 l_size=0 l_index=0 jfirst_N79263=0 jrl_N79263=0 l_subStore=0 l_substoreIdColumn=0
     (( l_searchRequest = p_searchRequest ))
     (( l_inventoryEntityInterface = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -125,7 +125,9 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79263 = 1 ))
+    (( jrl_N79263 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79263) ))
         if (( (!jfirst_N79263) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -146,6 +148,7 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79263) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -192,7 +195,7 @@ InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node() {
 functions -M InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node 3 3
 InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_searchRequest=${3/#$jMIN/$jMINX} p_column=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_searchRequest=0 l_column=0 l_inventoryEntityInterface=0 l_searchParams=0 l_startPage=0 l_endPage=0 l_pageLength=0 l_savedPagesInRange=0 l_columnValueHashMap=0 l_keyword=0 l_stringBuffer=0 l_MAXPAGES=0 l_productListingPages=0 l_documents=0 l_inventoryNodes=0 l_lastPage=0 l_numberOfResultsOnCurrentPage=0 l_numberOfResults=0 l_viewDocumentInterface=0 l_inventoryNode=0 l_currentPage=0 l_size=0 l_index=0 jfirst_N81971=0 l_product=0 l_itemInterface=0 l_keywords=0 l_itemNode=0 jfirst_N84372=0 l_tempDocument=0 l_pageIndex=0 jfirst_N84747=0 l_success=0 l_result=0 l_e=0
+    local -i l_abeClientInformation=0 l_searchRequest=0 l_column=0 l_inventoryEntityInterface=0 l_searchParams=0 l_startPage=0 l_endPage=0 l_pageLength=0 l_savedPagesInRange=0 l_columnValueHashMap=0 l_keyword=0 l_stringBuffer=0 l_MAXPAGES=0 l_productListingPages=0 l_documents=0 l_inventoryNodes=0 l_lastPage=0 l_numberOfResultsOnCurrentPage=0 l_numberOfResults=0 l_viewDocumentInterface=0 l_inventoryNode=0 l_currentPage=0 l_size=0 l_index=0 jfirst_N81971=0 jrl_N81971=0 l_product=0 l_itemInterface=0 l_keywords=0 l_itemNode=0 lk_viewDocumentInterface=0 lk_inventoryNode=0 jfirst_N84372=0 jrl_N84372=0 l_tempDocument=0 l_pageIndex=0 jfirst_N84747=0 jrl_N84747=0 l_success=0 l_result=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_searchRequest = p_searchRequest ))
     (( l_column = p_column ))
@@ -290,7 +293,9 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
             fi
             (( l_index = 0 ))
             (( jfirst_N81971 = 1 ))
+            (( jrl_N81971 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N81971) ))
                 if (( (!jfirst_N81971) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -349,11 +354,13 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
                                 break
                             fi
                             (( l_savedPagesInRange = ji((l_savedPagesInRange + 1)) ))
-                            (( l_viewDocumentInterface = jr_keep(TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest), l_viewDocumentInterface) ))
+                            (( l_viewDocumentInterface = jr_lkeep(jr_keep(TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest), l_viewDocumentInterface), jrl_N81971, jrl_N81971, l_viewDocumentInterface, lk_viewDocumentInterface) ))
+                            (( lk_viewDocumentInterface = jr_lktag ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( l_inventoryNode = jr_keep(jm_createElement_1__hS(jm_getDoc_0(l_viewDocumentInterface), InventoryData__sget_INVENTORY()), l_inventoryNode) ))
+                            (( l_inventoryNode = jr_lkeep(jr_keep(jm_createElement_1__hS(jm_getDoc_0(l_viewDocumentInterface), InventoryData__sget_INVENTORY()), l_inventoryNode), jrl_N81971, jrl_N81971, l_inventoryNode, lk_inventoryNode) ))
+                            (( lk_inventoryNode = jr_lktag ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
@@ -385,6 +392,7 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N81971) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -411,7 +419,9 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
             fi
             (( l_index = l_startPage ))
             (( jfirst_N84372 = 1 ))
+            (( jrl_N84372 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N84372) ))
                 if (( (!jfirst_N84372) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -434,7 +444,9 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
                     fi
                     (( l_pageIndex = 0 ))
                     (( jfirst_N84747 = 1 ))
+                    (( jrl_N84747 = jr_rdepth() ))
                     while true; do
+                        (( jr_rnext(jrl_N84747) ))
                         if (( (!jfirst_N84747) )); then
                             (( l_pageIndex = ji((l_pageIndex + 1)) ))
                         fi
@@ -470,6 +482,7 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
                             fi
                         fi
                     done
+                    (( jr_rpopTo(jrl_N84747) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -483,6 +496,7 @@ InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequ
                     fi
                 fi
             done
+            (( jr_rpopTo(jrl_N84372) ))
             if (( (jexc != 0) )); then
                 break
             fi

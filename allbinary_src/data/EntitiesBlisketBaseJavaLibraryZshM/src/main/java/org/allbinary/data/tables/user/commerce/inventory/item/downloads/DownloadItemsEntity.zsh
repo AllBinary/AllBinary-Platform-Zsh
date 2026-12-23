@@ -155,7 +155,7 @@ DownloadItemsEntity__m_update_1__pO__xHashMap() {
 functions -M DownloadItemsEntity__m_update_1__pO__xHashMap 2 2
 DownloadItemsEntity__m_getForItem_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_returnVector=0 l_keysAndValues=0 l_vector=0 l_size=0 l_index=0 jfirst_N74831=0 l_hashMap=0
+    local -i l_id=0 l_returnVector=0 l_keysAndValues=0 l_vector=0 l_size=0 l_index=0 jfirst_N74831=0 jrl_N74831=0 l_hashMap=0
     (( l_id = p_id ))
     (( l_returnVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -179,7 +179,9 @@ DownloadItemsEntity__m_getForItem_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74831 = 1 ))
+    (( jrl_N74831 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74831) ))
         if (( (!jfirst_N74831) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -196,6 +198,7 @@ DownloadItemsEntity__m_getForItem_1__pS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74831) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -213,7 +216,7 @@ DownloadItemsEntity__m_getForItem_1__pS() {
 functions -M DownloadItemsEntity__m_getForItem_1__pS 2 2
 DownloadItemsEntity__m_getForItem_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX} p_downloadItemId=${3/#$jMIN/$jMINX}
-    local -i l_id=0 l_downloadItemId=0 l_returnVector=0 l_keysAndValues=0 l_vector=0 l_size=0 l_index=0 jfirst_N75577=0 l_hashMap=0
+    local -i l_id=0 l_downloadItemId=0 l_returnVector=0 l_keysAndValues=0 l_vector=0 l_size=0 l_index=0 jfirst_N75577=0 jrl_N75577=0 l_hashMap=0
     (( l_id = p_id ))
     (( l_downloadItemId = p_downloadItemId ))
     (( l_returnVector = BasicArrayListD__new_0() ))
@@ -242,7 +245,9 @@ DownloadItemsEntity__m_getForItem_2__pSS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75577 = 1 ))
+    (( jrl_N75577 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75577) ))
         if (( (!jfirst_N75577) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -259,6 +264,7 @@ DownloadItemsEntity__m_getForItem_2__pSS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75577) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

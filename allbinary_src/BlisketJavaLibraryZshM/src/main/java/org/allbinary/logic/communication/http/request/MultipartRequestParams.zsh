@@ -103,7 +103,7 @@ MultipartRequestParams__m_setSpecial_0() {
 functions -M MultipartRequestParams__m_setSpecial_0 1 1
 MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
-    local -i l_request=0 l_specialRequest=0 l_multipartRequestList=0 l_fileItemArray=0 l_size=0 l_index=0 jfirst_N79360=0 l_fileItem=0 l_name=0 l_e=0
+    local -i l_request=0 l_specialRequest=0 l_multipartRequestList=0 l_fileItemArray=0 l_size=0 l_index=0 jfirst_N79360=0 jrl_N79360=0 l_fileItem=0 l_name=0 l_e=0
     (( l_request = p_request ))
     while true; do
         (( l_specialRequest = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
@@ -133,7 +133,9 @@ MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest() {
             fi
             (( l_index = 0 ))
             (( jfirst_N79360 = 1 ))
+            (( jrl_N79360 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N79360) ))
                 if (( (!jfirst_N79360) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -163,6 +165,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest() {
                     fi
                 fi
             done
+            (( jr_rpopTo(jrl_N79360) ))
             if (( (jexc != 0) )); then
                 break
             fi

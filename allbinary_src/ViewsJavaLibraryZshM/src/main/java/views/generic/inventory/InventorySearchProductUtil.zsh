@@ -26,7 +26,7 @@ functions -M InventorySearchProductUtil__sget_instance 0 0
 InventorySearchProductUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventorySearchProductUtil__clinit() ))
-    (( InventorySearchProductUtil__sv_instance = v ))
+    (( InventorySearchProductUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventorySearchProductUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ InventorySearchProductUtil__clinit() {
     fi
     (( InventorySearchProductUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( InventorySearchProductUtil__sv_instance = InventorySearchProductUtil__new_0() ))
+    (( InventorySearchProductUtil__sv_instance = jr_p0(InventorySearchProductUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M InventorySearchProductUtil__clinit 0 0

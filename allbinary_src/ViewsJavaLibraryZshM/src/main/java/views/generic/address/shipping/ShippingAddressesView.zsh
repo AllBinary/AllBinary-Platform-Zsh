@@ -75,7 +75,7 @@ ShippingAddressesView__m_getRequest_0() {
 functions -M ShippingAddressesView__m_getRequest_0 1 1
 ShippingAddressesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_billingAddressesNode=0 l_size=0 l_index=0 jfirst_N72537=0 l_streetAddress=0 l_e=0
+    local -i l_document=0 l_billingAddressesNode=0 l_size=0 l_index=0 jfirst_N72537=0 jrl_N72537=0 l_streetAddress=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_billingAddressesNode = jm_createElement_1__hS(l_document, ShippingAddressData__sget_MULTIPLE()) ))
@@ -88,7 +88,9 @@ ShippingAddressesView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72537 = 1 ))
+        (( jrl_N72537 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72537) ))
             if (( (!jfirst_N72537) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -105,6 +107,7 @@ ShippingAddressesView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72537) ))
         if (( (jexc != 0) )); then
             break
         fi

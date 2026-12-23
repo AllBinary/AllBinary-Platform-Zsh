@@ -45,7 +45,7 @@ GenericInputAutomationWorker__initFields() {
 functions -M GenericInputAutomationWorker__initFields 1 1
 GenericInputAutomationWorker__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationActionInterface=${2/#$jMIN/$jMINX} p_genericProfile=${3/#$jMIN/$jMINX} p_motionRectangleConstraintsInterface=${4/#$jMIN/$jMINX} p_imageComparatorConstraintsInterface=${5/#$jMIN/$jMINX}
-    local -i l_inputAutomationActionInterface=0 l_genericProfile=0 l_motionRectangleConstraintsInterface=0 l_imageComparatorConstraintsInterface=0 l_vector=0 l_size=0 l_index=0 jfirst_N71022=0 l_genericProfileDataWorkerType=0
+    local -i l_inputAutomationActionInterface=0 l_genericProfile=0 l_motionRectangleConstraintsInterface=0 l_imageComparatorConstraintsInterface=0 l_vector=0 l_size=0 l_index=0 jfirst_N71022=0 jrl_N71022=0 l_genericProfileDataWorkerType=0
     (( l_inputAutomationActionInterface = p_inputAutomationActionInterface ))
     (( l_genericProfile = p_genericProfile ))
     (( l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface ))
@@ -89,7 +89,9 @@ GenericInputAutomationWorker__init_4() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71022 = 1 ))
+    (( jrl_N71022 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71022) ))
         if (( (!jfirst_N71022) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -117,6 +119,7 @@ GenericInputAutomationWorker__init_4() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71022) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,7 +140,7 @@ GenericInputAutomationWorker__new_4() {
 functions -M GenericInputAutomationWorker__new_4 4 4
 GenericInputAutomationWorker__m_processDataWorkerResults_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cacheInterface=0 l_keyArray=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72557=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
+    local -i l_cacheInterface=0 l_keyArray=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72557=0 jrl_N72557=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
     (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -190,7 +193,9 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
             fi
             (( l_index = 0 ))
             (( jfirst_N72557 = 1 ))
+            (( jrl_N72557 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N72557) ))
                 if (( (!jfirst_N72557) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -223,6 +228,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N72557) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

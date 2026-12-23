@@ -25,7 +25,7 @@ functions -M NoDebug__sget_SINGLETON 0 0
 NoDebug__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoDebug__clinit() ))
-    (( NoDebug__sv_SINGLETON = v ))
+    (( NoDebug__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoDebug__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoDebug__clinit() {
     fi
     (( NoDebug__sinit = 1 ))
     (( Object__clinit() ))
-    (( NoDebug__sv_SINGLETON = NoDebug__new_0() ))
+    (( NoDebug__sv_SINGLETON = jr_p0(NoDebug__new_0()) ))
     (( 0 )); return
 }
 functions -M NoDebug__clinit 0 0

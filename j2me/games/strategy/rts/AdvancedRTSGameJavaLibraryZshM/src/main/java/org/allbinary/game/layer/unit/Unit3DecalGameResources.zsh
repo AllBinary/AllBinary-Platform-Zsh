@@ -25,7 +25,7 @@ functions -M Unit3DecalGameResources__sget_instance 0 0
 Unit3DecalGameResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Unit3DecalGameResources__clinit() ))
-    (( Unit3DecalGameResources__sv_instance = v ))
+    (( Unit3DecalGameResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M Unit3DecalGameResources__sset_instance 1 1
@@ -35,7 +35,7 @@ Unit3DecalGameResources__clinit() {
     fi
     (( Unit3DecalGameResources__sinit = 1 ))
     (( BasicGameResources__clinit() ))
-    (( Unit3DecalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( Unit3DecalGameResources__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M Unit3DecalGameResources__clinit 0 0

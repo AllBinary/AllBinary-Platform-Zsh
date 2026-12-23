@@ -341,7 +341,7 @@ MusicRunnable__new_3() {
 functions -M MusicRunnable__new_3 3 3
 MusicRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_commonStrings=0 l_commonStateStrings=0 l_e=0
+    local -i l_logUtil=0 l_commonStrings=0 l_commonStateStrings=0 jrl_N74143=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -355,7 +355,9 @@ MusicRunnable__m_run_0() {
         (( 0 )); return
     fi
     while true; do
+        (( jrl_N74143 = jr_rdepth() ))
         while (( (jt(jm_isPlaying_0(MusicRunnable__uget_player(this))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N74143) ))
             (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings)) ))
             if (( (jexc != 0) )); then
                 break
@@ -365,6 +367,7 @@ MusicRunnable__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74143) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M DiagonalDownRightTouchInputToGameKeyEventAction__sget_instance 0 0
 DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DiagonalDownRightTouchInputToGameKeyEventAction__clinit() ))
-    (( DiagonalDownRightTouchInputToGameKeyEventAction__sv_instance = v ))
+    (( DiagonalDownRightTouchInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DiagonalDownRightTouchInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ DiagonalDownRightTouchInputToGameKeyEventAction__clinit() {
     fi
     (( DiagonalDownRightTouchInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( DiagonalDownRightTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( DiagonalDownRightTouchInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M DiagonalDownRightTouchInputToGameKeyEventAction__clinit 0 0

@@ -25,7 +25,7 @@ functions -M LayerManagerNoDebug__sget_instance 0 0
 LayerManagerNoDebug__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerManagerNoDebug__clinit() ))
-    (( LayerManagerNoDebug__sv_instance = v ))
+    (( LayerManagerNoDebug__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerManagerNoDebug__sset_instance 1 1
@@ -35,7 +35,7 @@ LayerManagerNoDebug__clinit() {
     fi
     (( LayerManagerNoDebug__sinit = 1 ))
     (( LayerManagerLoggingBase__clinit() ))
-    (( LayerManagerNoDebug__sv_instance = LayerManagerNoDebug__new_0() ))
+    (( LayerManagerNoDebug__sv_instance = jr_p0(LayerManagerNoDebug__new_0()) ))
     (( 0 )); return
 }
 functions -M LayerManagerNoDebug__clinit 0 0

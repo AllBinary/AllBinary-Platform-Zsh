@@ -25,7 +25,7 @@ functions -M SearchData__sget_TOTAL_NUMBER_PAGES 0 0
 SearchData__sset_TOTAL_NUMBER_PAGES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_TOTAL_NUMBER_PAGES = v ))
+    (( SearchData__sv_TOTAL_NUMBER_PAGES = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_TOTAL_NUMBER_PAGES 1 1
@@ -38,7 +38,7 @@ functions -M SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE 0 0
 SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = v ))
+    (( SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE 1 1
@@ -51,7 +51,7 @@ functions -M SearchData__sget_TOTAL_NUMBER_ITEMS 0 0
 SearchData__sset_TOTAL_NUMBER_ITEMS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_TOTAL_NUMBER_ITEMS = v ))
+    (( SearchData__sv_TOTAL_NUMBER_ITEMS = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_TOTAL_NUMBER_ITEMS 1 1
@@ -76,7 +76,7 @@ functions -M SearchData__sget_GENERATESTATICPAGES 0 0
 SearchData__sset_GENERATESTATICPAGES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_GENERATESTATICPAGES = v ))
+    (( SearchData__sv_GENERATESTATICPAGES = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_GENERATESTATICPAGES 1 1
@@ -89,7 +89,7 @@ functions -M SearchData__sget_SEARCHBYSUMMARY 0 0
 SearchData__sset_SEARCHBYSUMMARY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SEARCHBYSUMMARY = v ))
+    (( SearchData__sv_SEARCHBYSUMMARY = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SEARCHBYSUMMARY 1 1
@@ -102,7 +102,7 @@ functions -M SearchData__sget_SEARCHBYDESCRIPTION 0 0
 SearchData__sset_SEARCHBYDESCRIPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SEARCHBYDESCRIPTION = v ))
+    (( SearchData__sv_SEARCHBYDESCRIPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SEARCHBYDESCRIPTION 1 1
@@ -115,7 +115,7 @@ functions -M SearchData__sget_SEARCHBYCATEGORY 0 0
 SearchData__sset_SEARCHBYCATEGORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SEARCHBYCATEGORY = v ))
+    (( SearchData__sv_SEARCHBYCATEGORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SEARCHBYCATEGORY 1 1
@@ -128,7 +128,7 @@ functions -M SearchData__sget_SEARCHCATEGORIES 0 0
 SearchData__sset_SEARCHCATEGORIES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SEARCHCATEGORIES = v ))
+    (( SearchData__sv_SEARCHCATEGORIES = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SEARCHCATEGORIES 1 1
@@ -141,7 +141,7 @@ functions -M SearchData__sget_FILENAME 0 0
 SearchData__sset_FILENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_FILENAME = v ))
+    (( SearchData__sv_FILENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_FILENAME 1 1
@@ -154,7 +154,7 @@ functions -M SearchData__sget_COLUMNNAME 0 0
 SearchData__sset_COLUMNNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_COLUMNNAME = v ))
+    (( SearchData__sv_COLUMNNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_COLUMNNAME 1 1
@@ -167,7 +167,7 @@ functions -M SearchData__sget_COLUMNVALUE 0 0
 SearchData__sset_COLUMNVALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_COLUMNVALUE = v ))
+    (( SearchData__sv_COLUMNVALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_COLUMNVALUE 1 1
@@ -180,7 +180,7 @@ functions -M SearchData__sget_PARAMS 0 0
 SearchData__sset_PARAMS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_PARAMS = v ))
+    (( SearchData__sv_PARAMS = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_PARAMS 1 1
@@ -193,7 +193,7 @@ functions -M SearchData__sget_LENGTH 0 0
 SearchData__sset_LENGTH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_LENGTH = v ))
+    (( SearchData__sv_LENGTH = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_LENGTH 1 1
@@ -206,7 +206,7 @@ functions -M SearchData__sget_ORDER 0 0
 SearchData__sset_ORDER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_ORDER = v ))
+    (( SearchData__sv_ORDER = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_ORDER 1 1
@@ -219,7 +219,7 @@ functions -M SearchData__sget_PAGE 0 0
 SearchData__sset_PAGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_PAGE = v ))
+    (( SearchData__sv_PAGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_PAGE 1 1
@@ -232,7 +232,7 @@ functions -M SearchData__sget_FIELDS 0 0
 SearchData__sset_FIELDS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_FIELDS = v ))
+    (( SearchData__sv_FIELDS = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_FIELDS 1 1
@@ -245,7 +245,7 @@ functions -M SearchData__sget_FIELD 0 0
 SearchData__sset_FIELD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_FIELD = v ))
+    (( SearchData__sv_FIELD = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_FIELD 1 1
@@ -258,7 +258,7 @@ functions -M SearchData__sget_SORTBY 0 0
 SearchData__sset_SORTBY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SORTBY = v ))
+    (( SearchData__sv_SORTBY = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SORTBY 1 1
@@ -271,7 +271,7 @@ functions -M SearchData__sget_TYPE 0 0
 SearchData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_TYPE = v ))
+    (( SearchData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_TYPE 1 1
@@ -284,7 +284,7 @@ functions -M SearchData__sget_PAGE_INFO 0 0
 SearchData__sset_PAGE_INFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_PAGE_INFO = v ))
+    (( SearchData__sv_PAGE_INFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_PAGE_INFO 1 1
@@ -297,7 +297,7 @@ functions -M SearchData__sget_SEARCH 0 0
 SearchData__sset_SEARCH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_SEARCH = v ))
+    (( SearchData__sv_SEARCH = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_SEARCH 1 1
@@ -310,7 +310,7 @@ functions -M SearchData__sget_MAKEPUBLIC 0 0
 SearchData__sset_MAKEPUBLIC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SearchData__clinit() ))
-    (( SearchData__sv_MAKEPUBLIC = v ))
+    (( SearchData__sv_MAKEPUBLIC = jr_p0(v) ))
     (( v )); return
 }
 functions -M SearchData__sset_MAKEPUBLIC 1 1
@@ -320,29 +320,29 @@ SearchData__clinit() {
     fi
     (( SearchData__sinit = 1 ))
     (( Object__clinit() ))
-    (( SearchData__sv_TOTAL_NUMBER_PAGES = jr_str(jr_lit(jls_8ad756b98c18fb3c)) ))
-    (( SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = jr_str(jr_lit(jls_c81395ae16aa1bbb)) ))
-    (( SearchData__sv_TOTAL_NUMBER_ITEMS = jr_str(jr_lit(jls_771328f994d914ea)) ))
+    (( SearchData__sv_TOTAL_NUMBER_PAGES = jr_p0(jr_str(jr_lit(jls_8ad756b98c18fb3c))) ))
+    (( SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = jr_p0(jr_str(jr_lit(jls_c81395ae16aa1bbb))) ))
+    (( SearchData__sv_TOTAL_NUMBER_ITEMS = jr_p0(jr_str(jr_lit(jls_771328f994d914ea))) ))
     (( SearchData__sv_DEFAULT_PAGE_LENGTH = 10 ))
-    (( SearchData__sv_GENERATESTATICPAGES = jr_str(jr_lit(jls_9aef9aad674727e5)) ))
-    (( SearchData__sv_SEARCHBYSUMMARY = jr_str(jr_lit(jls_286aa969a522d3fd)) ))
-    (( SearchData__sv_SEARCHBYDESCRIPTION = jr_str(jr_lit(jls_15940a3c94008cd8)) ))
-    (( SearchData__sv_SEARCHBYCATEGORY = jr_str(jr_lit(jls_9d08a41ac5f218c8)) ))
-    (( SearchData__sv_SEARCHCATEGORIES = jr_str(jr_lit(jls_f59f987078c14d2e)) ))
-    (( SearchData__sv_FILENAME = jr_str(jr_lit(jls_9b9c6538f4df14c7)) ))
-    (( SearchData__sv_COLUMNNAME = jr_str(jr_lit(jls_a80fe8bb9d5d48de)) ))
-    (( SearchData__sv_COLUMNVALUE = jr_str(jr_lit(jls_c9e3d16db257bc17)) ))
-    (( SearchData__sv_PARAMS = jr_str(jr_lit(jls_beeea2133eb0b30d)) ))
-    (( SearchData__sv_LENGTH = jr_str(jr_lit(jls_407e6471c3b3d2c1)) ))
-    (( SearchData__sv_ORDER = jr_str(jr_lit(jls_b4d2af19a6a4d890)) ))
-    (( SearchData__sv_PAGE = jr_str(jr_lit(jls_e8431ece2ce21a09)) ))
-    (( SearchData__sv_FIELDS = jr_str(jr_lit(jls_269833bade13d005)) ))
-    (( SearchData__sv_FIELD = jr_str(jr_lit(jls_f3d9c34418784d69)) ))
-    (( SearchData__sv_SORTBY = jr_str(jr_lit(jls_22f3fbbe0d43040e)) ))
-    (( SearchData__sv_TYPE = jr_str(jr_lit(jls_b0cb0c5d3f3fce3c)) ))
-    (( SearchData__sv_PAGE_INFO = jr_str(jr_lit(jls_0a0ec4f3246a0f56)) ))
-    (( SearchData__sv_SEARCH = jr_str(jr_lit(jls_f2ca50c98471ebfb)) ))
-    (( SearchData__sv_MAKEPUBLIC = jr_str(jr_lit(jls_62de602bf6a77898)) ))
+    (( SearchData__sv_GENERATESTATICPAGES = jr_p0(jr_str(jr_lit(jls_9aef9aad674727e5))) ))
+    (( SearchData__sv_SEARCHBYSUMMARY = jr_p0(jr_str(jr_lit(jls_286aa969a522d3fd))) ))
+    (( SearchData__sv_SEARCHBYDESCRIPTION = jr_p0(jr_str(jr_lit(jls_15940a3c94008cd8))) ))
+    (( SearchData__sv_SEARCHBYCATEGORY = jr_p0(jr_str(jr_lit(jls_9d08a41ac5f218c8))) ))
+    (( SearchData__sv_SEARCHCATEGORIES = jr_p0(jr_str(jr_lit(jls_f59f987078c14d2e))) ))
+    (( SearchData__sv_FILENAME = jr_p0(jr_str(jr_lit(jls_9b9c6538f4df14c7))) ))
+    (( SearchData__sv_COLUMNNAME = jr_p0(jr_str(jr_lit(jls_a80fe8bb9d5d48de))) ))
+    (( SearchData__sv_COLUMNVALUE = jr_p0(jr_str(jr_lit(jls_c9e3d16db257bc17))) ))
+    (( SearchData__sv_PARAMS = jr_p0(jr_str(jr_lit(jls_beeea2133eb0b30d))) ))
+    (( SearchData__sv_LENGTH = jr_p0(jr_str(jr_lit(jls_407e6471c3b3d2c1))) ))
+    (( SearchData__sv_ORDER = jr_p0(jr_str(jr_lit(jls_b4d2af19a6a4d890))) ))
+    (( SearchData__sv_PAGE = jr_p0(jr_str(jr_lit(jls_e8431ece2ce21a09))) ))
+    (( SearchData__sv_FIELDS = jr_p0(jr_str(jr_lit(jls_269833bade13d005))) ))
+    (( SearchData__sv_FIELD = jr_p0(jr_str(jr_lit(jls_f3d9c34418784d69))) ))
+    (( SearchData__sv_SORTBY = jr_p0(jr_str(jr_lit(jls_22f3fbbe0d43040e))) ))
+    (( SearchData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_b0cb0c5d3f3fce3c))) ))
+    (( SearchData__sv_PAGE_INFO = jr_p0(jr_str(jr_lit(jls_0a0ec4f3246a0f56))) ))
+    (( SearchData__sv_SEARCH = jr_p0(jr_str(jr_lit(jls_f2ca50c98471ebfb))) ))
+    (( SearchData__sv_MAKEPUBLIC = jr_p0(jr_str(jr_lit(jls_62de602bf6a77898))) ))
     (( 0 )); return
 }
 functions -M SearchData__clinit 0 0

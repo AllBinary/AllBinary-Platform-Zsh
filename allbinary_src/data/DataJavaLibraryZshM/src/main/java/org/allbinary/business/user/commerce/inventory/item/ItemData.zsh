@@ -25,7 +25,7 @@ functions -M ItemData__sget_ITEM 0 0
 ItemData__sset_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ItemData__clinit() ))
-    (( ItemData__sv_ITEM = v ))
+    (( ItemData__sv_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ItemData__sset_ITEM 1 1
@@ -35,7 +35,7 @@ ItemData__clinit() {
     fi
     (( ItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ItemData__sv_ITEM = jr_str(jr_lit(jls_4cad280678155699)) ))
+    (( ItemData__sv_ITEM = jr_p0(jr_str(jr_lit(jls_4cad280678155699))) ))
     (( 0 )); return
 }
 functions -M ItemData__clinit 0 0

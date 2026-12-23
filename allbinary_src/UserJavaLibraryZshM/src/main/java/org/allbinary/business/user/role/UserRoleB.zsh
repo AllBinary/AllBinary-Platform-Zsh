@@ -25,7 +25,7 @@ functions -M UserRoleB__sget_roleVector 0 0
 UserRoleB__sset_roleVector() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserRoleB__clinit() ))
-    (( UserRoleB__sv_roleVector = v ))
+    (( UserRoleB__sv_roleVector = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserRoleB__sset_roleVector 1 1
@@ -35,7 +35,7 @@ UserRoleB__clinit() {
     fi
     (( UserRoleB__sinit = 1 ))
     (( UserRole__clinit() ))
-    (( UserRoleB__sv_roleVector = BasicArrayListD__new_0() ))
+    (( UserRoleB__sv_roleVector = jr_p0(BasicArrayListD__new_0()) ))
     (( 0 )); return
 }
 functions -M UserRoleB__clinit 0 0
@@ -75,7 +75,7 @@ UserRoleB__new_2() {
 functions -M UserRoleB__new_2 2 2
 UserRoleB__s_getRole_1__pS() {
     local -i p_role=${1/#$jMIN/$jMINX}
-    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68793=0 l_userRole=0
+    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68793=0 jrl_N68793=0 l_userRole=0
     (( UserRoleB__clinit() ))
     (( l_role = p_role ))
     (( UserRoleFactory__s_getInstance_0() ))
@@ -93,7 +93,9 @@ UserRoleB__s_getRole_1__pS() {
         fi
         (( l_index = 0 ))
         (( jfirst_N68793 = 1 ))
+        (( jrl_N68793 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68793) ))
             if (( (!jfirst_N68793) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -106,11 +108,12 @@ UserRoleB__s_getRole_1__pS() {
                 break
             fi
             if (( (jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) && (jexc == 0)) )); then
-                (( l_userRole )); return
+                (( jr_rret(l_userRole, jrl_N68793) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68793) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -26,7 +26,7 @@ functions -M AddFileValidationView__sget_ADDPRODUCT 0 0
 AddFileValidationView__sset_ADDPRODUCT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AddFileValidationView__clinit() ))
-    (( AddFileValidationView__sv_ADDPRODUCT = v ))
+    (( AddFileValidationView__sv_ADDPRODUCT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AddFileValidationView__sset_ADDPRODUCT 1 1
@@ -39,7 +39,7 @@ functions -M AddFileValidationView__sget_NEXTSTEP 0 0
 AddFileValidationView__sset_NEXTSTEP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AddFileValidationView__clinit() ))
-    (( AddFileValidationView__sv_NEXTSTEP = v ))
+    (( AddFileValidationView__sv_NEXTSTEP = jr_p0(v) ))
     (( v )); return
 }
 functions -M AddFileValidationView__sset_NEXTSTEP 1 1
@@ -49,8 +49,8 @@ AddFileValidationView__clinit() {
     fi
     (( AddFileValidationView__sinit = 1 ))
     (( InventoryItemView__clinit() ))
-    (( AddFileValidationView__sv_ADDPRODUCT = jr_str(jr_lit(jls_57a27e527efec53f)) ))
-    (( AddFileValidationView__sv_NEXTSTEP = jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_4f1bb2d289a2aa4e))) ))
+    (( AddFileValidationView__sv_ADDPRODUCT = jr_p0(jr_str(jr_lit(jls_57a27e527efec53f))) ))
+    (( AddFileValidationView__sv_NEXTSTEP = jr_p0(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_4f1bb2d289a2aa4e)))) ))
     (( 0 )); return
 }
 functions -M AddFileValidationView__clinit 0 0

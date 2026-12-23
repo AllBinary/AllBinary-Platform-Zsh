@@ -26,7 +26,7 @@ functions -M StoreFrontOrdersHistoryStatisticsData__sget_instance 0 0
 StoreFrontOrdersHistoryStatisticsData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontOrdersHistoryStatisticsData__clinit() ))
-    (( StoreFrontOrdersHistoryStatisticsData__sv_instance = v ))
+    (( StoreFrontOrdersHistoryStatisticsData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontOrdersHistoryStatisticsData__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreFrontOrdersHistoryStatisticsData__clinit() {
     fi
     (( StoreFrontOrdersHistoryStatisticsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFrontOrdersHistoryStatisticsData__sv_instance = StoreFrontOrdersHistoryStatisticsData__new_0() ))
+    (( StoreFrontOrdersHistoryStatisticsData__sv_instance = jr_p0(StoreFrontOrdersHistoryStatisticsData__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreFrontOrdersHistoryStatisticsData__clinit 0 0

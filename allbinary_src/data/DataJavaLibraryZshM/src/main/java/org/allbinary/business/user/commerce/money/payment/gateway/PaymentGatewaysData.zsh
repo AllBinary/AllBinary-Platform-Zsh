@@ -25,7 +25,7 @@ functions -M PaymentGatewaysData__sget_NAME 0 0
 PaymentGatewaysData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewaysData__clinit() ))
-    (( PaymentGatewaysData__sv_NAME = v ))
+    (( PaymentGatewaysData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewaysData__sset_NAME 1 1
@@ -35,7 +35,7 @@ PaymentGatewaysData__clinit() {
     fi
     (( PaymentGatewaysData__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentGatewaysData__sv_NAME = jr_str(jr_lit(jls_81a25a176154d395)) ))
+    (( PaymentGatewaysData__sv_NAME = jr_p0(jr_str(jr_lit(jls_81a25a176154d395))) ))
     (( 0 )); return
 }
 functions -M PaymentGatewaysData__clinit 0 0

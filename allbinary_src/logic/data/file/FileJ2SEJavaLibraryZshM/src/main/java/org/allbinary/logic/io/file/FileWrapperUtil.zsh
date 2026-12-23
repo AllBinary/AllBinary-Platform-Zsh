@@ -52,7 +52,7 @@ FileWrapperUtil__new_0() {
 functions -M FileWrapperUtil__new_0 0 0
 FileWrapperUtil__s_wrapFiles_1__pA() {
     local -i p_files=${1/#$jMIN/$jMINX}
-    local -i l_files=0 l_abFileArray=0 l_index=0 jfirst_N67327=0 l_e=0
+    local -i l_files=0 l_abFileArray=0 l_index=0 jfirst_N67327=0 jrl_N67327=0 l_e=0
     (( FileWrapperUtil__clinit() ))
     (( l_files = p_files ))
     while true; do
@@ -62,7 +62,9 @@ FileWrapperUtil__s_wrapFiles_1__pA() {
         fi
         (( l_index = ji((jr_alen(l_files) - 1)) ))
         (( jfirst_N67327 = 1 ))
+        (( jrl_N67327 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67327) ))
             if (( (!jfirst_N67327) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -75,6 +77,7 @@ FileWrapperUtil__s_wrapFiles_1__pA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67327) ))
         if (( (jexc != 0) )); then
             break
         fi

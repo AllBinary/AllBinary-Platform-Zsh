@@ -12,7 +12,7 @@ functions -M PlacedLayerFactory__sget_instance 0 0
 PlacedLayerFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlacedLayerFactory__clinit() ))
-    (( PlacedLayerFactory__sv_instance = v ))
+    (( PlacedLayerFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlacedLayerFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ PlacedLayerFactory__clinit() {
     fi
     (( PlacedLayerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlacedLayerFactory__sv_instance = PlacedLayerFactory__new_0() ))
+    (( PlacedLayerFactory__sv_instance = jr_p0(PlacedLayerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PlacedLayerFactory__clinit 0 0

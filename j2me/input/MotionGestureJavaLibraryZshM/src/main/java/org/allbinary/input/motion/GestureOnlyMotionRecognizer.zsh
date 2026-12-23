@@ -39,7 +39,7 @@ functions -M GestureOnlyMotionRecognizer__sget_pointCircularPool 0 0
 GestureOnlyMotionRecognizer__sset_pointCircularPool() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GestureOnlyMotionRecognizer__clinit() ))
-    (( GestureOnlyMotionRecognizer__sv_pointCircularPool = v ))
+    (( GestureOnlyMotionRecognizer__sv_pointCircularPool = jr_p0(v) ))
     (( v )); return
 }
 functions -M GestureOnlyMotionRecognizer__sset_pointCircularPool 1 1
@@ -50,7 +50,7 @@ GestureOnlyMotionRecognizer__clinit() {
     (( GestureOnlyMotionRecognizer__sinit = 1 ))
     (( MotionRecognizer__clinit() ))
     (( GestureOnlyMotionRecognizer__sv_index = 0 ))
-    (( GestureOnlyMotionRecognizer__sv_pointCircularPool = GPointCircularPool__new_1(40) ))
+    (( GestureOnlyMotionRecognizer__sv_pointCircularPool = jr_p0(GPointCircularPool__new_1(40)) ))
     (( 0 )); return
 }
 functions -M GestureOnlyMotionRecognizer__clinit 0 0

@@ -26,7 +26,7 @@ functions -M NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_ARRAY 0 0
 NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullIndexedAnimationFactory__clinit() ))
-    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = v ))
+    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_ARRAY 1 1
@@ -39,7 +39,7 @@ functions -M NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY 0 
 NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullIndexedAnimationFactory__clinit() ))
-    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = v ))
+    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY 1 1
@@ -49,8 +49,8 @@ NullIndexedAnimationFactory__clinit() {
     fi
     (( NullIndexedAnimationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jr_newArray(0) ))
-    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = NullIndexedAnimationFactory__new_0() ))
+    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jr_p0(jr_newArray(0)) ))
+    (( NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = jr_p0(NullIndexedAnimationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NullIndexedAnimationFactory__clinit 0 0

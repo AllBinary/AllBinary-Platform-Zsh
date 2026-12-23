@@ -58,11 +58,13 @@ PaintableLayerComposite__new_1() {
 functions -M PaintableLayerComposite__new_1 1 1
 PaintableLayerComposite__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N67628=0
+    local -i l_graphics=0 l_index=0 jfirst_N67628=0 jrl_N67628=0
     (( l_graphics = p_graphics ))
     (( l_index = jr_alen(PaintableLayerComposite__uget_paintableArray(this)) ))
     (( jfirst_N67628 = 1 ))
+    (( jrl_N67628 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67628) ))
         (( jfirst_N67628 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -72,6 +74,7 @@ PaintableLayerComposite__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67628) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,17 +83,20 @@ PaintableLayerComposite__m_paint_1__pO__xGraphics() {
 functions -M PaintableLayerComposite__m_paint_1__pO__xGraphics 2 2
 PaintableLayerComposite__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_paintableInterface=0 l_index=0 jfirst_N67869=0
+    local -i l_graphics=0 l_paintableInterface=0 l_index=0 jfirst_N67869=0 jrl_N67869=0 lk_paintableInterface=0
     (( l_graphics = p_graphics ))
     (( l_paintableInterface = 0 ))
     (( l_index = jr_alen(PaintableLayerComposite__uget_paintableArray(this)) ))
     (( jfirst_N67869 = 1 ))
+    (( jrl_N67869 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67869) ))
         (( jfirst_N67869 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index) ))
+        (( l_paintableInterface = jr_lkeep(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), jrl_N67869, jrl_N67869, l_paintableInterface, lk_paintableInterface) ))
+        (( lk_paintableInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,6 +105,7 @@ PaintableLayerComposite__m_paintThreed_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67869) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

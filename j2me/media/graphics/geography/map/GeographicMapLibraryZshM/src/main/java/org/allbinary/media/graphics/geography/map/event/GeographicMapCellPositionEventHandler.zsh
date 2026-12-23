@@ -26,7 +26,7 @@ functions -M GeographicMapCellPositionEventHandler__sget_instance 0 0
 GeographicMapCellPositionEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPositionEventHandler__clinit() ))
-    (( GeographicMapCellPositionEventHandler__sv_instance = v ))
+    (( GeographicMapCellPositionEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellPositionEventHandler__sset_instance 1 1
@@ -36,7 +36,7 @@ GeographicMapCellPositionEventHandler__clinit() {
     fi
     (( GeographicMapCellPositionEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( GeographicMapCellPositionEventHandler__sv_instance = GeographicMapCellPositionEventHandler__new_0() ))
+    (( GeographicMapCellPositionEventHandler__sv_instance = jr_p0(GeographicMapCellPositionEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellPositionEventHandler__clinit 0 0
@@ -121,11 +121,13 @@ GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInt
 functions -M GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N70587=0 l_miniMapLayer=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N70587=0 jrl_N70587=0 l_miniMapLayer=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this)) ))
     (( jfirst_N70587 = 1 ))
+    (( jrl_N70587 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70587) ))
         (( jfirst_N70587 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -153,6 +155,7 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70587) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,12 +168,14 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(
 functions -M GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
 GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_list=0 l_index=0 jfirst_N71098=0 l_miniMapLayer=0 l_e=0 l_eventListenerInterface=0 l_geographicMapCellPositionEventListenerInterface=0 l_size=0 jfirst_N71575=0
+    local -i l_eventObject=0 l_list=0 l_index=0 jfirst_N71098=0 jrl_N71098=0 l_miniMapLayer=0 l_e=0 l_eventListenerInterface=0 l_geographicMapCellPositionEventListenerInterface=0 l_size=0 jfirst_N71575=0 jrl_N71575=0 lk_eventListenerInterface=0 lk_geographicMapCellPositionEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this) ))
     (( l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this)) ))
     (( jfirst_N71098 = 1 ))
+    (( jrl_N71098 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71098) ))
         (( jfirst_N71098 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -198,6 +203,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71098) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -209,7 +215,9 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
     fi
     (( l_index = 0 ))
     (( jfirst_N71575 = 1 ))
+    (( jrl_N71575 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71575) ))
         if (( (!jfirst_N71575) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -218,11 +226,13 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
             break
         fi
         while true; do
-            (( l_eventListenerInterface = jr_keep(jm_get_1__hI__xint(l_list, l_index), l_eventListenerInterface) ))
+            (( l_eventListenerInterface = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_list, l_index), l_eventListenerInterface), jrl_N71575, jrl_N71575, l_eventListenerInterface, lk_eventListenerInterface) ))
+            (( lk_eventListenerInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface) ))
+            (( l_geographicMapCellPositionEventListenerInterface = jr_lkeep((l_eventListenerInterface), jrl_N71575, jrl_N71575, l_geographicMapCellPositionEventListenerInterface, lk_geographicMapCellPositionEventListenerInterface) ))
+            (( lk_geographicMapCellPositionEventListenerInterface = jr_lktag ))
             (( jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject) ))
             if (( (jexc != 0) )); then
                 break
@@ -241,6 +251,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventO
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71575) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

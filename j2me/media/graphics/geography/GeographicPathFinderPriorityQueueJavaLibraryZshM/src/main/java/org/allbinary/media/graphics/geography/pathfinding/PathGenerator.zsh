@@ -25,7 +25,7 @@ functions -M PathGenerator__sget_SINGLETON 0 0
 PathGenerator__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathGenerator__clinit() ))
-    (( PathGenerator__sv_SINGLETON = v ))
+    (( PathGenerator__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathGenerator__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ PathGenerator__clinit() {
     fi
     (( PathGenerator__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathGenerator__sv_SINGLETON = PathGenerator__new_0() ))
+    (( PathGenerator__sv_SINGLETON = jr_p0(PathGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M PathGenerator__clinit 0 0

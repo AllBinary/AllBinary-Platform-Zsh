@@ -25,7 +25,7 @@ functions -M FrameUtil__sget_instance 0 0
 FrameUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FrameUtil__clinit() ))
-    (( FrameUtil__sv_instance = v ))
+    (( FrameUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FrameUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ FrameUtil__clinit() {
     fi
     (( FrameUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FrameUtil__sv_instance = FrameUtil__new_0() ))
+    (( FrameUtil__sv_instance = jr_p0(FrameUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FrameUtil__clinit 0 0
@@ -92,7 +92,7 @@ FrameUtil__m_getFrameAngle_2__pII() {
 functions -M FrameUtil__m_getFrameAngle_2__pII 3 3
 FrameUtil__m_adjustAngleToFrameAngle_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_currentAngle=${2/#$jMIN/$jMINX}
-    local -i l_currentAngle=0 l_angleFactory=0
+    local -i l_currentAngle=0 l_angleFactory=0 jrl_N66575=0 jrl_N66775=0
     (( l_currentAngle = p_currentAngle ))
     (( l_angleFactory = AngleFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -103,12 +103,15 @@ FrameUtil__m_adjustAngleToFrameAngle_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N66575 = jr_rdepth() ))
         while (( jt(jb((l_currentAngle > 359))) )); do
+            (( jr_rnext(jrl_N66575) ))
             (( l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66575) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,12 +121,15 @@ FrameUtil__m_adjustAngleToFrameAngle_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N66775 = jr_rdepth() ))
         while (( jt(jb((l_currentAngle < 0))) )); do
+            (( jr_rnext(jrl_N66775) ))
             (( l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66775) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

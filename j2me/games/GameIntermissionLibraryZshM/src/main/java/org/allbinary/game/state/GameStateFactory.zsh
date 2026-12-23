@@ -26,7 +26,7 @@ functions -M GameStateFactory__sget_instance 0 0
 GameStateFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameStateFactory__clinit() ))
-    (( GameStateFactory__sv_instance = v ))
+    (( GameStateFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameStateFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameStateFactory__clinit() {
     fi
     (( GameStateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameStateFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameStateFactory__clinit 0 0

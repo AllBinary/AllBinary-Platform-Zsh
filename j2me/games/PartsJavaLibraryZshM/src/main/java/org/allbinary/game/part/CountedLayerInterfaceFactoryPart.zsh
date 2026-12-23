@@ -26,7 +26,7 @@ functions -M CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE
 CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CountedLayerInterfaceFactoryPart__clinit() ))
-    (( CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = v ))
+    (( CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY 1 1
@@ -36,7 +36,7 @@ CountedLayerInterfaceFactoryPart__clinit() {
     fi
     (( CountedLayerInterfaceFactoryPart__sinit = 1 ))
     (( Object__clinit() ))
-    (( CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()) ))
+    (( CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = jr_p0(CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY())) ))
     (( 0 )); return
 }
 functions -M CountedLayerInterfaceFactoryPart__clinit 0 0

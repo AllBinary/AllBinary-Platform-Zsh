@@ -69,7 +69,7 @@ ShippingMethodsView__new_1() {
 functions -M ShippingMethodsView__new_1 1 1
 ShippingMethodsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_shippingMethodsNode=0 l_order=0 l_basket=0 l_shippingAddressesEntityInterface=0 l_streetAddress=0 l_shippingVector=0 l_size=0 l_index=0 jfirst_N74974=0 l_shippingMethodNode=0 l_shipping=0 l_shippingView=0 l_shippingCost=0 l_subTotal=0 l_taxRate=0 l_tax=0 l_total=0 l_e=0
+    local -i l_document=0 l_shippingMethodsNode=0 l_order=0 l_basket=0 l_shippingAddressesEntityInterface=0 l_streetAddress=0 l_shippingVector=0 l_size=0 l_index=0 jfirst_N74974=0 jrl_N74974=0 l_shippingMethodNode=0 l_shipping=0 l_shippingView=0 l_shippingCost=0 l_subTotal=0 l_taxRate=0 l_tax=0 l_total=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_shippingMethodsNode = jm_createElement_1__hS(l_document, ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES()) ))
@@ -102,7 +102,9 @@ ShippingMethodsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N74974 = 1 ))
+        (( jrl_N74974 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74974) ))
             if (( (!jfirst_N74974) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -192,6 +194,7 @@ ShippingMethodsView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74974) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -74,7 +74,7 @@ SimpleStateTaxModule__new_0() {
 functions -M SimpleStateTaxModule__new_0 0 0
 SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_streetAddress=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_state=0 l_country=0 l_nodeList=0 l_index=0 jfirst_N74189=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_rateNode=0 l_taxRate=0 l_taxRateFloat=0
+    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_state=0 l_country=0 l_nodeList=0 l_index=0 jfirst_N74189=0 jrl_N74189=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_rateNode=0 l_taxRate=0 l_taxRateFloat=0
     (( l_streetAddress = p_streetAddress ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( SimpleStateTaxModule__uset_streetAddress(this, l_streetAddress) ))
@@ -117,7 +117,9 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() 
     fi
     (( l_index = 0 ))
     (( jfirst_N74189 = 1 ))
+    (( jrl_N74189 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74189) ))
         if (( (!jfirst_N74189) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,7 +161,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() 
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_taxRateFloat )); return
+                (( jr_rret(l_taxRateFloat, jrl_N74189) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
@@ -167,6 +169,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() 
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74189) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,7 +179,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() 
 functions -M SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface 3 3
 SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_streetAddress=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_country=0 l_rootNode=0 l_nodeList=0 l_index=0 jfirst_N76103=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_stringBuffer=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_state=0 l_e=0
+    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_country=0 l_rootNode=0 l_nodeList=0 l_index=0 jfirst_N76103=0 jrl_N76103=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_stringBuffer=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_state=0 l_e=0
     (( l_streetAddress = p_streetAddress ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     while true; do
@@ -216,7 +219,9 @@ SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface() {
         fi
         (( l_index = 0 ))
         (( jfirst_N76103 = 1 ))
+        (( jrl_N76103 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76103) ))
             if (( (!jfirst_N76103) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -281,7 +286,7 @@ SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface() {
                 break
             fi
             if (( (jt(jb((jt(jb((jt(jnot(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS__xString(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))))) && jt(jb((jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) == 0)))))) && (jexc == 0)) )); then
-                (( Boolean__sget_TRUE() )); return
+                (( jr_rret(Boolean__sget_TRUE(), jrl_N76103) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
@@ -291,12 +296,13 @@ SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface() {
                     break
                 fi
                 if (( jt(jb((l_state != 0))) )); then
-                    (( Boolean__sget_TRUE() )); return
+                    (( jr_rret(Boolean__sget_TRUE(), jrl_N76103) )); return
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76103) ))
         if (( (jexc != 0) )); then
             break
         fi

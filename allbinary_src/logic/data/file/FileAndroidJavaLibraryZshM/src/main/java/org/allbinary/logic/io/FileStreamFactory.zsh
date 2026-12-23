@@ -26,7 +26,7 @@ functions -M FileStreamFactory__sget_SINGLETON 0 0
 FileStreamFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileStreamFactory__clinit() ))
-    (( FileStreamFactory__sv_SINGLETON = v ))
+    (( FileStreamFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileStreamFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ FileStreamFactory__clinit() {
     fi
     (( FileStreamFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileStreamFactory__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( FileStreamFactory__sv_SINGLETON = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M FileStreamFactory__clinit 0 0

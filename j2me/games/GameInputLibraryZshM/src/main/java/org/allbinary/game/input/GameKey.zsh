@@ -25,7 +25,7 @@ functions -M GameKey__sget_NULL_GAME_KEY 0 0
 GameKey__sset_NULL_GAME_KEY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKey__clinit() ))
-    (( GameKey__sv_NULL_GAME_KEY = v ))
+    (( GameKey__sv_NULL_GAME_KEY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKey__sset_NULL_GAME_KEY 1 1
@@ -35,7 +35,7 @@ GameKey__clinit() {
     fi
     (( GameKey__sinit = 1 ))
     (( Input__clinit() ))
-    (( GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0())) ))
+    (( GameKey__sv_NULL_GAME_KEY = jr_p0(GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M GameKey__clinit 0 0

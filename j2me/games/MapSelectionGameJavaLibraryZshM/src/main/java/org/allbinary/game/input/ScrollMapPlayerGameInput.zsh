@@ -321,7 +321,7 @@ ScrollMapPlayerGameInput__m_processInputKey_1__pI() {
 functions -M ScrollMapPlayerGameInput__m_processInputKey_1__pI 2 2
 ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N82588=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N82588=0 jrl_N82588=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this)) ))
@@ -331,7 +331,9 @@ ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
         (( l_key = 0 ))
         (( l_index = 0 ))
         (( jfirst_N82588 = 1 ))
+        (( jrl_N82588 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N82588) ))
             if (( (!jfirst_N82588) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -352,6 +354,7 @@ ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N82588) ))
         if (( (jexc != 0) )); then
             break
         fi

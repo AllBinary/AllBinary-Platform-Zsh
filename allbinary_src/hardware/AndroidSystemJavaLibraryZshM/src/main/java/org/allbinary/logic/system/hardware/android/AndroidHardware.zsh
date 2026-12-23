@@ -55,6 +55,12 @@ AndroidHardware__initFields() {
     (( 0 )); return
 }
 functions -M AndroidHardware__initFields 1 1
+AndroidHardware__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AndroidHardware__oset_componentInterfaceVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M AndroidHardware__odrop 1 1
 AndroidHardware__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0
@@ -67,7 +73,7 @@ AndroidHardware__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this)) ))
+    (( l_size = jr_opop(jr_opush(AndroidHardware__uget_componentInterfaceVector(this)) + jm_size_0(AndroidHardware__uget_componentInterfaceVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +99,7 @@ AndroidHardware__new_0() {
 functions -M AndroidHardware__new_0 0 0
 AndroidHardware__m_init_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_lineNumberReader=0 l_e=0 jsave_N70056=0
+    local -i l_filePath=0 l_lineNumberReader=0 l_e=0 jsave_N70058=0
     (( l_filePath = p_filePath ))
     (( l_lineNumberReader = NullCloseable__sget_NULL_CLOSEABLE() ))
     while true; do
@@ -118,7 +124,7 @@ AndroidHardware__m_init_1__pS() {
         fi
         break
     done
-    (( jsave_N70056 = jexc ))
+    (( jsave_N70058 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_lineNumberReader != 0))) )); then
         (( jm_close_0(l_lineNumberReader) ))
@@ -127,7 +133,7 @@ AndroidHardware__m_init_1__pS() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N70056 ))
+        (( jexc = jsave_N70058 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -137,9 +143,9 @@ AndroidHardware__m_init_1__pS() {
 functions -M AndroidHardware__m_init_1__pS 2 2
 AndroidHardware__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_pciFile=0 l_lineNumberReader=0 l_nextLine=0
+    local -i l_filePath=0 l_pciFile=0 l_lineNumberReader=0 l_nextLine=0 jrl_N70686=0 lk_nextLine=0
     (( l_filePath = p_filePath ))
-    (( AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0()) ))
+    (( AndroidHardware__oset_componentInterfaceVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -159,18 +165,22 @@ AndroidHardware__m_get_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N70686 = jr_rdepth() ))
     while (( jt(jb((l_nextLine != 0))) )); do
-        (( l_nextLine = jm_readLine_0(l_lineNumberReader) ))
+        (( jr_rnext(jrl_N70686) ))
+        (( l_nextLine = jr_lkeep(jm_readLine_0(l_lineNumberReader), jrl_N70686, jrl_N70686, l_nextLine, lk_nextLine) ))
+        (( lk_nextLine = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_nextLine != 0))) )); then
-            (( jm_add_1__hO__xAny(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine)) ))
+            (( jr_opop(jr_opush(AndroidHardware__uget_componentInterfaceVector(this)) + jm_add_1__hO__xAny(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N70686) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,32 +192,34 @@ AndroidHardware__m_getComponent_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(AndroidHardware__uget_componentInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(AndroidHardware__uget_componentInterfaceVector(this)) + jm_get_1__hI__xint(AndroidHardware__uget_componentInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M AndroidHardware__m_getComponent_1__pI 2 2
 AndroidHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuilder=0 l_size=0 l_index=0 jfirst_N71167=0 l_componentInterface=0
+    local -i l_stringBuilder=0 l_size=0 l_index=0 jfirst_N71173=0 jrl_N71173=0 l_componentInterface=0
     (( l_stringBuilder = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this)) ))
+    (( l_size = jr_opop(jr_opush(AndroidHardware__uget_componentInterfaceVector(this)) + jm_size_0(AndroidHardware__uget_componentInterfaceVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71167 = 1 ))
+    (( jfirst_N71173 = 1 ))
+    (( jrl_N71173 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71167) )); then
+        (( jr_rnext(jrl_N71173) ))
+        if (( (!jfirst_N71173) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71167 = 0 ))
+        (( jfirst_N71173 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_componentInterface = jm_get_1__hI__xint(AndroidHardware__uget_componentInterfaceVector(this), l_index) ))
+        (( l_componentInterface = jr_opop(jr_opush(AndroidHardware__uget_componentInterfaceVector(this)) + jm_get_1__hI__xint(AndroidHardware__uget_componentInterfaceVector(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -220,6 +232,7 @@ AndroidHardware__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71173) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

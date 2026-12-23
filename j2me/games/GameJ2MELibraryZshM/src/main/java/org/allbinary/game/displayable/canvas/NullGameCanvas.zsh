@@ -26,7 +26,7 @@ functions -M NullGameCanvas__sget_instance 0 0
 NullGameCanvas__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullGameCanvas__clinit() ))
-    (( NullGameCanvas__sv_instance = v ))
+    (( NullGameCanvas__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullGameCanvas__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M NullGameCanvas__sget_NO_GAME 0 0
 NullGameCanvas__sset_NO_GAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullGameCanvas__clinit() ))
-    (( NullGameCanvas__sv_NO_GAME = v ))
+    (( NullGameCanvas__sv_NO_GAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullGameCanvas__sset_NO_GAME 1 1
@@ -61,8 +61,8 @@ NullGameCanvas__clinit() {
     fi
     (( NullGameCanvas__sinit = 1 ))
     (( AllBinaryGameCanvas__clinit() ))
-    (( NullGameCanvas__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( NullGameCanvas__sv_NO_GAME = jr_str(jr_lit(jls_dbcaaf9e8ca46640)) ))
+    (( NullGameCanvas__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( NullGameCanvas__sv_NO_GAME = jr_p0(jr_str(jr_lit(jls_dbcaaf9e8ca46640))) ))
     (( NullGameCanvas__sv_TYPE = 1 ))
     (( 0 )); return
 }

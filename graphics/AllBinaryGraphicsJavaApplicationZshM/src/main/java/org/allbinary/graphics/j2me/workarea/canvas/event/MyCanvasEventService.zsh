@@ -25,7 +25,7 @@ functions -M MyCanvasEventService__sget_listenerList 0 0
 MyCanvasEventService__sset_listenerList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_listenerList = v ))
+    (( MyCanvasEventService__sv_listenerList = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_listenerList 1 1
@@ -38,7 +38,7 @@ functions -M MyCanvasEventService__sget_DELETE 0 0
 MyCanvasEventService__sset_DELETE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_DELETE = v ))
+    (( MyCanvasEventService__sv_DELETE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_DELETE 1 1
@@ -51,7 +51,7 @@ functions -M MyCanvasEventService__sget_DUPLICATE 0 0
 MyCanvasEventService__sset_DUPLICATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_DUPLICATE = v ))
+    (( MyCanvasEventService__sv_DUPLICATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_DUPLICATE 1 1
@@ -64,7 +64,7 @@ functions -M MyCanvasEventService__sget_SELECT 0 0
 MyCanvasEventService__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_SELECT = v ))
+    (( MyCanvasEventService__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_SELECT 1 1
@@ -77,7 +77,7 @@ functions -M MyCanvasEventService__sget_ROTATE 0 0
 MyCanvasEventService__sset_ROTATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_ROTATE = v ))
+    (( MyCanvasEventService__sv_ROTATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_ROTATE 1 1
@@ -90,7 +90,7 @@ functions -M MyCanvasEventService__sget_EXPLODE 0 0
 MyCanvasEventService__sset_EXPLODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_EXPLODE = v ))
+    (( MyCanvasEventService__sv_EXPLODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_EXPLODE 1 1
@@ -103,7 +103,7 @@ functions -M MyCanvasEventService__sget_AUTOEXPLODE 0 0
 MyCanvasEventService__sset_AUTOEXPLODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_AUTOEXPLODE = v ))
+    (( MyCanvasEventService__sv_AUTOEXPLODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_AUTOEXPLODE 1 1
@@ -116,7 +116,7 @@ functions -M MyCanvasEventService__sget_CENTER 0 0
 MyCanvasEventService__sset_CENTER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCanvasEventService__clinit() ))
-    (( MyCanvasEventService__sv_CENTER = v ))
+    (( MyCanvasEventService__sv_CENTER = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCanvasEventService__sset_CENTER 1 1
@@ -126,14 +126,14 @@ MyCanvasEventService__clinit() {
     fi
     (( MyCanvasEventService__sinit = 1 ))
     (( Object__clinit() ))
-    (( MyCanvasEventService__sv_listenerList = EventListenerList__new_0() ))
-    (( MyCanvasEventService__sv_DELETE = jr_str(jr_lit(jls_1b85f341c1c5e1dc)) ))
-    (( MyCanvasEventService__sv_DUPLICATE = jr_str(jr_lit(jls_fa4ee170eb67fd71)) ))
-    (( MyCanvasEventService__sv_SELECT = jr_str(jr_lit(jls_d59fbeeb9d604eca)) ))
-    (( MyCanvasEventService__sv_ROTATE = jr_str(jr_lit(jls_8c78c32d1e472036)) ))
-    (( MyCanvasEventService__sv_EXPLODE = jr_str(jr_lit(jls_1e4a2e0c20e1ae6b)) ))
-    (( MyCanvasEventService__sv_AUTOEXPLODE = jr_str(jr_lit(jls_88f5f43b6482706e)) ))
-    (( MyCanvasEventService__sv_CENTER = jr_str(jr_lit(jls_83fe6ae161795fb1)) ))
+    (( MyCanvasEventService__sv_listenerList = jr_p0(EventListenerList__new_0()) ))
+    (( MyCanvasEventService__sv_DELETE = jr_p0(jr_str(jr_lit(jls_1b85f341c1c5e1dc))) ))
+    (( MyCanvasEventService__sv_DUPLICATE = jr_p0(jr_str(jr_lit(jls_fa4ee170eb67fd71))) ))
+    (( MyCanvasEventService__sv_SELECT = jr_p0(jr_str(jr_lit(jls_d59fbeeb9d604eca))) ))
+    (( MyCanvasEventService__sv_ROTATE = jr_p0(jr_str(jr_lit(jls_8c78c32d1e472036))) ))
+    (( MyCanvasEventService__sv_EXPLODE = jr_p0(jr_str(jr_lit(jls_1e4a2e0c20e1ae6b))) ))
+    (( MyCanvasEventService__sv_AUTOEXPLODE = jr_p0(jr_str(jr_lit(jls_88f5f43b6482706e))) ))
+    (( MyCanvasEventService__sv_CENTER = jr_p0(jr_str(jr_lit(jls_83fe6ae161795fb1))) ))
     (( 0 )); return
 }
 functions -M MyCanvasEventService__clinit 0 0
@@ -189,7 +189,7 @@ MyCanvasEventService__s_removeListener_1__pO() {
 functions -M MyCanvasEventService__s_removeListener_1__pO 1 1
 MyCanvasEventService__s_fire_1__pO() {
     local -i p_evt=${1/#$jMIN/$jMINX}
-    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67316=0
+    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67316=0 jrl_N67316=0
     (( MyCanvasEventService__clinit() ))
     (( l_evt = p_evt ))
     (( l_listeners = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0)) ))
@@ -198,7 +198,9 @@ MyCanvasEventService__s_fire_1__pO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67316 = 1 ))
+    (( jrl_N67316 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67316) ))
         if (( (!jfirst_N67316) )); then
             (( l_i = ji((l_i + 2)) ))
         fi
@@ -261,6 +263,7 @@ MyCanvasEventService__s_fire_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67316) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

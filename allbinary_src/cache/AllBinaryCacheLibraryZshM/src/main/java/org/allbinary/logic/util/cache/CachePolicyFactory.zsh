@@ -26,7 +26,7 @@ functions -M CachePolicyFactory__sget_instance 0 0
 CachePolicyFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CachePolicyFactory__clinit() ))
-    (( CachePolicyFactory__sv_instance = v ))
+    (( CachePolicyFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CachePolicyFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CachePolicyFactory__clinit() {
     fi
     (( CachePolicyFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CachePolicyFactory__sv_instance = CachePolicyFactory__new_0() ))
+    (( CachePolicyFactory__sv_instance = jr_p0(CachePolicyFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CachePolicyFactory__clinit 0 0

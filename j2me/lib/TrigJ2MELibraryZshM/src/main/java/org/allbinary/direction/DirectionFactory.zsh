@@ -26,7 +26,7 @@ functions -M DirectionFactory__sget_instance 0 0
 DirectionFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DirectionFactory__clinit() ))
-    (( DirectionFactory__sv_instance = v ))
+    (( DirectionFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DirectionFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ DirectionFactory__clinit() {
     fi
     (( DirectionFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DirectionFactory__sv_instance = DirectionFactory__new_0() ))
+    (( DirectionFactory__sv_instance = jr_p0(DirectionFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DirectionFactory__clinit 0 0

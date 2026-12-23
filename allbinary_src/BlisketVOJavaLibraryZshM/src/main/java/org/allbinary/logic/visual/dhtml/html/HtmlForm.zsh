@@ -128,7 +128,7 @@ HtmlForm__m_addTable_1__pO__xHtmlTable() {
 functions -M HtmlForm__m_addTable_1__pO__xHtmlTable 2 2
 HtmlForm__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_inputArray=0 l_inputSize=0 l_i=0 jfirst_N69219=0
+    local -i l_stringUtil=0 l_result=0 l_inputArray=0 l_inputSize=0 l_i=0 jfirst_N69219=0 jrl_N69219=0 lk_result=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -155,7 +155,9 @@ HtmlForm__m_toString_0() {
     (( l_result = jr_concat(l_result, HtmlForm__uget_END(this)) ))
     (( l_i = 0 ))
     (( jfirst_N69219 = 1 ))
+    (( jrl_N69219 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69219) ))
         if (( (!jfirst_N69219) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -163,12 +165,15 @@ HtmlForm__m_toString_0() {
         if (( (!jt(jb((l_i < l_inputSize)))) )); then
             break
         fi
-        (( l_result = jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i))) ))
+        (( l_result = jr_lkeep(jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i))), jrl_N69219, jrl_N69219, l_result, lk_result) ))
+        (( lk_result = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
+        (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))), jrl_N69219, jrl_N69219, l_result, lk_result) ))
+        (( lk_result = jr_lktag ))
     done
+    (( jr_rpopTo(jrl_N69219) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

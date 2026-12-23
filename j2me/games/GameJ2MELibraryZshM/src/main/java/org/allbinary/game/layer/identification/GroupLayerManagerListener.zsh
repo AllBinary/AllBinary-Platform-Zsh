@@ -26,7 +26,7 @@ functions -M GroupLayerManagerListener__sget_SINGLETON 0 0
 GroupLayerManagerListener__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GroupLayerManagerListener__clinit() ))
-    (( GroupLayerManagerListener__sv_SINGLETON = v ))
+    (( GroupLayerManagerListener__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GroupLayerManagerListener__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ GroupLayerManagerListener__clinit() {
     fi
     (( GroupLayerManagerListener__sinit = 1 ))
     (( LayerManagerEventListener__clinit() ))
-    (( GroupLayerManagerListener__sv_SINGLETON = GroupLayerManagerListener__new_0() ))
+    (( GroupLayerManagerListener__sv_SINGLETON = jr_p0(GroupLayerManagerListener__new_0()) ))
     (( 0 )); return
 }
 functions -M GroupLayerManagerListener__clinit 0 0
@@ -53,6 +53,12 @@ GroupLayerManagerListener__initFields() {
     (( 0 )); return
 }
 functions -M GroupLayerManagerListener__initFields 1 1
+GroupLayerManagerListener__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GroupLayerManagerListener__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M GroupLayerManagerListener__odrop 1 1
 GroupLayerManagerListener__s_getInstance_0() {
     (( GroupLayerManagerListener__clinit() ))
     (( GroupLayerManagerListener__sget_SINGLETON() )); return
@@ -86,23 +92,26 @@ GroupLayerManagerListener__new_0() {
 functions -M GroupLayerManagerListener__new_0 0 0
 GroupLayerManagerListener__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_groupList=0 l_size=0 l_index=0 jfirst_N72600=0
+    local -i l_groupList=0 l_size=0 l_index=0 jfirst_N72602=0 jrl_N72602=0 lk_groupList=0
     (( l_groupList = 0 ))
-    (( l_size = jm_size_0(GroupLayerManagerListener__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_size_0(GroupLayerManagerListener__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N72600 = 1 ))
+    (( jfirst_N72602 = 1 ))
+    (( jrl_N72602 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N72600) )); then
+        (( jr_rnext(jrl_N72602) ))
+        if (( (!jfirst_N72602) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N72600 = 0 ))
+        (( jfirst_N72602 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index) ))
+        (( l_groupList = jr_lkeep(jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index), jrl_N72602, jrl_N72602, l_groupList, lk_groupList) ))
+        (( lk_groupList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,6 +120,7 @@ GroupLayerManagerListener__m_clear_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72602) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,23 +193,25 @@ GroupLayerManagerListener__m_getGroupSizeById_1__pI() {
 functions -M GroupLayerManagerListener__m_getGroupSizeById_1__pI 2 2
 GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
-    local -i l_groupInterface=0 l_id=0 l_size=0 l_index=0 jfirst_N73772=0 l_groupSize=0
+    local -i l_groupInterface=0 l_id=0 l_size=0 l_index=0 jfirst_N73775=0 jrl_N73775=0 l_groupSize=0
     (( l_groupInterface = p_groupInterface ))
     (( l_id = jm_getGroupId_0(l_groupInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(GroupLayerManagerListener__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_size_0(GroupLayerManagerListener__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N73772 = 1 ))
+    (( jfirst_N73775 = 1 ))
+    (( jrl_N73775 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N73772) )); then
+        (( jr_rnext(jrl_N73775) ))
+        if (( (!jfirst_N73775) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N73772 = 0 ))
+        (( jfirst_N73775 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -213,10 +225,11 @@ GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( 0 )); return
+                (( jr_rret(0, jrl_N73775) )); return
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N73775) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -226,7 +239,7 @@ GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup() {
 functions -M GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup 2 2
 GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX} p_excludeGroupList=${3/#$jMIN/$jMINX}
-    local -i l_id=0 l_excludeGroupList=0 l_size=0 l_groupInterfaceArray=0 l_groupInterface=0 l_groupId=0 l_index=0 jfirst_N74325=0 l_size2=0 l_index2=0 jfirst_N74461=0
+    local -i l_id=0 l_excludeGroupList=0 l_size=0 l_groupInterfaceArray=0 l_groupInterface=0 l_groupId=0 l_index=0 jfirst_N74328=0 jrl_N74328=0 lk_groupInterfaceArray=0 l_size2=0 l_index2=0 jfirst_N74464=0 jrl_N74464=0 lk_groupInterface=0
     (( l_id = p_id ))
     (( l_excludeGroupList = p_excludeGroupList ))
     (( l_size = jm_size_0(l_excludeGroupList) ))
@@ -237,16 +250,19 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList() {
     (( l_groupInterface = 0 ))
     (( l_groupId = 0 ))
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N74325 = 1 ))
+    (( jfirst_N74328 = 1 ))
+    (( jrl_N74328 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74325) )); then
+        (( jr_rnext(jrl_N74328) ))
+        if (( (!jfirst_N74328) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74325 = 0 ))
+        (( jfirst_N74328 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_groupInterfaceArray = jr_aget(jgetf_objectArray(l_excludeGroupList), l_index) ))
+        (( l_groupInterfaceArray = jr_lkeep(jr_aget(jgetf_objectArray(l_excludeGroupList), l_index), jrl_N74328, jrl_N74328, l_groupInterfaceArray, lk_groupInterfaceArray) ))
+        (( lk_groupInterfaceArray = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -255,16 +271,19 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList() {
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N74461 = 1 ))
+        (( jfirst_N74464 = 1 ))
+        (( jrl_N74464 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N74461) )); then
+            (( jr_rnext(jrl_N74464) ))
+            if (( (!jfirst_N74464) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N74461 = 0 ))
+            (( jfirst_N74464 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
-            (( l_groupInterface = jr_aget(l_groupInterfaceArray, l_index2) ))
+            (( l_groupInterface = jr_lkeep(jr_aget(l_groupInterfaceArray, l_index2), jrl_N74328, jrl_N74464, l_groupInterface, lk_groupInterface) ))
+            (( lk_groupInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -273,13 +292,15 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList() {
                 break
             fi
             if (( jt(jb((l_groupId == l_id))) )); then
-                (( 1 )); return
+                (( jr_rret(1, jrl_N74328) )); return
             fi
         done
+        (( jr_rpopTo(jrl_N74464) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74328) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -289,20 +310,22 @@ GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList() {
 functions -M GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList 3 3
 GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_excludeGroupList=${2/#$jMIN/$jMINX} p_maxSize=${3/#$jMIN/$jMINX}
-    local -i l_excludeGroupList=0 l_maxSize=0 l_size=0 l_index=0 jfirst_N74932=0 l_groupSize=0
+    local -i l_excludeGroupList=0 l_maxSize=0 l_size=0 l_index=0 jfirst_N74936=0 jrl_N74936=0 l_groupSize=0
     (( l_excludeGroupList = p_excludeGroupList ))
     (( l_maxSize = p_maxSize ))
-    (( l_size = jm_size_0(GroupLayerManagerListener__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_size_0(GroupLayerManagerListener__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N74932 = 1 ))
+    (( jfirst_N74936 = 1 ))
+    (( jrl_N74936 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74932) )); then
+        (( jr_rnext(jrl_N74936) ))
+        if (( (!jfirst_N74936) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74932 = 0 ))
+        (( jfirst_N74936 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -312,12 +335,13 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_i
                 break
             fi
             if (( jt(jb((l_groupSize >= l_maxSize))) )); then
-                (( 0 )); return
+                (( jr_rret(0, jrl_N74936) )); return
             fi
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74936) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -327,14 +351,17 @@ GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_i
 functions -M GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int 3 3
 GroupLayerManagerListener__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_total=${2/#$jMIN/$jMINX}
-    local -i l_total=0
+    local -i l_total=0 jrl_N75287=0
     (( l_total = p_total ))
-    while (( (jt(jb((jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji((l_total + 1))))) && (jexc == 0)) )); do
-        (( jm_add_1__hO__xAny(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0()) ))
+    (( jrl_N75287 = jr_rdepth() ))
+    while (( (jt(jb((jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_size_0(GroupLayerManagerListener__uget_list(this))) <= ji((l_total + 1))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N75287) ))
+        (( jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_add_1__hO__xAny(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75287) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -354,7 +381,7 @@ GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
-    local -i l_layerManagerEvent=0 l_layerInterface=0 l_groupInterfaceArray=0 l_size=0 l_id=0 l_groupList=0 l_index=0 jfirst_N75787=0
+    local -i l_layerManagerEvent=0 l_layerInterface=0 l_groupInterfaceArray=0 l_size=0 l_id=0 l_groupList=0 l_index=0 jfirst_N75793=0 jrl_N75793=0 lk_groupList=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
     (( l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent) ))
     if (( (jexc != 0) )); then
@@ -371,12 +398,14 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
     (( l_id = 0 ))
     (( l_groupList = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N75787 = 1 ))
+    (( jfirst_N75793 = 1 ))
+    (( jrl_N75793 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N75787) )); then
+        (( jr_rnext(jrl_N75793) ))
+        if (( (!jfirst_N75793) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75787 = 0 ))
+        (( jfirst_N75793 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -384,7 +413,8 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id) ))
+        (( l_groupList = jr_lkeep(jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id), jrl_N75793, jrl_N75793, l_groupList, lk_groupList) ))
+        (( lk_groupList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -405,6 +435,7 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
             :
         fi
     done
+    (( jr_rpopTo(jrl_N75793) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -413,7 +444,7 @@ GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent
 functions -M GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent 2 2
 GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
-    local -i l_layerManagerEvent=0 l_layerInterface=0 l_groupInterfaceArray=0 l_size=0 l_id=0 l_groupList=0 l_index=0 jfirst_N76566=0
+    local -i l_layerManagerEvent=0 l_layerInterface=0 l_groupInterfaceArray=0 l_size=0 l_id=0 l_groupList=0 l_index=0 jfirst_N76572=0 jrl_N76572=0 lk_groupList=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
     (( l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent) ))
     if (( (jexc != 0) )); then
@@ -430,12 +461,14 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent
     (( l_id = 0 ))
     (( l_groupList = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N76566 = 1 ))
+    (( jfirst_N76572 = 1 ))
+    (( jrl_N76572 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N76566) )); then
+        (( jr_rnext(jrl_N76572) ))
+        if (( (!jfirst_N76572) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76566 = 0 ))
+        (( jfirst_N76572 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -443,7 +476,8 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id) ))
+        (( l_groupList = jr_lkeep(jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id), jrl_N76572, jrl_N76572, l_groupList, lk_groupList) ))
+        (( lk_groupList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -452,6 +486,7 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76572) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -460,7 +495,7 @@ GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent
 functions -M GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent 2 2
 GroupLayerManagerListener__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_GROUP=0 l_SPACE=0 l_TOTAL_LABEL=0 l_size=0 l_index=0 jfirst_N77184=0 l_groupList=0
+    local -i l_stringBuffer=0 l_GROUP=0 l_SPACE=0 l_TOTAL_LABEL=0 l_size=0 l_index=0 jfirst_N77191=0 jrl_N77191=0 l_groupList=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -474,17 +509,19 @@ GroupLayerManagerListener__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(GroupLayerManagerListener__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(GroupLayerManagerListener__uget_list(this)) + jm_size_0(GroupLayerManagerListener__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N77184 = 1 ))
+    (( jfirst_N77191 = 1 ))
+    (( jrl_N77191 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N77184) )); then
+        (( jr_rnext(jrl_N77191) ))
+        if (( (!jfirst_N77191) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77184 = 0 ))
+        (( jfirst_N77191 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -517,6 +554,7 @@ GroupLayerManagerListener__m_log_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77191) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

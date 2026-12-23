@@ -26,7 +26,7 @@ functions -M ScaleFactorFactory__sget_instance 0 0
 ScaleFactorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScaleFactorFactory__clinit() ))
-    (( ScaleFactorFactory__sv_instance = v ))
+    (( ScaleFactorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScaleFactorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ScaleFactorFactory__clinit() {
     fi
     (( ScaleFactorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ScaleFactorFactory__sv_instance = ScaleFactorFactory__new_0() ))
+    (( ScaleFactorFactory__sv_instance = jr_p0(ScaleFactorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ScaleFactorFactory__clinit 0 0

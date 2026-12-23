@@ -53,7 +53,7 @@ MeteredGameObject__initFields() {
 functions -M MeteredGameObject__initFields 1 1
 MeteredGameObject__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_minX=${3/#$jMIN/$jMINX} p_maxX=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_minX=0 l_maxX=0 l_y=0 l_index=0 jfirst_N67331=0 l_nominator=0
+    local -i l_bufferedImage=0 l_minX=0 l_maxX=0 l_y=0 l_index=0 jfirst_N67331=0 jrl_N67331=0 l_nominator=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_minX = p_minX ))
     (( l_maxX = p_maxX ))
@@ -85,7 +85,9 @@ MeteredGameObject__init_4() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67331 = 1 ))
+    (( jrl_N67331 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67331) ))
         if (( (!jfirst_N67331) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -102,6 +104,7 @@ MeteredGameObject__init_4() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67331) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,7 +185,7 @@ MeteredGameObject__m_getRatios_0() {
 functions -M MeteredGameObject__m_getRatios_0 1 1
 MeteredGameObject__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N68585=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N68585=0 jrl_N68585=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -201,7 +204,9 @@ MeteredGameObject__m_toString_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68585 = 1 ))
+    (( jrl_N68585 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68585) ))
         if (( (!jfirst_N68585) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -222,6 +227,7 @@ MeteredGameObject__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68585) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

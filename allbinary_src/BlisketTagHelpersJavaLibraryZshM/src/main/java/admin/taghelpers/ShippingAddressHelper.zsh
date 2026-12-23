@@ -39,6 +39,12 @@ ShippingAddressHelper__initFields() {
     (( 0 )); return
 }
 functions -M ShippingAddressHelper__initFields 1 1
+ShippingAddressHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ShippingAddressHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M ShippingAddressHelper__odrop 1 1
 ShippingAddressHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -53,7 +59,7 @@ ShippingAddressHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ShippingAddressHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( ShippingAddressHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -262,7 +268,7 @@ ShippingAddressHelper__m_insert_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_630b82bd592c7bfd)) ))
-        (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), ShippingAddressHelper__uget_streetAddress(this)) ))
+        (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))), ShippingAddressHelper__uget_streetAddress(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -302,7 +308,7 @@ ShippingAddressHelper__m_update_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_ea065041d679097d)) ))
-        (( jm_update_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), ShippingAddressHelper__uget_streetAddress(this)) ))
+        (( jm_update_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))), ShippingAddressHelper__uget_streetAddress(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -339,25 +345,25 @@ ShippingAddressHelper__m_update_0() {
 functions -M ShippingAddressHelper__m_update_0 1 1
 ShippingAddressHelper__m_setToBillingAddress_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_streetAddress=0 jret_N77561=0 l_e=0 l_error=0
+    local -i l_streetAddress=0 jret_N77567=0 l_e=0 l_error=0
     while true; do
-        (( l_streetAddress = jm_getDefault_0(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))) ))
+        (( l_streetAddress = jm_getDefault_0(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_streetAddress != 0))) )); then
-            (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress) ))
+            (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))), l_streetAddress) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
             (( jr_str(jr_lit(jls_8e2048797f866951)) )); return
         fi
-        (( jret_N77561 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
+        (( jret_N77567 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77561 )); return
+        (( jret_N77567 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -385,7 +391,7 @@ ShippingAddressHelper__m_delete_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_0852c07e4222b1b6)) ))
-        (( jm_remove_1__hO__xInteger(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))))) ))
+        (( jm_remove_1__hO__xInteger(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))), Integer__new_1(Integer__s_parseInt_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -425,7 +431,7 @@ ShippingAddressHelper__m_set_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_d4e04c6a8761ff13)) ))
-        (( jm_setDefault_1__hS__xString(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))) ))
+        (( jm_setDefault_1__hS__xString(jm_getInstance_1__hS__xString(ShippingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(ShippingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this)))), jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

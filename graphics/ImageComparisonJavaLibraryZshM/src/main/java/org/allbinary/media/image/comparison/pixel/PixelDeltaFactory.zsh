@@ -26,7 +26,7 @@ functions -M PixelDeltaFactory__sget_cacheInterface 0 0
 PixelDeltaFactory__sset_cacheInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PixelDeltaFactory__clinit() ))
-    (( PixelDeltaFactory__sv_cacheInterface = v ))
+    (( PixelDeltaFactory__sv_cacheInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M PixelDeltaFactory__sset_cacheInterface 1 1
@@ -37,7 +37,7 @@ PixelDeltaFactory__clinit() {
     fi
     (( PixelDeltaFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PixelDeltaFactory__sv_cacheInterface = 0 ))
+    (( PixelDeltaFactory__sv_cacheInterface = jr_p0(0) ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return

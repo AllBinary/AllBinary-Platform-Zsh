@@ -87,9 +87,15 @@ InitializerDatabase__initFields() {
     (( 0 )); return
 }
 functions -M InitializerDatabase__initFields 1 1
+InitializerDatabase__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InitializerDatabase__oset_initDb(this, 0) ))
+    (( 0 )); return
+}
+functions -M InitializerDatabase__odrop 1 1
 InitializerDatabase__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_map=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N71958=0 l_key=0 l_values=0
+    local -i l_abeClientInformation=0 l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N71959=0 jrl_N71959=0 l_key=0 l_values=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_map = p_map ))
     (( Object__init_0(this) ))
@@ -118,12 +124,14 @@ InitializerDatabase__init_2() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71958 = 1 ))
+    (( jfirst_N71959 = 1 ))
+    (( jrl_N71959 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71958) )); then
+        (( jr_rnext(jrl_N71959) ))
+        if (( (!jfirst_N71959) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71958 = 0 ))
+        (( jfirst_N71959 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -164,6 +172,7 @@ InitializerDatabase__init_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71959) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -285,7 +294,7 @@ InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMa
         if (( (jexc != 0) )); then
             break
         fi
-        (( InitializerDatabase__uset_initDb(this, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo)) ))
+        (( InitializerDatabase__oset_initDb(this, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -443,7 +452,7 @@ InitializerDatabase__m_createUsers_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_addUsers_0(InitializerDatabase__uget_initDb(this)) ))
+        (( jr_opop(jr_opush(InitializerDatabase__uget_initDb(this)) + jm_addUsers_0(InitializerDatabase__uget_initDb(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -469,7 +478,7 @@ InitializerDatabase__m_createDatabases_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_addDatabases_0(InitializerDatabase__uget_initDb(this)) ))
+        (( jr_opop(jr_opush(InitializerDatabase__uget_initDb(this)) + jm_addDatabases_0(InitializerDatabase__uget_initDb(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -495,7 +504,7 @@ InitializerDatabase__m_createTables_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_addTables_0(InitializerDatabase__uget_initDb(this)) ))
+        (( jr_opop(jr_opush(InitializerDatabase__uget_initDb(this)) + jm_addTables_0(InitializerDatabase__uget_initDb(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

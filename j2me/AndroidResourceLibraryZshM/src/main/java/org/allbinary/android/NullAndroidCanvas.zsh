@@ -25,7 +25,7 @@ functions -M NullAndroidCanvas__sget_NULL_CANVAS 0 0
 NullAndroidCanvas__sset_NULL_CANVAS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAndroidCanvas__clinit() ))
-    (( NullAndroidCanvas__sv_NULL_CANVAS = v ))
+    (( NullAndroidCanvas__sv_NULL_CANVAS = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAndroidCanvas__sset_NULL_CANVAS 1 1
@@ -38,7 +38,7 @@ functions -M NullAndroidCanvas__sget_NULL_MEDIA_PLAYER 0 0
 NullAndroidCanvas__sset_NULL_MEDIA_PLAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAndroidCanvas__clinit() ))
-    (( NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = v ))
+    (( NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAndroidCanvas__sset_NULL_MEDIA_PLAYER 1 1
@@ -48,8 +48,8 @@ NullAndroidCanvas__clinit() {
     fi
     (( NullAndroidCanvas__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAndroidCanvas__sv_NULL_CANVAS = Canvas__new_0() ))
-    (( NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = MediaPlayer__new_0() ))
+    (( NullAndroidCanvas__sv_NULL_CANVAS = jr_p0(Canvas__new_0()) ))
+    (( NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = jr_p0(MediaPlayer__new_0()) ))
     (( 0 )); return
 }
 functions -M NullAndroidCanvas__clinit 0 0

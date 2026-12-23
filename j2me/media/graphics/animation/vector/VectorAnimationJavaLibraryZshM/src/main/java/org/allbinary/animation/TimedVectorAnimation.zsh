@@ -35,6 +35,12 @@ TimedVectorAnimation__initFields() {
     (( 0 )); return
 }
 functions -M TimedVectorAnimation__initFields 1 1
+TimedVectorAnimation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TimedVectorAnimation__oset_timeElapsedHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M TimedVectorAnimation__odrop 1 1
 TimedVectorAnimation__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_currentPoints=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX} p_animationBehavior=${4/#$jMIN/$jMINX}
     local -i l_currentPoints=0 l_basicColor=0 l_animationBehavior=0
@@ -63,7 +69,7 @@ TimedVectorAnimation__new_3() {
 functions -M TimedVectorAnimation__new_3 3 3
 TimedVectorAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL__xlong(TimedVectorAnimation__uget_timeElapsedHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(TimedVectorAnimation__uget_timeElapsedHelper(this)) + jm_isTime_1__hL__xlong(TimedVectorAnimation__uget_timeElapsedHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( VectorAnimation__m_nextFrame_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

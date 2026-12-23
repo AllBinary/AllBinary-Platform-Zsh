@@ -26,7 +26,7 @@ functions -M LastFetchHighScoresFactory__sget_instance 0 0
 LastFetchHighScoresFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LastFetchHighScoresFactory__clinit() ))
-    (( LastFetchHighScoresFactory__sv_instance = v ))
+    (( LastFetchHighScoresFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LastFetchHighScoresFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LastFetchHighScoresFactory__clinit() {
     fi
     (( LastFetchHighScoresFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LastFetchHighScoresFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( LastFetchHighScoresFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M LastFetchHighScoresFactory__clinit 0 0

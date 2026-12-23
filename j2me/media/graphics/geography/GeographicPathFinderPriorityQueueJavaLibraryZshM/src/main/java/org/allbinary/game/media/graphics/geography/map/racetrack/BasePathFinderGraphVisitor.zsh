@@ -73,14 +73,16 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(
 functions -M BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4 4
 BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
-    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_startPathFindingNode=0 l_index=0 jfirst_N69014=0
+    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_startPathFindingNode=0 l_index=0 jfirst_N69014=0 jrl_N69014=0 lk_startPathFindingNode=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( l_pathList = p_pathList ))
     (( l_startPathFindingNode = 0 ))
     (( l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1)) ))
     (( jfirst_N69014 = 1 ))
+    (( jrl_N69014 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69014) ))
         if (( (!jfirst_N69014) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -88,7 +90,8 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_startPathFindingNode = jm_get_1__hI__xint(l_startPathFindingNodeList, l_index) ))
+        (( l_startPathFindingNode = jr_lkeep(jm_get_1__hI__xint(l_startPathFindingNodeList, l_index), jrl_N69014, jrl_N69014, l_startPathFindingNode, lk_startPathFindingNode) ))
+        (( lk_startPathFindingNode = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -101,6 +104,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69014) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

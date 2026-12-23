@@ -26,7 +26,7 @@ functions -M AbIOSystem__sget_instance 0 0
 AbIOSystem__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbIOSystem__clinit() ))
-    (( AbIOSystem__sv_instance = v ))
+    (( AbIOSystem__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbIOSystem__sset_instance 1 1
@@ -36,7 +36,7 @@ AbIOSystem__clinit() {
     fi
     (( AbIOSystem__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbIOSystem__sv_instance = AbIOSystem__new_0() ))
+    (( AbIOSystem__sv_instance = jr_p0(AbIOSystem__new_0()) ))
     (( 0 )); return
 }
 functions -M AbIOSystem__clinit 0 0

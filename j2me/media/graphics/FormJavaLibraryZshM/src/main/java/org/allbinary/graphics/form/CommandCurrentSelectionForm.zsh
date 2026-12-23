@@ -140,14 +140,16 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics() {
 functions -M CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics 2 2
 CommandCurrentSelectionForm__m_initAnimations_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_nullAnimation=0 l_index=0 jfirst_N76189=0 jfirst_N76331=0
+    local -i l_nullAnimation=0 l_index=0 jfirst_N76189=0 jrl_N76189=0 jfirst_N76331=0 jrl_N76331=0
     (( l_nullAnimation = jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this)) ))
     (( jfirst_N76189 = 1 ))
+    (( jrl_N76189 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76189) ))
         (( jfirst_N76189 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -157,12 +159,15 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76189) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this)) ))
     (( jfirst_N76331 = 1 ))
+    (( jrl_N76331 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76331) ))
         (( jfirst_N76331 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -172,6 +177,7 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76331) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,11 +186,13 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
 functions -M CommandCurrentSelectionForm__m_initAnimations_0 1 1
 CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_items=${2/#$jMIN/$jMINX}
-    local -i l_items=0 l_index=0 jfirst_N76498=0
+    local -i l_items=0 l_index=0 jfirst_N76498=0 jrl_N76498=0
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
     (( jfirst_N76498 = 1 ))
+    (( jrl_N76498 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76498) ))
         (( jfirst_N76498 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -194,6 +202,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76498) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -261,12 +270,14 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
 functions -M CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem 3 3
 CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_items=${3/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N77906=0
+    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N77906=0 jrl_N77906=0
     (( l_graphics = p_graphics ))
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
     (( jfirst_N77906 = 1 ))
+    (( jrl_N77906 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77906) ))
         (( jfirst_N77906 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -280,6 +291,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77906) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

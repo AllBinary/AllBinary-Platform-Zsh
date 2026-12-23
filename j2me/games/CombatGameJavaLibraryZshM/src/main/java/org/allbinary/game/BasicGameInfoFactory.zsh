@@ -12,7 +12,7 @@ functions -M BasicGameInfoFactory__sget_SINGLETON 0 0
 BasicGameInfoFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGameInfoFactory__clinit() ))
-    (( BasicGameInfoFactory__sv_SINGLETON = v ))
+    (( BasicGameInfoFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGameInfoFactory__sset_SINGLETON 1 1
@@ -22,7 +22,7 @@ BasicGameInfoFactory__clinit() {
     fi
     (( BasicGameInfoFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGameInfoFactory__sv_SINGLETON = BasicGameInfoFactory__new_0() ))
+    (( BasicGameInfoFactory__sv_SINGLETON = jr_p0(BasicGameInfoFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicGameInfoFactory__clinit 0 0

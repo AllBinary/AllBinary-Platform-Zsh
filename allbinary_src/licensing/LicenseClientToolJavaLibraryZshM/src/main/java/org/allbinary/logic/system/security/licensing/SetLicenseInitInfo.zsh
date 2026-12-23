@@ -26,7 +26,7 @@ functions -M SetLicenseInitInfo__sget_stdinput 0 0
 SetLicenseInitInfo__sset_stdinput() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SetLicenseInitInfo__clinit() ))
-    (( SetLicenseInitInfo__sv_stdinput = v ))
+    (( SetLicenseInitInfo__sv_stdinput = jr_p0(v) ))
     (( v )); return
 }
 functions -M SetLicenseInitInfo__sset_stdinput 1 1
@@ -36,7 +36,7 @@ SetLicenseInitInfo__clinit() {
     fi
     (( SetLicenseInitInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( SetLicenseInitInfo__sv_stdinput = BufferedReader__new_1(InputStreamReader__new_1(System__sget_in())) ))
+    (( SetLicenseInitInfo__sv_stdinput = jr_p0(BufferedReader__new_1(InputStreamReader__new_1(System__sget_in()))) ))
     (( 0 )); return
 }
 functions -M SetLicenseInitInfo__clinit 0 0
@@ -49,9 +49,15 @@ SetLicenseInitInfo__initFields() {
     (( 0 )); return
 }
 functions -M SetLicenseInitInfo__initFields 1 1
+SetLicenseInitInfo__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SetLicenseInitInfo__oset_vector(this, 0) ))
+    (( 0 )); return
+}
+functions -M SetLicenseInitInfo__odrop 1 1
 SetLicenseInitInfo__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_options=${2/#$jMIN/$jMINX}
-    local -i l_options=0 l_index=0 jfirst_N70460=0
+    local -i l_options=0 l_index=0 jfirst_N70461=0 jrl_N70461=0
     (( l_options = p_options ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -63,20 +69,23 @@ SetLicenseInitInfo__init_1() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N70460 = 1 ))
+    (( jfirst_N70461 = 1 ))
+    (( jrl_N70461 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70460) )); then
+        (( jr_rnext(jrl_N70461) ))
+        if (( (!jfirst_N70461) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70460 = 0 ))
+        (( jfirst_N70461 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_options))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hO__xAny(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index)) ))
+        (( jr_opop(jr_opush(SetLicenseInitInfo__uget_vector(this)) + jm_add_1__hO__xAny(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70461) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,7 +123,7 @@ SetLicenseInitInfo__m_getLicenseInitInfo_0() {
 functions -M SetLicenseInitInfo__m_getLicenseInitInfo_0 1 1
 SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_licenceServerVector=${2/#$jMIN/$jMINX}
-    local -i l_licenceServerVector=0 l_licenseInitInfo=0 l_file=0 l_reader=0 l_lineNumberReader=0 l_e=0
+    local -i l_licenceServerVector=0 l_licenseInitInfo=0 l_file=0 l_reader=0 l_lineNumberReader=0 jrl_N71248=0 l_e=0
     (( l_licenceServerVector = p_licenceServerVector ))
     while true; do
         if (( jt(jb((l_licenceServerVector == 0))) )); then
@@ -147,12 +156,15 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N71248 = jr_rdepth() ))
         while (( (jt(jm_ready_0(l_lineNumberReader)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N71248) ))
             (( jm_addServer_1__hS__xString(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71248) ))
         if (( (jexc != 0) )); then
             break
         fi

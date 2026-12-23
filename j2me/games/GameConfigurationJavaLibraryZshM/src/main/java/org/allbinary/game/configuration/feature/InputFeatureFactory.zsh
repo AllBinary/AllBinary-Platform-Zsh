@@ -26,7 +26,7 @@ functions -M InputFeatureFactory__sget_instance 0 0
 InputFeatureFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputFeatureFactory__clinit() ))
-    (( InputFeatureFactory__sv_instance = v ))
+    (( InputFeatureFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputFeatureFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ InputFeatureFactory__clinit() {
     fi
     (( InputFeatureFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputFeatureFactory__sv_instance = InputFeatureFactory__new_0() ))
+    (( InputFeatureFactory__sv_instance = jr_p0(InputFeatureFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputFeatureFactory__clinit 0 0

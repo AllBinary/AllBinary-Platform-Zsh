@@ -26,7 +26,7 @@ functions -M CollisionTypeFactory__sget_SINGLETON 0 0
 CollisionTypeFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollisionTypeFactory__clinit() ))
-    (( CollisionTypeFactory__sv_SINGLETON = v ))
+    (( CollisionTypeFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollisionTypeFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ CollisionTypeFactory__clinit() {
     fi
     (( CollisionTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CollisionTypeFactory__sv_SINGLETON = CollisionTypeFactory__new_0() ))
+    (( CollisionTypeFactory__sv_SINGLETON = jr_p0(CollisionTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CollisionTypeFactory__clinit 0 0

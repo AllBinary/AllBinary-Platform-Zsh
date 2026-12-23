@@ -26,7 +26,7 @@ functions -M ShippingAddressesEntityFactory__sget_instance 0 0
 ShippingAddressesEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingAddressesEntityFactory__clinit() ))
-    (( ShippingAddressesEntityFactory__sv_instance = v ))
+    (( ShippingAddressesEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingAddressesEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ShippingAddressesEntityFactory__clinit() {
     fi
     (( ShippingAddressesEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShippingAddressesEntityFactory__sv_instance = ShippingAddressesEntityFactory__new_0() ))
+    (( ShippingAddressesEntityFactory__sv_instance = jr_p0(ShippingAddressesEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ShippingAddressesEntityFactory__clinit 0 0

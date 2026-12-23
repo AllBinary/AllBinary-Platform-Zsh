@@ -92,7 +92,7 @@ LayerProcessor__m_getLayerManager_0() {
 functions -M LayerProcessor__m_getLayerManager_0 1 1
 LayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_layerManager=0 l_size=0 l_index=0 jfirst_N69988=0
+    local -i l_allBinaryLayerManager=0 l_layerManager=0 l_size=0 l_index=0 jfirst_N69988=0 jrl_N69988=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_layerManager = jm_getLayerManager_0(this) ))
     if (( (jexc != 0) )); then
@@ -104,7 +104,9 @@ LayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69988 = 1 ))
+    (( jrl_N69988 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69988) ))
         if (( (!jfirst_N69988) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -117,6 +119,7 @@ LayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69988) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

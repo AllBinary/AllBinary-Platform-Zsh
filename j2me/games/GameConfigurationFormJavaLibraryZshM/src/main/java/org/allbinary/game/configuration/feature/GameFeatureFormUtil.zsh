@@ -26,7 +26,7 @@ functions -M GameFeatureFormUtil__sget_instance 0 0
 GameFeatureFormUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameFeatureFormUtil__clinit() ))
-    (( GameFeatureFormUtil__sv_instance = v ))
+    (( GameFeatureFormUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameFeatureFormUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GameFeatureFormUtil__clinit() {
     fi
     (( GameFeatureFormUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameFeatureFormUtil__sv_instance = GameFeatureFormUtil__new_0() ))
+    (( GameFeatureFormUtil__sv_instance = jr_p0(GameFeatureFormUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GameFeatureFormUtil__clinit 0 0
@@ -81,7 +81,7 @@ GameFeatureFormUtil__s_getInstance_0() {
 functions -M GameFeatureFormUtil__s_getInstance_0 0 0
 GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80921=0 l_gameFeature=0
+    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80921=0 jrl_N80921=0 l_gameFeature=0
     (( l_hashtable = p_hashtable ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -109,7 +109,9 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N80921 = 1 ))
+    (( jrl_N80921 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80921) ))
         if (( (!jfirst_N80921) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -142,6 +144,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80921) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -151,7 +154,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
 functions -M GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4 4
 GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81866=0
+    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81866=0 jrl_N81866=0 lk_name=0
     (( l_form = p_form ))
     (( l_hashtable = p_hashtable ))
     (( l_option = p_option ))
@@ -172,7 +175,9 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     (( l_name = 0 ))
     (( l_index = 0 ))
     (( jfirst_N81866 = 1 ))
+    (( jrl_N81866 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81866) ))
         if (( (!jfirst_N81866) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -180,7 +185,8 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_name = jr_aget(l_objectArray, l_index) ))
+        (( l_name = jr_lkeep(jr_aget(l_objectArray, l_index), jrl_N81866, jrl_N81866, l_name, lk_name) ))
+        (( lk_name = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -197,6 +203,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81866) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,7 +212,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
 functions -M GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4 4
 GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX}
-    local -i l_form=0 l_size=0 l_index=0 jfirst_N82444=0 l_item=0
+    local -i l_form=0 l_size=0 l_index=0 jfirst_N82444=0 jrl_N82444=0 l_item=0
     (( l_form = p_form ))
     (( l_size = jm_size_0(l_form) ))
     if (( (jexc != 0) )); then
@@ -213,7 +220,9 @@ GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
     fi
     (( l_index = 0 ))
     (( jfirst_N82444 = 1 ))
+    (( jrl_N82444 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82444) ))
         if (( (!jfirst_N82444) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -237,6 +246,7 @@ GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N82444) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M GenericProfileDataWorkerType__sget_hashMap 0 0
 GenericProfileDataWorkerType__sset_hashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileDataWorkerType__clinit() ))
-    (( GenericProfileDataWorkerType__sv_hashMap = v ))
+    (( GenericProfileDataWorkerType__sv_hashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileDataWorkerType__sset_hashMap 1 1
@@ -39,7 +39,7 @@ functions -M GenericProfileDataWorkerType__sget_SAVED_CAPTURE 0 0
 GenericProfileDataWorkerType__sset_SAVED_CAPTURE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileDataWorkerType__clinit() ))
-    (( GenericProfileDataWorkerType__sv_SAVED_CAPTURE = v ))
+    (( GenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileDataWorkerType__sset_SAVED_CAPTURE 1 1
@@ -52,7 +52,7 @@ functions -M GenericProfileDataWorkerType__sget_SCREEN_CAPTURE 0 0
 GenericProfileDataWorkerType__sset_SCREEN_CAPTURE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileDataWorkerType__clinit() ))
-    (( GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = v ))
+    (( GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileDataWorkerType__sset_SCREEN_CAPTURE 1 1
@@ -65,7 +65,7 @@ functions -M GenericProfileDataWorkerType__sget_COMPARISON 0 0
 GenericProfileDataWorkerType__sset_COMPARISON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileDataWorkerType__clinit() ))
-    (( GenericProfileDataWorkerType__sv_COMPARISON = v ))
+    (( GenericProfileDataWorkerType__sv_COMPARISON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileDataWorkerType__sset_COMPARISON 1 1
@@ -78,7 +78,7 @@ functions -M GenericProfileDataWorkerType__sget_MOTION 0 0
 GenericProfileDataWorkerType__sset_MOTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileDataWorkerType__clinit() ))
-    (( GenericProfileDataWorkerType__sv_MOTION = v ))
+    (( GenericProfileDataWorkerType__sv_MOTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileDataWorkerType__sset_MOTION 1 1
@@ -88,11 +88,11 @@ GenericProfileDataWorkerType__clinit() {
     fi
     (( GenericProfileDataWorkerType__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileDataWorkerType__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
-    (( GenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() ))
-    (( GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = GenericProfileDataWorkerType__new_1(jr_concat(jr_str(jr_lit(jls_96b713be259c450e)), jm_getName_0(InputImageType__sget_CAPTURE()))) ))
-    (( GenericProfileDataWorkerType__sv_COMPARISON = GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_COMPARISON())) ))
-    (( GenericProfileDataWorkerType__sv_MOTION = GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_MOTION())) ))
+    (( GenericProfileDataWorkerType__sv_hashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
+    (( GenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_p0(SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE()) ))
+    (( GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = jr_p0(GenericProfileDataWorkerType__new_1(jr_concat(jr_str(jr_lit(jls_96b713be259c450e)), jm_getName_0(InputImageType__sget_CAPTURE())))) ))
+    (( GenericProfileDataWorkerType__sv_COMPARISON = jr_p0(GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_COMPARISON()))) ))
+    (( GenericProfileDataWorkerType__sv_MOTION = jr_p0(GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_MOTION()))) ))
     (( 0 )); return
 }
 functions -M GenericProfileDataWorkerType__clinit 0 0

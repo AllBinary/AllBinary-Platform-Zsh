@@ -26,7 +26,7 @@ functions -M EmailEventHandlerUtil__sget_instance 0 0
 EmailEventHandlerUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailEventHandlerUtil__clinit() ))
-    (( EmailEventHandlerUtil__sv_instance = v ))
+    (( EmailEventHandlerUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailEventHandlerUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ EmailEventHandlerUtil__clinit() {
     fi
     (( EmailEventHandlerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( EmailEventHandlerUtil__sv_instance = EmailEventHandlerUtil__new_0() ))
+    (( EmailEventHandlerUtil__sv_instance = jr_p0(EmailEventHandlerUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M EmailEventHandlerUtil__clinit 0 0
@@ -78,7 +78,7 @@ EmailEventHandlerUtil__new_0() {
 functions -M EmailEventHandlerUtil__new_0 0 0
 EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_userEmailEventNameData=${3/#$jMIN/$jMINX} p_userVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71446=0 l_userInterface=0 l_vector=0
+    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71446=0 jrl_N71446=0 l_userInterface=0 l_vector=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_userEmailEventNameData = p_userEmailEventNameData ))
     (( l_userVector = p_userVector ))
@@ -120,7 +120,9 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
     fi
     (( l_index = 0 ))
     (( jfirst_N71446 = 1 ))
+    (( jrl_N71446 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71446) ))
         if (( (!jfirst_N71446) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -141,6 +143,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71446) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

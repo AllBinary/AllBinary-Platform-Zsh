@@ -26,7 +26,7 @@ functions -M CharacterSetData__sget_instance 0 0
 CharacterSetData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CharacterSetData__clinit() ))
-    (( CharacterSetData__sv_instance = v ))
+    (( CharacterSetData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CharacterSetData__sset_instance 1 1
@@ -36,7 +36,7 @@ CharacterSetData__clinit() {
     fi
     (( CharacterSetData__sinit = 1 ))
     (( Object__clinit() ))
-    (( CharacterSetData__sv_instance = CharacterSetData__new_0() ))
+    (( CharacterSetData__sv_instance = jr_p0(CharacterSetData__new_0()) ))
     (( 0 )); return
 }
 functions -M CharacterSetData__clinit 0 0

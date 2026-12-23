@@ -25,7 +25,7 @@ functions -M InGameOptionsForm__sget_DISPLAY 0 0
 InGameOptionsForm__sset_DISPLAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameOptionsForm__clinit() ))
-    (( InGameOptionsForm__sv_DISPLAY = v ))
+    (( InGameOptionsForm__sv_DISPLAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameOptionsForm__sset_DISPLAY 1 1
@@ -38,7 +38,7 @@ functions -M InGameOptionsForm__sget_SAVE 0 0
 InGameOptionsForm__sset_SAVE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameOptionsForm__clinit() ))
-    (( InGameOptionsForm__sv_SAVE = v ))
+    (( InGameOptionsForm__sv_SAVE = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameOptionsForm__sset_SAVE 1 1
@@ -51,7 +51,7 @@ functions -M InGameOptionsForm__sget_DEFAULT 0 0
 InGameOptionsForm__sset_DEFAULT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameOptionsForm__clinit() ))
-    (( InGameOptionsForm__sv_DEFAULT = v ))
+    (( InGameOptionsForm__sv_DEFAULT = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameOptionsForm__sset_DEFAULT 1 1
@@ -61,9 +61,9 @@ InGameOptionsForm__clinit() {
     fi
     (( InGameOptionsForm__sinit = 1 ))
     (( CommandForm__clinit() ))
-    (( InGameOptionsForm__sv_DISPLAY = Command__new_4(jr_str(jr_lit(jls_005abaf7d277c09b)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
-    (( InGameOptionsForm__sv_SAVE = Command__new_4(jr_str(jr_lit(jls_fb33eb5a48019085)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
-    (( InGameOptionsForm__sv_DEFAULT = Command__new_4(jr_str(jr_lit(jls_9448684f2d1baafb)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
+    (( InGameOptionsForm__sv_DISPLAY = jr_p0(Command__new_4(jr_str(jr_lit(jls_005abaf7d277c09b)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
+    (( InGameOptionsForm__sv_SAVE = jr_p0(Command__new_4(jr_str(jr_lit(jls_fb33eb5a48019085)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
+    (( InGameOptionsForm__sv_DEFAULT = jr_p0(Command__new_4(jr_str(jr_lit(jls_9448684f2d1baafb)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
     (( 0 )); return
 }
 functions -M InGameOptionsForm__clinit 0 0

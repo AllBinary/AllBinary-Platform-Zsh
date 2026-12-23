@@ -26,7 +26,7 @@ functions -M LogTableEntityFactory__sget_instance 0 0
 LogTableEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogTableEntityFactory__clinit() ))
-    (( LogTableEntityFactory__sv_instance = v ))
+    (( LogTableEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogTableEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LogTableEntityFactory__clinit() {
     fi
     (( LogTableEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogTableEntityFactory__sv_instance = LogTableEntityFactory__new_0() ))
+    (( LogTableEntityFactory__sv_instance = jr_p0(LogTableEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LogTableEntityFactory__clinit 0 0

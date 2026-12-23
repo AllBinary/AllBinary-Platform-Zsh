@@ -25,7 +25,7 @@ functions -M BasicGroupItemsHelperFactory__sget_CLASSNAME 0 0
 BasicGroupItemsHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemsHelperFactory__clinit() ))
-    (( BasicGroupItemsHelperFactory__sv_CLASSNAME = v ))
+    (( BasicGroupItemsHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemsHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BasicGroupItemsHelperFactory__sget_FACTORYNAME 0 0
 BasicGroupItemsHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemsHelperFactory__clinit() ))
-    (( BasicGroupItemsHelperFactory__sv_FACTORYNAME = v ))
+    (( BasicGroupItemsHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemsHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BasicGroupItemsHelperFactory__clinit() {
     fi
     (( BasicGroupItemsHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGroupItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_1cb98156032d153f)) ))
-    (( BasicGroupItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_eabafb7225653bcb)) ))
+    (( BasicGroupItemsHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_1cb98156032d153f))) ))
+    (( BasicGroupItemsHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_eabafb7225653bcb))) ))
     (( 0 )); return
 }
 functions -M BasicGroupItemsHelperFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M PickedUpLayerInterfaceFactoryBase__sget_NULL_PICKED_UP_LAYER_FACTOR
 PickedUpLayerInterfaceFactoryBase__sset_NULL_PICKED_UP_LAYER_FACTORY_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PickedUpLayerInterfaceFactoryBase__clinit() ))
-    (( PickedUpLayerInterfaceFactoryBase__sv_NULL_PICKED_UP_LAYER_FACTORY_BASE = v ))
+    (( PickedUpLayerInterfaceFactoryBase__sv_NULL_PICKED_UP_LAYER_FACTORY_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PickedUpLayerInterfaceFactoryBase__sset_NULL_PICKED_UP_LAYER_FACTORY_BASE 1 1
@@ -35,7 +35,7 @@ PickedUpLayerInterfaceFactoryBase__clinit() {
     fi
     (( PickedUpLayerInterfaceFactoryBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( PickedUpLayerInterfaceFactoryBase__sv_NULL_PICKED_UP_LAYER_FACTORY_BASE = PickedUpLayerInterfaceFactoryBase__new_0() ))
+    (( PickedUpLayerInterfaceFactoryBase__sv_NULL_PICKED_UP_LAYER_FACTORY_BASE = jr_p0(PickedUpLayerInterfaceFactoryBase__new_0()) ))
     (( 0 )); return
 }
 functions -M PickedUpLayerInterfaceFactoryBase__clinit 0 0

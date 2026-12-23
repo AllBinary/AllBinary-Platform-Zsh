@@ -26,7 +26,7 @@ functions -M NullInputRobot__sget_LIBRARY_NAME 0 0
 NullInputRobot__sset_LIBRARY_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullInputRobot__clinit() ))
-    (( NullInputRobot__sv_LIBRARY_NAME = v ))
+    (( NullInputRobot__sv_LIBRARY_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullInputRobot__sset_LIBRARY_NAME 1 1
@@ -39,7 +39,7 @@ functions -M NullInputRobot__sget_NAME 0 0
 NullInputRobot__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullInputRobot__clinit() ))
-    (( NullInputRobot__sv_NAME = v ))
+    (( NullInputRobot__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullInputRobot__sset_NAME 1 1
@@ -49,8 +49,8 @@ NullInputRobot__clinit() {
     fi
     (( NullInputRobot__sinit = 1 ))
     (( AbstractInputRobot__clinit() ))
-    (( NullInputRobot__sv_LIBRARY_NAME = jr_str(jr_lit(jls_996790c0ce101632)) ))
-    (( NullInputRobot__sv_NAME = jr_str(jr_lit(jls_0241c3cec8fa543f)) ))
+    (( NullInputRobot__sv_LIBRARY_NAME = jr_p0(jr_str(jr_lit(jls_996790c0ce101632))) ))
+    (( NullInputRobot__sv_NAME = jr_p0(jr_str(jr_lit(jls_0241c3cec8fa543f))) ))
     (( 0 )); return
 }
 functions -M NullInputRobot__clinit 0 0

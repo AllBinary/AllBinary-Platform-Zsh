@@ -77,6 +77,13 @@ MusicManager__initFields() {
     (( 0 )); return
 }
 functions -M MusicManager__initFields 1 1
+MusicManager__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MusicManager__oset_timeDelayHelper(this, 0) ))
+    (( MusicManager__oset_timeDelayHelper2(this, 0) ))
+    (( 0 )); return
+}
+functions -M MusicManager__odrop 1 1
 MusicManager__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_musicServiceClass=${2/#$jMIN/$jMINX} p_songList=${3/#$jMIN/$jMINX}
     local -i l_musicServiceClass=0 l_songList=0
@@ -150,7 +157,7 @@ MusicManager__m_process_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(MusicManager__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this))))) && (jexc == 0)) )); then
         (( jm_startNewSong_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -159,7 +166,7 @@ MusicManager__m_process_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper2(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(MusicManager__uget_timeDelayHelper2(this)) + jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper2(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this))))) && (jexc == 0)) )); then
         if (( (jt(jm_isServiceRunning_1__hS__xString(MusicManager__uget_androidServicesUtil(this), jm_getName_0(MusicManager__uget_musicServiceClass(this)))) && (jexc == 0)) )); then
             :
         elif (( (jexc != 0) )); then
@@ -178,11 +185,13 @@ MusicManager__m_process_0() {
 functions -M MusicManager__m_process_0 1 1
 MusicManager__m_show_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N73010=0 l_sound=0 l_duration=0
+    local -i l_index=0 jfirst_N73013=0 jrl_N73013=0 l_sound=0 l_duration=0
     (( l_index = jm_size_0(MusicManager__uget_songList(this)) ))
-    (( jfirst_N73010 = 1 ))
+    (( jfirst_N73013 = 1 ))
+    (( jrl_N73013 = jr_rdepth() ))
     while true; do
-        (( jfirst_N73010 = 0 ))
+        (( jr_rnext(jrl_N73013) ))
+        (( jfirst_N73013 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -199,6 +208,7 @@ MusicManager__m_show_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73013) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

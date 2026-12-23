@@ -150,6 +150,12 @@ RTSLayer__initFields() {
     (( 0 )); return
 }
 functions -M RTSLayer__initFields 1 1
+RTSLayer__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( RTSLayer__oset_buildFrameTimeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M RTSLayer__odrop 1 1
 RTSLayer__s_createSimulatedInstance_1__pO() {
     local -i p_remoteInfo=${1/#$jMIN/$jMINX}
     local -i l_remoteInfo=0 l_nullAnimationInterfaceFactoryInterface=0 l_nullIndexedAnimationInterfaceFactoryInterface=0
@@ -512,7 +518,7 @@ RTSLayer__m_isCompleted_0() {
 functions -M RTSLayer__m_isCompleted_0 1 1
 RTSLayer__m_build_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(RTSLayer__uget_buildFrameTimeHelper(this)) + jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this)))) && (jexc == 0)) )); then
         (( RTSLayer__uset_animationInterface(this, RTSLayer__uget_buildAnimationInterface(this)) ))
         (( jm_nextFrame_0(RTSLayer__uget_verticleBuildAnimationInterface(this)) ))
         if (( (jexc != 0) )); then

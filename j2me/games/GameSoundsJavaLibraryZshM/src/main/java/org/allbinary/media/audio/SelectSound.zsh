@@ -25,7 +25,7 @@ functions -M SelectSound__sget_soundInterface 0 0
 SelectSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SelectSound__clinit() ))
-    (( SelectSound__sv_soundInterface = v ))
+    (( SelectSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M SelectSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ SelectSound__clinit() {
     fi
     (( SelectSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( SelectSound__sv_soundInterface = SelectSound__new_0() ))
+    (( SelectSound__sv_soundInterface = jr_p0(SelectSound__new_0()) ))
     (( 0 )); return
 }
 functions -M SelectSound__clinit 0 0

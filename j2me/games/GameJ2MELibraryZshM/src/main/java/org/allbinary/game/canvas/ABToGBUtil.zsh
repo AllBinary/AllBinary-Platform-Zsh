@@ -26,7 +26,7 @@ functions -M ABToGBUtil__sget_instance 0 0
 ABToGBUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABToGBUtil__clinit() ))
-    (( ABToGBUtil__sv_instance = v ))
+    (( ABToGBUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABToGBUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ABToGBUtil__clinit() {
     fi
     (( ABToGBUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ABToGBUtil__sv_instance = ABToGBUtil__new_0() ))
+    (( ABToGBUtil__sv_instance = jr_p0(ABToGBUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ABToGBUtil__clinit 0 0

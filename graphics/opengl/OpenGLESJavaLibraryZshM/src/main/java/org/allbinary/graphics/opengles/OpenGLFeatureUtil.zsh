@@ -26,7 +26,7 @@ functions -M OpenGLFeatureUtil__sget_instance 0 0
 OpenGLFeatureUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLFeatureUtil__clinit() ))
-    (( OpenGLFeatureUtil__sv_instance = v ))
+    (( OpenGLFeatureUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLFeatureUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLFeatureUtil__clinit() {
     fi
     (( OpenGLFeatureUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLFeatureUtil__sv_instance = OpenGLFeatureUtil__new_0() ))
+    (( OpenGLFeatureUtil__sv_instance = jr_p0(OpenGLFeatureUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLFeatureUtil__clinit 0 0

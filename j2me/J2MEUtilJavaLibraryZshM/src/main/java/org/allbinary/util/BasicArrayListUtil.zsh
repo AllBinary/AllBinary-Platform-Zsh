@@ -26,7 +26,7 @@ functions -M BasicArrayListUtil__sget_instance 0 0
 BasicArrayListUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicArrayListUtil__clinit() ))
-    (( BasicArrayListUtil__sv_instance = v ))
+    (( BasicArrayListUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicArrayListUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicArrayListUtil__clinit() {
     fi
     (( BasicArrayListUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicArrayListUtil__sv_instance = BasicArrayListUtil__new_0() ))
+    (( BasicArrayListUtil__sv_instance = jr_p0(BasicArrayListUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicArrayListUtil__clinit 0 0
@@ -105,7 +105,7 @@ BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList() {
 functions -M BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList 2 2
 BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_lastMinusOneIndex=0 l_temp=0 l_size=0 l_secondSwapIndex=0 l_index=0 jfirst_N68183=0
+    local -i l_list=0 l_lastMinusOneIndex=0 l_temp=0 l_size=0 l_secondSwapIndex=0 l_index=0 jfirst_N68183=0 jrl_N68183=0 lk_temp=0
     (( l_list = p_list ))
     (( l_lastMinusOneIndex = ji((jm_size_0(l_list) - 2)) ))
     if (( (jexc != 0) )); then
@@ -116,7 +116,9 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
     (( l_secondSwapIndex = 0 ))
     (( l_index = 0 ))
     (( jfirst_N68183 = 1 ))
+    (( jrl_N68183 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68183) ))
         if (( (!jfirst_N68183) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -125,7 +127,8 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
             break
         fi
         (( l_secondSwapIndex = ji((l_lastMinusOneIndex - l_index)) ))
-        (( l_temp = jm_removeAt_1__hI__xint(l_list, l_index) ))
+        (( l_temp = jr_lkeep(jm_removeAt_1__hI__xint(l_list, l_index), jrl_N68183, jrl_N68183, l_temp, lk_temp) ))
+        (( lk_temp = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,6 +141,7 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68183) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +150,7 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
 functions -M BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList 2 2
 BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_S_LABEL=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N68802=0 l_usedList=0
+    local -i l_list=0 l_S_LABEL=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N68802=0 jrl_N68802=0 l_usedList=0
     (( l_list = p_list ))
     (( l_S_LABEL = jr_str(jr_lit(jls_fff68f98414677f1)) ))
     (( l_size = jm_size_0(l_list) ))
@@ -167,7 +171,9 @@ BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
     fi
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N68802 = 1 ))
+    (( jrl_N68802 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68802) ))
         if (( (!jfirst_N68802) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -188,6 +194,7 @@ BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68802) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M GameSkillType__sget_MANA 0 0
 GameSkillType__sset_MANA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkillType__clinit() ))
-    (( GameSkillType__sv_MANA = v ))
+    (( GameSkillType__sv_MANA = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkillType__sset_MANA 1 1
@@ -39,7 +39,7 @@ functions -M GameSkillType__sget_REPLENISH 0 0
 GameSkillType__sset_REPLENISH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkillType__clinit() ))
-    (( GameSkillType__sv_REPLENISH = v ))
+    (( GameSkillType__sv_REPLENISH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkillType__sset_REPLENISH 1 1
@@ -52,7 +52,7 @@ functions -M GameSkillType__sget_TIMED 0 0
 GameSkillType__sset_TIMED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkillType__clinit() ))
-    (( GameSkillType__sv_TIMED = v ))
+    (( GameSkillType__sv_TIMED = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkillType__sset_TIMED 1 1
@@ -65,7 +65,7 @@ functions -M GameSkillType__sget_ATTACK 0 0
 GameSkillType__sset_ATTACK() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkillType__clinit() ))
-    (( GameSkillType__sv_ATTACK = v ))
+    (( GameSkillType__sv_ATTACK = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkillType__sset_ATTACK 1 1
@@ -78,7 +78,7 @@ functions -M GameSkillType__sget_TRANSPORT 0 0
 GameSkillType__sset_TRANSPORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkillType__clinit() ))
-    (( GameSkillType__sv_TRANSPORT = v ))
+    (( GameSkillType__sv_TRANSPORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkillType__sset_TRANSPORT 1 1
@@ -88,11 +88,11 @@ GameSkillType__clinit() {
     fi
     (( GameSkillType__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameSkillType__sv_MANA = GameSkillType__new_1(jr_str(jr_lit(jls_0447138ee1a482de))) ))
-    (( GameSkillType__sv_REPLENISH = GameSkillType__new_1(jr_str(jr_lit(jls_02e158907ce379a2))) ))
-    (( GameSkillType__sv_TIMED = GameSkillType__new_1(jr_str(jr_lit(jls_5698be5e327f4d9f))) ))
-    (( GameSkillType__sv_ATTACK = GameSkillType__new_1(jr_str(jr_lit(jls_643afbe16b822e0b))) ))
-    (( GameSkillType__sv_TRANSPORT = GameSkillType__new_1(jr_str(jr_lit(jls_00f929675728c714))) ))
+    (( GameSkillType__sv_MANA = jr_p0(GameSkillType__new_1(jr_str(jr_lit(jls_0447138ee1a482de)))) ))
+    (( GameSkillType__sv_REPLENISH = jr_p0(GameSkillType__new_1(jr_str(jr_lit(jls_02e158907ce379a2)))) ))
+    (( GameSkillType__sv_TIMED = jr_p0(GameSkillType__new_1(jr_str(jr_lit(jls_5698be5e327f4d9f)))) ))
+    (( GameSkillType__sv_ATTACK = jr_p0(GameSkillType__new_1(jr_str(jr_lit(jls_643afbe16b822e0b)))) ))
+    (( GameSkillType__sv_TRANSPORT = jr_p0(GameSkillType__new_1(jr_str(jr_lit(jls_00f929675728c714)))) ))
     (( 0 )); return
 }
 functions -M GameSkillType__clinit 0 0

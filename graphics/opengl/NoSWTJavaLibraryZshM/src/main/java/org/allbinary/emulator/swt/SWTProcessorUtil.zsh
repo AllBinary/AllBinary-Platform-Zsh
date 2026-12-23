@@ -26,7 +26,7 @@ functions -M SWTProcessorUtil__sget_instance 0 0
 SWTProcessorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SWTProcessorUtil__clinit() ))
-    (( SWTProcessorUtil__sv_instance = v ))
+    (( SWTProcessorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SWTProcessorUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ SWTProcessorUtil__clinit() {
     fi
     (( SWTProcessorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( SWTProcessorUtil__sv_instance = SWTProcessorUtil__new_0() ))
+    (( SWTProcessorUtil__sv_instance = jr_p0(SWTProcessorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M SWTProcessorUtil__clinit 0 0

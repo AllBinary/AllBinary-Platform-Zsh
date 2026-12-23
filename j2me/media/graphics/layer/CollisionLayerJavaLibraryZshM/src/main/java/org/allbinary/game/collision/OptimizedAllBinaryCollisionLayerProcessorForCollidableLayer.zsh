@@ -53,7 +53,7 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() {
 functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0 0 0
 OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_startIndex=0 l_collidableInterfaceCompositeInterface=0 l_collidableBase=0 l_layerManager=0 l_size=0 l_collidableInterfaceCompositeInterface2=0 l_collidableBase2=0 l_index=0 jfirst_N70629=0
+    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_startIndex=0 l_collidableInterfaceCompositeInterface=0 l_collidableBase=0 l_layerManager=0 l_size=0 l_collidableInterfaceCompositeInterface2=0 l_collidableBase2=0 l_index=0 jfirst_N70629=0 jrl_N70629=0 lk_collidableInterfaceCompositeInterface2=0 lk_collidableBase2=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_layerInterface = p_layerInterface ))
     (( l_startIndex = p_startIndex ))
@@ -75,7 +75,9 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
         (( l_collidableBase2 = 0 ))
         (( l_index = ji((l_startIndex + 1)) ))
         (( jfirst_N70629 = 1 ))
+        (( jrl_N70629 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70629) ))
             if (( (!jfirst_N70629) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -83,11 +85,13 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI__xint(l_layerManager, l_index) ))
+            (( l_collidableInterfaceCompositeInterface2 = jr_lkeep(jm_getLayerAt_1__hI__xint(l_layerManager, l_index), jrl_N70629, jrl_N70629, l_collidableInterfaceCompositeInterface2, lk_collidableInterfaceCompositeInterface2) ))
+            (( lk_collidableInterfaceCompositeInterface2 = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2) ))
+            (( l_collidableBase2 = jr_lkeep(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2), jrl_N70629, jrl_N70629, l_collidableBase2, lk_collidableBase2) ))
+            (( lk_collidableBase2 = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -104,6 +108,7 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70629) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

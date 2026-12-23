@@ -26,7 +26,7 @@ functions -M ThirdPartyMessageFactory__sget_instance 0 0
 ThirdPartyMessageFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThirdPartyMessageFactory__clinit() ))
-    (( ThirdPartyMessageFactory__sv_instance = v ))
+    (( ThirdPartyMessageFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThirdPartyMessageFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ThirdPartyMessageFactory__clinit() {
     fi
     (( ThirdPartyMessageFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThirdPartyMessageFactory__sv_instance = ThirdPartyMessageFactory__new_0() ))
+    (( ThirdPartyMessageFactory__sv_instance = jr_p0(ThirdPartyMessageFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ThirdPartyMessageFactory__clinit 0 0

@@ -11,7 +11,7 @@ functions -M E__sget_e 0 0
 E__sset_e() {
     local -i v=${1/#$jMIN/$jMINX}
     (( E__clinit() ))
-    (( E__sv_e = v ))
+    (( E__sv_e = jr_p0(v) ))
     (( v )); return
 }
 functions -M E__sset_e 1 1
@@ -21,7 +21,7 @@ E__clinit() {
     fi
     (( E__sinit = 1 ))
     (( Object__clinit() ))
-    (( E__sv_e = E__new_0() ))
+    (( E__sv_e = jr_p0(E__new_0()) ))
     (( 0 )); return
 }
 functions -M E__clinit 0 0

@@ -25,7 +25,7 @@ functions -M ChangeColorProcessor__sget_instanceC 0 0
 ChangeColorProcessor__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ChangeColorProcessor__clinit() ))
-    (( ChangeColorProcessor__sv_instanceC = v ))
+    (( ChangeColorProcessor__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M ChangeColorProcessor__sset_instanceC 1 1
@@ -35,7 +35,7 @@ ChangeColorProcessor__clinit() {
     fi
     (( ChangeColorProcessor__sinit = 1 ))
     (( ModifierBaseProcessor__clinit() ))
-    (( ChangeColorProcessor__sv_instanceC = ChangeColorProcessor__new_0() ))
+    (( ChangeColorProcessor__sv_instanceC = jr_p0(ChangeColorProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M ChangeColorProcessor__clinit 0 0

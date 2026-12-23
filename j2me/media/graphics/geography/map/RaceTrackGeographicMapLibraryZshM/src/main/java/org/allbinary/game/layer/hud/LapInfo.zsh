@@ -26,7 +26,7 @@ functions -M LapInfo__sget_NULL_LAP_INFO 0 0
 LapInfo__sset_NULL_LAP_INFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LapInfo__clinit() ))
-    (( LapInfo__sv_NULL_LAP_INFO = v ))
+    (( LapInfo__sv_NULL_LAP_INFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M LapInfo__sset_NULL_LAP_INFO 1 1
@@ -36,7 +36,7 @@ LapInfo__clinit() {
     fi
     (( LapInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( LapInfo__sv_NULL_LAP_INFO = LapInfo__new_1(((-1))) ))
+    (( LapInfo__sv_NULL_LAP_INFO = jr_p0(LapInfo__new_1(((-1)))) ))
     (( 0 )); return
 }
 functions -M LapInfo__clinit 0 0

@@ -237,7 +237,7 @@ RTSPlayerGameInput__m_initInputProcessors_0() {
 functions -M RTSPlayerGameInput__m_initInputProcessors_0 1 1
 RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N98319=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N98319=0 jrl_N98319=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager) ))
@@ -251,7 +251,9 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
         (( l_key = 0 ))
         (( l_index = 0 ))
         (( jfirst_N98319 = 1 ))
+        (( jrl_N98319 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N98319) ))
             if (( (!jfirst_N98319) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -284,6 +286,7 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N98319) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -407,7 +410,7 @@ RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageab
 functions -M RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition 3 3
 RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_geographicMapCellPosition=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_allBinaryTiledLayer=0 l_list=0 l_width=0 l_height=0 l_index=0 jfirst_N101289=0 l_rtsLayer=0 l_point=0
+    local -i l_graphics=0 l_geographicMapCellPosition=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_allBinaryTiledLayer=0 l_list=0 l_width=0 l_height=0 l_index=0 jfirst_N101289=0 jrl_N101289=0 l_rtsLayer=0 l_point=0
     (( l_graphics = p_graphics ))
     (( l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this)) ))
     if (( (jexc != 0) )); then
@@ -438,7 +441,9 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
         (( jfirst_N101289 = 1 ))
+        (( jrl_N101289 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N101289) ))
             if (( (!jfirst_N101289) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -463,6 +468,7 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N101289) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

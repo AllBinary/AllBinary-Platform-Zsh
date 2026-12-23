@@ -25,7 +25,7 @@ functions -M AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor 0 0
 AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AccelerometerSensorFactory__clinit() ))
-    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v ))
+    (( AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jr_p0(v) ))
     (( v )); return
 }
 functions -M AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor 1 1

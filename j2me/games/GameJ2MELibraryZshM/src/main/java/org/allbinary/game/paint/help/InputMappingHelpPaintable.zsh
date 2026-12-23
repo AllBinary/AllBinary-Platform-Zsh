@@ -26,7 +26,7 @@ functions -M InputMappingHelpPaintable__sget_AND 0 0
 InputMappingHelpPaintable__sset_AND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputMappingHelpPaintable__clinit() ))
-    (( InputMappingHelpPaintable__sv_AND = v ))
+    (( InputMappingHelpPaintable__sv_AND = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputMappingHelpPaintable__sset_AND 1 1
@@ -39,7 +39,7 @@ functions -M InputMappingHelpPaintable__sget_SEP 0 0
 InputMappingHelpPaintable__sset_SEP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputMappingHelpPaintable__clinit() ))
-    (( InputMappingHelpPaintable__sv_SEP = v ))
+    (( InputMappingHelpPaintable__sv_SEP = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputMappingHelpPaintable__sset_SEP 1 1
@@ -52,7 +52,7 @@ functions -M InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND 0 0
 InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputMappingHelpPaintable__clinit() ))
-    (( InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = v ))
+    (( InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND 1 1
@@ -62,9 +62,9 @@ InputMappingHelpPaintable__clinit() {
     fi
     (( InputMappingHelpPaintable__sinit = 1 ))
     (( HelpPaintable__clinit() ))
-    (( InputMappingHelpPaintable__sv_AND = jr_str(jr_lit(jls_3dd2950afa9cdf00)) ))
-    (( InputMappingHelpPaintable__sv_SEP = jr_str(jr_lit(jls_7e5b7db3e0de85a2)) ))
-    (( InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_str(jr_lit(jls_73713dd5f6cb5888)) ))
+    (( InputMappingHelpPaintable__sv_AND = jr_p0(jr_str(jr_lit(jls_3dd2950afa9cdf00))) ))
+    (( InputMappingHelpPaintable__sv_SEP = jr_p0(jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
+    (( InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_p0(jr_str(jr_lit(jls_73713dd5f6cb5888))) ))
     (( 0 )); return
 }
 functions -M InputMappingHelpPaintable__clinit 0 0
@@ -163,7 +163,7 @@ InputMappingHelpPaintable__new_3() {
 functions -M InputMappingHelpPaintable__new_3 3 3
 InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_updateMyFontProperties=0 l_stringMaker=0 l_inputInfo=0 l_size=0 l_list=0 l_keyMappings=0 l_actionString=0 l_input=0 l_size2=0 l_index=0 jfirst_N74042=0 l_index2=0 jfirst_N75040=0
+    local -i l_graphics=0 l_font=0 l_updateMyFontProperties=0 l_stringMaker=0 l_inputInfo=0 l_size=0 l_list=0 l_keyMappings=0 l_actionString=0 l_input=0 l_size2=0 l_index=0 jfirst_N74042=0 jrl_N74042=0 lk_list=0 lk_keyMappings=0 lk_actionString=0 l_index2=0 jfirst_N75040=0 jrl_N75040=0 lk_input=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -217,7 +217,9 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     (( l_size2 = 0 ))
     (( l_index = 0 ))
     (( jfirst_N74042 = 1 ))
+    (( jrl_N74042 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74042) ))
         if (( (!jfirst_N74042) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -225,11 +227,13 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index) ))
+        (( l_list = jr_lkeep(jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index), jrl_N74042, jrl_N74042, l_list, lk_list) ))
+        (( lk_list = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list) ))
+        (( l_keyMappings = jr_lkeep(jm_get_1__hO__xBasicArrayList(this, l_list), jrl_N74042, jrl_N74042, l_keyMappings, lk_keyMappings) ))
+        (( lk_keyMappings = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -237,7 +241,8 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_actionString = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))) ))
+        (( l_actionString = jr_lkeep(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))), jrl_N74042, jrl_N74042, l_actionString, lk_actionString) ))
+        (( lk_actionString = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -275,7 +280,9 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N75040 = 1 ))
+        (( jrl_N75040 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75040) ))
             if (( (!jfirst_N75040) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -283,7 +290,8 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
-            (( l_input = jr_aget(jgetf_objectArray(l_list), l_index2) ))
+            (( l_input = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index2), jrl_N74042, jrl_N75040, l_input, lk_input) ))
+            (( lk_input = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -330,10 +338,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75040) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74042) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -347,7 +357,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedGameKey=${2/#$jMIN/$jMINX} p_selectedInput=${3/#$jMIN/$jMINX}
-    local -i l_selectedGameKey=0 l_selectedInput=0 l_stringMaker=0 l_gameKeyMapping=0 l_size=0 l_keyInfo=0 l_keyMappingArray=0 l_actionBasicColor=0 l_inputBasicColorArray=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N77059=0 l_size2=0 l_index2=0 jfirst_N77338=0 l_indexOfSelectedInput=0
+    local -i l_selectedGameKey=0 l_selectedInput=0 l_stringMaker=0 l_gameKeyMapping=0 l_size=0 l_keyInfo=0 l_keyMappingArray=0 l_actionBasicColor=0 l_inputBasicColorArray=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N77059=0 jrl_N77059=0 lk_gameInputMapping=0 lk_gameKey=0 lk_list=0 l_size2=0 l_index2=0 jfirst_N77338=0 jrl_N77338=0 l_indexOfSelectedInput=0
     (( l_selectedGameKey = p_selectedGameKey ))
     (( l_selectedInput = p_selectedInput ))
     (( l_stringMaker = StringMaker__new_0() ))
@@ -387,7 +397,9 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     (( l_list = 0 ))
     (( l_index = 0 ))
     (( jfirst_N77059 = 1 ))
+    (( jrl_N77059 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77059) ))
         if (( (!jfirst_N77059) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -395,15 +407,18 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index) ))
+        (( l_gameInputMapping = jr_lkeep(jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index), jrl_N77059, jrl_N77059, l_gameInputMapping, lk_gameInputMapping) ))
+        (( lk_gameInputMapping = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_gameKey = jm_getGameKey_0(l_gameInputMapping) ))
+        (( l_gameKey = jr_lkeep(jm_getGameKey_0(l_gameInputMapping), jrl_N77059, jrl_N77059, l_gameKey, lk_gameKey) ))
+        (( lk_gameKey = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
+        (( l_list = jr_lkeep(jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey), jrl_N77059, jrl_N77059, l_list, lk_list) ))
+        (( lk_list = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -417,7 +432,9 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N77338 = 1 ))
+        (( jrl_N77338 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77338) ))
             if (( (!jfirst_N77338) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -430,6 +447,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77338) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -479,6 +497,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77059) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -495,7 +514,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
 functions -M InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3 3
 InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_keyList=${2/#$jMIN/$jMINX}
-    local -i l_keyList=0 l_stringBuffer=0 l_key=0 l_size=0 l_index=0 jfirst_N78802=0
+    local -i l_keyList=0 l_stringBuffer=0 l_key=0 l_size=0 l_index=0 jfirst_N78802=0 jrl_N78802=0 lk_key=0
     (( l_keyList = p_keyList ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -508,7 +527,9 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N78802 = 1 ))
+    (( jrl_N78802 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78802) ))
         if (( (!jfirst_N78802) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -516,7 +537,8 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_key = jr_aget(jgetf_objectArray(l_keyList), l_index) ))
+        (( l_key = jr_lkeep(jr_aget(jgetf_objectArray(l_keyList), l_index), jrl_N78802, jrl_N78802, l_key, lk_key) ))
+        (( lk_key = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -551,6 +573,7 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78802) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -560,7 +583,7 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
 functions -M InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2 2
 InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_halfWidth=0 l_inputInfo=0 l_size=0 l_y=0 l_deltaX=0 l_size2=0 l_actionString=0 l_input=0 l_list=0 l_sep=0 l_beginWidth=0 l_index=0 jfirst_N80019=0 l_index2=0 jfirst_N80607=0
+    local -i l_graphics=0 l_halfWidth=0 l_inputInfo=0 l_size=0 l_y=0 l_deltaX=0 l_size2=0 l_actionString=0 l_input=0 l_list=0 l_sep=0 l_beginWidth=0 l_index=0 jfirst_N80019=0 jrl_N80019=0 lk_list=0 lk_actionString=0 l_index2=0 jfirst_N80607=0 jrl_N80607=0 lk_input=0 lk_sep=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -593,7 +616,9 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
     (( l_beginWidth = 0 ))
     (( l_index = 0 ))
     (( jfirst_N80019 = 1 ))
+    (( jrl_N80019 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80019) ))
         if (( (!jfirst_N80019) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -606,7 +631,8 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
         (( l_deltaX = 0 ))
-        (( l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index) ))
+        (( l_list = jr_lkeep(jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index), jrl_N80019, jrl_N80019, l_list, lk_list) ))
+        (( lk_list = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -622,7 +648,8 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_actionString = jr_aget(jgetf_actionStringArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index) ))
+        (( l_actionString = jr_lkeep(jr_aget(jgetf_actionStringArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), jrl_N80019, jrl_N80019, l_actionString, lk_actionString) ))
+        (( lk_actionString = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -636,7 +663,9 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N80607 = 1 ))
+        (( jrl_N80607 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N80607) ))
             if (( (!jfirst_N80607) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -644,7 +673,8 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
-            (( l_input = jr_aget(jgetf_objectArray(l_list), l_index2) ))
+            (( l_input = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index2), jrl_N80019, jrl_N80607, l_input, lk_input) ))
+            (( lk_input = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -660,7 +690,8 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_sep = jr_aget(jr_aget(jgetf_sepArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2) ))
+            (( l_sep = jr_lkeep(jr_aget(jr_aget(jgetf_sepArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2), jrl_N80019, jrl_N80607, l_sep, lk_sep) ))
+            (( lk_sep = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -677,10 +708,12 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N80607) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80019) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

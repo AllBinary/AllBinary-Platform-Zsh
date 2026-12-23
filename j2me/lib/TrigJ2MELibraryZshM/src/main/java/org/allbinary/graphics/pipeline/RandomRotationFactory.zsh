@@ -26,7 +26,7 @@ functions -M RandomRotationFactory__sget_instance 0 0
 RandomRotationFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RandomRotationFactory__clinit() ))
-    (( RandomRotationFactory__sv_instance = v ))
+    (( RandomRotationFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RandomRotationFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ RandomRotationFactory__clinit() {
     fi
     (( RandomRotationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RandomRotationFactory__sv_instance = RandomRotationFactory__new_0() ))
+    (( RandomRotationFactory__sv_instance = jr_p0(RandomRotationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M RandomRotationFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M SmallLongFactory__sget_instance 0 0
 SmallLongFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SmallLongFactory__clinit() ))
-    (( SmallLongFactory__sv_instance = v ))
+    (( SmallLongFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SmallLongFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SmallLongFactory__clinit() {
     fi
     (( SmallLongFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SmallLongFactory__sv_instance = SmallLongFactory__new_0() ))
+    (( SmallLongFactory__sv_instance = jr_p0(SmallLongFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SmallLongFactory__clinit 0 0
@@ -73,6 +73,13 @@ SmallLongFactory__initFields() {
     (( 0 )); return
 }
 functions -M SmallLongFactory__initFields 1 1
+SmallLongFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SmallLongFactory__oset_INTEGER_ARRAY(this, 0) ))
+    (( SmallLongFactory__oset_STRING_ARRAY(this, 0) ))
+    (( 0 )); return
+}
+functions -M SmallLongFactory__odrop 1 1
 SmallLongFactory__s_getInstance_0() {
     (( SmallLongFactory__clinit() ))
     (( SmallLongFactory__sget_instance() )); return
@@ -81,16 +88,18 @@ SmallLongFactory__s_getInstance_0() {
 functions -M SmallLongFactory__s_getInstance_0 0 0
 SmallLongFactory__m_initWithRange_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX} p_negativeValue=${3/#$jMIN/$jMINX}
-    local -i l_value=0 l_negativeValue=0 l_index=0 jfirst_N66493=0 jfirst_N66694=0
+    local -i l_value=0 l_negativeValue=0 l_index=0 jfirst_N66494=0 jrl_N66494=0 jfirst_N66695=0 jrl_N66695=0
     (( l_value = p_value ))
     (( l_negativeValue = p_negativeValue ))
     (( l_index = ji((l_value - 1)) ))
-    (( jfirst_N66493 = 1 ))
+    (( jfirst_N66494 = 1 ))
+    (( jrl_N66494 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N66493) )); then
+        (( jr_rnext(jrl_N66494) ))
+        if (( (!jfirst_N66494) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N66493 = 0 ))
+        (( jfirst_N66494 = 0 ))
         if (( (!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) )); then
             break
         fi
@@ -99,16 +108,19 @@ SmallLongFactory__m_initWithRange_2__pII() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66494) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_negativeValue - 1)) ))
-    (( jfirst_N66694 = 1 ))
+    (( jfirst_N66695 = 1 ))
+    (( jrl_N66695 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N66694) )); then
+        (( jr_rnext(jrl_N66695) ))
+        if (( (!jfirst_N66695) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N66694 = 0 ))
+        (( jfirst_N66695 = 0 ))
         if (( (!jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) )); then
             break
         fi
@@ -117,6 +129,7 @@ SmallLongFactory__m_initWithRange_2__pII() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66695) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,16 +145,18 @@ SmallLongFactory__m_initWithRange_2__pII() {
 functions -M SmallLongFactory__m_initWithRange_2__pII 3 3
 SmallLongFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67264=0 jfirst_N67470=0
+    local -i l_index=0 jfirst_N67265=0 jrl_N67265=0 jfirst_N67471=0 jrl_N67471=0
     if (( (jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) == 0))) && (jexc == 0)) )); then
         if (( jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))))) )); then
             (( l_index = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1)) ))
-            (( jfirst_N67264 = 1 ))
+            (( jfirst_N67265 = 1 ))
+            (( jrl_N67265 = jr_rdepth() ))
             while true; do
-                if (( (!jfirst_N67264) )); then
+                (( jr_rnext(jrl_N67265) ))
+                if (( (!jfirst_N67265) )); then
                     (( l_index = ji((l_index - 1)) ))
                 fi
-                (( jfirst_N67264 = 0 ))
+                (( jfirst_N67265 = 0 ))
                 if (( (!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) )); then
                     break
                 fi
@@ -150,16 +165,19 @@ SmallLongFactory__m_init_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N67265) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( l_index = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1)) ))
-            (( jfirst_N67470 = 1 ))
+            (( jfirst_N67471 = 1 ))
+            (( jrl_N67471 = jr_rdepth() ))
             while true; do
-                if (( (!jfirst_N67470) )); then
+                (( jr_rnext(jrl_N67471) ))
+                if (( (!jfirst_N67471) )); then
                     (( l_index = ji((l_index - 1)) ))
                 fi
-                (( jfirst_N67470 = 0 ))
+                (( jfirst_N67471 = 0 ))
                 if (( (!jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) )); then
                     break
                 fi
@@ -168,6 +186,7 @@ SmallLongFactory__m_init_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N67471) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

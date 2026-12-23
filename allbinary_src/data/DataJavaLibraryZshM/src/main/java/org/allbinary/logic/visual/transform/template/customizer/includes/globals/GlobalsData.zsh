@@ -25,7 +25,7 @@ functions -M GlobalsData__sget_NAME 0 0
 GlobalsData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GlobalsData__clinit() ))
-    (( GlobalsData__sv_NAME = v ))
+    (( GlobalsData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GlobalsData__sset_NAME 1 1
@@ -35,7 +35,7 @@ GlobalsData__clinit() {
     fi
     (( GlobalsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GlobalsData__sv_NAME = jr_str(jr_lit(jls_f80e23ab394ff0a0)) ))
+    (( GlobalsData__sv_NAME = jr_p0(jr_str(jr_lit(jls_f80e23ab394ff0a0))) ))
     (( 0 )); return
 }
 functions -M GlobalsData__clinit 0 0

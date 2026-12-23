@@ -26,7 +26,7 @@ functions -M NoGameNotificationHudSingleton__sget_instance 0 0
 NoGameNotificationHudSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoGameNotificationHudSingleton__clinit() ))
-    (( NoGameNotificationHudSingleton__sv_instance = v ))
+    (( NoGameNotificationHudSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoGameNotificationHudSingleton__sset_instance 1 1
@@ -36,7 +36,7 @@ NoGameNotificationHudSingleton__clinit() {
     fi
     (( NoGameNotificationHudSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( NoGameNotificationHudSingleton__sv_instance = NoGameNotificationHudSingleton__new_0() ))
+    (( NoGameNotificationHudSingleton__sv_instance = jr_p0(NoGameNotificationHudSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M NoGameNotificationHudSingleton__clinit 0 0

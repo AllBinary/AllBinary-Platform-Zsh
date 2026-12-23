@@ -26,7 +26,7 @@ functions -M DestroyEventCircularStaticPool__sget_instance 0 0
 DestroyEventCircularStaticPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DestroyEventCircularStaticPool__clinit() ))
-    (( DestroyEventCircularStaticPool__sv_instance = v ))
+    (( DestroyEventCircularStaticPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DestroyEventCircularStaticPool__sset_instance 1 1
@@ -36,7 +36,7 @@ DestroyEventCircularStaticPool__clinit() {
     fi
     (( DestroyEventCircularStaticPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( DestroyEventCircularStaticPool__sv_instance = DestroyEventCircularStaticPool__new_0() ))
+    (( DestroyEventCircularStaticPool__sv_instance = jr_p0(DestroyEventCircularStaticPool__new_0()) ))
     (( 0 )); return
 }
 functions -M DestroyEventCircularStaticPool__clinit 0 0
@@ -49,6 +49,12 @@ DestroyEventCircularStaticPool__initFields() {
     (( 0 )); return
 }
 functions -M DestroyEventCircularStaticPool__initFields 1 1
+DestroyEventCircularStaticPool__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DestroyEventCircularStaticPool__oset_EVENT_POOL(this, 0) ))
+    (( 0 )); return
+}
+functions -M DestroyEventCircularStaticPool__odrop 1 1
 DestroyEventCircularStaticPool__s_getInstance_0() {
     (( DestroyEventCircularStaticPool__clinit() ))
     (( DestroyEventCircularStaticPool__sget_instance() )); return
@@ -80,7 +86,7 @@ DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_combatGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_combatGameCanvas=0
     (( l_combatGameCanvas = p_combatGameCanvas ))
-    (( jm_initAllBinaryEventCircularPool_1__hO__xAllBinaryEventObjectFactoryInterface(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas)) ))
+    (( jr_opop(jr_opush(DestroyEventCircularStaticPool__uget_EVENT_POOL(this)) + jm_initAllBinaryEventCircularPool_1__hO__xAllBinaryEventObjectFactoryInterface(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +97,7 @@ DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_destroyedEvent=0
     (( l_layerInterface = p_layerInterface ))
-    (( l_destroyedEvent = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this)) ))
+    (( l_destroyedEvent = jr_opop(jr_opush(DestroyEventCircularStaticPool__uget_EVENT_POOL(this)) + jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M AndroidUtil__sget_NULL_ACTIVITY 0 0
 AndroidUtil__sset_NULL_ACTIVITY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidUtil__clinit() ))
-    (( AndroidUtil__sv_NULL_ACTIVITY = v ))
+    (( AndroidUtil__sv_NULL_ACTIVITY = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidUtil__sset_NULL_ACTIVITY 1 1
@@ -48,7 +48,7 @@ AndroidUtil__clinit() {
     fi
     (( AndroidUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidUtil__sv_NULL_ACTIVITY = Activity__new_0() ))
+    (( AndroidUtil__sv_NULL_ACTIVITY = jr_p0(Activity__new_0()) ))
     (( AndroidUtil__sv_version = Integer__s_parseInt_1__hU(jgetf_SDK(Build__sget_VERSION())) ))
     (( 0 )); return
 }

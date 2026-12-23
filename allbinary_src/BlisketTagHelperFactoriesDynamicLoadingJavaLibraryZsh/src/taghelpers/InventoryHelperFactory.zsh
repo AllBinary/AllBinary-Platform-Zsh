@@ -25,7 +25,7 @@ functions -M InventoryHelperFactory__sget_CLASSNAME 0 0
 InventoryHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventoryHelperFactory__clinit() ))
-    (( InventoryHelperFactory__sv_CLASSNAME = v ))
+    (( InventoryHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventoryHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M InventoryHelperFactory__sget_FACTORYNAME 0 0
 InventoryHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventoryHelperFactory__clinit() ))
-    (( InventoryHelperFactory__sv_FACTORYNAME = v ))
+    (( InventoryHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventoryHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ InventoryHelperFactory__clinit() {
     fi
     (( InventoryHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InventoryHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_b0d254f9b5890827)) ))
-    (( InventoryHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_aa3f064eb4b34e80)) ))
+    (( InventoryHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_b0d254f9b5890827))) ))
+    (( InventoryHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_aa3f064eb4b34e80))) ))
     (( 0 )); return
 }
 functions -M InventoryHelperFactory__clinit 0 0

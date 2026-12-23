@@ -26,7 +26,7 @@ functions -M SequenceAI__sget_SEQUENCE_AI 0 0
 SequenceAI__sset_SEQUENCE_AI() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SequenceAI__clinit() ))
-    (( SequenceAI__sv_SEQUENCE_AI = v ))
+    (( SequenceAI__sv_SEQUENCE_AI = jr_p0(v) ))
     (( v )); return
 }
 functions -M SequenceAI__sset_SEQUENCE_AI 1 1
@@ -36,7 +36,7 @@ SequenceAI__clinit() {
     fi
     (( SequenceAI__sinit = 1 ))
     (( ArrayAI__clinit() ))
-    (( SequenceAI__sv_SEQUENCE_AI = jr_str(jr_lit(jls_8df516a130dff7ac)) ))
+    (( SequenceAI__sv_SEQUENCE_AI = jr_p0(jr_str(jr_lit(jls_8df516a130dff7ac))) ))
     (( 0 )); return
 }
 functions -M SequenceAI__clinit 0 0

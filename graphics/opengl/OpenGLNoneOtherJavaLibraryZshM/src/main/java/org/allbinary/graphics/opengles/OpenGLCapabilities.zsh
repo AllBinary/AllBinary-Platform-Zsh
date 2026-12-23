@@ -26,7 +26,7 @@ functions -M OpenGLCapabilities__sget_instance 0 0
 OpenGLCapabilities__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLCapabilities__clinit() ))
-    (( OpenGLCapabilities__sv_instance = v ))
+    (( OpenGLCapabilities__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLCapabilities__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLCapabilities__clinit() {
     fi
     (( OpenGLCapabilities__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLCapabilities__sv_instance = OpenGLCapabilities__new_0() ))
+    (( OpenGLCapabilities__sv_instance = jr_p0(OpenGLCapabilities__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLCapabilities__clinit 0 0

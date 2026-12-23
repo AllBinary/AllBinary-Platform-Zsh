@@ -26,7 +26,7 @@ functions -M PermissionItemsEntityFactory__sget_instance 0 0
 PermissionItemsEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PermissionItemsEntityFactory__clinit() ))
-    (( PermissionItemsEntityFactory__sv_instance = v ))
+    (( PermissionItemsEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PermissionItemsEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PermissionItemsEntityFactory__clinit() {
     fi
     (( PermissionItemsEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PermissionItemsEntityFactory__sv_instance = PermissionItemsEntityFactory__new_0() ))
+    (( PermissionItemsEntityFactory__sv_instance = jr_p0(PermissionItemsEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PermissionItemsEntityFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M GameStatisticsFactory__sget_SINGLETON 0 0
 GameStatisticsFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameStatisticsFactory__clinit() ))
-    (( GameStatisticsFactory__sv_SINGLETON = v ))
+    (( GameStatisticsFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameStatisticsFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ GameStatisticsFactory__clinit() {
     fi
     (( GameStatisticsFactory__sinit = 1 ))
     (( AndroidGameStatistics__clinit() ))
-    (( GameStatisticsFactory__sv_SINGLETON = GameStatisticsFactory__new_0() ))
+    (( GameStatisticsFactory__sv_SINGLETON = jr_p0(GameStatisticsFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameStatisticsFactory__clinit 0 0

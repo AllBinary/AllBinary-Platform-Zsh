@@ -69,7 +69,7 @@ AbSqlBean__new_1() {
 functions -M AbSqlBean__new_1 1 1
 AbSqlBean__m_getField_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_requestedField=${4/#$jMIN/$jMINX}
-    local -i l_key=0 l_value=0 l_requestedField=0 l_stringBuffer=0 l_sqlStatement=0 l_field=0 l_rset=0 l_e=0
+    local -i l_key=0 l_value=0 l_requestedField=0 l_stringBuffer=0 l_sqlStatement=0 l_field=0 l_rset=0 jrl_N72250=0 lk_field=0 l_e=0
     (( l_key = p_key ))
     (( l_value = p_value ))
     (( l_requestedField = p_requestedField ))
@@ -126,8 +126,11 @@ AbSqlBean__m_getField_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N72250 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_requestedField), l_field) ))
+            (( jr_rnext(jrl_N72250) ))
+            (( l_field = jr_lkeep(jr_keep(jm_getString_1__hS(l_rset, l_requestedField), l_field), jrl_N72250, jrl_N72250, l_field, lk_field) ))
+            (( lk_field = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -159,8 +162,9 @@ AbSqlBean__m_getField_3__pSSS() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_field )); return
+            (( jr_rret(l_field, jrl_N72250) )); return
         done
+        (( jr_rpopTo(jrl_N72250) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -188,7 +192,7 @@ AbSqlBean__m_getField_3__pSSS() {
 functions -M AbSqlBean__m_getField_3__pSSS 4 4
 AbSqlBean__m_getField_2__pOS__xHashMap_String() {
     local -i this=${1/#$jMIN/$jMINX} p_keysAndValues=${2/#$jMIN/$jMINX} p_requestedField=${3/#$jMIN/$jMINX}
-    local -i l_keysAndValues=0 l_requestedField=0 l_stringBuffer=0 l_field=0 l_set=0 l_keyArray=0 l_size=0 l_key=0 l_value=0 l_i=0 jfirst_N73654=0 l_sqlStatement=0 l_rset=0 l_e=0
+    local -i l_keysAndValues=0 l_requestedField=0 l_stringBuffer=0 l_field=0 l_set=0 l_keyArray=0 l_size=0 l_key=0 l_value=0 l_i=0 jfirst_N73654=0 jrl_N73654=0 lk_key=0 lk_value=0 l_sqlStatement=0 l_rset=0 jrl_N74290=0 lk_field=0 l_e=0
     (( l_keysAndValues = p_keysAndValues ))
     (( l_requestedField = p_requestedField ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -236,7 +240,9 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
         (( l_value = 0 ))
         (( l_i = 0 ))
         (( jfirst_N73654 = 1 ))
+        (( jrl_N73654 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73654) ))
             if (( (!jfirst_N73654) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -244,11 +250,13 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
-            (( l_key = jr_keep(jr_aget(l_keyArray, l_i), l_key) ))
+            (( l_key = jr_lkeep(jr_keep(jr_aget(l_keyArray, l_i), l_key), jrl_N73654, jrl_N73654, l_key, lk_key) ))
+            (( lk_key = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jr_keep(jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)), l_value) ))
+            (( l_value = jr_lkeep(jr_keep(jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)), l_value), jrl_N73654, jrl_N73654, l_value, lk_value) ))
+            (( lk_value = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -275,6 +283,7 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N73654) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -286,8 +295,11 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N74290 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
-            (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_requestedField), l_field) ))
+            (( jr_rnext(jrl_N74290) ))
+            (( l_field = jr_lkeep(jr_keep(jm_getString_1__hS(l_rset, l_requestedField), l_field), jrl_N74290, jrl_N74290, l_field, lk_field) ))
+            (( lk_field = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -319,8 +331,9 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_field )); return
+            (( jr_rret(l_field, jrl_N74290) )); return
         done
+        (( jr_rpopTo(jrl_N74290) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -352,7 +365,7 @@ AbSqlBean__m_getField_2__pOS__xHashMap_String() {
 functions -M AbSqlBean__m_getField_2__pOS__xHashMap_String 3 3
 AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_columnsAndValues=${4/#$jMIN/$jMINX}
-    local -i l_key=0 l_value=0 l_columnsAndValues=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N75472=0 l_sqlStatement=0 l_rset=0 l_columnName=0 l_field=0 l_keyArray2=0 l_size2=0 jfirst_N76299=0 l_e=0
+    local -i l_key=0 l_value=0 l_columnsAndValues=0 l_stringBuffer=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N75472=0 jrl_N75472=0 l_sqlStatement=0 l_rset=0 l_columnName=0 l_field=0 jrl_N76182=0 l_keyArray2=0 l_size2=0 jfirst_N76299=0 jrl_N76299=0 lk_columnName=0 lk_field=0 l_e=0
     (( l_key = p_key ))
     (( l_value = p_value ))
     (( l_columnsAndValues = p_columnsAndValues ))
@@ -383,7 +396,9 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
         fi
         (( l_i = 0 ))
         (( jfirst_N75472 = 1 ))
+        (( jrl_N75472 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75472) ))
             if (( (!jfirst_N75472) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -400,6 +415,7 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75472) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -441,7 +457,9 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
         fi
         (( l_columnName = 0 ))
         (( l_field = 0 ))
+        (( jrl_N76182 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N76182) ))
             (( l_keyArray2 = jm_toArray_0(jm_keySet_0(l_columnsAndValues)) ))
             if (( (jexc != 0) )); then
                 break
@@ -452,7 +470,9 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
             fi
             (( l_i = 0 ))
             (( jfirst_N76299 = 1 ))
+            (( jrl_N76299 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N76299) ))
                 if (( (!jfirst_N76299) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
@@ -460,24 +480,28 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap() {
                 if (( (!jt(jb((l_i < l_size2)))) )); then
                     break
                 fi
-                (( l_columnName = jr_keep(jm_toString_0(jr_aget(l_keyArray2, l_i)), l_columnName) ))
+                (( l_columnName = jr_lkeep(jr_keep(jm_toString_0(jr_aget(l_keyArray2, l_i)), l_columnName), jrl_N76182, jrl_N76299, l_columnName, lk_columnName) ))
+                (( lk_columnName = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_field = jr_keep(jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)), l_field) ))
+                (( l_field = jr_lkeep(jr_keep(jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)), l_field), jrl_N76182, jrl_N76299, l_field, lk_field) ))
+                (( lk_field = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jb((jm_compareTo_1__hS(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0))) && (jexc == 0)) )); then
-                    (( GLOBALS2__sget_NOTASUBSET() )); return
+                    (( jr_rret(GLOBALS2__sget_NOTASUBSET(), jrl_N76182) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N76299) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76182) ))
         if (( (jexc != 0) )); then
             break
         fi

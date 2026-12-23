@@ -43,6 +43,12 @@ ImageArraySpecialAnimation__initFields() {
     (( 0 )); return
 }
 functions -M ImageArraySpecialAnimation__initFields 1 1
+ImageArraySpecialAnimation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageArraySpecialAnimation__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageArraySpecialAnimation__odrop 1 1
 ImageArraySpecialAnimation__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX} p_animationBehavior=${3/#$jMIN/$jMINX}
     local -i l_imageArray=0 l_animationBehavior=0
@@ -100,7 +106,7 @@ functions -M ImageArraySpecialAnimation__m_reset_0 1 1
 ImageArraySpecialAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jm_getFrame_0(this) > 0))) && (jexc == 0)) )); then
-        if (( (jt(jm_isTime_1__hL__xlong(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(ImageArraySpecialAnimation__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) && (jexc == 0)) )); then
             (( jm_previousFrame_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return

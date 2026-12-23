@@ -12,7 +12,7 @@ functions -M OpenGLLogUtil__sget_instance 0 0
 OpenGLLogUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLLogUtil__clinit() ))
-    (( OpenGLLogUtil__sv_instance = v ))
+    (( OpenGLLogUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLLogUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ OpenGLLogUtil__clinit() {
     fi
     (( OpenGLLogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLLogUtil__sv_instance = OpenGLLogUtil__new_0() ))
+    (( OpenGLLogUtil__sv_instance = jr_p0(OpenGLLogUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLLogUtil__clinit 0 0

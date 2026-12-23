@@ -25,7 +25,7 @@ functions -M NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP 0 0
 NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRaceTrackGeographicMap__clinit() ))
-    (( NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v ))
+    (( NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP 1 1
@@ -35,7 +35,7 @@ NullRaceTrackGeographicMap__clinit() {
     fi
     (( NullRaceTrackGeographicMap__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = NullRaceTrackGeographicMap__new_0() ))
+    (( NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jr_p0(NullRaceTrackGeographicMap__new_0()) ))
     (( 0 )); return
 }
 functions -M NullRaceTrackGeographicMap__clinit 0 0

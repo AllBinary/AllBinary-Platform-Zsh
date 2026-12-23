@@ -26,7 +26,7 @@ functions -M AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET 0 0
 AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryMidlet__clinit() ))
-    (( AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = v ))
+    (( AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET 1 1
@@ -36,7 +36,7 @@ AllBinaryMidlet__clinit() {
     fi
     (( AllBinaryMidlet__sinit = 1 ))
     (( MIDlet__clinit() ))
-    (( AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M AllBinaryMidlet__clinit 0 0

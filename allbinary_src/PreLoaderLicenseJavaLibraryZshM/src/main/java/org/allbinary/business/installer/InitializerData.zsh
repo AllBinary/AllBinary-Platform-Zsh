@@ -26,7 +26,7 @@ functions -M InitializerData__sget_instance 0 0
 InitializerData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitializerData__clinit() ))
-    (( InitializerData__sv_instance = v ))
+    (( InitializerData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitializerData__sset_instance 1 1
@@ -36,7 +36,7 @@ InitializerData__clinit() {
     fi
     (( InitializerData__sinit = 1 ))
     (( Object__clinit() ))
-    (( InitializerData__sv_instance = InitializerData__new_0() ))
+    (( InitializerData__sv_instance = jr_p0(InitializerData__new_0()) ))
     (( 0 )); return
 }
 functions -M InitializerData__clinit 0 0

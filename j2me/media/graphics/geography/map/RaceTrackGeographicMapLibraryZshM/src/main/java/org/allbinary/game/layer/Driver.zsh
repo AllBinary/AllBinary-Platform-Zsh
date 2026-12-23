@@ -26,7 +26,7 @@ functions -M Driver__sget_NULL_DRIVER 0 0
 Driver__sset_NULL_DRIVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Driver__clinit() ))
-    (( Driver__sv_NULL_DRIVER = v ))
+    (( Driver__sv_NULL_DRIVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M Driver__sset_NULL_DRIVER 1 1
@@ -36,7 +36,7 @@ Driver__clinit() {
     fi
     (( Driver__sinit = 1 ))
     (( Object__clinit() ))
-    (( Driver__sv_NULL_DRIVER = Driver__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0))) ))
+    (( Driver__sv_NULL_DRIVER = jr_p0(Driver__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)))) ))
     (( 0 )); return
 }
 functions -M Driver__clinit 0 0

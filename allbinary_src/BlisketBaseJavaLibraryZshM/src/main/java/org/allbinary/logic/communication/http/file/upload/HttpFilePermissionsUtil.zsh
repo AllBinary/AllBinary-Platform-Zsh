@@ -25,7 +25,7 @@ functions -M HttpFilePermissionsUtil__sget_instance 0 0
 HttpFilePermissionsUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HttpFilePermissionsUtil__clinit() ))
-    (( HttpFilePermissionsUtil__sv_instance = v ))
+    (( HttpFilePermissionsUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HttpFilePermissionsUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ HttpFilePermissionsUtil__clinit() {
     fi
     (( HttpFilePermissionsUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( HttpFilePermissionsUtil__sv_instance = HttpFilePermissionsUtil__new_0() ))
+    (( HttpFilePermissionsUtil__sv_instance = jr_p0(HttpFilePermissionsUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M HttpFilePermissionsUtil__clinit 0 0

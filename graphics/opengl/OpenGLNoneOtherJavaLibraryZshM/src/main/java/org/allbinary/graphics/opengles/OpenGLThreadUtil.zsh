@@ -11,7 +11,7 @@ functions -M OpenGLThreadUtil__sget_instance 0 0
 OpenGLThreadUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLThreadUtil__clinit() ))
-    (( OpenGLThreadUtil__sv_instance = v ))
+    (( OpenGLThreadUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLThreadUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLThreadUtil__clinit() {
     fi
     (( OpenGLThreadUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLThreadUtil__sv_instance = OpenGLThreadUtil__new_0() ))
+    (( OpenGLThreadUtil__sv_instance = jr_p0(OpenGLThreadUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLThreadUtil__clinit 0 0

@@ -26,7 +26,7 @@ functions -M MineLayer__sget_NAME 0 0
 MineLayer__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MineLayer__clinit() ))
-    (( MineLayer__sv_NAME = v ))
+    (( MineLayer__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M MineLayer__sset_NAME 1 1
@@ -36,7 +36,7 @@ MineLayer__clinit() {
     fi
     (( MineLayer__sinit = 1 ))
     (( SimpleWeaponLayer__clinit() ))
-    (( MineLayer__sv_NAME = jr_str(jr_lit(jls_70ecd7b9968a092d)) ))
+    (( MineLayer__sv_NAME = jr_p0(jr_str(jr_lit(jls_70ecd7b9968a092d))) ))
     (( 0 )); return
 }
 functions -M MineLayer__clinit 0 0

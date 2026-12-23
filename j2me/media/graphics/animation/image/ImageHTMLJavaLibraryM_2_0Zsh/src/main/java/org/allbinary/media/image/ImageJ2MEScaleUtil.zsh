@@ -26,7 +26,7 @@ functions -M ImageJ2MEScaleUtil__sget_instance 0 0
 ImageJ2MEScaleUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageJ2MEScaleUtil__clinit() ))
-    (( ImageJ2MEScaleUtil__sv_instance = v ))
+    (( ImageJ2MEScaleUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageJ2MEScaleUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageJ2MEScaleUtil__clinit() {
     fi
     (( ImageJ2MEScaleUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageJ2MEScaleUtil__sv_instance = ImageJ2MEScaleUtil__new_0() ))
+    (( ImageJ2MEScaleUtil__sv_instance = jr_p0(ImageJ2MEScaleUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageJ2MEScaleUtil__clinit 0 0
@@ -78,7 +78,7 @@ ImageJ2MEScaleUtil__new_0() {
 functions -M ImageJ2MEScaleUtil__new_0 0 0
 ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_images=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N72156=0
+    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N72156=0 jrl_N72156=0
     (( l_images = p_images ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -88,7 +88,9 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
     fi
     (( l_index = jr_alen(l_images) ))
     (( jfirst_N72156 = 1 ))
+    (( jrl_N72156 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72156) ))
         (( jfirst_N72156 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -98,6 +100,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72156) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

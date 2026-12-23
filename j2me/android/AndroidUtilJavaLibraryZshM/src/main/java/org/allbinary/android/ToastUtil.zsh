@@ -12,7 +12,7 @@ functions -M ToastUtil__sget_instance 0 0
 ToastUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ToastUtil__clinit() ))
-    (( ToastUtil__sv_instance = v ))
+    (( ToastUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ToastUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ ToastUtil__clinit() {
     fi
     (( ToastUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ToastUtil__sv_instance = ToastUtil__new_0() ))
+    (( ToastUtil__sv_instance = jr_p0(ToastUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ToastUtil__clinit 0 0

@@ -26,7 +26,7 @@ functions -M RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY 0 0
 RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackAdjacentDropLayerFactory__clinit() ))
-    (( RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = v ))
+    (( RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTORY 1 1
@@ -36,7 +36,7 @@ RaceTrackAdjacentDropLayerFactory__clinit() {
     fi
     (( RaceTrackAdjacentDropLayerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = RaceTrackAdjacentDropLayerFactory__new_0() ))
+    (( RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = jr_p0(RaceTrackAdjacentDropLayerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M RaceTrackAdjacentDropLayerFactory__clinit 0 0

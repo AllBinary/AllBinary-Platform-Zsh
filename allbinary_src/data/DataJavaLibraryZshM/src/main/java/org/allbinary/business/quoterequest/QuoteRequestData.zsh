@@ -26,7 +26,7 @@ functions -M QuoteRequestData__sget_instance 0 0
 QuoteRequestData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( QuoteRequestData__clinit() ))
-    (( QuoteRequestData__sv_instance = v ))
+    (( QuoteRequestData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M QuoteRequestData__sset_instance 1 1
@@ -36,7 +36,7 @@ QuoteRequestData__clinit() {
     fi
     (( QuoteRequestData__sinit = 1 ))
     (( Object__clinit() ))
-    (( QuoteRequestData__sv_instance = QuoteRequestData__new_0() ))
+    (( QuoteRequestData__sv_instance = jr_p0(QuoteRequestData__new_0()) ))
     (( 0 )); return
 }
 functions -M QuoteRequestData__clinit 0 0

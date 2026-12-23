@@ -26,7 +26,7 @@ functions -M AbPath__sget_NETWORK_SEP 0 0
 AbPath__sset_NETWORK_SEP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbPath__clinit() ))
-    (( AbPath__sv_NETWORK_SEP = v ))
+    (( AbPath__sv_NETWORK_SEP = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbPath__sset_NETWORK_SEP 1 1
@@ -36,7 +36,7 @@ AbPath__clinit() {
     fi
     (( AbPath__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbPath__sv_NETWORK_SEP = jr_str(jr_lit(jls_8f5d0fe5f68f7ea4)) ))
+    (( AbPath__sv_NETWORK_SEP = jr_p0(jr_str(jr_lit(jls_8f5d0fe5f68f7ea4))) ))
     (( 0 )); return
 }
 functions -M AbPath__clinit 0 0
@@ -198,7 +198,7 @@ AbPath__m_hasSchema_0() {
 functions -M AbPath__m_hasSchema_0 1 1
 AbPath__m_getPathFromPath_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_aPath=${2/#$jMIN/$jMINX}
-    local -i l_aPath=0 l_filePathData=0 l_tempPath=0 l_beginIndex=0
+    local -i l_aPath=0 l_filePathData=0 l_tempPath=0 l_beginIndex=0 jrl_N68859=0
     (( l_aPath = p_aPath ))
     (( l_filePathData = FilePathData__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -219,7 +219,9 @@ AbPath__m_getPathFromPath_1__pS() {
         fi
         if (( jt(jb((l_beginIndex >= 0))) )); then
             (( l_beginIndex = ji((l_beginIndex + 1)) ))
+            (( jrl_N68859 = jr_rdepth() ))
             while (( (jt(jb((jt(jb((jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(AbPath__uget_abPathData(this))))) || jt(jb((jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(l_filePathData))))))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N68859) ))
                 (( l_beginIndex = ji((l_beginIndex + 1)) ))
                 (( AbPath__uset_numberOfSeps(this, ji((AbPath__uget_numberOfSeps(this) + 1))) ))
                 if (( jt(jb((AbPath__uget_numberOfSeps(this) > 2))) )); then
@@ -229,6 +231,7 @@ AbPath__m_getPathFromPath_1__pS() {
                     fi
                 fi
             done
+            (( jr_rpopTo(jrl_N68859) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

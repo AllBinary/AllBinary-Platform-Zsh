@@ -26,7 +26,7 @@ functions -M GameFeatureUtil__sget_instance 0 0
 GameFeatureUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameFeatureUtil__clinit() ))
-    (( GameFeatureUtil__sv_instance = v ))
+    (( GameFeatureUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameFeatureUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GameFeatureUtil__clinit() {
     fi
     (( GameFeatureUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameFeatureUtil__sv_instance = GameFeatureUtil__new_0() ))
+    (( GameFeatureUtil__sv_instance = jr_p0(GameFeatureUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GameFeatureUtil__clinit 0 0
@@ -93,7 +93,7 @@ GameFeatureUtil__s_getInstance_0() {
 functions -M GameFeatureUtil__s_getInstance_0 0 0
 GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_choiceGroup=${2/#$jMIN/$jMINX}
-    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_features=0 l_index=0 jfirst_N75339=0 l_isSelected=0 l_selectedChoiceLabel=0 l_gameFeature=0
+    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_features=0 l_index=0 jfirst_N75339=0 jrl_N75339=0 l_isSelected=0 l_selectedChoiceLabel=0 l_gameFeature=0
     (( l_choiceGroup = p_choiceGroup ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -128,7 +128,9 @@ GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75339 = 1 ))
+    (( jrl_N75339 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75339) ))
         if (( (!jfirst_N75339) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -194,6 +196,7 @@ GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N75339) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,7 +205,7 @@ GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup() {
 functions -M GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup 2 2
 GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_choiceGroup=${2/#$jMIN/$jMINX}
-    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_features=0 l_index=0 jfirst_N76641=0 l_isSelected=0 l_selectedChoiceLabel=0 l_gameFeature=0
+    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_features=0 l_index=0 jfirst_N76641=0 jrl_N76641=0 l_isSelected=0 l_selectedChoiceLabel=0 l_gameFeature=0
     (( l_choiceGroup = p_choiceGroup ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -237,7 +240,9 @@ GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76641 = 1 ))
+    (( jrl_N76641 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76641) ))
         if (( (!jfirst_N76641) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -297,6 +302,7 @@ GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76641) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -305,7 +311,7 @@ GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup() {
 functions -M GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup 2 2
 GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_choiceGroup=${2/#$jMIN/$jMINX}
-    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_index=0 jfirst_N77894=0 l_isSelected=0 l_selectedChoiceLabel=0
+    local -i l_choiceGroup=0 l_stringBuffer=0 l_METHOD_NAME=0 l_SELECTED_ARRAY_RETURN=0 l_SELECTED_SEP=0 l_selectedArray_return=0 l_total=0 l_index=0 jfirst_N77894=0 jrl_N77894=0 l_isSelected=0 l_selectedChoiceLabel=0
     (( l_choiceGroup = p_choiceGroup ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -336,7 +342,9 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77894 = 1 ))
+    (( jrl_N77894 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77894) ))
         if (( (!jfirst_N77894) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -383,6 +391,7 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N77894) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -391,24 +400,28 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup() {
 functions -M GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup 2 2
 GameFeatureUtil__m_isExclusive_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_itemLabel=${2/#$jMIN/$jMINX}
-    local -i l_itemLabel=0 l_enumeration=0 l_name=0
+    local -i l_itemLabel=0 l_enumeration=0 l_name=0 jrl_N78593=0 lk_name=0
     (( l_itemLabel = p_itemLabel ))
     (( l_enumeration = jm_keys_0(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_name = 0 ))
+    (( jrl_N78593 = jr_rdepth() ))
     while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-        (( l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) ))
+        (( jr_rnext(jrl_N78593) ))
+        (( l_name = jr_lkeep(jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration), jrl_N78593, jrl_N78593, l_name, lk_name) ))
+        (( lk_name = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_2__hSS__xString_String(GameFeatureUtil__uget_tsUtil(this), l_itemLabel, l_name) == 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N78593) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78593) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -418,7 +431,7 @@ GameFeatureUtil__m_isExclusive_1__pS() {
 functions -M GameFeatureUtil__m_isExclusive_1__pS 2 2
 GameFeatureUtil__m_updateExclusive_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedChoiceLabel=${2/#$jMIN/$jMINX}
-    local -i l_selectedChoiceLabel=0 l_gameFeature=0 l_hashtable=0 l_objectArray=0 l_basicArrayList=0 l_anyType=0 l_size=0 l_index=0 jfirst_N79328=0
+    local -i l_selectedChoiceLabel=0 l_gameFeature=0 l_hashtable=0 l_objectArray=0 l_basicArrayList=0 l_anyType=0 l_size=0 l_index=0 jfirst_N79328=0 jrl_N79328=0 lk_anyType=0 lk_basicArrayList=0
     (( l_selectedChoiceLabel = p_selectedChoiceLabel ))
     (( jm_putF_3__hSOS__xString_Any_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jr_lit(jls_94b34c037bbcf145))) ))
     if (( (jexc != 0) )); then
@@ -444,7 +457,9 @@ GameFeatureUtil__m_updateExclusive_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79328 = 1 ))
+    (( jrl_N79328 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79328) ))
         if (( (!jfirst_N79328) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -452,11 +467,13 @@ GameFeatureUtil__m_updateExclusive_1__pS() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jr_aget(l_objectArray, l_index) ))
+        (( l_anyType = jr_lkeep(jr_aget(l_objectArray, l_index), jrl_N79328, jrl_N79328, l_anyType, lk_anyType) ))
+        (( lk_anyType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType) ))
+        (( l_basicArrayList = jr_lkeep(jm_get_1__hO__xAny(l_hashtable, l_anyType), jrl_N79328, jrl_N79328, l_basicArrayList, lk_basicArrayList) ))
+        (( lk_basicArrayList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -465,6 +482,7 @@ GameFeatureUtil__m_updateExclusive_1__pS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79328) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -473,7 +491,7 @@ GameFeatureUtil__m_updateExclusive_1__pS() {
 functions -M GameFeatureUtil__m_updateExclusive_1__pS 2 2
 GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_gameFeature=0 l_list=0 l_features=0 l_addIndex=0 l_size=0 l_index=0 jfirst_N79845=0
+    local -i l_gameFeature=0 l_list=0 l_features=0 l_addIndex=0 l_size=0 l_index=0 jfirst_N79845=0 jrl_N79845=0
     (( l_gameFeature = p_gameFeature ))
     (( l_list = p_list ))
     if (( (jt(jm_contains_1__hO__xAny(l_list, l_gameFeature)) && (jexc == 0)) )); then
@@ -491,7 +509,9 @@ GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList() {
         fi
         (( l_index = 0 ))
         (( jfirst_N79845 = 1 ))
+        (( jrl_N79845 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79845) ))
             if (( (!jfirst_N79845) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -511,6 +531,7 @@ GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N79845) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

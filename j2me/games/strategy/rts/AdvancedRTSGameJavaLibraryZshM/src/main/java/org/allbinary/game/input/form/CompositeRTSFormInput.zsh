@@ -31,6 +31,12 @@ CompositeRTSFormInput__initFields() {
     (( 0 )); return
 }
 functions -M CompositeRTSFormInput__initFields 1 1
+CompositeRTSFormInput__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CompositeRTSFormInput__oset_rtsFormInputArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M CompositeRTSFormInput__odrop 1 1
 CompositeRTSFormInput__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX} p_isPrimaryWaypointCreator=${3/#$jMIN/$jMINX} p_itemIndex=${4/#$jMIN/$jMINX}
     local -i l_groupInterface=0 l_isPrimaryWaypointCreator=0 l_itemIndex=0
@@ -44,7 +50,7 @@ CompositeRTSFormInput__init_3() {
     (( CompositeRTSFormInput__initFields(this) ))
     (( CompositeRTSFormInput__uset_itemIndex(this, l_itemIndex) ))
     (( CompositeRTSFormInput__uset_isPrimaryWaypointCreator(this, l_isPrimaryWaypointCreator) ))
-    (( CompositeRTSFormInput__uset_rtsFormInputArray(this, jr_newArray(2)) ))
+    (( CompositeRTSFormInput__oset_rtsFormInputArray(this, jr_newArray(2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +79,7 @@ CompositeRTSFormInput__new_3() {
 functions -M CompositeRTSFormInput__new_3 3 3
 CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N81778=0
+    local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N81780=0 jrl_N81780=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager) ))
     if (( (jexc != 0) )); then
@@ -89,12 +95,14 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayer
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81778 = 1 ))
+    (( jfirst_N81780 = 1 ))
+    (( jrl_N81780 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N81778) )); then
+        (( jr_rnext(jrl_N81780) ))
+        if (( (!jfirst_N81780) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81778 = 0 ))
+        (( jfirst_N81780 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -103,6 +111,7 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayer
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81780) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

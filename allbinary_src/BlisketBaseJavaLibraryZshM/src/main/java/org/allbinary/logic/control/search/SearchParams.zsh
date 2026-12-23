@@ -33,7 +33,7 @@ SearchParams__initFields() {
 functions -M SearchParams__initFields 1 1
 SearchParams__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
-    local -i l_request=0 l_page=0 l_index=0 l_columnName=0 l_columnValue=0
+    local -i l_request=0 l_page=0 l_index=0 l_columnName=0 l_columnValue=0 jrl_N70310=0 lk_columnName=0 lk_columnValue=0
     (( l_request = p_request ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -77,21 +77,26 @@ SearchParams__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N70310 = jr_rdepth() ))
     while (( jt(jb((l_columnName != 0))) )); do
+        (( jr_rnext(jrl_N70310) ))
         (( jm_add_2__hSS__xString_String(this, l_columnName, l_columnValue) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = ji((l_index + 1)) ))
-        (( l_columnName = jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNNAME(), jr_str(jr_lit(jls_a885273c8732bd3b))), jr_strOfLong(l_index)), jr_str(jr_lit(jls_d368224758b103b0)))) ))
+        (( l_columnName = jr_lkeep(jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNNAME(), jr_str(jr_lit(jls_a885273c8732bd3b))), jr_strOfLong(l_index)), jr_str(jr_lit(jls_d368224758b103b0)))), jrl_N70310, jrl_N70310, l_columnName, lk_columnName) ))
+        (( lk_columnName = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_columnValue = jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_str(jr_lit(jls_a885273c8732bd3b))), jr_strOfLong(l_index)), jr_str(jr_lit(jls_d368224758b103b0)))) ))
+        (( l_columnValue = jr_lkeep(jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_str(jr_lit(jls_a885273c8732bd3b))), jr_strOfLong(l_index)), jr_str(jr_lit(jls_d368224758b103b0)))), jrl_N70310, jrl_N70310, l_columnValue, lk_columnValue) ))
+        (( lk_columnValue = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70310) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -258,7 +263,7 @@ SearchParams__m_getParamsNode_1__pO__xDocument() {
 functions -M SearchParams__m_getParamsNode_1__pO__xDocument 2 2
 SearchParams__m_getFieldsNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N72571=0 l_key=0 l_searchValue=0
+    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N72571=0 jrl_N72571=0 l_key=0 l_searchValue=0
     (( l_document = p_document ))
     (( l_fieldsNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this))))) ))
     if (( (jexc != 0) )); then
@@ -278,7 +283,9 @@ SearchParams__m_getFieldsNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72571 = 1 ))
+    (( jrl_N72571 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72571) ))
         if (( (!jfirst_N72571) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -299,6 +306,7 @@ SearchParams__m_getFieldsNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72571) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

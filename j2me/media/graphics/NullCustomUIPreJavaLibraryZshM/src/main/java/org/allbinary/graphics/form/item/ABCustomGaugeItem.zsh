@@ -11,7 +11,7 @@ functions -M ABCustomGaugeItem__sget_NULL_GAUGE_ITEM 0 0
 ABCustomGaugeItem__sset_NULL_GAUGE_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABCustomGaugeItem__clinit() ))
-    (( ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = v ))
+    (( ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABCustomGaugeItem__sset_NULL_GAUGE_ITEM 1 1
@@ -21,7 +21,7 @@ ABCustomGaugeItem__clinit() {
     fi
     (( ABCustomGaugeItem__sinit = 1 ))
     (( ABCustomItem__clinit() ))
-    (( ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = ABCustomGaugeItem__new_5(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 1, 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())) ))
+    (( ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = jr_p0(ABCustomGaugeItem__new_5(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 1, 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M ABCustomGaugeItem__clinit 0 0

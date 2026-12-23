@@ -12,7 +12,7 @@ functions -M AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT 0 0
 AnalogLocationInput__sset_NULL_ANALOG_LOCATION_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AnalogLocationInput__clinit() ))
-    (( AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = v ))
+    (( AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AnalogLocationInput__sset_NULL_ANALOG_LOCATION_INPUT 1 1
@@ -22,7 +22,7 @@ AnalogLocationInput__clinit() {
     fi
     (( AnalogLocationInput__sinit = 1 ))
     (( Object__clinit() ))
-    (( AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1(((-1))) ))
+    (( AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = jr_p0(AnalogLocationInput__new_1(((-1)))) ))
     (( 0 )); return
 }
 functions -M AnalogLocationInput__clinit 0 0

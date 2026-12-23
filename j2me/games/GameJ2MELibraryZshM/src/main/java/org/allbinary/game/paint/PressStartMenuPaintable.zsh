@@ -63,6 +63,12 @@ PressStartMenuPaintable__initFields() {
     (( 0 )); return
 }
 functions -M PressStartMenuPaintable__initFields 1 1
+PressStartMenuPaintable__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PressStartMenuPaintable__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M PressStartMenuPaintable__odrop 1 1
 PressStartMenuPaintable__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Paintable__init_0(this) ))
@@ -122,7 +128,7 @@ PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(PressStartMenuPaintable__uget_timeDelayHelper(this)) + jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this)))) && (jexc == 0)) )); then
         if (( (jt(jm_isFlash_0(this)) && (jexc == 0)) )); then
             (( jm_setFlash_1__hZ__xboolean(this, 0) ))
             if (( (jexc != 0) )); then

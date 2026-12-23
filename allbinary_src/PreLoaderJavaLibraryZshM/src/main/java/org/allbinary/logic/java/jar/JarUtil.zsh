@@ -58,7 +58,7 @@ JarUtil__new_1() {
 functions -M JarUtil__new_1 1 1
 JarUtil__m_show_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cache=0 l_conn=0 l_jis=0 l_entry=0 l_offset=0 l_i=0 l_newcache=0 l_tmp=0 l_ex=0
+    local -i l_cache=0 l_conn=0 l_jis=0 jrl_N67239=0 l_entry=0 l_offset=0 l_i=0 jrl_N67433=0 l_newcache=0 lk_cache=0 l_tmp=0 l_ex=0
     (( l_cache = jr_newArray(1024) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -72,7 +72,9 @@ JarUtil__m_show_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N67239 = jr_rdepth() ))
         while (( jt(1) )); do
+            (( jr_rnext(jrl_N67239) ))
             (( l_entry = jm_getNextJarEntry_0(l_jis) ))
             if (( (jexc != 0) )); then
                 break
@@ -81,7 +83,9 @@ JarUtil__m_show_0() {
                 if (( (jt(jnot(jm_isDirectory_0(l_entry))) && (jexc == 0)) )); then
                     (( l_offset = 0 ))
                     (( l_i = 0 ))
+                    (( jrl_N67433 = jr_rdepth() ))
                     while (( (jt(jb((((l_i = jr_keep(jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))), l_i))) != ((-1))))) && (jexc == 0)) )); do
+                        (( jr_rnext(jrl_N67433) ))
                         (( l_offset = ji((l_offset + l_i)) ))
                         if (( (jt(jb((l_offset >= jr_alen(l_cache)))) && (jexc == 0)) )); then
                             (( l_newcache = jr_newArray(ji((jr_alen(l_cache) + 1024))) ))
@@ -92,11 +96,13 @@ JarUtil__m_show_0() {
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( l_cache = l_newcache ))
+                            (( l_cache = jr_lkeep(l_newcache, jrl_N67239, jrl_N67433, l_cache, lk_cache) ))
+                            (( lk_cache = jr_lktag ))
                         elif (( (jexc != 0) )); then
                             break
                         fi
                     done
+                    (( jr_rpopTo(jrl_N67433) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -119,6 +125,7 @@ JarUtil__m_show_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67239) ))
         if (( (jexc != 0) )); then
             break
         fi

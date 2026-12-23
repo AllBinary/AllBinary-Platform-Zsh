@@ -35,9 +35,15 @@ InputAutomationModuleFactoryFactory__initFields() {
     (( 0 )); return
 }
 functions -M InputAutomationModuleFactoryFactory__initFields 1 1
+InputAutomationModuleFactoryFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InputAutomationModuleFactoryFactory__oset_defaultListModelHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M InputAutomationModuleFactoryFactory__odrop 1 1
 InputAutomationModuleFactoryFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfigurations=${2/#$jMIN/$jMINX} p_helpSetListenerInterface=${3/#$jMIN/$jMINX}
-    local -i l_inputAutomationModuleConfigurations=0 l_helpSetListenerInterface=0 l_collection=0 l_iterator=0 l_inputAutomationModuleConfiguration=0
+    local -i l_inputAutomationModuleConfigurations=0 l_helpSetListenerInterface=0 l_collection=0 l_iterator=0 l_inputAutomationModuleConfiguration=0 jrl_N69914=0 lk_inputAutomationModuleConfiguration=0
     (( l_inputAutomationModuleConfigurations = p_inputAutomationModuleConfigurations ))
     (( l_helpSetListenerInterface = p_helpSetListenerInterface ))
     (( Object__init_0(this) ))
@@ -46,7 +52,7 @@ InputAutomationModuleFactoryFactory__init_2() {
     fi
     (( InputAutomationModuleFactoryFactory__initFields(this) ))
     (( InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface) ))
-    (( InputAutomationModuleFactoryFactory__uset_defaultListModelHelper(this, DefaultListModelHelper__new_0()) ))
+    (( InputAutomationModuleFactoryFactory__oset_defaultListModelHelper(this, DefaultListModelHelper__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -63,8 +69,11 @@ InputAutomationModuleFactoryFactory__init_2() {
         (( 0 )); return
     fi
     (( l_inputAutomationModuleConfiguration = 0 ))
+    (( jrl_N69914 = jr_rdepth() ))
     while (( (jt(jm_hasNext_0(l_iterator)) && (jexc == 0)) )); do
-        (( l_inputAutomationModuleConfiguration = jm_next_0(l_iterator) ))
+        (( jr_rnext(jrl_N69914) ))
+        (( l_inputAutomationModuleConfiguration = jr_lkeep(jm_next_0(l_iterator), jrl_N69914, jrl_N69914, l_inputAutomationModuleConfiguration, lk_inputAutomationModuleConfiguration) ))
+        (( lk_inputAutomationModuleConfiguration = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -73,14 +82,15 @@ InputAutomationModuleFactoryFactory__init_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69914) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) ))
+    (( jr_opop(jr_opush(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) + jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_834f769d3ca690c6)), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit(jls_885bf69dc0168f36))), jr_strOfLong(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit(jls_ad1cb41808bff8e7))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_834f769d3ca690c6)), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit(jls_885bf69dc0168f36))), jr_strOfLong(jm_getSize_0(jr_opop(jr_opush(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) + jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)))))), jr_str(jr_lit(jls_ad1cb41808bff8e7))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +121,7 @@ InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfigur
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS__xString(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration)) ))
+    (( jr_opop(jr_opush(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) + jm_add_1__hS__xString(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +146,7 @@ InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfigur
 functions -M InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration 2 2
 InputAutomationModuleFactoryFactory__m_getListModel_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) )); return
+    (( jr_opop(jr_opush(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)) + jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))) )); return
     (( 0 )); return
 }
 functions -M InputAutomationModuleFactoryFactory__m_getListModel_0 1 1

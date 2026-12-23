@@ -26,7 +26,7 @@ functions -M MirrorImageUtil__sget_instance 0 0
 MirrorImageUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MirrorImageUtil__clinit() ))
-    (( MirrorImageUtil__sv_instance = v ))
+    (( MirrorImageUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MirrorImageUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ MirrorImageUtil__clinit() {
     fi
     (( MirrorImageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MirrorImageUtil__sv_instance = MirrorImageUtil__new_0() ))
+    (( MirrorImageUtil__sv_instance = jr_p0(MirrorImageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MirrorImageUtil__clinit 0 0
@@ -148,7 +148,7 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
 functions -M MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean 4 4
 MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_verticle=${3/#$jMIN/$jMINX} p_horizontal=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_verticle=0 l_horizontal=0 l_width=0 l_height=0 l_cellHeight=0 l_cellWidth=0 l_numberOfFramesPerOrientation=0 l_numberOfFrames=0 l_bufferedImageArray=0 l_y=0 l_index=0 jfirst_N70726=0 l_x=0 jfirst_N70966=0
+    local -i l_bufferedImage=0 l_verticle=0 l_horizontal=0 l_width=0 l_height=0 l_cellHeight=0 l_cellWidth=0 l_numberOfFramesPerOrientation=0 l_numberOfFrames=0 l_bufferedImageArray=0 l_y=0 l_index=0 jfirst_N70726=0 jrl_N70726=0 l_x=0 jfirst_N70966=0 jrl_N70966=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_verticle = p_verticle ))
     (( l_horizontal = p_horizontal ))
@@ -184,7 +184,9 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     (( l_y = 0 ))
     (( l_index = 0 ))
     (( jfirst_N70726 = 1 ))
+    (( jrl_N70726 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70726) ))
         if (( (!jfirst_N70726) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -198,12 +200,15 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70726) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N70966 = 1 ))
+    (( jrl_N70966 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70966) ))
         if (( (!jfirst_N70966) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -216,6 +221,7 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70966) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

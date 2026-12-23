@@ -25,7 +25,7 @@ functions -M MovedMotionGesturesHandler__sget_SINGLETON 0 0
 MovedMotionGesturesHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MovedMotionGesturesHandler__clinit() ))
-    (( MovedMotionGesturesHandler__sv_SINGLETON = v ))
+    (( MovedMotionGesturesHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M MovedMotionGesturesHandler__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ MovedMotionGesturesHandler__clinit() {
     fi
     (( MovedMotionGesturesHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( MovedMotionGesturesHandler__sv_SINGLETON = MovedMotionGesturesHandler__new_0() ))
+    (( MovedMotionGesturesHandler__sv_SINGLETON = jr_p0(MovedMotionGesturesHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M MovedMotionGesturesHandler__clinit 0 0

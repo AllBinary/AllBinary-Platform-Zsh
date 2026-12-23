@@ -86,7 +86,7 @@ CustomMapGenerator__new_1() {
 functions -M CustomMapGenerator__new_1 1 1
 CustomMapGenerator__m_copyMapIntoCustomMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77573=0 l_index2=0 jfirst_N77581=0
+    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77573=0 jrl_N77573=0 l_index2=0 jfirst_N77581=0 jrl_N77581=0
     (( l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -97,7 +97,9 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0() {
     fi
     (( l_index = ji((jr_alen(l_mapArray) - 1)) ))
     (( jfirst_N77573 = 1 ))
+    (( jrl_N77573 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77573) ))
         if (( (!jfirst_N77573) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -107,7 +109,9 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0() {
         fi
         (( l_index2 = l_startIndex2 ))
         (( jfirst_N77581 = 1 ))
+        (( jrl_N77581 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77581) ))
             if (( (!jfirst_N77581) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
@@ -120,10 +124,12 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77581) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77573) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

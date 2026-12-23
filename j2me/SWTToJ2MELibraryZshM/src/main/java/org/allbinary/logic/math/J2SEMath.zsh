@@ -25,7 +25,7 @@ functions -M J2SEMath__sget_instance 0 0
 J2SEMath__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( J2SEMath__clinit() ))
-    (( J2SEMath__sv_instance = v ))
+    (( J2SEMath__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M J2SEMath__sset_instance 1 1
@@ -35,7 +35,7 @@ J2SEMath__clinit() {
     fi
     (( J2SEMath__sinit = 1 ))
     (( Object__clinit() ))
-    (( J2SEMath__sv_instance = J2SEMath__new_0() ))
+    (( J2SEMath__sv_instance = jr_p0(J2SEMath__new_0()) ))
     (( 0 )); return
 }
 functions -M J2SEMath__clinit 0 0

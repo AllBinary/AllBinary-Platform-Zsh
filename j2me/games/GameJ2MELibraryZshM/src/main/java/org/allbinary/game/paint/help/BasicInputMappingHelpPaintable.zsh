@@ -67,7 +67,7 @@ BasicInputMappingHelpPaintable__new_2() {
 functions -M BasicInputMappingHelpPaintable__new_2 2 2
 BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedGameKey=${2/#$jMIN/$jMINX} p_selectedInput=${3/#$jMIN/$jMINX}
-    local -i l_selectedGameKey=0 l_selectedInput=0 l_gameKeyMapping=0 l_EQUAL=0 l_stringMaker=0 l_size=0 l_keyInfo=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N69734=0
+    local -i l_selectedGameKey=0 l_selectedInput=0 l_gameKeyMapping=0 l_EQUAL=0 l_stringMaker=0 l_size=0 l_keyInfo=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N69734=0 jrl_N69734=0 lk_gameInputMapping=0 lk_gameKey=0 lk_list=0
     (( l_selectedGameKey = p_selectedGameKey ))
     (( l_selectedInput = p_selectedInput ))
     (( l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()) ))
@@ -92,7 +92,9 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     (( l_list = 0 ))
     (( l_index = 0 ))
     (( jfirst_N69734 = 1 ))
+    (( jrl_N69734 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69734) ))
         if (( (!jfirst_N69734) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -100,15 +102,18 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index) ))
+        (( l_gameInputMapping = jr_lkeep(jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index), jrl_N69734, jrl_N69734, l_gameInputMapping, lk_gameInputMapping) ))
+        (( lk_gameInputMapping = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_gameKey = jm_getGameKey_0(l_gameInputMapping) ))
+        (( l_gameKey = jr_lkeep(jm_getGameKey_0(l_gameInputMapping), jrl_N69734, jrl_N69734, l_gameKey, lk_gameKey) ))
+        (( lk_gameKey = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
+        (( l_list = jr_lkeep(jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey), jrl_N69734, jrl_N69734, l_list, lk_list) ))
+        (( lk_list = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,6 +126,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69734) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -133,7 +139,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
 functions -M BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3 3
 BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_keyList=${2/#$jMIN/$jMINX}
-    local -i l_keyList=0 l_commonSeps=0 l_stringBuffer=0 l_AND=0 l_key=0 l_size=0 l_index=0 jfirst_N70529=0
+    local -i l_keyList=0 l_commonSeps=0 l_stringBuffer=0 l_AND=0 l_key=0 l_size=0 l_index=0 jfirst_N70529=0 jrl_N70529=0 lk_key=0
     (( l_keyList = p_keyList ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -151,7 +157,9 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70529 = 1 ))
+    (( jrl_N70529 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70529) ))
         if (( (!jfirst_N70529) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,7 +167,8 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_key = jr_aget(jgetf_objectArray(l_keyList), l_index) ))
+        (( l_key = jr_lkeep(jr_aget(jgetf_objectArray(l_keyList), l_index), jrl_N70529, jrl_N70529, l_key, lk_key) ))
+        (( lk_key = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -198,6 +207,7 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70529) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

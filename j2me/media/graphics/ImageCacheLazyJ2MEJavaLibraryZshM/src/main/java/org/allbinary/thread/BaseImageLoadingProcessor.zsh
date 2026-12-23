@@ -25,7 +25,7 @@ functions -M BaseImageLoadingProcessor__sget_instance 0 0
 BaseImageLoadingProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BaseImageLoadingProcessor__clinit() ))
-    (( BaseImageLoadingProcessor__sv_instance = v ))
+    (( BaseImageLoadingProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BaseImageLoadingProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ BaseImageLoadingProcessor__clinit() {
     fi
     (( BaseImageLoadingProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( BaseImageLoadingProcessor__sv_instance = BaseImageLoadingProcessor__new_0() ))
+    (( BaseImageLoadingProcessor__sv_instance = jr_p0(BaseImageLoadingProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M BaseImageLoadingProcessor__clinit 0 0

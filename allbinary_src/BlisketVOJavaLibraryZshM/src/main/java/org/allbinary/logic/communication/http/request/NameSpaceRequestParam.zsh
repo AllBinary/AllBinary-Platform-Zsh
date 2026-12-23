@@ -37,7 +37,7 @@ NameSpaceRequestParam__initFields() {
 functions -M NameSpaceRequestParam__initFields 1 1
 NameSpaceRequestParam__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_nameSpace=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
-    local -i l_nameSpace=0 l_value=0 l_beginIndex=0 l_packages=0 l_sepTokenizer=0 l_nameSpaceWithPropertiesVector=0 l_nameSpaceAndPropertiesTokenizer=0 l_packageIndex=0 l_list=0 l_index=0 l_size=0 l_nameSpaceWithProperties=0 l_nameSpaceAndPropertiesVector=0 l_packageName=0 l_properties=0 l_packagePropertiesHashMap=0
+    local -i l_nameSpace=0 l_value=0 l_beginIndex=0 l_packages=0 l_sepTokenizer=0 l_nameSpaceWithPropertiesVector=0 l_nameSpaceAndPropertiesTokenizer=0 l_packageIndex=0 l_list=0 l_index=0 l_size=0 jrl_N71764=0 l_nameSpaceWithProperties=0 l_nameSpaceAndPropertiesVector=0 l_packageName=0 l_properties=0 l_packagePropertiesHashMap=0
     (( l_nameSpace = p_nameSpace ))
     (( l_value = p_value ))
     (( Object__init_0(this) ))
@@ -98,7 +98,9 @@ NameSpaceRequestParam__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N71764 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N71764) ))
         (( l_nameSpaceWithProperties = jm_get_1__hI__xint(l_nameSpaceWithPropertiesVector, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1)) ))
         if (( (jexc != 0) )); then
             break
@@ -155,6 +157,7 @@ NameSpaceRequestParam__init_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71764) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -237,7 +240,7 @@ NameSpaceRequestParam__m_getValue_0() {
 functions -M NameSpaceRequestParam__m_getValue_0 1 1
 NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_properties=${2/#$jMIN/$jMINX}
-    local -i l_properties=0 l_propertiesTokenizer=0 l_packagePropertiesHashMap=0 l_propertyVector=0 l_list=0 l_propertyTokenizer=0 l_index=0 l_size=0 l_property=0 l_propertyNameValueVector=0 l_index2=0 l_propertyName=0 l_propertyValue=0
+    local -i l_properties=0 l_propertiesTokenizer=0 l_packagePropertiesHashMap=0 l_propertyVector=0 l_list=0 l_propertyTokenizer=0 l_index=0 l_size=0 jrl_N74058=0 l_property=0 l_propertyNameValueVector=0 l_index2=0 jrl_N74271=0 l_propertyName=0 l_propertyValue=0
     (( l_properties = p_properties ))
     (( l_propertiesTokenizer = Tokenizer__new_1(NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR()) ))
     if (( (jexc != 0) )); then
@@ -264,7 +267,9 @@ NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N74058 = jr_rdepth() ))
     while (( jt(jb((l_index < l_size))) )); do
+        (( jr_rnext(jrl_N74058) ))
         (( l_property = jm_get_1__hI__xint(l_propertyVector, l_index) ))
         if (( (jexc != 0) )); then
             break
@@ -278,7 +283,9 @@ NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS() {
             break
         fi
         (( l_index2 = 0 ))
+        (( jrl_N74271 = jr_rdepth() ))
         while (( (jt(jb((l_index2 < jm_size_0(l_propertyNameValueVector)))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N74271) ))
             (( l_propertyName = jm_get_1__hI__xint(l_propertyNameValueVector, ((l_index2 = ((((l_index2 + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index2 - 1)) ))
             if (( (jexc != 0) )); then
                 break
@@ -309,10 +316,12 @@ NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N74271) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74058) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M AlwaysActionScriptConditionData__sget_NAME 0 0
 AlwaysActionScriptConditionData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AlwaysActionScriptConditionData__clinit() ))
-    (( AlwaysActionScriptConditionData__sv_NAME = v ))
+    (( AlwaysActionScriptConditionData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AlwaysActionScriptConditionData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M AlwaysActionScriptConditionData__sget_IS_ON 0 0
 AlwaysActionScriptConditionData__sset_IS_ON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AlwaysActionScriptConditionData__clinit() ))
-    (( AlwaysActionScriptConditionData__sv_IS_ON = v ))
+    (( AlwaysActionScriptConditionData__sv_IS_ON = jr_p0(v) ))
     (( v )); return
 }
 functions -M AlwaysActionScriptConditionData__sset_IS_ON 1 1
@@ -48,8 +48,8 @@ AlwaysActionScriptConditionData__clinit() {
     fi
     (( AlwaysActionScriptConditionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AlwaysActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_eb366f9bc28f3372)) ))
-    (( AlwaysActionScriptConditionData__sv_IS_ON = jr_str(jr_lit(jls_a4c15c228a0d8738)) ))
+    (( AlwaysActionScriptConditionData__sv_NAME = jr_p0(jr_str(jr_lit(jls_eb366f9bc28f3372))) ))
+    (( AlwaysActionScriptConditionData__sv_IS_ON = jr_p0(jr_str(jr_lit(jls_a4c15c228a0d8738))) ))
     (( 0 )); return
 }
 functions -M AlwaysActionScriptConditionData__clinit 0 0

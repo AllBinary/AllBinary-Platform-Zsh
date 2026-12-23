@@ -31,6 +31,12 @@ InitInfoDocument__initFields() {
     (( 0 )); return
 }
 functions -M InitInfoDocument__initFields 1 1
+InitInfoDocument__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InitInfoDocument__oset_initInfoDocument(this, 0) ))
+    (( 0 )); return
+}
+functions -M InitInfoDocument__odrop 1 1
 InitInfoDocument__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))

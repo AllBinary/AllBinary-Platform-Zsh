@@ -26,7 +26,7 @@ functions -M InputAutomationConfigurationFactory__sget_instance 0 0
 InputAutomationConfigurationFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationConfigurationFactory__clinit() ))
-    (( InputAutomationConfigurationFactory__sv_instance = v ))
+    (( InputAutomationConfigurationFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationConfigurationFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ InputAutomationConfigurationFactory__clinit() {
     fi
     (( InputAutomationConfigurationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationConfigurationFactory__sv_instance = InputAutomationConfigurationFactory__new_0() ))
+    (( InputAutomationConfigurationFactory__sv_instance = jr_p0(InputAutomationConfigurationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputAutomationConfigurationFactory__clinit 0 0
@@ -82,7 +82,7 @@ InputAutomationConfigurationFactory__new_0() {
 functions -M InputAutomationConfigurationFactory__new_0 0 0
 InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_logUtil=0 l_commonStrings=0 l_INPUT_AUTOMATION_CONFIGURATION=0 l_file=0 l_jaxbContext=0 l_unmarshaller=0 l_root=0 l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N78567=0
+    local -i l_abeClientInformation=0 l_logUtil=0 l_commonStrings=0 l_INPUT_AUTOMATION_CONFIGURATION=0 l_file=0 l_jaxbContext=0 l_unmarshaller=0 l_root=0 l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N78567=0 jrl_N78567=0 lk_inputAutomationModuleConfiguration=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -134,7 +134,9 @@ InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterfac
             (( l_inputAutomationModuleConfiguration = 0 ))
             (( l_index = 0 ))
             (( jfirst_N78567 = 1 ))
+            (( jrl_N78567 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78567) ))
                 if (( (!jfirst_N78567) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -142,7 +144,8 @@ InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterfac
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                (( l_inputAutomationModuleConfiguration = jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index) ))
+                (( l_inputAutomationModuleConfiguration = jr_lkeep(jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index), jrl_N78567, jrl_N78567, l_inputAutomationModuleConfiguration, lk_inputAutomationModuleConfiguration) ))
+                (( lk_inputAutomationModuleConfiguration = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -151,6 +154,7 @@ InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterfac
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78567) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

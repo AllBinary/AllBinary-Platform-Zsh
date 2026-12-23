@@ -24,7 +24,7 @@ functions -M UpgradeSound__sget_soundInterface 0 0
 UpgradeSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpgradeSound__clinit() ))
-    (( UpgradeSound__sv_soundInterface = v ))
+    (( UpgradeSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpgradeSound__sset_soundInterface 1 1
@@ -34,7 +34,7 @@ UpgradeSound__clinit() {
     fi
     (( UpgradeSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( UpgradeSound__sv_soundInterface = UpgradeSound__new_0() ))
+    (( UpgradeSound__sv_soundInterface = jr_p0(UpgradeSound__new_0()) ))
     (( 0 )); return
 }
 functions -M UpgradeSound__clinit 0 0

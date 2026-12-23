@@ -26,7 +26,7 @@ functions -M BasicPlayer__sget_CONTROL_TYPE 0 0
 BasicPlayer__sset_CONTROL_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicPlayer__clinit() ))
-    (( BasicPlayer__sv_CONTROL_TYPE = v ))
+    (( BasicPlayer__sv_CONTROL_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicPlayer__sset_CONTROL_TYPE 1 1
@@ -36,7 +36,7 @@ BasicPlayer__clinit() {
     fi
     (( BasicPlayer__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicPlayer__sv_CONTROL_TYPE = jr_str(jr_lit(jls_762016233c566244)) ))
+    (( BasicPlayer__sv_CONTROL_TYPE = jr_p0(jr_str(jr_lit(jls_762016233c566244))) ))
     (( 0 )); return
 }
 functions -M BasicPlayer__clinit 0 0

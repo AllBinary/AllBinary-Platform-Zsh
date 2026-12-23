@@ -26,7 +26,7 @@ functions -M HtmlInputData__sget_instance 0 0
 HtmlInputData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HtmlInputData__clinit() ))
-    (( HtmlInputData__sv_instance = v ))
+    (( HtmlInputData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HtmlInputData__sset_instance 1 1
@@ -36,7 +36,7 @@ HtmlInputData__clinit() {
     fi
     (( HtmlInputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HtmlInputData__sv_instance = HtmlInputData__new_0() ))
+    (( HtmlInputData__sv_instance = jr_p0(HtmlInputData__new_0()) ))
     (( 0 )); return
 }
 functions -M HtmlInputData__clinit 0 0

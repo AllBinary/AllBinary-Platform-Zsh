@@ -26,7 +26,7 @@ functions -M GameInfo__sget_NONE 0 0
 GameInfo__sset_NONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInfo__clinit() ))
-    (( GameInfo__sv_NONE = v ))
+    (( GameInfo__sv_NONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInfo__sset_NONE 1 1
@@ -39,7 +39,7 @@ functions -M GameInfo__sget_LEVEL_NAME 0 0
 GameInfo__sset_LEVEL_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInfo__clinit() ))
-    (( GameInfo__sv_LEVEL_NAME = v ))
+    (( GameInfo__sv_LEVEL_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInfo__sset_LEVEL_NAME 1 1
@@ -49,8 +49,8 @@ GameInfo__clinit() {
     fi
     (( GameInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameInfo__sv_NONE = GameInfo__new_5(jgetf_NONE(GameTypeFactory__s_getInstance_0()), GameMode__sget_NONE(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), ((-1)), ((-1))) ))
-    (( GameInfo__sv_LEVEL_NAME = jr_str(jr_lit(jls_fd94b48ea1a93cff)) ))
+    (( GameInfo__sv_NONE = jr_p0(GameInfo__new_5(jgetf_NONE(GameTypeFactory__s_getInstance_0()), GameMode__sget_NONE(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), ((-1)), ((-1)))) ))
+    (( GameInfo__sv_LEVEL_NAME = jr_p0(jr_str(jr_lit(jls_fd94b48ea1a93cff))) ))
     (( 0 )); return
 }
 functions -M GameInfo__clinit 0 0

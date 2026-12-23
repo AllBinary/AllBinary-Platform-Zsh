@@ -25,7 +25,7 @@ functions -M BuildingEventHandler__sget_eventHandler 0 0
 BuildingEventHandler__sset_eventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BuildingEventHandler__clinit() ))
-    (( BuildingEventHandler__sv_eventHandler = v ))
+    (( BuildingEventHandler__sv_eventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M BuildingEventHandler__sset_eventHandler 1 1
@@ -35,7 +35,7 @@ BuildingEventHandler__clinit() {
     fi
     (( BuildingEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( BuildingEventHandler__sv_eventHandler = BuildingEventHandler__new_0() ))
+    (( BuildingEventHandler__sv_eventHandler = jr_p0(BuildingEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M BuildingEventHandler__clinit 0 0

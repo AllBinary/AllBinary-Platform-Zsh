@@ -25,7 +25,7 @@ functions -M LinePathRelativeAnimation__sget_instanceC 0 0
 LinePathRelativeAnimation__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinePathRelativeAnimation__clinit() ))
-    (( LinePathRelativeAnimation__sv_instanceC = v ))
+    (( LinePathRelativeAnimation__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinePathRelativeAnimation__sset_instanceC 1 1
@@ -35,7 +35,7 @@ LinePathRelativeAnimation__clinit() {
     fi
     (( LinePathRelativeAnimation__sinit = 1 ))
     (( LinePathAnimation__clinit() ))
-    (( LinePathRelativeAnimation__sv_instanceC = LinePathRelativeAnimation__new_0() ))
+    (( LinePathRelativeAnimation__sv_instanceC = jr_p0(LinePathRelativeAnimation__new_0()) ))
     (( 0 )); return
 }
 functions -M LinePathRelativeAnimation__clinit 0 0

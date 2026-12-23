@@ -11,7 +11,7 @@ functions -M AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditi
 AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidNumberKeyToJ2MECanvasNumberKey__clinit() ))
-    (( AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = v ))
+    (( AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap 1 1
@@ -21,7 +21,7 @@ AndroidNumberKeyToJ2MECanvasNumberKey__clinit() {
     fi
     (( AndroidNumberKeyToJ2MECanvasNumberKey__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_newArray(17) ))
+    (( AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_p0(jr_newArray(17)) ))
     (( 0 )); return
 }
 functions -M AndroidNumberKeyToJ2MECanvasNumberKey__clinit 0 0

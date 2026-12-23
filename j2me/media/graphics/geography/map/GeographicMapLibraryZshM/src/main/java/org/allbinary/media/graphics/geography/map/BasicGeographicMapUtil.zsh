@@ -26,7 +26,7 @@ functions -M BasicGeographicMapUtil__sget_instance 0 0
 BasicGeographicMapUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGeographicMapUtil__clinit() ))
-    (( BasicGeographicMapUtil__sv_instance = v ))
+    (( BasicGeographicMapUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGeographicMapUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicGeographicMapUtil__clinit() {
     fi
     (( BasicGeographicMapUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGeographicMapUtil__sv_instance = BasicGeographicMapUtil__new_0() ))
+    (( BasicGeographicMapUtil__sv_instance = jr_p0(BasicGeographicMapUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicGeographicMapUtil__clinit 0 0
@@ -180,7 +180,7 @@ BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographic
 functions -M BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA 2 2
 BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_tiledLayerArray=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0 l_startIndex=0 l_geographicMapInterface=0 l_size=0 l_count=0 l_index=0 jfirst_N71152=0
+    local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0 l_startIndex=0 l_geographicMapInterface=0 l_size=0 l_count=0 l_index=0 jfirst_N71152=0 jrl_N71152=0 lk_geographicMapInterface=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_tiledLayerArray = p_tiledLayerArray ))
     (( l_startIndex = p_startIndex ))
@@ -192,12 +192,15 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
     (( l_count = 0 ))
     (( l_index = ji((l_size + l_startIndex)) ))
     (( jfirst_N71152 = 1 ))
+    (( jrl_N71152 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71152) ))
         (( jfirst_N71152 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= l_startIndex)))) )); then
             break
         fi
-        (( l_geographicMapInterface = jr_aget(l_geographicMapInterfaceArray, l_index) ))
+        (( l_geographicMapInterface = jr_lkeep(jr_aget(l_geographicMapInterfaceArray, l_index), jrl_N71152, jrl_N71152, l_geographicMapInterface, lk_geographicMapInterface) ))
+        (( lk_geographicMapInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -206,6 +209,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71152) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -215,7 +219,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
 functions -M BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int 4 4
 BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_dx=${3/#$jMIN/$jMINX} p_dy=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_dx=0 l_dy=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71570=0
+    local -i l_geographicMapInterfaceArray=0 l_dx=0 l_dy=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71570=0 jrl_N71570=0 lk_geographicMapInterface=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
@@ -226,12 +230,15 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
     fi
     (( l_index = l_size ))
     (( jfirst_N71570 = 1 ))
+    (( jrl_N71570 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71570) ))
         (( jfirst_N71570 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( l_geographicMapInterface = jr_aget(l_geographicMapInterfaceArray, l_index) ))
+        (( l_geographicMapInterface = jr_lkeep(jr_aget(l_geographicMapInterfaceArray, l_index), jrl_N71570, jrl_N71570, l_geographicMapInterface, lk_geographicMapInterface) ))
+        (( lk_geographicMapInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -240,6 +247,7 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71570) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -248,7 +256,7 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
 functions -M BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int 4 4
 BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_x=0 l_y=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71932=0
+    local -i l_geographicMapInterfaceArray=0 l_x=0 l_y=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71932=0 jrl_N71932=0 lk_geographicMapInterface=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -259,12 +267,15 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
     fi
     (( l_index = l_size ))
     (( jfirst_N71932 = 1 ))
+    (( jrl_N71932 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71932) ))
         (( jfirst_N71932 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( l_geographicMapInterface = jr_aget(l_geographicMapInterfaceArray, l_index) ))
+        (( l_geographicMapInterface = jr_lkeep(jr_aget(l_geographicMapInterfaceArray, l_index), jrl_N71932, jrl_N71932, l_geographicMapInterface, lk_geographicMapInterface) ))
+        (( lk_geographicMapInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -273,6 +284,7 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71932) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M DownloadItemsHelperFactory__sget_CLASSNAME 0 0
 DownloadItemsHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemsHelperFactory__clinit() ))
-    (( DownloadItemsHelperFactory__sv_CLASSNAME = v ))
+    (( DownloadItemsHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemsHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M DownloadItemsHelperFactory__sget_FACTORYNAME 0 0
 DownloadItemsHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownloadItemsHelperFactory__clinit() ))
-    (( DownloadItemsHelperFactory__sv_FACTORYNAME = v ))
+    (( DownloadItemsHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownloadItemsHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ DownloadItemsHelperFactory__clinit() {
     fi
     (( DownloadItemsHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DownloadItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_bbb853d01d81de5f)) ))
-    (( DownloadItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_eea2cbbff5f3c1e1)) ))
+    (( DownloadItemsHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_bbb853d01d81de5f))) ))
+    (( DownloadItemsHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_eea2cbbff5f3c1e1))) ))
     (( 0 )); return
 }
 functions -M DownloadItemsHelperFactory__clinit 0 0

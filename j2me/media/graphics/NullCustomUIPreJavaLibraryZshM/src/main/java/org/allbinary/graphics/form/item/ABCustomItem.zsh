@@ -11,7 +11,7 @@ functions -M ABCustomItem__sget_NULL_CUSTOM_ITEM 0 0
 ABCustomItem__sset_NULL_CUSTOM_ITEM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABCustomItem__clinit() ))
-    (( ABCustomItem__sv_NULL_CUSTOM_ITEM = v ))
+    (( ABCustomItem__sv_NULL_CUSTOM_ITEM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABCustomItem__sset_NULL_CUSTOM_ITEM 1 1
@@ -21,7 +21,7 @@ ABCustomItem__clinit() {
     fi
     (( ABCustomItem__sinit = 1 ))
     (( Object__clinit() ))
-    (( ABCustomItem__sv_NULL_CUSTOM_ITEM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( ABCustomItem__sv_NULL_CUSTOM_ITEM = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M ABCustomItem__clinit 0 0

@@ -26,7 +26,7 @@ functions -M CharArrayFactory__sget_instance 0 0
 CharArrayFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CharArrayFactory__clinit() ))
-    (( CharArrayFactory__sv_instance = v ))
+    (( CharArrayFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CharArrayFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CharArrayFactory__clinit() {
     fi
     (( CharArrayFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CharArrayFactory__sv_instance = CharArrayFactory__new_0() ))
+    (( CharArrayFactory__sv_instance = jr_p0(CharArrayFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CharArrayFactory__clinit 0 0

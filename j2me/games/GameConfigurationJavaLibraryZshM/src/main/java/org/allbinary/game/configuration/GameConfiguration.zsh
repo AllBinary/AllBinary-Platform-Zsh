@@ -26,7 +26,7 @@ functions -M GameConfiguration__sget_MIN_VALUE 0 0
 GameConfiguration__sset_MIN_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfiguration__clinit() ))
-    (( GameConfiguration__sv_MIN_VALUE = v ))
+    (( GameConfiguration__sv_MIN_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfiguration__sset_MIN_VALUE 1 1
@@ -36,7 +36,7 @@ GameConfiguration__clinit() {
     fi
     (( GameConfiguration__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameConfiguration__sv_MIN_VALUE = Integer__new_1(Integer__sget_MIN_VALUE()) ))
+    (( GameConfiguration__sv_MIN_VALUE = jr_p0(Integer__new_1(Integer__sget_MIN_VALUE())) ))
     (( 0 )); return
 }
 functions -M GameConfiguration__clinit 0 0

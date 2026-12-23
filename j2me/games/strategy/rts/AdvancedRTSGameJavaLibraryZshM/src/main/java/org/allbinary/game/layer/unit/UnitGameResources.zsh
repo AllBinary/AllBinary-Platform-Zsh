@@ -26,7 +26,7 @@ functions -M UnitGameResources__sget_ICON 0 0
 UnitGameResources__sset_ICON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitGameResources__clinit() ))
-    (( UnitGameResources__sv_ICON = v ))
+    (( UnitGameResources__sv_ICON = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitGameResources__sset_ICON 1 1
@@ -39,7 +39,7 @@ functions -M UnitGameResources__sget_BUILD 0 0
 UnitGameResources__sset_BUILD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitGameResources__clinit() ))
-    (( UnitGameResources__sv_BUILD = v ))
+    (( UnitGameResources__sv_BUILD = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitGameResources__sset_BUILD 1 1
@@ -52,7 +52,7 @@ functions -M UnitGameResources__sget_DESTROY 0 0
 UnitGameResources__sset_DESTROY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitGameResources__clinit() ))
-    (( UnitGameResources__sv_DESTROY = v ))
+    (( UnitGameResources__sv_DESTROY = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitGameResources__sset_DESTROY 1 1
@@ -65,7 +65,7 @@ functions -M UnitGameResources__sget_ICON_BUILD 0 0
 UnitGameResources__sset_ICON_BUILD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitGameResources__clinit() ))
-    (( UnitGameResources__sv_ICON_BUILD = v ))
+    (( UnitGameResources__sv_ICON_BUILD = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitGameResources__sset_ICON_BUILD 1 1
@@ -75,10 +75,10 @@ UnitGameResources__clinit() {
     fi
     (( UnitGameResources__sinit = 1 ))
     (( BasicGameResources__clinit() ))
-    (( UnitGameResources__sv_ICON = jr_str(jr_lit(jls_5a136bd33e774863)) ))
-    (( UnitGameResources__sv_BUILD = jr_str(jr_lit(jls_1fbbd7cc5533a549)) ))
-    (( UnitGameResources__sv_DESTROY = jr_str(jr_lit(jls_876be9b8a6191be5)) ))
-    (( UnitGameResources__sv_ICON_BUILD = jr_concat(jr_str(jr_lit(jls_5a136bd33e774863)), UnitGameResources__sget_BUILD()) ))
+    (( UnitGameResources__sv_ICON = jr_p0(jr_str(jr_lit(jls_5a136bd33e774863))) ))
+    (( UnitGameResources__sv_BUILD = jr_p0(jr_str(jr_lit(jls_1fbbd7cc5533a549))) ))
+    (( UnitGameResources__sv_DESTROY = jr_p0(jr_str(jr_lit(jls_876be9b8a6191be5))) ))
+    (( UnitGameResources__sv_ICON_BUILD = jr_p0(jr_concat(jr_str(jr_lit(jls_5a136bd33e774863)), UnitGameResources__sget_BUILD())) ))
     (( 0 )); return
 }
 functions -M UnitGameResources__clinit 0 0

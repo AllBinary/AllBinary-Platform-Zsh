@@ -31,6 +31,12 @@ CaptionIndexedAnimation__initFields() {
     (( 0 )); return
 }
 functions -M CaptionIndexedAnimation__initFields 1 1
+CaptionIndexedAnimation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CaptionIndexedAnimation__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M CaptionIndexedAnimation__odrop 1 1
 CaptionIndexedAnimation__init_9() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_movieIndexedAnimationInterface=${3/#$jMIN/$jMINX} p_player=${4/#$jMIN/$jMINX} p_captionDx=${5/#$jMIN/$jMINX} p_captionDy=${6/#$jMIN/$jMINX} p_dx=${7/#$jMIN/$jMINX} p_dy=${8/#$jMIN/$jMINX} p_time=${9/#$jMIN/$jMINX} p_animationBehavior=${10/#$jMIN/$jMINX}
     local -i l_animationInterface=0 l_movieIndexedAnimationInterface=0 l_player=0 l_captionDx=0 l_captionDy=0 l_dx=0 l_dy=0 l_time=0 l_animationBehavior=0 l_timePerFrame=0
@@ -63,7 +69,7 @@ CaptionIndexedAnimation__init_9() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CaptionIndexedAnimation__uset_timeDelayHelper(this, TimeDelayHelper__new_1(l_timePerFrame)) ))
+    (( CaptionIndexedAnimation__oset_timeDelayHelper(this, TimeDelayHelper__new_1(l_timePerFrame)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +95,7 @@ CaptionIndexedAnimation__new_9() {
 functions -M CaptionIndexedAnimation__new_9 9 9
 CaptionIndexedAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL__xlong(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(CaptionIndexedAnimation__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_nextFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

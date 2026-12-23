@@ -25,7 +25,7 @@ functions -M ImageCompleteUtil__sget_instance 0 0
 ImageCompleteUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCompleteUtil__clinit() ))
-    (( ImageCompleteUtil__sv_instance = v ))
+    (( ImageCompleteUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCompleteUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageCompleteUtil__clinit() {
     fi
     (( ImageCompleteUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0() ))
+    (( ImageCompleteUtil__sv_instance = jr_p0(ImageCompleteUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCompleteUtil__clinit 0 0

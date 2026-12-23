@@ -26,7 +26,7 @@ functions -M ActivityFractureUtilAPI5__sget_instance5 0 0
 ActivityFractureUtilAPI5__sset_instance5() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ActivityFractureUtilAPI5__clinit() ))
-    (( ActivityFractureUtilAPI5__sv_instance5 = v ))
+    (( ActivityFractureUtilAPI5__sv_instance5 = jr_p0(v) ))
     (( v )); return
 }
 functions -M ActivityFractureUtilAPI5__sset_instance5 1 1
@@ -36,7 +36,7 @@ ActivityFractureUtilAPI5__clinit() {
     fi
     (( ActivityFractureUtilAPI5__sinit = 1 ))
     (( ActivityFractureUtilAPI1__clinit() ))
-    (( ActivityFractureUtilAPI5__sv_instance5 = ActivityFractureUtilAPI5__new_0() ))
+    (( ActivityFractureUtilAPI5__sv_instance5 = jr_p0(ActivityFractureUtilAPI5__new_0()) ))
     (( 0 )); return
 }
 functions -M ActivityFractureUtilAPI5__clinit 0 0

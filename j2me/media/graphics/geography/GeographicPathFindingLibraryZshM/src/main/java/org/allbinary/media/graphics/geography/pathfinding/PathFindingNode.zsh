@@ -91,7 +91,7 @@ PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPositi
 functions -M PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition 2 2
 PathFindingNode__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_pathFindingNode=0
+    local -i l_stringBuffer=0 l_pathFindingNode=0 jrl_N67725=0 lk_pathFindingNode=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -116,7 +116,9 @@ PathFindingNode__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N67725 = jr_rdepth() ))
     while (( jt(jb((l_pathFindingNode != 0))) )); do
+        (( jr_rnext(jrl_N67725) ))
         (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode))) ))
         if (( (jexc != 0) )); then
             break
@@ -125,11 +127,13 @@ PathFindingNode__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_pathFindingNode = jm_getParentP_0(l_pathFindingNode) ))
+        (( l_pathFindingNode = jr_lkeep(jm_getParentP_0(l_pathFindingNode), jrl_N67725, jrl_N67725, l_pathFindingNode, lk_pathFindingNode) ))
+        (( lk_pathFindingNode = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67725) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

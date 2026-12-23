@@ -25,7 +25,7 @@ functions -M UserEmailConfigurationData__sget_NAME 0 0
 UserEmailConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailConfigurationData__clinit() ))
-    (( UserEmailConfigurationData__sv_NAME = v ))
+    (( UserEmailConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailConfigurationData__sset_NAME 1 1
@@ -35,7 +35,7 @@ UserEmailConfigurationData__clinit() {
     fi
     (( UserEmailConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserEmailConfigurationData__sv_NAME = jr_str(jr_lit(jls_54c0a7ded91ed1d1)) ))
+    (( UserEmailConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_54c0a7ded91ed1d1))) ))
     (( 0 )); return
 }
 functions -M UserEmailConfigurationData__clinit 0 0

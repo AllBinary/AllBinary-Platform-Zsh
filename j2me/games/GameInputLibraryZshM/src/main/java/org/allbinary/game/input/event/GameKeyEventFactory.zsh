@@ -26,7 +26,7 @@ functions -M GameKeyEventFactory__sget_instance 0 0
 GameKeyEventFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKeyEventFactory__clinit() ))
-    (( GameKeyEventFactory__sv_instance = v ))
+    (( GameKeyEventFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKeyEventFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameKeyEventFactory__clinit() {
     fi
     (( GameKeyEventFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameKeyEventFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameKeyEventFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameKeyEventFactory__clinit 0 0
@@ -65,6 +65,12 @@ GameKeyEventFactory__initFields() {
     (( 0 )); return
 }
 functions -M GameKeyEventFactory__initFields 1 1
+GameKeyEventFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GameKeyEventFactory__oset_ARRAY(this, 0) ))
+    (( 0 )); return
+}
+functions -M GameKeyEventFactory__odrop 1 1
 GameKeyEventFactory__s_getInstance_0() {
     (( GameKeyEventFactory__clinit() ))
     if (( (jt(jb((GameKeyEventFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -102,7 +108,7 @@ GameKeyEventFactory__new_0() {
 functions -M GameKeyEventFactory__new_0 0 0
 GameKeyEventFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_nullUtil=0 l_size=0 l_index=0 jfirst_N68485=0 l_index2=0 jfirst_N68493=0
+    local -i l_nullUtil=0 l_size=0 l_index=0 jfirst_N68486=0 jrl_N68486=0 l_index2=0 jfirst_N68494=0 jrl_N68494=0
     (( l_nullUtil = NullUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -112,16 +118,20 @@ GameKeyEventFactory__m_init_0() {
         (( 0 )); return
     fi
     (( l_index = GameKeyEventFactory__uget_MAX_SOURCES(this) ))
-    (( jfirst_N68485 = 1 ))
+    (( jfirst_N68486 = 1 ))
+    (( jrl_N68486 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68485 = 0 ))
+        (( jr_rnext(jrl_N68486) ))
+        (( jfirst_N68486 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
         (( l_index2 = l_size ))
-        (( jfirst_N68493 = 1 ))
+        (( jfirst_N68494 = 1 ))
+        (( jrl_N68494 = jr_rdepth() ))
         while true; do
-            (( jfirst_N68493 = 0 ))
+            (( jr_rnext(jrl_N68494) ))
+            (( jfirst_N68494 = 0 ))
             if (( (!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
                 break
             fi
@@ -130,10 +140,12 @@ GameKeyEventFactory__m_init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68494) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68486) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

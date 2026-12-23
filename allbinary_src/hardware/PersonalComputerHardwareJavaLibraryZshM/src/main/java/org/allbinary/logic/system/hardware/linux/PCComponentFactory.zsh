@@ -26,7 +26,7 @@ functions -M PCComponentFactory__sget_instance 0 0
 PCComponentFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PCComponentFactory__clinit() ))
-    (( PCComponentFactory__sv_instance = v ))
+    (( PCComponentFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PCComponentFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PCComponentFactory__clinit() {
     fi
     (( PCComponentFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PCComponentFactory__sv_instance = PCComponentFactory__new_0() ))
+    (( PCComponentFactory__sv_instance = jr_p0(PCComponentFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PCComponentFactory__clinit 0 0

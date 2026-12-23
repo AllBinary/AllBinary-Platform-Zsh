@@ -52,7 +52,7 @@ GameInputProcessorUtil__new_0() {
 functions -M GameInputProcessorUtil__new_0 0 0
 GameInputProcessorUtil__s_init_1__pA() {
     local -i p_inputProcessorArray=${1/#$jMIN/$jMINX}
-    local -i l_inputProcessorArray=0 l_noInputProcessor=0 l_total=0 l_index=0 jfirst_N66607=0 l_inputProcessorCanBeNull=0
+    local -i l_inputProcessorArray=0 l_noInputProcessor=0 l_total=0 l_index=0 jfirst_N66607=0 jrl_N66607=0 l_inputProcessorCanBeNull=0
     (( GameInputProcessorUtil__clinit() ))
     (( l_inputProcessorArray = p_inputProcessorArray ))
     (( l_noInputProcessor = GameInputProcessor__s_getInstance_0() ))
@@ -65,7 +65,9 @@ GameInputProcessorUtil__s_init_1__pA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66607 = 1 ))
+    (( jrl_N66607 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66607) ))
         if (( (!jfirst_N66607) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -84,6 +86,7 @@ GameInputProcessorUtil__s_init_1__pA() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N66607) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

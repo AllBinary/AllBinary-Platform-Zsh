@@ -26,7 +26,7 @@ functions -M PaymentTypeUtil__sget_instance 0 0
 PaymentTypeUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentTypeUtil__clinit() ))
-    (( PaymentTypeUtil__sv_instance = v ))
+    (( PaymentTypeUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentTypeUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PaymentTypeUtil__clinit() {
     fi
     (( PaymentTypeUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentTypeUtil__sv_instance = PaymentTypeUtil__new_0() ))
+    (( PaymentTypeUtil__sv_instance = jr_p0(PaymentTypeUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PaymentTypeUtil__clinit 0 0
@@ -65,6 +65,12 @@ PaymentTypeUtil__initFields() {
     (( 0 )); return
 }
 functions -M PaymentTypeUtil__initFields 1 1
+PaymentTypeUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PaymentTypeUtil__oset_paymentTypeVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M PaymentTypeUtil__odrop 1 1
 PaymentTypeUtil__s_getInstance_0() {
     (( PaymentTypeUtil__clinit() ))
     (( PaymentTypeUtil__sget_instance() )); return
@@ -161,7 +167,7 @@ PaymentTypeUtil__m_add_1__pO__xPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_add_1__hO__xAny(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) ))
+    (( jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_add_1__hO__xAny(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -170,32 +176,35 @@ PaymentTypeUtil__m_add_1__pO__xPaymentType() {
 functions -M PaymentTypeUtil__m_add_1__pO__xPaymentType 2 2
 PaymentTypeUtil__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentTypeString=${2/#$jMIN/$jMINX}
-    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N74412=0 l_paymentType=0
+    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N74415=0 jrl_N74415=0 l_paymentType=0
     (( l_paymentTypeString = p_paymentTypeString ))
-    (( l_size = jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this)) ))
+    (( l_size = jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N74412 = 1 ))
+    (( jfirst_N74415 = 1 ))
+    (( jrl_N74415 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74412) )); then
+        (( jr_rnext(jrl_N74415) ))
+        if (( (!jfirst_N74415) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N74412 = 0 ))
+        (( jfirst_N74415 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_paymentType = jm_get_1__hI__xint(PaymentTypeUtil__uget_paymentTypeVector(this), l_i) ))
+        (( l_paymentType = jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_get_1__hI__xint(PaymentTypeUtil__uget_paymentTypeVector(this), l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(jm_getBasicPaymentType_0(l_paymentType)), l_paymentTypeString) == 0))) && (jexc == 0)) )); then
-            (( l_paymentType )); return
+            (( jr_rret(l_paymentType, jrl_N74415) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74415) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +217,7 @@ PaymentTypeUtil__m_get_1__pS() {
 functions -M PaymentTypeUtil__m_get_1__pS 2 2
 PaymentTypeUtil__m_initDefault_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_stringBuffer=0 l_abPath=0 l_data=0 l_document=0 l_nodeList=0 l_index=0 jfirst_N75613=0 l_node=0 l_defaultPaymentGatewayNode=0 l_defaultPaymentGatewayNodeValue=0
+    local -i l_storeName=0 l_stringBuffer=0 l_abPath=0 l_data=0 l_document=0 l_nodeList=0 l_index=0 jfirst_N75617=0 jrl_N75617=0 l_node=0 l_defaultPaymentGatewayNode=0 l_defaultPaymentGatewayNodeValue=0
     (( l_storeName = p_storeName ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3e2a32fb52fc7401)), PaymentTypeUtil__uget_defaultName(this)), this, jr_str(jr_lit(jls_85134f3155c7182f))) ))
@@ -260,12 +269,14 @@ PaymentTypeUtil__m_initDefault_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N75613 = 1 ))
+        (( jfirst_N75617 = 1 ))
+        (( jrl_N75617 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N75613) )); then
+            (( jr_rnext(jrl_N75617) ))
+            if (( (!jfirst_N75617) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75613 = 0 ))
+            (( jfirst_N75617 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -295,6 +306,7 @@ PaymentTypeUtil__m_initDefault_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75617) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -336,33 +348,35 @@ PaymentTypeUtil__m_isContain_1__pO__xPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_contains_1__hO__xAny(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) )); return
+    (( jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_contains_1__hO__xAny(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)) )); return
     (( 0 )); return
 }
 functions -M PaymentTypeUtil__m_isContain_1__pO__xPaymentType 2 2
 PaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_a_PaymentTypeVector=${2/#$jMIN/$jMINX}
-    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N76803=0 l_paymentType=0
+    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N76809=0 jrl_N76809=0 l_paymentType=0
     (( l_a_PaymentTypeVector = p_a_PaymentTypeVector ))
     (( l_diff = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this)) ))
+    (( l_size = jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N76803 = 1 ))
+    (( jfirst_N76809 = 1 ))
+    (( jrl_N76809 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N76803) )); then
+        (( jr_rnext(jrl_N76809) ))
+        if (( (!jfirst_N76809) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N76803 = 0 ))
+        (( jfirst_N76809 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_paymentType = jm_get_1__hI__xint(PaymentTypeUtil__uget_paymentTypeVector(this), l_i) ))
+        (( l_paymentType = jr_opop(jr_opush(PaymentTypeUtil__uget_paymentTypeVector(this)) + jm_get_1__hI__xint(PaymentTypeUtil__uget_paymentTypeVector(this), l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -375,6 +389,7 @@ PaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76809) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

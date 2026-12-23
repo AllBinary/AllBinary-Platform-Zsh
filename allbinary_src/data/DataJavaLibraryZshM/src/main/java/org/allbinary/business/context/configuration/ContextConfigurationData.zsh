@@ -26,7 +26,7 @@ functions -M ContextConfigurationData__sget_instance 0 0
 ContextConfigurationData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ContextConfigurationData__clinit() ))
-    (( ContextConfigurationData__sv_instance = v ))
+    (( ContextConfigurationData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ContextConfigurationData__sset_instance 1 1
@@ -36,7 +36,7 @@ ContextConfigurationData__clinit() {
     fi
     (( ContextConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ContextConfigurationData__sv_instance = ContextConfigurationData__new_0() ))
+    (( ContextConfigurationData__sv_instance = jr_p0(ContextConfigurationData__new_0()) ))
     (( 0 )); return
 }
 functions -M ContextConfigurationData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M CellPositionFactory__sget_SINGLETON 0 0
 CellPositionFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CellPositionFactory__clinit() ))
-    (( CellPositionFactory__sv_SINGLETON = v ))
+    (( CellPositionFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M CellPositionFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ CellPositionFactory__clinit() {
     fi
     (( CellPositionFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CellPositionFactory__sv_SINGLETON = CellPositionFactory__new_0() ))
+    (( CellPositionFactory__sv_SINGLETON = jr_p0(CellPositionFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CellPositionFactory__clinit 0 0
@@ -57,6 +57,12 @@ CellPositionFactory__initFields() {
     (( 0 )); return
 }
 functions -M CellPositionFactory__initFields 1 1
+CellPositionFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CellPositionFactory__oset_cellPositionArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M CellPositionFactory__odrop 1 1
 CellPositionFactory__s_getInstance_0() {
     (( CellPositionFactory__clinit() ))
     (( CellPositionFactory__sget_SINGLETON() )); return
@@ -86,7 +92,7 @@ CellPositionFactory__new_0() {
 functions -M CellPositionFactory__new_0 0 0
 CellPositionFactory__m_init_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_columns=${2/#$jMIN/$jMINX} p_rows=${3/#$jMIN/$jMINX}
-    local -i l_columns=0 l_rows=0 l_commonStrings=0 l_stringBuffer=0 l_column=0 jfirst_N68267=0 l_row=0 jfirst_N68275=0
+    local -i l_columns=0 l_rows=0 l_commonStrings=0 l_stringBuffer=0 l_column=0 jfirst_N68269=0 jrl_N68269=0 l_row=0 jfirst_N68277=0 jrl_N68277=0
     (( l_columns = p_columns ))
     (( l_rows = p_rows ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -117,29 +123,33 @@ CellPositionFactory__m_init_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CellPositionFactory__uset_cellPositionArray(this, jr_newArray2(l_columns, l_rows)) ))
+    (( CellPositionFactory__oset_cellPositionArray(this, jr_newArray2(l_columns, l_rows)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CellPositionFactory__uset_columns(this, l_columns) ))
     (( CellPositionFactory__uset_rows(this, l_rows) ))
     (( l_column = 0 ))
-    (( jfirst_N68267 = 1 ))
+    (( jfirst_N68269 = 1 ))
+    (( jrl_N68269 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N68267) )); then
+        (( jr_rnext(jrl_N68269) ))
+        if (( (!jfirst_N68269) )); then
             (( l_column = ji((l_column + 1)) ))
         fi
-        (( jfirst_N68267 = 0 ))
+        (( jfirst_N68269 = 0 ))
         if (( (!jt(jb((l_column < l_columns)))) )); then
             break
         fi
         (( l_row = 0 ))
-        (( jfirst_N68275 = 1 ))
+        (( jfirst_N68277 = 1 ))
+        (( jrl_N68277 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N68275) )); then
+            (( jr_rnext(jrl_N68277) ))
+            if (( (!jfirst_N68277) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
-            (( jfirst_N68275 = 0 ))
+            (( jfirst_N68277 = 0 ))
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
@@ -148,10 +158,12 @@ CellPositionFactory__m_init_2__pII() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68277) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68269) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,15 +172,15 @@ CellPositionFactory__m_init_2__pII() {
 functions -M CellPositionFactory__m_init_2__pII 3 3
 CellPositionFactory__m_getInstanceColRow_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_i_column=${2/#$jMIN/$jMINX} p_i_row=${3/#$jMIN/$jMINX}
-    local -i l_i_column=0 l_i_row=0 jret_N68556=0 l_e=0 l_commonStrings=0
+    local -i l_i_column=0 l_i_row=0 jret_N68558=0 l_e=0 l_commonStrings=0
     (( l_i_column = p_i_column ))
     (( l_i_row = p_i_row ))
     while true; do
-        (( jret_N68556 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) ))
+        (( jret_N68558 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68556 )); return
+        (( jret_N68558 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

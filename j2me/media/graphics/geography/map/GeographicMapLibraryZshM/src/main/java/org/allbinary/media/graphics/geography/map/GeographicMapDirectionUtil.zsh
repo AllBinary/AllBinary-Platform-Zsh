@@ -26,7 +26,7 @@ functions -M GeographicMapDirectionUtil__sget_instance 0 0
 GeographicMapDirectionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapDirectionUtil__clinit() ))
-    (( GeographicMapDirectionUtil__sv_instance = v ))
+    (( GeographicMapDirectionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapDirectionUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GeographicMapDirectionUtil__clinit() {
     fi
     (( GeographicMapDirectionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapDirectionUtil__sv_instance = GeographicMapDirectionUtil__new_0() ))
+    (( GeographicMapDirectionUtil__sv_instance = jr_p0(GeographicMapDirectionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicMapDirectionUtil__clinit 0 0

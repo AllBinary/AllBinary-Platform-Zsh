@@ -26,7 +26,7 @@ functions -M SubDirectory__sget_instance 0 0
 SubDirectory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SubDirectory__clinit() ))
-    (( SubDirectory__sv_instance = v ))
+    (( SubDirectory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SubDirectory__sset_instance 1 1
@@ -36,7 +36,7 @@ SubDirectory__clinit() {
     fi
     (( SubDirectory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SubDirectory__sv_instance = SubDirectory__new_0() ))
+    (( SubDirectory__sv_instance = jr_p0(SubDirectory__new_0()) ))
     (( 0 )); return
 }
 functions -M SubDirectory__clinit 0 0
@@ -113,7 +113,7 @@ SubDirectory__m_search_2__pIO__xint_AbFile() {
 functions -M SubDirectory__m_search_2__pIO__xint_AbFile 3 3
 SubDirectory__s_toString_1__pO() {
     local -i p_files=${1/#$jMIN/$jMINX}
-    local -i l_files=0 l_stringBuffer=0 l_NEW_LINE=0 l_size=0 l_index=0 jfirst_N68641=0 l_file=0
+    local -i l_files=0 l_stringBuffer=0 l_NEW_LINE=0 l_size=0 l_index=0 jfirst_N68641=0 jrl_N68641=0 l_file=0
     (( SubDirectory__clinit() ))
     (( l_files = p_files ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -130,7 +130,9 @@ SubDirectory__s_toString_1__pO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68641 = 1 ))
+    (( jrl_N68641 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68641) ))
         if (( (!jfirst_N68641) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -151,6 +153,7 @@ SubDirectory__s_toString_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68641) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

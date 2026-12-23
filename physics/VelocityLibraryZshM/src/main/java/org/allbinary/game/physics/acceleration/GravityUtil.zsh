@@ -26,7 +26,7 @@ functions -M GravityUtil__sget_instance 0 0
 GravityUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GravityUtil__clinit() ))
-    (( GravityUtil__sv_instance = v ))
+    (( GravityUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GravityUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GravityUtil__clinit() {
     fi
     (( GravityUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GravityUtil__sv_instance = GravityUtil__new_0() ))
+    (( GravityUtil__sv_instance = jr_p0(GravityUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GravityUtil__clinit 0 0

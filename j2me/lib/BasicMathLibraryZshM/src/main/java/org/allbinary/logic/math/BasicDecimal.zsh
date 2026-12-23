@@ -26,7 +26,7 @@ functions -M BasicDecimal__sget_ZERO_BIGDECIMAL 0 0
 BasicDecimal__sset_ZERO_BIGDECIMAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicDecimal__clinit() ))
-    (( BasicDecimal__sv_ZERO_BIGDECIMAL = v ))
+    (( BasicDecimal__sv_ZERO_BIGDECIMAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicDecimal__sset_ZERO_BIGDECIMAL 1 1
@@ -36,7 +36,7 @@ BasicDecimal__clinit() {
     fi
     (( BasicDecimal__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicDecimal__sv_ZERO_BIGDECIMAL = BasicDecimal__new_1(0) ))
+    (( BasicDecimal__sv_ZERO_BIGDECIMAL = jr_p0(BasicDecimal__new_1(0)) ))
     (( 0 )); return
 }
 functions -M BasicDecimal__clinit 0 0

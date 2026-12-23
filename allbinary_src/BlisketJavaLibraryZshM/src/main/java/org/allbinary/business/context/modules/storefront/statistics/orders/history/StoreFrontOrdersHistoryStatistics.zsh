@@ -33,7 +33,7 @@ StoreFrontOrdersHistoryStatistics__initFields() {
 functions -M StoreFrontOrdersHistoryStatistics__initFields 1 1
 StoreFrontOrdersHistoryStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_orderHistoryEntityInterface=0 l_orderHistoryInterfaceVector=0 l_numberOfOrders=0 l_orderHistoryInterface=0 l_size=0 l_index=0 jfirst_N71125=0
+    local -i l_storeFrontInterface=0 l_orderHistoryEntityInterface=0 l_orderHistoryInterfaceVector=0 l_numberOfOrders=0 l_orderHistoryInterface=0 l_size=0 l_index=0 jfirst_N71125=0 jrl_N71125=0 lk_orderHistoryInterface=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -72,7 +72,9 @@ StoreFrontOrdersHistoryStatistics__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71125 = 1 ))
+    (( jrl_N71125 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71125) ))
         if (( (!jfirst_N71125) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -80,7 +82,8 @@ StoreFrontOrdersHistoryStatistics__init_1() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_orderHistoryInterface = jm_get_1__hI__xint(l_orderHistoryInterfaceVector, l_index) ))
+        (( l_orderHistoryInterface = jr_lkeep(jm_get_1__hI__xint(l_orderHistoryInterfaceVector, l_index), jrl_N71125, jrl_N71125, l_orderHistoryInterface, lk_orderHistoryInterface) ))
+        (( lk_orderHistoryInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,6 +105,7 @@ StoreFrontOrdersHistoryStatistics__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71125) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

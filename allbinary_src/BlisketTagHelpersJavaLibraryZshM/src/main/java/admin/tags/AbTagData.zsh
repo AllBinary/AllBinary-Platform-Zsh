@@ -25,7 +25,7 @@ functions -M AbTagData__sget_PARENT 0 0
 AbTagData__sset_PARENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbTagData__clinit() ))
-    (( AbTagData__sv_PARENT = v ))
+    (( AbTagData__sv_PARENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbTagData__sset_PARENT 1 1
@@ -35,7 +35,7 @@ AbTagData__clinit() {
     fi
     (( AbTagData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbTagData__sv_PARENT = jr_str(jr_lit(jls_bd90d32f35f29456)) ))
+    (( AbTagData__sv_PARENT = jr_p0(jr_str(jr_lit(jls_bd90d32f35f29456))) ))
     (( 0 )); return
 }
 functions -M AbTagData__clinit 0 0

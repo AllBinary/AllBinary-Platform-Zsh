@@ -26,7 +26,7 @@ functions -M UpGameKeyEventHandlerBase__sget_TOTAL_LISTENERS 0 0
 UpGameKeyEventHandlerBase__sset_TOTAL_LISTENERS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpGameKeyEventHandlerBase__clinit() ))
-    (( UpGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = v ))
+    (( UpGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpGameKeyEventHandlerBase__sset_TOTAL_LISTENERS 1 1
@@ -39,7 +39,7 @@ functions -M UpGameKeyEventHandlerBase__sget_LISTENER_LABEL 0 0
 UpGameKeyEventHandlerBase__sset_LISTENER_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UpGameKeyEventHandlerBase__clinit() ))
-    (( UpGameKeyEventHandlerBase__sv_LISTENER_LABEL = v ))
+    (( UpGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M UpGameKeyEventHandlerBase__sset_LISTENER_LABEL 1 1
@@ -49,8 +49,8 @@ UpGameKeyEventHandlerBase__clinit() {
     fi
     (( UpGameKeyEventHandlerBase__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( UpGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(jr_lit(jls_bbc14ee959cf3f2b)) ))
-    (( UpGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_str(jr_lit(jls_971e0d5c676f9107)) ))
+    (( UpGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_p0(jr_str(jr_lit(jls_bbc14ee959cf3f2b))) ))
+    (( UpGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_p0(jr_str(jr_lit(jls_971e0d5c676f9107))) ))
     (( 0 )); return
 }
 functions -M UpGameKeyEventHandlerBase__clinit 0 0
@@ -63,6 +63,12 @@ UpGameKeyEventHandlerBase__initFields() {
     (( 0 )); return
 }
 functions -M UpGameKeyEventHandlerBase__initFields 1 1
+UpGameKeyEventHandlerBase__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( UpGameKeyEventHandlerBase__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M UpGameKeyEventHandlerBase__odrop 1 1
 UpGameKeyEventHandlerBase__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicEventHandler__init_0(this) ))
@@ -88,8 +94,8 @@ UpGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+    if (( (jt(jnot(jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_contains_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_add_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -101,7 +107,7 @@ UpGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
 functions -M UpGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput 2 2
 UpGameKeyEventHandlerBase__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(UpGameKeyEventHandlerBase__uget_list(this)) ))
+    (( jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_clear_0(UpGameKeyEventHandlerBase__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +122,7 @@ UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerI
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_remove_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +137,7 @@ UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_remove_1__hO__xAny(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,12 +150,14 @@ UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2 2
 UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68329=0 l_playerGameInput=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68335=0 jrl_N68335=0 l_playerGameInput=0 l_e=0
     (( l_eventObject = p_eventObject ))
-    (( l_index = jm_size_0(UpGameKeyEventHandlerBase__uget_list(this)) ))
-    (( jfirst_N68329 = 1 ))
+    (( l_index = jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_size_0(UpGameKeyEventHandlerBase__uget_list(this))) ))
+    (( jfirst_N68335 = 1 ))
+    (( jrl_N68335 = jr_rdepth() ))
     while true; do
-        (( jfirst_N68329 = 0 ))
+        (( jr_rnext(jrl_N68335) ))
+        (( jfirst_N68335 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -176,6 +184,7 @@ UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68335) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,12 +210,12 @@ UpGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListener
 functions -M UpGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 UpGameKeyEventHandlerBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N69342=0 l_eventListenerInterface=0 l_e=0
+    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N69350=0 jrl_N69350=0 l_eventListenerInterface=0 l_e=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(UpGameKeyEventHandlerBase__uget_list(this)) ))
+    (( l_size = jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_size_0(UpGameKeyEventHandlerBase__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -223,17 +232,19 @@ UpGameKeyEventHandlerBase__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69342 = 1 ))
+    (( jfirst_N69350 = 1 ))
+    (( jrl_N69350 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69342) )); then
+        (( jr_rnext(jrl_N69350) ))
+        if (( (!jfirst_N69350) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69342 = 0 ))
+        (( jfirst_N69350 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         while true; do
-            (( l_eventListenerInterface = jm_get_1__hI__xint(UpGameKeyEventHandlerBase__uget_list(this), l_index) ))
+            (( l_eventListenerInterface = jr_opop(jr_opush(UpGameKeyEventHandlerBase__uget_list(this)) + jm_get_1__hI__xint(UpGameKeyEventHandlerBase__uget_list(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -259,6 +270,7 @@ UpGameKeyEventHandlerBase__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69350) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M AdvertisementData__sget_instance 0 0
 AdvertisementData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdvertisementData__clinit() ))
-    (( AdvertisementData__sv_instance = v ))
+    (( AdvertisementData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdvertisementData__sset_instance 1 1
@@ -36,7 +36,7 @@ AdvertisementData__clinit() {
     fi
     (( AdvertisementData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdvertisementData__sv_instance = AdvertisementData__new_0() ))
+    (( AdvertisementData__sv_instance = jr_p0(AdvertisementData__new_0()) ))
     (( 0 )); return
 }
 functions -M AdvertisementData__clinit 0 0

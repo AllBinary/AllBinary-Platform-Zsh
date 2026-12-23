@@ -26,7 +26,7 @@ functions -M ThemeData__sget_instance 0 0
 ThemeData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThemeData__clinit() ))
-    (( ThemeData__sv_instance = v ))
+    (( ThemeData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThemeData__sset_instance 1 1
@@ -36,7 +36,7 @@ ThemeData__clinit() {
     fi
     (( ThemeData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThemeData__sv_instance = ThemeData__new_0() ))
+    (( ThemeData__sv_instance = jr_p0(ThemeData__new_0()) ))
     (( 0 )); return
 }
 functions -M ThemeData__clinit 0 0

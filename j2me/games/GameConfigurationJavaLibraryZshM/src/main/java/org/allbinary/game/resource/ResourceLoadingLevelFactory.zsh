@@ -26,7 +26,7 @@ functions -M ResourceLoadingLevelFactory__sget_instance 0 0
 ResourceLoadingLevelFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ResourceLoadingLevelFactory__clinit() ))
-    (( ResourceLoadingLevelFactory__sv_instance = v ))
+    (( ResourceLoadingLevelFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ResourceLoadingLevelFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ ResourceLoadingLevelFactory__clinit() {
     fi
     (( ResourceLoadingLevelFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ResourceLoadingLevelFactory__sv_instance = ResourceLoadingLevelFactory__new_0() ))
+    (( ResourceLoadingLevelFactory__sv_instance = jr_p0(ResourceLoadingLevelFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ResourceLoadingLevelFactory__clinit 0 0
@@ -101,11 +101,13 @@ ResourceLoadingLevelFactory__s_getInstance_0() {
 functions -M ResourceLoadingLevelFactory__s_getInstance_0 0 0
 ResourceLoadingLevelFactory__m_getLevelString_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
-    local -i l_level=0 l_index=0 jfirst_N66827=0
+    local -i l_level=0 l_index=0 jfirst_N66827=0 jrl_N66827=0
     (( l_level = p_level ))
     (( l_index = 0 ))
     (( jfirst_N66827 = 1 ))
+    (( jrl_N66827 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66827) ))
         if (( (!jfirst_N66827) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -114,11 +116,12 @@ ResourceLoadingLevelFactory__m_getLevelString_1__pI() {
             break
         fi
         if (( (jt(jb((l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))))) && (jexc == 0)) )); then
-            (( jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)) )); return
+            (( jr_rret(jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)), jrl_N66827) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66827) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

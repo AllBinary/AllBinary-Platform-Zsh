@@ -26,7 +26,7 @@ functions -M PlayerStateUtil__sget_instance 0 0
 PlayerStateUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlayerStateUtil__clinit() ))
-    (( PlayerStateUtil__sv_instance = v ))
+    (( PlayerStateUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlayerStateUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PlayerStateUtil__clinit() {
     fi
     (( PlayerStateUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlayerStateUtil__sv_instance = PlayerStateUtil__new_0() ))
+    (( PlayerStateUtil__sv_instance = jr_p0(PlayerStateUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PlayerStateUtil__clinit 0 0

@@ -25,7 +25,7 @@ functions -M NullOutputStream__sget_NULL_OUTPUT_STREAM 0 0
 NullOutputStream__sset_NULL_OUTPUT_STREAM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullOutputStream__clinit() ))
-    (( NullOutputStream__sv_NULL_OUTPUT_STREAM = v ))
+    (( NullOutputStream__sv_NULL_OUTPUT_STREAM = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullOutputStream__sset_NULL_OUTPUT_STREAM 1 1
@@ -35,7 +35,7 @@ NullOutputStream__clinit() {
     fi
     (( NullOutputStream__sinit = 1 ))
     (( OutputStream__clinit() ))
-    (( NullOutputStream__sv_NULL_OUTPUT_STREAM = NullOutputStream__new_0() ))
+    (( NullOutputStream__sv_NULL_OUTPUT_STREAM = jr_p0(NullOutputStream__new_0()) ))
     (( 0 )); return
 }
 functions -M NullOutputStream__clinit 0 0

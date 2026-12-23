@@ -25,7 +25,7 @@ functions -M GroupData__sget_NAME 0 0
 GroupData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GroupData__clinit() ))
-    (( GroupData__sv_NAME = v ))
+    (( GroupData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GroupData__sset_NAME 1 1
@@ -35,7 +35,7 @@ GroupData__clinit() {
     fi
     (( GroupData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GroupData__sv_NAME = jr_str(jr_lit(jls_282250c5b3201919)) ))
+    (( GroupData__sv_NAME = jr_p0(jr_str(jr_lit(jls_282250c5b3201919))) ))
     (( 0 )); return
 }
 functions -M GroupData__clinit 0 0

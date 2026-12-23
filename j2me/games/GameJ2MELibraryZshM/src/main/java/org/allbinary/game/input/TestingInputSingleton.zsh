@@ -26,7 +26,7 @@ functions -M TestingInputSingleton__sget_instance 0 0
 TestingInputSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TestingInputSingleton__clinit() ))
-    (( TestingInputSingleton__sv_instance = v ))
+    (( TestingInputSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TestingInputSingleton__sset_instance 1 1
@@ -36,7 +36,7 @@ TestingInputSingleton__clinit() {
     fi
     (( TestingInputSingleton__sinit = 1 ))
     (( AllBinaryGameLayer__clinit() ))
-    (( TestingInputSingleton__sv_instance = TestingInputSingleton__new_0() ))
+    (( TestingInputSingleton__sv_instance = jr_p0(TestingInputSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M TestingInputSingleton__clinit 0 0
@@ -128,7 +128,7 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterf
 functions -M TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2 2
 TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79403=0
+    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79403=0 jrl_N79403=0 lk_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_list = p_list ))
     (( l_key = 0 ))
@@ -139,7 +139,9 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
     fi
     (( l_index = 0 ))
     (( jfirst_N79403 = 1 ))
+    (( jrl_N79403 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79403) ))
         if (( (!jfirst_N79403) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -147,7 +149,8 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index)) ))
+        (( l_gameKeyEvent = jr_lkeep((jr_aget(jgetf_objectArray(l_list), l_index)), jrl_N79403, jrl_N79403, l_gameKeyEvent, lk_gameKeyEvent) ))
+        (( lk_gameKeyEvent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -160,6 +163,7 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79403) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

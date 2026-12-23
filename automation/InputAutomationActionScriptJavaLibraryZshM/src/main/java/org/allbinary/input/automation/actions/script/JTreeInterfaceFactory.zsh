@@ -18,7 +18,7 @@ functions -M JTreeInterfaceFactory__sget_instance 0 0
 JTreeInterfaceFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JTreeInterfaceFactory__clinit() ))
-    (( JTreeInterfaceFactory__sv_instance = v ))
+    (( JTreeInterfaceFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M JTreeInterfaceFactory__sset_instance 1 1
@@ -28,7 +28,7 @@ JTreeInterfaceFactory__clinit() {
     fi
     (( JTreeInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( JTreeInterfaceFactory__sv_instance = JTreeInterfaceFactory__new_0() ))
+    (( JTreeInterfaceFactory__sv_instance = jr_p0(JTreeInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M JTreeInterfaceFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M FileData__sget_instance 0 0
 FileData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileData__clinit() ))
-    (( FileData__sv_instance = v ))
+    (( FileData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileData__sset_instance 1 1
@@ -36,7 +36,7 @@ FileData__clinit() {
     fi
     (( FileData__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileData__sv_instance = FileData__new_0() ))
+    (( FileData__sv_instance = jr_p0(FileData__new_0()) ))
     (( 0 )); return
 }
 functions -M FileData__clinit 0 0

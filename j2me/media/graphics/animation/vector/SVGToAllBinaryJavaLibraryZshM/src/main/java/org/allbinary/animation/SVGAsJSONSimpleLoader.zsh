@@ -26,7 +26,7 @@ functions -M SVGAsJSONSimpleLoader__sget_instance 0 0
 SVGAsJSONSimpleLoader__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SVGAsJSONSimpleLoader__clinit() ))
-    (( SVGAsJSONSimpleLoader__sv_instance = v ))
+    (( SVGAsJSONSimpleLoader__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SVGAsJSONSimpleLoader__sset_instance 1 1
@@ -36,7 +36,7 @@ SVGAsJSONSimpleLoader__clinit() {
     fi
     (( SVGAsJSONSimpleLoader__sinit = 1 ))
     (( Object__clinit() ))
-    (( SVGAsJSONSimpleLoader__sv_instance = SVGAsJSONSimpleLoader__new_0() ))
+    (( SVGAsJSONSimpleLoader__sv_instance = jr_p0(SVGAsJSONSimpleLoader__new_0()) ))
     (( 0 )); return
 }
 functions -M SVGAsJSONSimpleLoader__clinit 0 0
@@ -149,7 +149,7 @@ SVGAsJSONSimpleLoader__s_getInstance_0() {
 functions -M SVGAsJSONSimpleLoader__s_getInstance_0 0 0
 SVGAsJSONSimpleLoader__m_load_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_svgAsJson=${2/#$jMIN/$jMINX}
-    local -i l_svgAsJson=0 l_root=0 l_svgValue=0 l_svg=0 l_pointVector=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71252=0 l_key=0 l_value=0 jret_N71913=0 l_e=0
+    local -i l_svgAsJson=0 l_root=0 l_svgValue=0 l_svg=0 l_pointVector=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71252=0 jrl_N71252=0 l_key=0 l_value=0 jret_N71913=0 l_e=0
     (( l_svgAsJson = p_svgAsJson ))
     if (( jt(jb((l_svgAsJson == 0))) )); then
         (( SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) )); return
@@ -181,7 +181,9 @@ SVGAsJSONSimpleLoader__m_load_1__pS() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71252 = 1 ))
+        (( jrl_N71252 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71252) ))
             if (( (!jfirst_N71252) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -220,6 +222,7 @@ SVGAsJSONSimpleLoader__m_load_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71252) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -246,7 +249,7 @@ SVGAsJSONSimpleLoader__m_load_1__pS() {
 functions -M SVGAsJSONSimpleLoader__m_load_1__pS 2 2
 SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_shapeType=${4/#$jMIN/$jMINX}
-    local -i l_pointVector=0 l_value=0 l_shapeType=0 l_array=0 l_size=0 l_index=0 jfirst_N72306=0
+    local -i l_pointVector=0 l_value=0 l_shapeType=0 l_array=0 l_size=0 l_index=0 jfirst_N72306=0 jrl_N72306=0
     (( l_pointVector = p_pointVector ))
     (( l_value = p_value ))
     (( l_shapeType = p_shapeType ))
@@ -258,7 +261,9 @@ SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72306 = 1 ))
+        (( jrl_N72306 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72306) ))
             if (( (!jfirst_N72306) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -271,6 +276,7 @@ SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72306) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -338,7 +344,7 @@ SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject() {
 functions -M SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject 3 3
 SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX} p_circle=${3/#$jMIN/$jMINX}
-    local -i l_pointVector=0 l_circle=0 l_cx=0 l_cy=0 l_radius=0 l_index=0 jfirst_N73578=0 l_angle=0 l_x=0 l_y=0
+    local -i l_pointVector=0 l_circle=0 l_cx=0 l_cy=0 l_radius=0 l_index=0 jfirst_N73578=0 jrl_N73578=0 l_angle=0 l_x=0 l_y=0
     (( l_pointVector = p_pointVector ))
     (( l_circle = p_circle ))
     (( l_cx = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this)) ))
@@ -355,7 +361,9 @@ SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73578 = 1 ))
+    (( jrl_N73578 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73578) ))
         if (( (!jfirst_N73578) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -380,6 +388,7 @@ SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73578) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -553,7 +562,7 @@ SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String() {
 functions -M SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String 3 3
 SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX}
-    local -i l_pointVector=0 l_points=0 l_index=0 jfirst_N76599=0 l_point=0
+    local -i l_pointVector=0 l_points=0 l_index=0 jfirst_N76599=0 jrl_N76599=0 l_point=0
     (( l_pointVector = p_pointVector ))
     if (( (jt(jb((jm_size_0(l_pointVector) == 0))) && (jexc == 0)) )); then
         (( SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) )); return
@@ -566,7 +575,9 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N76599 = 1 ))
+    (( jrl_N76599 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76599) ))
         if (( (!jfirst_N76599) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -583,6 +594,7 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76599) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -592,7 +604,7 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList() {
 functions -M SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList 2 2
 SVGAsJSONSimpleLoader__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
-    local -i l_args=0 l_svgAsJson=0 l_points=0 l_stringBuilder=0 l_size=0 l_index=0 jfirst_N77257=0 l_size2=0 l_index2=0 jfirst_N77333=0
+    local -i l_args=0 l_svgAsJson=0 l_points=0 l_stringBuilder=0 l_size=0 l_index=0 jfirst_N77257=0 jrl_N77257=0 l_size2=0 l_index2=0 jfirst_N77333=0 jrl_N77333=0
     (( SVGAsJSONSimpleLoader__clinit() ))
     (( l_args = p_args ))
     (( l_svgAsJson = jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_205e851fce7d093d)), jr_str(jr_lit(jls_f4e71494e58e3619))), jr_str(jr_lit(jls_f5ebd44302861616))), jr_str(jr_lit(jls_b584cd529b6b7684))), jr_str(jr_lit(jls_40ad2e4b0d62a924))), jr_str(jr_lit(jls_83c9f358320a17fe))), jr_str(jr_lit(jls_62a73b6c99ec0f8d))), jr_str(jr_lit(jls_a03546f18c9e8027))), jr_str(jr_lit(jls_76b2dcadf6fefd00))), jr_str(jr_lit(jls_c7a16eb05290bb25))) ))
@@ -610,7 +622,9 @@ SVGAsJSONSimpleLoader__s_main_1__pA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77257 = 1 ))
+    (( jrl_N77257 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77257) ))
         if (( (!jfirst_N77257) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -624,7 +638,9 @@ SVGAsJSONSimpleLoader__s_main_1__pA() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N77333 = 1 ))
+        (( jrl_N77333 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77333) ))
             if (( (!jfirst_N77333) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -641,10 +657,12 @@ SVGAsJSONSimpleLoader__s_main_1__pA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77333) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77257) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

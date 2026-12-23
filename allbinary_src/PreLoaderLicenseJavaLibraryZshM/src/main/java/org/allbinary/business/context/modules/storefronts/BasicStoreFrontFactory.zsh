@@ -26,7 +26,7 @@ functions -M BasicStoreFrontFactory__sget_instance 0 0
 BasicStoreFrontFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicStoreFrontFactory__clinit() ))
-    (( BasicStoreFrontFactory__sv_instance = v ))
+    (( BasicStoreFrontFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicStoreFrontFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicStoreFrontFactory__clinit() {
     fi
     (( BasicStoreFrontFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicStoreFrontFactory__sv_instance = BasicStoreFrontFactory__new_0() ))
+    (( BasicStoreFrontFactory__sv_instance = jr_p0(BasicStoreFrontFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicStoreFrontFactory__clinit 0 0

@@ -43,6 +43,13 @@ ImageComparisonWorker__initFields() {
     (( 0 )); return
 }
 functions -M ImageComparisonWorker__initFields 1 1
+ImageComparisonWorker__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageComparisonWorker__oset_bufferedImageVector(this, 0) ))
+    (( ImageComparisonWorker__oset_imageComparator(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageComparisonWorker__odrop 1 1
 ImageComparisonWorker__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparatorConstraintsInterface=${2/#$jMIN/$jMINX}
     local -i l_imageComparatorConstraintsInterface=0
@@ -53,7 +60,7 @@ ImageComparisonWorker__init_1() {
     fi
     (( ImageComparisonWorker__initFields(this) ))
     (( ImageComparisonWorker__uset_imageComparatorConstraintsInterface(this, l_imageComparatorConstraintsInterface) ))
-    (( ImageComparisonWorker__uset_imageComparator(this, ImageComparator__new_1(l_imageComparatorConstraintsInterface)) ))
+    (( ImageComparisonWorker__oset_imageComparator(this, ImageComparator__new_1(l_imageComparatorConstraintsInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,11 +97,11 @@ ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(
     local -i this=${1/#$jMIN/$jMINX} p_capturedImageWorkerResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_capturedImageWorkerResultsEvent=0
     (( l_capturedImageWorkerResultsEvent = p_capturedImageWorkerResultsEvent ))
-    (( jm_add_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent) ))
+    (( jr_opop(jr_opush(ImageComparisonWorker__uget_bufferedImageVector(this)) + jm_add_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1))) && (jexc == 0)) )); then
+    if (( (jt(jb((jr_opop(jr_opush(ImageComparisonWorker__uget_bufferedImageVector(this)) + jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this))) > 1))) && (jexc == 0)) )); then
         (( jm_run_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -141,16 +148,16 @@ ImageComparisonWorker__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 0)) ))
+            (( jr_aset(l_capturedImageWorkerResultsEvent, 0, jr_opop(jr_opush(ImageComparisonWorker__uget_bufferedImageVector(this)) + jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 1)) ))
+            (( jr_aset(l_capturedImageWorkerResultsEvent, 1, jr_opop(jr_opush(ImageComparisonWorker__uget_bufferedImageVector(this)) + jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jt(jm_isImageValid_1__hO__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1))))))) && (jexc == 0)) )); then
-                (( l_imageComparisonResult = jm_compare_5__hOOOOI__xBufferedImage_BufferedImage_Long_Long_int(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0) ))
+                (( l_imageComparisonResult = jr_opop(jr_opush(ImageComparisonWorker__uget_imageComparator(this)) + jm_compare_5__hOOOOI__xBufferedImage_BufferedImage_Long_Long_int(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -185,7 +192,7 @@ ImageComparisonWorker__m_run_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), Integer__s_valueOf_1__hI(0)) ))
+        (( jr_opop(jr_opush(ImageComparisonWorker__uget_bufferedImageVector(this)) + jm_remove_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), Integer__s_valueOf_1__hI(0))) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M ShippingHelperFactory__sget_CLASSNAME 0 0
 ShippingHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingHelperFactory__clinit() ))
-    (( ShippingHelperFactory__sv_CLASSNAME = v ))
+    (( ShippingHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M ShippingHelperFactory__sget_FACTORYNAME 0 0
 ShippingHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingHelperFactory__clinit() ))
-    (( ShippingHelperFactory__sv_FACTORYNAME = v ))
+    (( ShippingHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ ShippingHelperFactory__clinit() {
     fi
     (( ShippingHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShippingHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_2bf084fb24f50586)) ))
-    (( ShippingHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_f3d74d2e6c9b9d95)) ))
+    (( ShippingHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_2bf084fb24f50586))) ))
+    (( ShippingHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_f3d74d2e6c9b9d95))) ))
     (( 0 )); return
 }
 functions -M ShippingHelperFactory__clinit 0 0

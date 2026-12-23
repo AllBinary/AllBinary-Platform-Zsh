@@ -70,7 +70,7 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny() {
 functions -M InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny 2 2
 InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceInterface=${2/#$jMIN/$jMINX}
-    local -i l_osgiServiceInterface=0 l_inputAutomationModuleService=0 l_inputAutomationModuleInterfaceArray=0 l_index=0 jfirst_N68853=0 l_e=0
+    local -i l_osgiServiceInterface=0 l_inputAutomationModuleService=0 l_inputAutomationModuleInterfaceArray=0 l_index=0 jfirst_N68853=0 jrl_N68853=0 l_e=0
     (( l_osgiServiceInterface = p_osgiServiceInterface ))
     while true; do
         (( l_inputAutomationModuleService = l_osgiServiceInterface ))
@@ -80,7 +80,9 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() 
         fi
         (( l_index = 0 ))
         (( jfirst_N68853 = 1 ))
+        (( jrl_N68853 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68853) ))
             if (( (!jfirst_N68853) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -93,6 +95,7 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() 
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68853) ))
         if (( (jexc != 0) )); then
             break
         fi

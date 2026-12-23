@@ -26,7 +26,7 @@ functions -M ValidationOnlyTempUtil__sget_instance 0 0
 ValidationOnlyTempUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ValidationOnlyTempUtil__clinit() ))
-    (( ValidationOnlyTempUtil__sv_instance = v ))
+    (( ValidationOnlyTempUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ValidationOnlyTempUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ValidationOnlyTempUtil__clinit() {
     fi
     (( ValidationOnlyTempUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ValidationOnlyTempUtil__sv_instance = ValidationOnlyTempUtil__new_0() ))
+    (( ValidationOnlyTempUtil__sv_instance = jr_p0(ValidationOnlyTempUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ValidationOnlyTempUtil__clinit 0 0

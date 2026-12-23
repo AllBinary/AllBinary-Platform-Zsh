@@ -26,7 +26,7 @@ functions -M BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 0
 BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGeographicMap__clinit() ))
-    (( BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = v ))
+    (( BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 1 1
@@ -36,7 +36,7 @@ BasicGeographicMap__clinit() {
     fi
     (( BasicGeographicMap__sinit = 1 ))
     (( SimpleGeographicMap__clinit() ))
-    (( BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jr_newArray(0) ))
+    (( BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jr_p0(jr_newArray(0)) ))
     (( 0 )); return
 }
 functions -M BasicGeographicMap__clinit 0 0
@@ -170,12 +170,14 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosit
 functions -M BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition 3 3
 BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_newGeographicMapCellPosition=${3/#$jMIN/$jMINX}
-    local -i l_oldGeographicMapCellPosition=0 l_newGeographicMapCellPosition=0 l_index=0 jfirst_N71156=0
+    local -i l_oldGeographicMapCellPosition=0 l_newGeographicMapCellPosition=0 l_index=0 jfirst_N71156=0 jrl_N71156=0
     (( l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition ))
     (( l_newGeographicMapCellPosition = p_newGeographicMapCellPosition ))
     (( l_index = 0 ))
     (( jfirst_N71156 = 1 ))
+    (( jrl_N71156 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71156) ))
         if (( (!jfirst_N71156) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -184,11 +186,12 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_Geog
             break
         fi
         if (( (jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N71156) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71156) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -287,7 +290,7 @@ BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition() {
 functions -M BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition 2 2
 BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_x2=${4/#$jMIN/$jMINX} p_y2=${5/#$jMIN/$jMINX} p_geographicMapCellPositionList=${6/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_x2=0 l_y2=0 l_geographicMapCellPositionList=0 l_allBinaryTiledLayer=0 l_i_columnMin=0 l_i_rowMin=0 l_i_columnMax=0 l_i_rowMax=0 l_columnIndex=0 jfirst_N73210=0 l_rowIndex=0 jfirst_N73218=0
+    local -i l_x=0 l_y=0 l_x2=0 l_y2=0 l_geographicMapCellPositionList=0 l_allBinaryTiledLayer=0 l_i_columnMin=0 l_i_rowMin=0 l_i_columnMax=0 l_i_rowMax=0 l_columnIndex=0 jfirst_N73210=0 jrl_N73210=0 l_rowIndex=0 jfirst_N73218=0 jrl_N73218=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_x2 = p_x2 ))
@@ -319,7 +322,9 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_Basic
     fi
     (( l_columnIndex = l_i_columnMin ))
     (( jfirst_N73210 = 1 ))
+    (( jrl_N73210 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73210) ))
         if (( (!jfirst_N73210) )); then
             (( l_columnIndex = ji((l_columnIndex + 1)) ))
         fi
@@ -329,7 +334,9 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_Basic
         fi
         (( l_rowIndex = l_i_rowMin ))
         (( jfirst_N73218 = 1 ))
+        (( jrl_N73218 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73218) ))
             if (( (!jfirst_N73218) )); then
                 (( l_rowIndex = ji((l_rowIndex + 1)) ))
             fi
@@ -346,10 +353,12 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_Basic
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73218) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73210) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -359,7 +368,7 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_Basic
 functions -M BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList 6 6
 BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_currentCellPositionArray=${3/#$jMIN/$jMINX} p_cellPositionArray=${4/#$jMIN/$jMINX}
-    local -i l_layer=0 l_currentCellPositionArray=0 l_cellPositionArray=0 l_hasChanged=0 l_size=0 l_size2=0 l_xPortion=0 l_yPortion=0 l_index=0 jfirst_N74048=0 l_index2=0 jfirst_N74056=0 l_x=0 l_y=0
+    local -i l_layer=0 l_currentCellPositionArray=0 l_cellPositionArray=0 l_hasChanged=0 l_size=0 l_size2=0 l_xPortion=0 l_yPortion=0 l_index=0 jfirst_N74048=0 jrl_N74048=0 l_index2=0 jfirst_N74056=0 jrl_N74056=0 l_x=0 l_y=0
     (( l_layer = p_layer ))
     (( l_currentCellPositionArray = p_currentCellPositionArray ))
     (( l_cellPositionArray = p_cellPositionArray ))
@@ -382,7 +391,9 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositi
     fi
     (( l_index = 0 ))
     (( jfirst_N74048 = 1 ))
+    (( jrl_N74048 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74048) ))
         if (( (!jfirst_N74048) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -392,7 +403,9 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositi
         fi
         (( l_index2 = 0 ))
         (( jfirst_N74056 = 1 ))
+        (( jrl_N74056 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74056) ))
             if (( (!jfirst_N74056) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -412,10 +425,12 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositi
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74056) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74048) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

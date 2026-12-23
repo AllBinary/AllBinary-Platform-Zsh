@@ -25,7 +25,7 @@ functions -M LogConfigTypes__sget_JSP_ERROR_NO_FUNCTION 0 0
 LogConfigTypes__sset_JSP_ERROR_NO_FUNCTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigTypes__clinit() ))
-    (( LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = v ))
+    (( LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigTypes__sset_JSP_ERROR_NO_FUNCTION 1 1
@@ -38,7 +38,7 @@ functions -M LogConfigTypes__sget_LOGGING 0 0
 LogConfigTypes__sset_LOGGING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigTypes__clinit() ))
-    (( LogConfigTypes__sv_LOGGING = v ))
+    (( LogConfigTypes__sv_LOGGING = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigTypes__sset_LOGGING 1 1
@@ -48,8 +48,8 @@ LogConfigTypes__clinit() {
     fi
     (( LogConfigTypes__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str(jr_lit(jls_4634ff530a7be6d3)) ))
-    (( LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0() ))
+    (( LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_p0(jr_str(jr_lit(jls_4634ff530a7be6d3))) ))
+    (( LogConfigTypes__sv_LOGGING = jr_p0(BasicArrayListD__new_0()) ))
     (( LogConfigTypes__s_init_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -137,7 +137,7 @@ LogConfigTypes__s_init_0() {
 functions -M LogConfigTypes__s_init_0 0 0
 LogConfigTypes__s_getInstance_1__pO() {
     local -i p_node=${1/#$jMIN/$jMINX}
-    local -i l_node=0 l_nameValueNode=0 l_name=0 l_descriptionValueNode=0 l_description=0 l_availableLogConfigTypes=0 l_size=0 l_logConfigType=0 l_index=0 jfirst_N70541=0
+    local -i l_node=0 l_nameValueNode=0 l_name=0 l_descriptionValueNode=0 l_description=0 l_availableLogConfigTypes=0 l_size=0 l_logConfigType=0 l_index=0 jfirst_N70541=0 jrl_N70541=0 lk_logConfigType=0
     (( LogConfigTypes__clinit() ))
     (( l_node = p_node ))
     (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
@@ -166,7 +166,9 @@ LogConfigTypes__s_getInstance_1__pO() {
     (( l_logConfigType = 0 ))
     (( l_index = 0 ))
     (( jfirst_N70541 = 1 ))
+    (( jrl_N70541 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70541) ))
         if (( (!jfirst_N70541) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -174,16 +176,18 @@ LogConfigTypes__s_getInstance_1__pO() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_logConfigType = jm_get_1__hI__xint(l_availableLogConfigTypes, l_index) ))
+        (( l_logConfigType = jr_lkeep(jm_get_1__hI__xint(l_availableLogConfigTypes, l_index), jrl_N70541, jrl_N70541, l_logConfigType, lk_logConfigType) ))
+        (( lk_logConfigType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_logConfigType), l_name) == 0))) && (jexc == 0)) )); then
-            (( l_logConfigType )); return
+            (( jr_rret(l_logConfigType, jrl_N70541) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70541) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

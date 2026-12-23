@@ -26,7 +26,7 @@ functions -M Email__sget_DEBUG 0 0
 Email__sset_DEBUG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_DEBUG = v ))
+    (( Email__sv_DEBUG = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_DEBUG 1 1
@@ -39,7 +39,7 @@ functions -M Email__sget_SMTP_HOST 0 0
 Email__sset_SMTP_HOST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_SMTP_HOST = v ))
+    (( Email__sv_SMTP_HOST = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_SMTP_HOST 1 1
@@ -52,7 +52,7 @@ functions -M Email__sget_SMTP_PORT 0 0
 Email__sset_SMTP_PORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_SMTP_PORT = v ))
+    (( Email__sv_SMTP_PORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_SMTP_PORT 1 1
@@ -65,7 +65,7 @@ functions -M Email__sget_SMTP_USER 0 0
 Email__sset_SMTP_USER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_SMTP_USER = v ))
+    (( Email__sv_SMTP_USER = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_SMTP_USER 1 1
@@ -78,7 +78,7 @@ functions -M Email__sget_SMTP_RETURN_ADDRESS 0 0
 Email__sset_SMTP_RETURN_ADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_SMTP_RETURN_ADDRESS = v ))
+    (( Email__sv_SMTP_RETURN_ADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_SMTP_RETURN_ADDRESS 1 1
@@ -91,7 +91,7 @@ functions -M Email__sget_SMTP_LOCAL_HOST 0 0
 Email__sset_SMTP_LOCAL_HOST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Email__clinit() ))
-    (( Email__sv_SMTP_LOCAL_HOST = v ))
+    (( Email__sv_SMTP_LOCAL_HOST = jr_p0(v) ))
     (( v )); return
 }
 functions -M Email__sset_SMTP_LOCAL_HOST 1 1
@@ -101,12 +101,12 @@ Email__clinit() {
     fi
     (( Email__sinit = 1 ))
     (( Object__clinit() ))
-    (( Email__sv_DEBUG = jr_str(jr_lit(jls_2d68facf8e135952)) ))
-    (( Email__sv_SMTP_HOST = jr_str(jr_lit(jls_94d710b2a7d523d4)) ))
-    (( Email__sv_SMTP_PORT = jr_str(jr_lit(jls_1859edbd09ebf19e)) ))
-    (( Email__sv_SMTP_USER = jr_str(jr_lit(jls_ba8c6db5e4c480c8)) ))
-    (( Email__sv_SMTP_RETURN_ADDRESS = jr_str(jr_lit(jls_b40c00b2ac0e954b)) ))
-    (( Email__sv_SMTP_LOCAL_HOST = jr_str(jr_lit(jls_ad54e02330f81d65)) ))
+    (( Email__sv_DEBUG = jr_p0(jr_str(jr_lit(jls_2d68facf8e135952))) ))
+    (( Email__sv_SMTP_HOST = jr_p0(jr_str(jr_lit(jls_94d710b2a7d523d4))) ))
+    (( Email__sv_SMTP_PORT = jr_p0(jr_str(jr_lit(jls_1859edbd09ebf19e))) ))
+    (( Email__sv_SMTP_USER = jr_p0(jr_str(jr_lit(jls_ba8c6db5e4c480c8))) ))
+    (( Email__sv_SMTP_RETURN_ADDRESS = jr_p0(jr_str(jr_lit(jls_b40c00b2ac0e954b))) ))
+    (( Email__sv_SMTP_LOCAL_HOST = jr_p0(jr_str(jr_lit(jls_ad54e02330f81d65))) ))
     (( 0 )); return
 }
 functions -M Email__clinit 0 0
@@ -279,7 +279,7 @@ Email__m_init_7__pSSSSSSS() {
 functions -M Email__m_init_7__pSSSSSSS 8 8
 Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA() {
     local -i this=${1/#$jMIN/$jMINX} p_server=${2/#$jMIN/$jMINX} p_authenticator=${3/#$jMIN/$jMINX} p_addresses_from=${4/#$jMIN/$jMINX} p_addresses_to=${5/#$jMIN/$jMINX} p_addresses_cc=${6/#$jMIN/$jMINX} p_addresses_bcc=${7/#$jMIN/$jMINX} p_subject=${8/#$jMIN/$jMINX} p_mimeBodyParts=${9/#$jMIN/$jMINX}
-    local -i l_server=0 l_authenticator=0 l_addresses_from=0 l_addresses_to=0 l_addresses_cc=0 l_addresses_bcc=0 l_subject=0 l_mimeBodyParts=0 l_hostName=0 l_e=0 l_session=0 l_printStream=0 l_mimeMultipart=0 l_i=0 jfirst_N76629=0
+    local -i l_server=0 l_authenticator=0 l_addresses_from=0 l_addresses_to=0 l_addresses_cc=0 l_addresses_bcc=0 l_subject=0 l_mimeBodyParts=0 l_hostName=0 l_e=0 l_session=0 l_printStream=0 l_mimeMultipart=0 l_i=0 jfirst_N76629=0 jrl_N76629=0
     (( l_server = p_server ))
     (( l_authenticator = p_authenticator ))
     (( l_addresses_from = p_addresses_from ))
@@ -396,7 +396,9 @@ Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddre
     fi
     (( l_i = 0 ))
     (( jfirst_N76629 = 1 ))
+    (( jrl_N76629 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N76629) ))
         if (( (!jfirst_N76629) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -409,6 +411,7 @@ Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddre
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76629) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -443,7 +446,7 @@ Email__m_log_0() {
 functions -M Email__m_log_0 1 1
 Email__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_addresses=0 l_index=0 jfirst_N77549=0 jfirst_N77838=0 jfirst_N78127=0 jfirst_N78416=0 l_mimeMultipart=0 jfirst_N78761=0 l_content=0 l_e=0
+    local -i l_hashMap=0 l_addresses=0 l_index=0 jfirst_N77549=0 jrl_N77549=0 jfirst_N77838=0 jrl_N77838=0 jfirst_N78127=0 jrl_N78127=0 jfirst_N78416=0 jrl_N78416=0 l_mimeMultipart=0 jfirst_N78761=0 jrl_N78761=0 l_content=0 l_e=0
     while true; do
         (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -460,7 +463,9 @@ Email__m_toHashMap_0() {
         if (( jt(jb((l_addresses != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N77549 = 1 ))
+            (( jrl_N77549 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N77549) ))
                 if (( (!jfirst_N77549) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -473,6 +478,7 @@ Email__m_toHashMap_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N77549) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -484,7 +490,9 @@ Email__m_toHashMap_0() {
         if (( jt(jb((l_addresses != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N77838 = 1 ))
+            (( jrl_N77838 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N77838) ))
                 if (( (!jfirst_N77838) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -497,6 +505,7 @@ Email__m_toHashMap_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N77838) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -508,7 +517,9 @@ Email__m_toHashMap_0() {
         if (( jt(jb((l_addresses != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N78127 = 1 ))
+            (( jrl_N78127 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78127) ))
                 if (( (!jfirst_N78127) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -521,6 +532,7 @@ Email__m_toHashMap_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78127) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -532,7 +544,9 @@ Email__m_toHashMap_0() {
         if (( jt(jb((l_addresses != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N78416 = 1 ))
+            (( jrl_N78416 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78416) ))
                 if (( (!jfirst_N78416) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -545,6 +559,7 @@ Email__m_toHashMap_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78416) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -560,7 +575,9 @@ Email__m_toHashMap_0() {
         if (( jt(jb((l_mimeMultipart != 0))) )); then
             (( l_index = 0 ))
             (( jfirst_N78761 = 1 ))
+            (( jrl_N78761 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78761) ))
                 if (( (!jfirst_N78761) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -577,6 +594,7 @@ Email__m_toHashMap_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78761) ))
             if (( (jexc != 0) )); then
                 break
             fi

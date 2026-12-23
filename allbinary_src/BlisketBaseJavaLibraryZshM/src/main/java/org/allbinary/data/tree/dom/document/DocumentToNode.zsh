@@ -25,7 +25,7 @@ functions -M DocumentToNode__sget_XMLROOT 0 0
 DocumentToNode__sset_XMLROOT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLROOT = v ))
+    (( DocumentToNode__sv_XMLROOT = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLROOT 1 1
@@ -38,7 +38,7 @@ functions -M DocumentToNode__sget_XMLROOTSTART 0 0
 DocumentToNode__sset_XMLROOTSTART() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLROOTSTART = v ))
+    (( DocumentToNode__sv_XMLROOTSTART = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLROOTSTART 1 1
@@ -51,7 +51,7 @@ functions -M DocumentToNode__sget_XMLROOTEND 0 0
 DocumentToNode__sset_XMLROOTEND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLROOTEND = v ))
+    (( DocumentToNode__sv_XMLROOTEND = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLROOTEND 1 1
@@ -64,7 +64,7 @@ functions -M DocumentToNode__sget_XMLJSPROOTSTART 0 0
 DocumentToNode__sset_XMLJSPROOTSTART() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLJSPROOTSTART = v ))
+    (( DocumentToNode__sv_XMLJSPROOTSTART = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLJSPROOTSTART 1 1
@@ -77,7 +77,7 @@ functions -M DocumentToNode__sget_XMLEND 0 0
 DocumentToNode__sset_XMLEND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLEND = v ))
+    (( DocumentToNode__sv_XMLEND = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLEND 1 1
@@ -90,7 +90,7 @@ functions -M DocumentToNode__sget_XMLJSPROOTENDSTART 0 0
 DocumentToNode__sset_XMLJSPROOTENDSTART() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DocumentToNode__clinit() ))
-    (( DocumentToNode__sv_XMLJSPROOTENDSTART = v ))
+    (( DocumentToNode__sv_XMLJSPROOTENDSTART = jr_p0(v) ))
     (( v )); return
 }
 functions -M DocumentToNode__sset_XMLJSPROOTENDSTART 1 1
@@ -100,12 +100,12 @@ DocumentToNode__clinit() {
     fi
     (( DocumentToNode__sinit = 1 ))
     (( Object__clinit() ))
-    (( DocumentToNode__sv_XMLROOT = jr_str(jr_lit(jls_fbc962b0c93b2c10)) ))
-    (( DocumentToNode__sv_XMLROOTSTART = jr_str(jr_lit(jls_e388a48858e251d1)) ))
-    (( DocumentToNode__sv_XMLROOTEND = jr_str(jr_lit(jls_5a0a2081d5d63dcc)) ))
-    (( DocumentToNode__sv_XMLJSPROOTSTART = jr_str(jr_lit(jls_a4582acd53e95d9e)) ))
-    (( DocumentToNode__sv_XMLEND = jr_str(jr_lit(jls_60f0933a262c16b7)) ))
-    (( DocumentToNode__sv_XMLJSPROOTENDSTART = jr_str(jr_lit(jls_b399b6962d0746c2)) ))
+    (( DocumentToNode__sv_XMLROOT = jr_p0(jr_str(jr_lit(jls_fbc962b0c93b2c10))) ))
+    (( DocumentToNode__sv_XMLROOTSTART = jr_p0(jr_str(jr_lit(jls_e388a48858e251d1))) ))
+    (( DocumentToNode__sv_XMLROOTEND = jr_p0(jr_str(jr_lit(jls_5a0a2081d5d63dcc))) ))
+    (( DocumentToNode__sv_XMLJSPROOTSTART = jr_p0(jr_str(jr_lit(jls_a4582acd53e95d9e))) ))
+    (( DocumentToNode__sv_XMLEND = jr_p0(jr_str(jr_lit(jls_60f0933a262c16b7))) ))
+    (( DocumentToNode__sv_XMLJSPROOTENDSTART = jr_p0(jr_str(jr_lit(jls_b399b6962d0746c2))) ))
     (( 0 )); return
 }
 functions -M DocumentToNode__clinit 0 0
@@ -167,13 +167,15 @@ DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pS() {
 functions -M DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pS 1 1
 DocumentToNode__s_remove_3__pSSS() {
     local -i p_documentString=${1/#$jMIN/$jMINX} p_start=${2/#$jMIN/$jMINX} p_end=${3/#$jMIN/$jMINX}
-    local -i l_documentString=0 l_start=0 l_end=0 l_startIndex=0 l_endIndex=0 l_startString=0 l_resultString=0
+    local -i l_documentString=0 l_start=0 l_end=0 l_startIndex=0 jrl_N67169=0 l_endIndex=0 l_startString=0 l_resultString=0
     (( DocumentToNode__clinit() ))
     (( l_documentString = p_documentString ))
     (( l_start = p_start ))
     (( l_end = p_end ))
     (( l_startIndex = 0 ))
+    (( jrl_N67169 = jr_rdepth() ))
     while (( (jt(jb((((l_startIndex = jm_indexOf_1__hS(l_documentString, l_start))) != ((-1))))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N67169) ))
         if (( jt(jb((l_startIndex >= 0))) )); then
             (( l_endIndex = jm_indexOf_2__hSI(l_documentString, l_end, l_startIndex) ))
             if (( (jexc != 0) )); then
@@ -188,10 +190,11 @@ DocumentToNode__s_remove_3__pSSS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jr_concat(l_startString, l_resultString) )); return
+                (( jr_rret(jr_concat(l_startString, l_resultString), jrl_N67169) )); return
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67169) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

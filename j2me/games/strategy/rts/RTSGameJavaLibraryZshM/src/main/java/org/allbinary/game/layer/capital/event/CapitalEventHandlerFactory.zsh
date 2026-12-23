@@ -25,21 +25,23 @@ functions -M CapitalEventHandlerFactory__sget_capitalEventHandlerArray 0 0
 CapitalEventHandlerFactory__sset_capitalEventHandlerArray() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CapitalEventHandlerFactory__clinit() ))
-    (( CapitalEventHandlerFactory__sv_capitalEventHandlerArray = v ))
+    (( CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_p0(v) ))
     (( v )); return
 }
 functions -M CapitalEventHandlerFactory__sset_capitalEventHandlerArray 1 1
 CapitalEventHandlerFactory__clinit() {
-    local -i l_index=0 jfirst_N68859=0
+    local -i l_index=0 jfirst_N68859=0 jrl_N68859=0
     if (( (CapitalEventHandlerFactory__sinit != 0) )); then
         (( 0 )); return
     fi
     (( CapitalEventHandlerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10) ))
+    (( CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_p0(jr_newArray(10)) ))
     (( l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)) ))
     (( jfirst_N68859 = 1 ))
+    (( jrl_N68859 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68859) ))
         if (( (!jfirst_N68859) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -52,6 +54,7 @@ CapitalEventHandlerFactory__clinit() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68859) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,11 +100,13 @@ CapitalEventHandlerFactory__s_getInstance_1__pO() {
 }
 functions -M CapitalEventHandlerFactory__s_getInstance_1__pO 1 1
 CapitalEventHandlerFactory__s_removeAll_0() {
-    local -i l_index=0 jfirst_N69203=0
+    local -i l_index=0 jfirst_N69203=0 jrl_N69203=0
     (( CapitalEventHandlerFactory__clinit() ))
     (( l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)) ))
     (( jfirst_N69203 = 1 ))
+    (( jrl_N69203 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69203) ))
         if (( (!jfirst_N69203) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -114,6 +119,7 @@ CapitalEventHandlerFactory__s_removeAll_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69203) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M Scoreable__sget_ID 0 0
 Scoreable__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Scoreable__clinit() ))
-    (( Scoreable__sv_ID = v ))
+    (( Scoreable__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M Scoreable__sset_ID 1 1
@@ -36,7 +36,7 @@ Scoreable__clinit() {
     fi
     (( Scoreable__sinit = 1 ))
     (( Object__clinit() ))
-    (( Scoreable__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
+    (( Scoreable__sv_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3)) ))
     (( 0 )); return
 }
 functions -M Scoreable__clinit 0 0

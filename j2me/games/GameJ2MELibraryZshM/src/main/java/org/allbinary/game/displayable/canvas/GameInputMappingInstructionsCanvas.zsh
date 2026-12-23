@@ -26,7 +26,7 @@ functions -M GameInputMappingInstructionsCanvas__sget_DISPLAY 0 0
 GameInputMappingInstructionsCanvas__sset_DISPLAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingInstructionsCanvas__clinit() ))
-    (( GameInputMappingInstructionsCanvas__sv_DISPLAY = v ))
+    (( GameInputMappingInstructionsCanvas__sv_DISPLAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingInstructionsCanvas__sset_DISPLAY 1 1
@@ -39,7 +39,7 @@ functions -M GameInputMappingInstructionsCanvas__sget_CLOSE 0 0
 GameInputMappingInstructionsCanvas__sset_CLOSE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingInstructionsCanvas__clinit() ))
-    (( GameInputMappingInstructionsCanvas__sv_CLOSE = v ))
+    (( GameInputMappingInstructionsCanvas__sv_CLOSE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingInstructionsCanvas__sset_CLOSE 1 1
@@ -52,7 +52,7 @@ functions -M GameInputMappingInstructionsCanvas__sget_NAME 0 0
 GameInputMappingInstructionsCanvas__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMappingInstructionsCanvas__clinit() ))
-    (( GameInputMappingInstructionsCanvas__sv_NAME = v ))
+    (( GameInputMappingInstructionsCanvas__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMappingInstructionsCanvas__sset_NAME 1 1
@@ -62,9 +62,9 @@ GameInputMappingInstructionsCanvas__clinit() {
     fi
     (( GameInputMappingInstructionsCanvas__sinit = 1 ))
     (( GameCommandCanvas__clinit() ))
-    (( GameInputMappingInstructionsCanvas__sv_DISPLAY = Command__new_4(jr_str(jr_lit(jls_6c774be7dae6cd53)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
-    (( GameInputMappingInstructionsCanvas__sv_CLOSE = Command__new_4(jr_str(jr_lit(jls_f2ee1e61a1e0b1b2)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1) ))
-    (( GameInputMappingInstructionsCanvas__sv_NAME = jr_str(jr_lit(jls_aaf7c7a702477cff)) ))
+    (( GameInputMappingInstructionsCanvas__sv_DISPLAY = jr_p0(Command__new_4(jr_str(jr_lit(jls_6c774be7dae6cd53)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
+    (( GameInputMappingInstructionsCanvas__sv_CLOSE = jr_p0(Command__new_4(jr_str(jr_lit(jls_f2ee1e61a1e0b1b2)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)) ))
+    (( GameInputMappingInstructionsCanvas__sv_NAME = jr_p0(jr_str(jr_lit(jls_aaf7c7a702477cff))) ))
     (( 0 )); return
 }
 functions -M GameInputMappingInstructionsCanvas__clinit 0 0

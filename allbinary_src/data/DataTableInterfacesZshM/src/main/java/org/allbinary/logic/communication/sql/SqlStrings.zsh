@@ -12,7 +12,7 @@ functions -M SqlStrings__sget_instance 0 0
 SqlStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SqlStrings__clinit() ))
-    (( SqlStrings__sv_instance = v ))
+    (( SqlStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SqlStrings__sset_instance 1 1
@@ -22,7 +22,7 @@ SqlStrings__clinit() {
     fi
     (( SqlStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( SqlStrings__sv_instance = SqlStrings__new_0() ))
+    (( SqlStrings__sv_instance = jr_p0(SqlStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M SqlStrings__clinit 0 0

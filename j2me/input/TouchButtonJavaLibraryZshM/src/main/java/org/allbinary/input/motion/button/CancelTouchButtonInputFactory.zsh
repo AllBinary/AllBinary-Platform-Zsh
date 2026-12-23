@@ -26,7 +26,7 @@ functions -M CancelTouchButtonInputFactory__sget_instance 0 0
 CancelTouchButtonInputFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CancelTouchButtonInputFactory__clinit() ))
-    (( CancelTouchButtonInputFactory__sv_instance = v ))
+    (( CancelTouchButtonInputFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CancelTouchButtonInputFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CancelTouchButtonInputFactory__clinit() {
     fi
     (( CancelTouchButtonInputFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CancelTouchButtonInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( CancelTouchButtonInputFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M CancelTouchButtonInputFactory__clinit 0 0
@@ -49,6 +49,12 @@ CancelTouchButtonInputFactory__initFields() {
     (( 0 )); return
 }
 functions -M CancelTouchButtonInputFactory__initFields 1 1
+CancelTouchButtonInputFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CancelTouchButtonInputFactory__oset_cancelInputArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M CancelTouchButtonInputFactory__odrop 1 1
 CancelTouchButtonInputFactory__s_getInstance_0() {
     (( CancelTouchButtonInputFactory__clinit() ))
     if (( (jt(jb((CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -65,7 +71,7 @@ CancelTouchButtonInputFactory__s_getInstance_0() {
 functions -M CancelTouchButtonInputFactory__s_getInstance_0 0 0
 CancelTouchButtonInputFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_basicTouchInputFactory=0 l_index=0 jfirst_N67613=0
+    local -i l_basicTouchInputFactory=0 l_index=0 jfirst_N67614=0 jrl_N67614=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -76,12 +82,14 @@ CancelTouchButtonInputFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1)) ))
-    (( jfirst_N67613 = 1 ))
+    (( jfirst_N67614 = 1 ))
+    (( jrl_N67614 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N67613) )); then
+        (( jr_rnext(jrl_N67614) ))
+        if (( (!jfirst_N67614) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67613 = 0 ))
+        (( jfirst_N67614 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -90,6 +98,7 @@ CancelTouchButtonInputFactory__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67614) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

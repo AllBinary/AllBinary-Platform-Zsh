@@ -12,7 +12,7 @@ functions -M CacheTypeFactory__sget_instance 0 0
 CacheTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CacheTypeFactory__clinit() ))
-    (( CacheTypeFactory__sv_instance = v ))
+    (( CacheTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CacheTypeFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ CacheTypeFactory__clinit() {
     fi
     (( CacheTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CacheTypeFactory__sv_instance = CacheTypeFactory__new_0() ))
+    (( CacheTypeFactory__sv_instance = jr_p0(CacheTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CacheTypeFactory__clinit 0 0

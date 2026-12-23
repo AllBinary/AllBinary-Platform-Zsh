@@ -26,7 +26,7 @@ functions -M PlayerTypesFactory__sget_SINGLETON 0 0
 PlayerTypesFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlayerTypesFactory__clinit() ))
-    (( PlayerTypesFactory__sv_SINGLETON = v ))
+    (( PlayerTypesFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlayerTypesFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ PlayerTypesFactory__clinit() {
     fi
     (( PlayerTypesFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlayerTypesFactory__sv_SINGLETON = PlayerTypesFactory__new_0() ))
+    (( PlayerTypesFactory__sv_SINGLETON = jr_p0(PlayerTypesFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PlayerTypesFactory__clinit 0 0

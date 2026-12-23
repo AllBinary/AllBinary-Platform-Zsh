@@ -26,7 +26,7 @@ functions -M ThreadFactoryUtil__sget_instance 0 0
 ThreadFactoryUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThreadFactoryUtil__clinit() ))
-    (( ThreadFactoryUtil__sv_instance = v ))
+    (( ThreadFactoryUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThreadFactoryUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ThreadFactoryUtil__clinit() {
     fi
     (( ThreadFactoryUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThreadFactoryUtil__sv_instance = ThreadFactoryUtil__new_0() ))
+    (( ThreadFactoryUtil__sv_instance = jr_p0(ThreadFactoryUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ThreadFactoryUtil__clinit 0 0

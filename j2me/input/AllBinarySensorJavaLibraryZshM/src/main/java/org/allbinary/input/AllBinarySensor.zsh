@@ -26,7 +26,7 @@ functions -M AllBinarySensor__sget_NULL_ALLBINARY_SENSOR 0 0
 AllBinarySensor__sset_NULL_ALLBINARY_SENSOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinarySensor__clinit() ))
-    (( AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = v ))
+    (( AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinarySensor__sset_NULL_ALLBINARY_SENSOR 1 1
@@ -49,7 +49,7 @@ AllBinarySensor__clinit() {
     fi
     (( AllBinarySensor__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = AllBinarySensor__new_0() ))
+    (( AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jr_p0(AllBinarySensor__new_0()) ))
     (( AllBinarySensor__sv_max = 100 ))
     (( 0 )); return
 }

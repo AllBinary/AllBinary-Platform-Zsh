@@ -71,7 +71,7 @@ StupidTimer__m_visitBool_1__pO__xVisitor() {
 functions -M StupidTimer__m_visitBool_1__pO__xVisitor 2 2
 StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_visitorInterface=${2/#$jMIN/$jMINX} p_timeDelayHelper=${3/#$jMIN/$jMINX}
-    local -i l_visitorInterface=0 l_timeDelayHelper=0 l_tookTooLong=0 l_WAITING_FOR=0 l_index=0
+    local -i l_visitorInterface=0 l_timeDelayHelper=0 l_tookTooLong=0 l_WAITING_FOR=0 l_index=0 jrl_N68629=0
     (( l_visitorInterface = p_visitorInterface ))
     (( l_timeDelayHelper = p_timeDelayHelper ))
     (( l_tookTooLong = 0 ))
@@ -81,7 +81,9 @@ StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
+    (( jrl_N68629 = jr_rdepth() ))
     while (( (jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N68629) ))
         if (( jt(jb((jirem(l_index, 10) == 0))) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
@@ -100,6 +102,7 @@ StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68629) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

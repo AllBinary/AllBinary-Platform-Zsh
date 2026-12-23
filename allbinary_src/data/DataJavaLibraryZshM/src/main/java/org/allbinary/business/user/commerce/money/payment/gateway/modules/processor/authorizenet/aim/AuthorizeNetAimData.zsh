@@ -25,7 +25,7 @@ functions -M AuthorizeNetAimData__sget_X_DELIM_DATA 0 0
 AuthorizeNetAimData__sset_X_DELIM_DATA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DELIM_DATA = v ))
+    (( AuthorizeNetAimData__sv_X_DELIM_DATA = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_DELIM_DATA 1 1
@@ -38,7 +38,7 @@ functions -M AuthorizeNetAimData__sget_X_DELIM_CHAR 0 0
 AuthorizeNetAimData__sset_X_DELIM_CHAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DELIM_CHAR = v ))
+    (( AuthorizeNetAimData__sv_X_DELIM_CHAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_DELIM_CHAR 1 1
@@ -51,7 +51,7 @@ functions -M AuthorizeNetAimData__sget_X_ENCAP_CHAR 0 0
 AuthorizeNetAimData__sset_X_ENCAP_CHAR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_ENCAP_CHAR = v ))
+    (( AuthorizeNetAimData__sv_X_ENCAP_CHAR = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_ENCAP_CHAR 1 1
@@ -64,7 +64,7 @@ functions -M AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR 0 0
 AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = v ))
+    (( AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR 1 1
@@ -77,7 +77,7 @@ functions -M AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE 0 0
 AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = v ))
+    (( AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE 1 1
@@ -90,7 +90,7 @@ functions -M AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM 0 0
 AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = v ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM 1 1
@@ -103,7 +103,7 @@ functions -M AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE 0 0
 AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = v ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE 1 1
@@ -116,7 +116,7 @@ functions -M AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB 0 0
 AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetAimData__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = v ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB 1 1
@@ -126,14 +126,14 @@ AuthorizeNetAimData__clinit() {
     fi
     (( AuthorizeNetAimData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AuthorizeNetAimData__sv_X_DELIM_DATA = jr_str(jr_lit(jls_3baedccc6483905c)) ))
-    (( AuthorizeNetAimData__sv_X_DELIM_CHAR = jr_str(jr_lit(jls_a21b7ac4c1ba173b)) ))
-    (( AuthorizeNetAimData__sv_X_ENCAP_CHAR = jr_str(jr_lit(jls_86180a9ef266add9)) ))
-    (( AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = jr_str(jr_lit(jls_5c6372de7e6362c0)) ))
-    (( AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = jr_str(jr_lit(jls_754032a1d04f61db)) ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = jr_str(jr_lit(jls_a2ecb011f849724f)) ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = jr_str(jr_lit(jls_ecde19fd00451ae8)) ))
-    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = jr_str(jr_lit(jls_3f01bed423c0ae7c)) ))
+    (( AuthorizeNetAimData__sv_X_DELIM_DATA = jr_p0(jr_str(jr_lit(jls_3baedccc6483905c))) ))
+    (( AuthorizeNetAimData__sv_X_DELIM_CHAR = jr_p0(jr_str(jr_lit(jls_a21b7ac4c1ba173b))) ))
+    (( AuthorizeNetAimData__sv_X_ENCAP_CHAR = jr_p0(jr_str(jr_lit(jls_86180a9ef266add9))) ))
+    (( AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = jr_p0(jr_str(jr_lit(jls_5c6372de7e6362c0))) ))
+    (( AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = jr_p0(jr_str(jr_lit(jls_754032a1d04f61db))) ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = jr_p0(jr_str(jr_lit(jls_a2ecb011f849724f))) ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = jr_p0(jr_str(jr_lit(jls_ecde19fd00451ae8))) ))
+    (( AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = jr_p0(jr_str(jr_lit(jls_3f01bed423c0ae7c))) ))
     (( 0 )); return
 }
 functions -M AuthorizeNetAimData__clinit 0 0

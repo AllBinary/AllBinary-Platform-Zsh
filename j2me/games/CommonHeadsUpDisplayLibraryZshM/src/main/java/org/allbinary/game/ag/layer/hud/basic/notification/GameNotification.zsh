@@ -26,7 +26,7 @@ functions -M GameNotification__sget_NULL_GAME_NOTIFICATION_EVENT 0 0
 GameNotification__sset_NULL_GAME_NOTIFICATION_EVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameNotification__clinit() ))
-    (( GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = v ))
+    (( GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameNotification__sset_NULL_GAME_NOTIFICATION_EVENT 1 1
@@ -36,7 +36,7 @@ GameNotification__clinit() {
     fi
     (( GameNotification__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = GameNotificationEvent__new_5(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Integer__new_1(0), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0())) ))
+    (( GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = jr_p0(GameNotificationEvent__new_5(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Integer__new_1(0), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M GameNotification__clinit 0 0

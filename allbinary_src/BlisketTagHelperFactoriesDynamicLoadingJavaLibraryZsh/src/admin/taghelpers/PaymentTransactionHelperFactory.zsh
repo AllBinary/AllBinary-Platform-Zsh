@@ -25,7 +25,7 @@ functions -M PaymentTransactionHelperFactory__sget_CLASSNAME 0 0
 PaymentTransactionHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentTransactionHelperFactory__clinit() ))
-    (( PaymentTransactionHelperFactory__sv_CLASSNAME = v ))
+    (( PaymentTransactionHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentTransactionHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M PaymentTransactionHelperFactory__sget_FACTORYNAME 0 0
 PaymentTransactionHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentTransactionHelperFactory__clinit() ))
-    (( PaymentTransactionHelperFactory__sv_FACTORYNAME = v ))
+    (( PaymentTransactionHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentTransactionHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ PaymentTransactionHelperFactory__clinit() {
     fi
     (( PaymentTransactionHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentTransactionHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_ea1e1d3d73df753b)) ))
-    (( PaymentTransactionHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_70f532d1c9d296be)) ))
+    (( PaymentTransactionHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_ea1e1d3d73df753b))) ))
+    (( PaymentTransactionHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_70f532d1c9d296be))) ))
     (( 0 )); return
 }
 functions -M PaymentTransactionHelperFactory__clinit 0 0

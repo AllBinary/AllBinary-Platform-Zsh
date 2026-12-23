@@ -26,7 +26,7 @@ functions -M HorizontalScreenPatrolAI__sget_SOUND 0 0
 HorizontalScreenPatrolAI__sset_SOUND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HorizontalScreenPatrolAI__clinit() ))
-    (( HorizontalScreenPatrolAI__sv_SOUND = v ))
+    (( HorizontalScreenPatrolAI__sv_SOUND = jr_p0(v) ))
     (( v )); return
 }
 functions -M HorizontalScreenPatrolAI__sset_SOUND 1 1
@@ -36,7 +36,7 @@ HorizontalScreenPatrolAI__clinit() {
     fi
     (( HorizontalScreenPatrolAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( HorizontalScreenPatrolAI__sv_SOUND = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 433) ))
+    (( HorizontalScreenPatrolAI__sv_SOUND = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 433)) ))
     (( 0 )); return
 }
 functions -M HorizontalScreenPatrolAI__clinit 0 0
@@ -73,6 +73,12 @@ HorizontalScreenPatrolAI__initFields() {
     (( 0 )); return
 }
 functions -M HorizontalScreenPatrolAI__initFields 1 1
+HorizontalScreenPatrolAI__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HorizontalScreenPatrolAI__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M HorizontalScreenPatrolAI__odrop 1 1
 HorizontalScreenPatrolAI__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0
@@ -117,7 +123,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(HorizontalScreenPatrolAI__uget_timeDelayHelper(this)) + jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this)))) && (jexc == 0)) )); then
         (( l_layerInterface = jm_getOwnerLayerInterface_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

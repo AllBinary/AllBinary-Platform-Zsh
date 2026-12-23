@@ -37,7 +37,7 @@ BasicProfileActionScriptCondition__initFields() {
 functions -M BasicProfileActionScriptCondition__initFields 1 1
 BasicProfileActionScriptCondition__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_label=${2/#$jMIN/$jMINX} p_node=${3/#$jMIN/$jMINX}
-    local -i l_label=0 l_node=0 l_nodeList=0 l_index=0 jfirst_N73450=0 l_actionItemNode=0
+    local -i l_label=0 l_node=0 l_nodeList=0 l_index=0 jfirst_N73450=0 jrl_N73450=0 l_actionItemNode=0
     (( l_label = p_label ))
     (( l_node = p_node ))
     (( ProfileActionScriptItem__init_2(this, l_label, l_node) ))
@@ -55,7 +55,9 @@ BasicProfileActionScriptCondition__init_2() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73450 = 1 ))
+    (( jrl_N73450 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73450) ))
         if (( (!jfirst_N73450) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -94,6 +96,7 @@ BasicProfileActionScriptCondition__init_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73450) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,7 +117,7 @@ BasicProfileActionScriptCondition__new_2() {
 functions -M BasicProfileActionScriptCondition__new_2 2 2
 BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N74179=0 l_processorActionItemNode=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N74179=0 jrl_N74179=0 l_processorActionItemNode=0
     (( l_node = p_node ))
     (( l_nodeList = jm_getChildNodes_0(l_node) ))
     if (( (jexc != 0) )); then
@@ -122,7 +125,9 @@ BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74179 = 1 ))
+    (( jrl_N74179 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74179) ))
         if (( (!jfirst_N74179) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -150,6 +155,7 @@ BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74179) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -404,7 +410,7 @@ BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNod
 functions -M BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNodeInterface 2 2
 BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_profileActionConditionInterfaceVector=0 l_size=0 l_index=0 jfirst_N77085=0 l_profileActionConditionInterface=0 l_profileActionProcessorInterfaceVector=0 l_size2=0 jfirst_N77414=0 l_profileActionProcessorInterface=0
+    local -i l_document=0 l_node=0 l_profileActionConditionInterfaceVector=0 l_size=0 l_index=0 jfirst_N77085=0 jrl_N77085=0 l_profileActionConditionInterface=0 l_profileActionProcessorInterfaceVector=0 l_size2=0 jfirst_N77414=0 jrl_N77414=0 l_profileActionProcessorInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfileActionScriptConditionData__sget_NAME()) ))
     if (( (jexc != 0) )); then
@@ -420,7 +426,9 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77085 = 1 ))
+    (( jrl_N77085 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77085) ))
         if (( (!jfirst_N77085) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -437,6 +445,7 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77085) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -450,7 +459,9 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77414 = 1 ))
+    (( jrl_N77414 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77414) ))
         if (( (!jfirst_N77414) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -467,6 +478,7 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77414) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -633,7 +645,7 @@ BasicProfileActionScriptCondition__m_updateTree_0() {
 functions -M BasicProfileActionScriptCondition__m_updateTree_0 1 1
 BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_frame=0 l_profileActionConditionInterfaceVector=0 l_size=0 l_index=0 jfirst_N79425=0 l_profileActionScriptConditionInterface=0
+    local -i l_frame=0 l_profileActionConditionInterfaceVector=0 l_size=0 l_index=0 jfirst_N79425=0 jrl_N79425=0 l_profileActionScriptConditionInterface=0
     (( l_frame = p_frame ))
     (( l_profileActionConditionInterfaceVector = jm_getProfileActionConditionInterfaceVector_0(this) ))
     if (( (jexc != 0) )); then
@@ -645,7 +657,9 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79425 = 1 ))
+    (( jrl_N79425 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79425) ))
         if (( (!jfirst_N79425) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -658,11 +672,12 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong() {
             break
         fi
         if (( (jt(jnot(jm_shouldProcess_1__hO__xLong(l_profileActionScriptConditionInterface, l_frame))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N79425) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79425) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -672,7 +687,7 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong() {
 functions -M BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong 2 2
 BasicProfileActionScriptCondition__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_frame=0 l_profileActionProcessorInterfaceVector=0 l_size=0 l_index=0 jfirst_N79989=0 l_profileActionScriptProcessorInterface=0
+    local -i l_frame=0 l_profileActionProcessorInterfaceVector=0 l_size=0 l_index=0 jfirst_N79989=0 jrl_N79989=0 l_profileActionScriptProcessorInterface=0
     (( l_frame = p_frame ))
     (( jm_putF_3__hSOS__xString_Any_String(BasicProfileActionScriptCondition__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_887691fbda640a80))), jm_size_0(jm_getProfileActionProcessorInterfaceVector_0(this))), jr_str(jr_lit(jls_da2ba2ad2a97c1d8)))), this, jgetf_PROCESS(BasicProfileActionScriptCondition__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -688,7 +703,9 @@ BasicProfileActionScriptCondition__m_process_1__pO__xLong() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79989 = 1 ))
+    (( jrl_N79989 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79989) ))
         if (( (!jfirst_N79989) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -705,6 +722,7 @@ BasicProfileActionScriptCondition__m_process_1__pO__xLong() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79989) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

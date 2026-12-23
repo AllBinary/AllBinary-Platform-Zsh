@@ -26,7 +26,7 @@ functions -M StaticPagesEntityFactory__sget_instance 0 0
 StaticPagesEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticPagesEntityFactory__clinit() ))
-    (( StaticPagesEntityFactory__sv_instance = v ))
+    (( StaticPagesEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticPagesEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StaticPagesEntityFactory__clinit() {
     fi
     (( StaticPagesEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StaticPagesEntityFactory__sv_instance = StaticPagesEntityFactory__new_0() ))
+    (( StaticPagesEntityFactory__sv_instance = jr_p0(StaticPagesEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StaticPagesEntityFactory__clinit 0 0

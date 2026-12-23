@@ -25,7 +25,7 @@ functions -M SelectAdvancedRTSLayerVisitorFactory__sget_instance 0 0
 SelectAdvancedRTSLayerVisitorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SelectAdvancedRTSLayerVisitorFactory__clinit() ))
-    (( SelectAdvancedRTSLayerVisitorFactory__sv_instance = v ))
+    (( SelectAdvancedRTSLayerVisitorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SelectAdvancedRTSLayerVisitorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ SelectAdvancedRTSLayerVisitorFactory__clinit() {
     fi
     (( SelectAdvancedRTSLayerVisitorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SelectAdvancedRTSLayerVisitorFactory__sv_instance = SelectAdvancedRTSLayerVisitorFactory__new_0() ))
+    (( SelectAdvancedRTSLayerVisitorFactory__sv_instance = jr_p0(SelectAdvancedRTSLayerVisitorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SelectAdvancedRTSLayerVisitorFactory__clinit 0 0

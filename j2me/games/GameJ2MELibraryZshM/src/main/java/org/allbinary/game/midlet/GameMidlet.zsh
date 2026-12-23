@@ -1382,7 +1382,7 @@ GameMidlet__m_save_0() {
 functions -M GameMidlet__m_save_0 1 1
 GameMidlet__m_getCurrentStateHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_currentHashtable=0 l_enumeration=0 l_key=0
+    local -i l_hashtable=0 l_currentHashtable=0 l_enumeration=0 l_key=0 jrl_N119095=0 lk_key=0
     (( jm_putF_3__hSOS__xString_Any_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c945a774a27a7f75))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1401,8 +1401,11 @@ GameMidlet__m_getCurrentStateHashtable_0() {
             (( 0 )); return
         fi
         (( l_key = 0 ))
+        (( jrl_N119095 = jr_rdepth() ))
         while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-            (( l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration) ))
+            (( jr_rnext(jrl_N119095) ))
+            (( l_key = jr_lkeep(jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration), jrl_N119095, jrl_N119095, l_key, lk_key) ))
+            (( lk_key = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1411,6 +1414,7 @@ GameMidlet__m_getCurrentStateHashtable_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N119095) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

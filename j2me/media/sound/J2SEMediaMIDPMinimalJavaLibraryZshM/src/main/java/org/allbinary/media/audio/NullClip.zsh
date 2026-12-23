@@ -25,7 +25,7 @@ functions -M NullClip__sget_NULL_CONTROL 0 0
 NullClip__sset_NULL_CONTROL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullClip__clinit() ))
-    (( NullClip__sv_NULL_CONTROL = v ))
+    (( NullClip__sv_NULL_CONTROL = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullClip__sset_NULL_CONTROL 1 1
@@ -35,7 +35,7 @@ NullClip__clinit() {
     fi
     (( NullClip__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullClip__sv_NULL_CONTROL = NullJ2SEControl__new_1(BooleanControl_Type__sget_MUTE()) ))
+    (( NullClip__sv_NULL_CONTROL = jr_p0(NullJ2SEControl__new_1(BooleanControl_Type__sget_MUTE())) ))
     (( 0 )); return
 }
 functions -M NullClip__clinit 0 0

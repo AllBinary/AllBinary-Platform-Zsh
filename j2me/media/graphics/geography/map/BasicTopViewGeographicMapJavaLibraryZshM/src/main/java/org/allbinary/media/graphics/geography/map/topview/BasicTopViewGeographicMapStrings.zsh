@@ -26,7 +26,7 @@ functions -M BasicTopViewGeographicMapStrings__sget_instance 0 0
 BasicTopViewGeographicMapStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTopViewGeographicMapStrings__clinit() ))
-    (( BasicTopViewGeographicMapStrings__sv_instance = v ))
+    (( BasicTopViewGeographicMapStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTopViewGeographicMapStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicTopViewGeographicMapStrings__clinit() {
     fi
     (( BasicTopViewGeographicMapStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicTopViewGeographicMapStrings__sv_instance = BasicTopViewGeographicMapStrings__new_0() ))
+    (( BasicTopViewGeographicMapStrings__sv_instance = jr_p0(BasicTopViewGeographicMapStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicTopViewGeographicMapStrings__clinit 0 0

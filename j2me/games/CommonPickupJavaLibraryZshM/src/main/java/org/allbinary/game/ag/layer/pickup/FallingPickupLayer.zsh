@@ -25,7 +25,7 @@ functions -M FallingPickupLayer__sget_NAME 0 0
 FallingPickupLayer__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FallingPickupLayer__clinit() ))
-    (( FallingPickupLayer__sv_NAME = v ))
+    (( FallingPickupLayer__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M FallingPickupLayer__sset_NAME 1 1
@@ -35,7 +35,7 @@ FallingPickupLayer__clinit() {
     fi
     (( FallingPickupLayer__sinit = 1 ))
     (( PickupLayer__clinit() ))
-    (( FallingPickupLayer__sv_NAME = jr_str(jr_lit(jls_b66c8632face3cbf)) ))
+    (( FallingPickupLayer__sv_NAME = jr_p0(jr_str(jr_lit(jls_b66c8632face3cbf))) ))
     (( 0 )); return
 }
 functions -M FallingPickupLayer__clinit 0 0

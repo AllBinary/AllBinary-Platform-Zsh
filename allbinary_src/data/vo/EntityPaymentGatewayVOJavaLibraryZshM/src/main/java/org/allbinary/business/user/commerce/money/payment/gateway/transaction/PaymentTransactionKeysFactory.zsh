@@ -26,7 +26,7 @@ functions -M PaymentTransactionKeysFactory__sget_instance 0 0
 PaymentTransactionKeysFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentTransactionKeysFactory__clinit() ))
-    (( PaymentTransactionKeysFactory__sv_instance = v ))
+    (( PaymentTransactionKeysFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentTransactionKeysFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PaymentTransactionKeysFactory__clinit() {
     fi
     (( PaymentTransactionKeysFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentTransactionKeysFactory__sv_instance = PaymentTransactionKeysFactory__new_0() ))
+    (( PaymentTransactionKeysFactory__sv_instance = jr_p0(PaymentTransactionKeysFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PaymentTransactionKeysFactory__clinit 0 0

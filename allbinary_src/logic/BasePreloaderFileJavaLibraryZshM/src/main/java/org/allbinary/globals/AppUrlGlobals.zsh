@@ -26,7 +26,7 @@ functions -M AppUrlGlobals__sget_NULL_APP_URL_GLOBALS 0 0
 AppUrlGlobals__sset_NULL_APP_URL_GLOBALS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AppUrlGlobals__clinit() ))
-    (( AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = v ))
+    (( AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = jr_p0(v) ))
     (( v )); return
 }
 functions -M AppUrlGlobals__sset_NULL_APP_URL_GLOBALS 1 1
@@ -36,7 +36,7 @@ AppUrlGlobals__clinit() {
     fi
     (( AppUrlGlobals__sinit = 1 ))
     (( UrlGlobalsInterface__clinit() ))
-    (( AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = AppUrlGlobals__new_0() ))
+    (( AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = jr_p0(AppUrlGlobals__new_0()) ))
     (( 0 )); return
 }
 functions -M AppUrlGlobals__clinit 0 0

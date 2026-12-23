@@ -25,7 +25,7 @@ functions -M GamePersistanceSingleton__sget_GAME_PERSISTANCE 0 0
 GamePersistanceSingleton__sset_GAME_PERSISTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GamePersistanceSingleton__clinit() ))
-    (( GamePersistanceSingleton__sv_GAME_PERSISTANCE = v ))
+    (( GamePersistanceSingleton__sv_GAME_PERSISTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GamePersistanceSingleton__sset_GAME_PERSISTANCE 1 1
@@ -35,7 +35,7 @@ GamePersistanceSingleton__clinit() {
     fi
     (( GamePersistanceSingleton__sinit = 1 ))
     (( KeyValuePersistance__clinit() ))
-    (( GamePersistanceSingleton__sv_GAME_PERSISTANCE = GamePersistanceSingleton__new_0() ))
+    (( GamePersistanceSingleton__sv_GAME_PERSISTANCE = jr_p0(GamePersistanceSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M GamePersistanceSingleton__clinit 0 0

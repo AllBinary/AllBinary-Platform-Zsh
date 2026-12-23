@@ -25,7 +25,7 @@ functions -M MyGraphicItemEventService__sget_listenerList 0 0
 MyGraphicItemEventService__sset_listenerList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_listenerList = v ))
+    (( MyGraphicItemEventService__sv_listenerList = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_listenerList 1 1
@@ -38,7 +38,7 @@ functions -M MyGraphicItemEventService__sget_DELETE 0 0
 MyGraphicItemEventService__sset_DELETE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_DELETE = v ))
+    (( MyGraphicItemEventService__sv_DELETE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_DELETE 1 1
@@ -51,7 +51,7 @@ functions -M MyGraphicItemEventService__sget_DESELECT 0 0
 MyGraphicItemEventService__sset_DESELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_DESELECT = v ))
+    (( MyGraphicItemEventService__sv_DESELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_DESELECT 1 1
@@ -64,7 +64,7 @@ functions -M MyGraphicItemEventService__sget_SELECT 0 0
 MyGraphicItemEventService__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_SELECT = v ))
+    (( MyGraphicItemEventService__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_SELECT 1 1
@@ -77,7 +77,7 @@ functions -M MyGraphicItemEventService__sget_DUPLICATE 0 0
 MyGraphicItemEventService__sset_DUPLICATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_DUPLICATE = v ))
+    (( MyGraphicItemEventService__sv_DUPLICATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_DUPLICATE 1 1
@@ -90,7 +90,7 @@ functions -M MyGraphicItemEventService__sget_ROTATE 0 0
 MyGraphicItemEventService__sset_ROTATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyGraphicItemEventService__clinit() ))
-    (( MyGraphicItemEventService__sv_ROTATE = v ))
+    (( MyGraphicItemEventService__sv_ROTATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyGraphicItemEventService__sset_ROTATE 1 1
@@ -100,12 +100,12 @@ MyGraphicItemEventService__clinit() {
     fi
     (( MyGraphicItemEventService__sinit = 1 ))
     (( Object__clinit() ))
-    (( MyGraphicItemEventService__sv_listenerList = EventListenerList__new_0() ))
-    (( MyGraphicItemEventService__sv_DELETE = jr_str(jr_lit(jls_1b85f341c1c5e1dc)) ))
-    (( MyGraphicItemEventService__sv_DESELECT = jr_str(jr_lit(jls_9b7c99b7d9af0173)) ))
-    (( MyGraphicItemEventService__sv_SELECT = jr_str(jr_lit(jls_d59fbeeb9d604eca)) ))
-    (( MyGraphicItemEventService__sv_DUPLICATE = jr_str(jr_lit(jls_fa4ee170eb67fd71)) ))
-    (( MyGraphicItemEventService__sv_ROTATE = jr_str(jr_lit(jls_8c78c32d1e472036)) ))
+    (( MyGraphicItemEventService__sv_listenerList = jr_p0(EventListenerList__new_0()) ))
+    (( MyGraphicItemEventService__sv_DELETE = jr_p0(jr_str(jr_lit(jls_1b85f341c1c5e1dc))) ))
+    (( MyGraphicItemEventService__sv_DESELECT = jr_p0(jr_str(jr_lit(jls_9b7c99b7d9af0173))) ))
+    (( MyGraphicItemEventService__sv_SELECT = jr_p0(jr_str(jr_lit(jls_d59fbeeb9d604eca))) ))
+    (( MyGraphicItemEventService__sv_DUPLICATE = jr_p0(jr_str(jr_lit(jls_fa4ee170eb67fd71))) ))
+    (( MyGraphicItemEventService__sv_ROTATE = jr_p0(jr_str(jr_lit(jls_8c78c32d1e472036))) ))
     (( 0 )); return
 }
 functions -M MyGraphicItemEventService__clinit 0 0
@@ -161,7 +161,7 @@ MyGraphicItemEventService__s_removeListener_1__pO() {
 functions -M MyGraphicItemEventService__s_removeListener_1__pO 1 1
 MyGraphicItemEventService__s_fire_1__pO() {
     local -i p_evt=${1/#$jMIN/$jMINX}
-    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67222=0
+    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67222=0 jrl_N67222=0
     (( MyGraphicItemEventService__clinit() ))
     (( l_evt = p_evt ))
     (( l_listeners = jm_getListenerList_0(MyGraphicItemEventService__uget_listenerList(0)) ))
@@ -170,7 +170,9 @@ MyGraphicItemEventService__s_fire_1__pO() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67222 = 1 ))
+    (( jrl_N67222 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67222) ))
         if (( (!jfirst_N67222) )); then
             (( l_i = ji((l_i + 2)) ))
         fi
@@ -219,6 +221,7 @@ MyGraphicItemEventService__s_fire_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67222) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

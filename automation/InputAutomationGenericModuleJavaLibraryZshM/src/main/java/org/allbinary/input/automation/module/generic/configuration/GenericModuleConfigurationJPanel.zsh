@@ -665,7 +665,7 @@ GenericModuleConfigurationJPanel__m_selectFirstElement_0() {
 functions -M GenericModuleConfigurationJPanel__m_selectFirstElement_0 1 1
 GenericModuleConfigurationJPanel__m_updateProfileOptions_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N82349=0 l_genericProfileDataWorkerType=0
+    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N82349=0 jrl_N82349=0 l_genericProfileDataWorkerType=0
     (( jm_putF_3__hSOS__xString_Any_String(GenericModuleConfigurationJPanel__uget_logUtil(this), jgetf_START(GenericModuleConfigurationJPanel__uget_commonStrings(this)), this, jr_str(jr_lit(jls_49e972019b6c4917))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -700,7 +700,9 @@ GenericModuleConfigurationJPanel__m_updateProfileOptions_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N82349 = 1 ))
+    (( jrl_N82349 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82349) ))
         if (( (!jfirst_N82349) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -754,6 +756,7 @@ GenericModuleConfigurationJPanel__m_updateProfileOptions_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N82349) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -849,7 +852,7 @@ GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO__xLis
 functions -M GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO__xListSelectionEvent 2 2
 GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
-    local -i l_evt=0 l_anyType=0 l_index=0 jfirst_N84172=0 l_nextSelectedValueString=0 l_e=0
+    local -i l_evt=0 l_anyType=0 l_index=0 jfirst_N84172=0 jrl_N84172=0 l_nextSelectedValueString=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
         (( l_anyType = jm_getSelectedValues_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this)) ))
@@ -858,7 +861,9 @@ GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__x
         fi
         (( l_index = 0 ))
         (( jfirst_N84172 = 1 ))
+        (( jrl_N84172 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N84172) ))
             if (( (!jfirst_N84172) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -875,6 +880,7 @@ GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__x
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N84172) ))
         if (( (jexc != 0) )); then
             break
         fi

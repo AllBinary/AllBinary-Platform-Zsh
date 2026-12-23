@@ -26,7 +26,7 @@ functions -M CssPropertyData__sget_instance 0 0
 CssPropertyData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CssPropertyData__clinit() ))
-    (( CssPropertyData__sv_instance = v ))
+    (( CssPropertyData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CssPropertyData__sset_instance 1 1
@@ -36,7 +36,7 @@ CssPropertyData__clinit() {
     fi
     (( CssPropertyData__sinit = 1 ))
     (( Object__clinit() ))
-    (( CssPropertyData__sv_instance = CssPropertyData__new_0() ))
+    (( CssPropertyData__sv_instance = jr_p0(CssPropertyData__new_0()) ))
     (( 0 )); return
 }
 functions -M CssPropertyData__clinit 0 0

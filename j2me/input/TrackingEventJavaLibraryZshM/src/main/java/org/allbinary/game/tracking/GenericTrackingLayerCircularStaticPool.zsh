@@ -25,7 +25,7 @@ functions -M GenericTrackingLayerCircularStaticPool__sget_SINGLETON 0 0
 GenericTrackingLayerCircularStaticPool__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericTrackingLayerCircularStaticPool__clinit() ))
-    (( GenericTrackingLayerCircularStaticPool__sv_SINGLETON = v ))
+    (( GenericTrackingLayerCircularStaticPool__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericTrackingLayerCircularStaticPool__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ GenericTrackingLayerCircularStaticPool__clinit() {
     fi
     (( GenericTrackingLayerCircularStaticPool__sinit = 1 ))
     (( AllBinaryLayerCircularPool__clinit() ))
-    (( GenericTrackingLayerCircularStaticPool__sv_SINGLETON = GenericTrackingLayerCircularStaticPool__new_0() ))
+    (( GenericTrackingLayerCircularStaticPool__sv_SINGLETON = jr_p0(GenericTrackingLayerCircularStaticPool__new_0()) ))
     (( 0 )); return
 }
 functions -M GenericTrackingLayerCircularStaticPool__clinit 0 0

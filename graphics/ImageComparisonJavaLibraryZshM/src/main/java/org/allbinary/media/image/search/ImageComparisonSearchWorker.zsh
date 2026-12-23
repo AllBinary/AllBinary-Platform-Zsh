@@ -39,6 +39,12 @@ ImageComparisonSearchWorker__initFields() {
     (( 0 )); return
 }
 functions -M ImageComparisonSearchWorker__initFields 1 1
+ImageComparisonSearchWorker__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageComparisonSearchWorker__oset_imageComparisonInfoVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImageComparisonSearchWorker__odrop 1 1
 ImageComparisonSearchWorker__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_imageSearchConstraintsInterface=${2/#$jMIN/$jMINX}
     local -i l_imageSearchConstraintsInterface=0
@@ -48,7 +54,7 @@ ImageComparisonSearchWorker__init_1() {
         (( 0 )); return
     fi
     (( ImageComparisonSearchWorker__initFields(this) ))
-    (( ImageComparisonSearchWorker__uset_imageComparisonInfoVector(this, BasicArrayListD__new_0()) ))
+    (( ImageComparisonSearchWorker__oset_imageComparisonInfoVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,7 +78,7 @@ ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageCompar
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonResultsEvent=0
     (( l_imageComparisonResultsEvent = p_imageComparisonResultsEvent ))
-    (( jm_add_1__hO__xAny(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent)) ))
+    (( jr_opop(jr_opush(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this)) + jm_add_1__hO__xAny(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +134,7 @@ ImageComparisonSearchWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageComparisonInfo = jm_get_1__hI__xint(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), 0) ))
+        (( l_imageComparisonInfo = jr_opop(jr_opush(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this)) + jm_get_1__hI__xint(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -140,7 +146,7 @@ ImageComparisonSearchWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO__xAny(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo) ))
+        (( jr_opop(jr_opush(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this)) + jm_remove_1__hO__xAny(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi

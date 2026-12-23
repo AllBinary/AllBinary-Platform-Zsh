@@ -25,7 +25,7 @@ functions -M ThrustAIVisitorFactory__sget_instance 0 0
 ThrustAIVisitorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ThrustAIVisitorFactory__clinit() ))
-    (( ThrustAIVisitorFactory__sv_instance = v ))
+    (( ThrustAIVisitorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ThrustAIVisitorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ThrustAIVisitorFactory__clinit() {
     fi
     (( ThrustAIVisitorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ThrustAIVisitorFactory__sv_instance = ThrustAIVisitor__new_0() ))
+    (( ThrustAIVisitorFactory__sv_instance = jr_p0(ThrustAIVisitor__new_0()) ))
     (( 0 )); return
 }
 functions -M ThrustAIVisitorFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M DisplayChangeEventHandler__sget_SINGLETON 0 0
 DisplayChangeEventHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayChangeEventHandler__clinit() ))
-    (( DisplayChangeEventHandler__sv_SINGLETON = v ))
+    (( DisplayChangeEventHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayChangeEventHandler__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ DisplayChangeEventHandler__clinit() {
     fi
     (( DisplayChangeEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( DisplayChangeEventHandler__sv_SINGLETON = DisplayChangeEventHandler__new_0() ))
+    (( DisplayChangeEventHandler__sv_SINGLETON = jr_p0(DisplayChangeEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M DisplayChangeEventHandler__clinit 0 0

@@ -53,7 +53,7 @@ ConstructorUtil__new_0() {
 functions -M ConstructorUtil__new_0 0 0
 ConstructorUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_constructor=0 l_index=0 jfirst_N66868=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_constructor=0 l_index=0 jfirst_N66868=0 jrl_N66868=0
     (( ConstructorUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -75,7 +75,9 @@ ConstructorUtil__s_viewAll_2__pOS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66868 = 1 ))
+    (( jrl_N66868 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66868) ))
         if (( (!jfirst_N66868) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -88,6 +90,7 @@ ConstructorUtil__s_viewAll_2__pOS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66868) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +100,7 @@ ConstructorUtil__s_viewAll_2__pOS() {
 functions -M ConstructorUtil__s_viewAll_2__pOS 2 2
 ConstructorUtil__s_view_2__pOS() {
     local -i p_constructor=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_constructor=0 l_lineBreak=0 l_commonSeps=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67415=0
+    local -i l_constructor=0 l_lineBreak=0 l_commonSeps=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67415=0 jrl_N67415=0
     (( ConstructorUtil__clinit() ))
     (( l_constructor = p_constructor ))
     (( l_lineBreak = p_lineBreak ))
@@ -120,7 +123,9 @@ ConstructorUtil__s_view_2__pOS() {
         fi
         (( l_index = 0 ))
         (( jfirst_N67415 = 1 ))
+        (( jrl_N67415 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67415) ))
             if (( (!jfirst_N67415) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -145,6 +150,7 @@ ConstructorUtil__s_view_2__pOS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67415) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

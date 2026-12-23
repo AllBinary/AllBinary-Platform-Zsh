@@ -26,7 +26,7 @@ functions -M AuthenticationHelperUtil__sget_instance 0 0
 AuthenticationHelperUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthenticationHelperUtil__clinit() ))
-    (( AuthenticationHelperUtil__sv_instance = v ))
+    (( AuthenticationHelperUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthenticationHelperUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AuthenticationHelperUtil__clinit() {
     fi
     (( AuthenticationHelperUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AuthenticationHelperUtil__sv_instance = AuthenticationHelperUtil__new_0() ))
+    (( AuthenticationHelperUtil__sv_instance = jr_p0(AuthenticationHelperUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AuthenticationHelperUtil__clinit 0 0

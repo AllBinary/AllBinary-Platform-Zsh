@@ -25,7 +25,7 @@ functions -M PathFindingThreadPool__sget_instance 0 0
 PathFindingThreadPool__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingThreadPool__clinit() ))
-    (( PathFindingThreadPool__sv_instance = v ))
+    (( PathFindingThreadPool__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingThreadPool__sset_instance 1 1
@@ -35,7 +35,7 @@ PathFindingThreadPool__clinit() {
     fi
     (( PathFindingThreadPool__sinit = 1 ))
     (( ThreadPool__clinit() ))
-    (( PathFindingThreadPool__sv_instance = PathFindingThreadPool__new_3(jr_str(jr_lit(jls_b1e2cc9fa6a76a59)), 1, 1) ))
+    (( PathFindingThreadPool__sv_instance = jr_p0(PathFindingThreadPool__new_3(jr_str(jr_lit(jls_b1e2cc9fa6a76a59)), 1, 1)) ))
     (( 0 )); return
 }
 functions -M PathFindingThreadPool__clinit 0 0

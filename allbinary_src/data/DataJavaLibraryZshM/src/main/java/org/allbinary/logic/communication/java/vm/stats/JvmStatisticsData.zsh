@@ -25,7 +25,7 @@ functions -M JvmStatisticsData__sget_JVM_STATISTICS 0 0
 JvmStatisticsData__sset_JVM_STATISTICS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_JVM_STATISTICS = v ))
+    (( JvmStatisticsData__sv_JVM_STATISTICS = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_JVM_STATISTICS 1 1
@@ -38,7 +38,7 @@ functions -M JvmStatisticsData__sget_NAME 0 0
 JvmStatisticsData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_NAME = v ))
+    (( JvmStatisticsData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_NAME 1 1
@@ -51,7 +51,7 @@ functions -M JvmStatisticsData__sget_TOTAL_MEMORY_BYTES 0 0
 JvmStatisticsData__sset_TOTAL_MEMORY_BYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = v ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_TOTAL_MEMORY_BYTES 1 1
@@ -64,7 +64,7 @@ functions -M JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES 0 0
 JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = v ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES 1 1
@@ -77,7 +77,7 @@ functions -M JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES 0 0
 JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = v ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES 1 1
@@ -90,7 +90,7 @@ functions -M JvmStatisticsData__sget_FREE_MEMORY_BYTES 0 0
 JvmStatisticsData__sset_FREE_MEMORY_BYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_BYTES = v ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_FREE_MEMORY_BYTES 1 1
@@ -103,7 +103,7 @@ functions -M JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES 0 0
 JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = v ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES 1 1
@@ -116,7 +116,7 @@ functions -M JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES 0 0
 JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = v ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES 1 1
@@ -129,7 +129,7 @@ functions -M JvmStatisticsData__sget_MAX_MEMORY_BYTES 0 0
 JvmStatisticsData__sset_MAX_MEMORY_BYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_BYTES = v ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_MAX_MEMORY_BYTES 1 1
@@ -142,7 +142,7 @@ functions -M JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES 0 0
 JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = v ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES 1 1
@@ -155,7 +155,7 @@ functions -M JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES 0 0
 JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = v ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES 1 1
@@ -168,7 +168,7 @@ functions -M JvmStatisticsData__sget_NUMBER_OF_THREADS 0 0
 JvmStatisticsData__sset_NUMBER_OF_THREADS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JvmStatisticsData__clinit() ))
-    (( JvmStatisticsData__sv_NUMBER_OF_THREADS = v ))
+    (( JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_p0(v) ))
     (( v )); return
 }
 functions -M JvmStatisticsData__sset_NUMBER_OF_THREADS 1 1
@@ -178,18 +178,18 @@ JvmStatisticsData__clinit() {
     fi
     (( JvmStatisticsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( JvmStatisticsData__sv_JVM_STATISTICS = jr_str(jr_lit(jls_dc9bca215b5b1128)) ))
-    (( JvmStatisticsData__sv_NAME = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_935d7d391118d1e1))) ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_168290d046fd3f4c))) ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_f5b5bc0fe04f3922))) ))
-    (( JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_99ffbef3cc1e0f2a))) ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_09ad40b0496dccc7))) ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_49e8e5b18a450713))) ))
-    (( JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_24a85bfe2d62ed7f))) ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_3634136011d04f57))) ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_f39632a14b96dae2))) ))
-    (( JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_84ad4c182ca01125))) ))
-    (( JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_23dce1927e81cb9a))) ))
+    (( JvmStatisticsData__sv_JVM_STATISTICS = jr_p0(jr_str(jr_lit(jls_dc9bca215b5b1128))) ))
+    (( JvmStatisticsData__sv_NAME = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_935d7d391118d1e1)))) ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_168290d046fd3f4c)))) ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_f5b5bc0fe04f3922)))) ))
+    (( JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_99ffbef3cc1e0f2a)))) ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_09ad40b0496dccc7)))) ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_49e8e5b18a450713)))) ))
+    (( JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_24a85bfe2d62ed7f)))) ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_3634136011d04f57)))) ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_f39632a14b96dae2)))) ))
+    (( JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_84ad4c182ca01125)))) ))
+    (( JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_p0(jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_23dce1927e81cb9a)))) ))
     (( 0 )); return
 }
 functions -M JvmStatisticsData__clinit 0 0

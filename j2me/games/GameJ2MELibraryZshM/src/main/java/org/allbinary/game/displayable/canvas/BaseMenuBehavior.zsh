@@ -25,7 +25,7 @@ functions -M BaseMenuBehavior__sget_instance 0 0
 BaseMenuBehavior__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BaseMenuBehavior__clinit() ))
-    (( BaseMenuBehavior__sv_instance = v ))
+    (( BaseMenuBehavior__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BaseMenuBehavior__sset_instance 1 1
@@ -35,7 +35,7 @@ BaseMenuBehavior__clinit() {
     fi
     (( BaseMenuBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( BaseMenuBehavior__sv_instance = BaseMenuBehavior__new_0() ))
+    (( BaseMenuBehavior__sv_instance = jr_p0(BaseMenuBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M BaseMenuBehavior__clinit 0 0

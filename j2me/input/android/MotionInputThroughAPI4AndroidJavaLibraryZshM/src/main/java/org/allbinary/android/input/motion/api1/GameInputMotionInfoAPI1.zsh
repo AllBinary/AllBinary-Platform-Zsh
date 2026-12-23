@@ -25,7 +25,7 @@ functions -M GameInputMotionInfoAPI1__sget_instance 0 0
 GameInputMotionInfoAPI1__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInputMotionInfoAPI1__clinit() ))
-    (( GameInputMotionInfoAPI1__sv_instance = v ))
+    (( GameInputMotionInfoAPI1__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInputMotionInfoAPI1__sset_instance 1 1
@@ -35,7 +35,7 @@ GameInputMotionInfoAPI1__clinit() {
     fi
     (( GameInputMotionInfoAPI1__sinit = 1 ))
     (( GameInputMotionInfo__clinit() ))
-    (( GameInputMotionInfoAPI1__sv_instance = GameInputMotionInfoAPI1__new_0() ))
+    (( GameInputMotionInfoAPI1__sv_instance = jr_p0(GameInputMotionInfoAPI1__new_0()) ))
     (( 0 )); return
 }
 functions -M GameInputMotionInfoAPI1__clinit 0 0

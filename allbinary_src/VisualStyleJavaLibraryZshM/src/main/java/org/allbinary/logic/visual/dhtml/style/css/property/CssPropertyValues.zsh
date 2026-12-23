@@ -62,7 +62,7 @@ CssPropertyValues__new_0() {
 functions -M CssPropertyValues__new_0 0 0
 CssPropertyValues__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_indexPropertyValueHashMap=0 l_cssPropertyNodeVector=0 l_size=0 l_index=0 jfirst_N72022=0 l_cssPropertyValueNode=0 l_valueNode=0 l_propertyValue=0 l_indexNode=0 l_indexValue=0 l_size2=0 jfirst_N72734=0 l_indexInt=0
+    local -i l_node=0 l_indexPropertyValueHashMap=0 l_cssPropertyNodeVector=0 l_size=0 l_index=0 jfirst_N72022=0 jrl_N72022=0 l_cssPropertyValueNode=0 l_valueNode=0 l_propertyValue=0 l_indexNode=0 l_indexValue=0 l_size2=0 jfirst_N72734=0 jrl_N72734=0 l_indexInt=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -95,7 +95,9 @@ CssPropertyValues__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72022 = 1 ))
+    (( jrl_N72022 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72022) ))
         if (( (!jfirst_N72022) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -136,6 +138,7 @@ CssPropertyValues__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72022) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,7 +148,9 @@ CssPropertyValues__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72734 = 1 ))
+    (( jrl_N72734 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72734) ))
         if (( (!jfirst_N72734) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -166,6 +171,7 @@ CssPropertyValues__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72734) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,7 +192,7 @@ CssPropertyValues__new_1() {
 functions -M CssPropertyValues__new_1 1 1
 CssPropertyValues__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonSeps=0 l_cssPropertyValueData=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N73340=0 l_value=0
+    local -i l_commonSeps=0 l_cssPropertyValueData=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N73340=0 jrl_N73340=0 l_value=0
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -209,7 +215,9 @@ CssPropertyValues__m_toHashMap_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73340 = 1 ))
+    (( jrl_N73340 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73340) ))
         if (( (!jfirst_N73340) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -247,6 +255,7 @@ CssPropertyValues__m_toHashMap_0() {
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N73340) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

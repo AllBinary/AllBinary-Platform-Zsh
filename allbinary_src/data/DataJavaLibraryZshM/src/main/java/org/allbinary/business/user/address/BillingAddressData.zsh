@@ -49,7 +49,7 @@ functions -M BillingAddressData__sget_MULTIPLE 0 0
 BillingAddressData__sset_MULTIPLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_MULTIPLE = v ))
+    (( BillingAddressData__sv_MULTIPLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_MULTIPLE 1 1
@@ -62,7 +62,7 @@ functions -M BillingAddressData__sget_STATES 0 0
 BillingAddressData__sset_STATES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_STATES = v ))
+    (( BillingAddressData__sv_STATES = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_STATES 1 1
@@ -75,7 +75,7 @@ functions -M BillingAddressData__sget_SETTOSHIPPINGADDRESS 0 0
 BillingAddressData__sset_SETTOSHIPPINGADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_SETTOSHIPPINGADDRESS = v ))
+    (( BillingAddressData__sv_SETTOSHIPPINGADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_SETTOSHIPPINGADDRESS 1 1
@@ -88,7 +88,7 @@ functions -M BillingAddressData__sget_SELECT 0 0
 BillingAddressData__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_SELECT = v ))
+    (( BillingAddressData__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_SELECT 1 1
@@ -101,7 +101,7 @@ functions -M BillingAddressData__sget_SETTOSHIPPINGADDRESSNAME 0 0
 BillingAddressData__sset_SETTOSHIPPINGADDRESSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = v ))
+    (( BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_SETTOSHIPPINGADDRESSNAME 1 1
@@ -114,7 +114,7 @@ functions -M BillingAddressData__sget_BILLINGADDRESSES 0 0
 BillingAddressData__sset_BILLINGADDRESSES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_BILLINGADDRESSES = v ))
+    (( BillingAddressData__sv_BILLINGADDRESSES = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_BILLINGADDRESSES 1 1
@@ -127,7 +127,7 @@ functions -M BillingAddressData__sget_BILLINGADDRESS 0 0
 BillingAddressData__sset_BILLINGADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_BILLINGADDRESS = v ))
+    (( BillingAddressData__sv_BILLINGADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_BILLINGADDRESS 1 1
@@ -140,7 +140,7 @@ functions -M BillingAddressData__sget_ID 0 0
 BillingAddressData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_ID = v ))
+    (( BillingAddressData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_ID 1 1
@@ -153,7 +153,7 @@ functions -M BillingAddressData__sget_ADDRESS 0 0
 BillingAddressData__sset_ADDRESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_ADDRESS = v ))
+    (( BillingAddressData__sv_ADDRESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_ADDRESS 1 1
@@ -166,7 +166,7 @@ functions -M BillingAddressData__sget_NAME 0 0
 BillingAddressData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_NAME = v ))
+    (( BillingAddressData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_NAME 1 1
@@ -179,7 +179,7 @@ functions -M BillingAddressData__sget_STREET 0 0
 BillingAddressData__sset_STREET() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_STREET = v ))
+    (( BillingAddressData__sv_STREET = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_STREET 1 1
@@ -192,7 +192,7 @@ functions -M BillingAddressData__sget_CITY 0 0
 BillingAddressData__sset_CITY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_CITY = v ))
+    (( BillingAddressData__sv_CITY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_CITY 1 1
@@ -205,7 +205,7 @@ functions -M BillingAddressData__sget_STATE 0 0
 BillingAddressData__sset_STATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_STATE = v ))
+    (( BillingAddressData__sv_STATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_STATE 1 1
@@ -218,7 +218,7 @@ functions -M BillingAddressData__sget_CODE 0 0
 BillingAddressData__sset_CODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_CODE = v ))
+    (( BillingAddressData__sv_CODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_CODE 1 1
@@ -231,7 +231,7 @@ functions -M BillingAddressData__sget_COUNTRY 0 0
 BillingAddressData__sset_COUNTRY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_COUNTRY = v ))
+    (( BillingAddressData__sv_COUNTRY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BillingAddressData__sset_COUNTRY 1 1
@@ -243,21 +243,21 @@ BillingAddressData__clinit() {
     (( Object__clinit() ))
     (( BillingAddressData__sv_MAX = 255 ))
     (( BillingAddressData__sv_MIN = 0 ))
-    (( BillingAddressData__sv_MULTIPLE = jr_str(jr_lit(jls_39b0e5e5526442d3)) ))
-    (( BillingAddressData__sv_STATES = jr_str(jr_lit(jls_3085c863724d14dd)) ))
-    (( BillingAddressData__sv_SETTOSHIPPINGADDRESS = jr_str(jr_lit(jls_975537cb26b82c2e)) ))
-    (( BillingAddressData__sv_SELECT = jr_str(jr_lit(jls_e6bbbad6f2efaf59)) ))
-    (( BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = jr_str(jr_lit(jls_e5506f03761bb8a8)) ))
-    (( BillingAddressData__sv_BILLINGADDRESSES = jr_str(jr_lit(jls_39b0e5e5526442d3)) ))
-    (( BillingAddressData__sv_BILLINGADDRESS = jr_str(jr_lit(jls_c061c78474fb1890)) ))
-    (( BillingAddressData__sv_ID = jr_str(jr_lit(jls_b5f855d82cea47eb)) ))
-    (( BillingAddressData__sv_ADDRESS = jr_str(jr_lit(jls_a4462b7ded6e0a5a)) ))
-    (( BillingAddressData__sv_NAME = jr_str(jr_lit(jls_ffc4c44a73b3f9e4)) ))
-    (( BillingAddressData__sv_STREET = jr_str(jr_lit(jls_8587568439210e43)) ))
-    (( BillingAddressData__sv_CITY = jr_str(jr_lit(jls_f87dd175277c7fab)) ))
-    (( BillingAddressData__sv_STATE = jr_str(jr_lit(jls_eb8ea52485bbb68a)) ))
-    (( BillingAddressData__sv_CODE = jr_str(jr_lit(jls_fcfb9ec20d4057db)) ))
-    (( BillingAddressData__sv_COUNTRY = jr_str(jr_lit(jls_1cc22ced35af8344)) ))
+    (( BillingAddressData__sv_MULTIPLE = jr_p0(jr_str(jr_lit(jls_39b0e5e5526442d3))) ))
+    (( BillingAddressData__sv_STATES = jr_p0(jr_str(jr_lit(jls_3085c863724d14dd))) ))
+    (( BillingAddressData__sv_SETTOSHIPPINGADDRESS = jr_p0(jr_str(jr_lit(jls_975537cb26b82c2e))) ))
+    (( BillingAddressData__sv_SELECT = jr_p0(jr_str(jr_lit(jls_e6bbbad6f2efaf59))) ))
+    (( BillingAddressData__sv_SETTOSHIPPINGADDRESSNAME = jr_p0(jr_str(jr_lit(jls_e5506f03761bb8a8))) ))
+    (( BillingAddressData__sv_BILLINGADDRESSES = jr_p0(jr_str(jr_lit(jls_39b0e5e5526442d3))) ))
+    (( BillingAddressData__sv_BILLINGADDRESS = jr_p0(jr_str(jr_lit(jls_c061c78474fb1890))) ))
+    (( BillingAddressData__sv_ID = jr_p0(jr_str(jr_lit(jls_b5f855d82cea47eb))) ))
+    (( BillingAddressData__sv_ADDRESS = jr_p0(jr_str(jr_lit(jls_a4462b7ded6e0a5a))) ))
+    (( BillingAddressData__sv_NAME = jr_p0(jr_str(jr_lit(jls_ffc4c44a73b3f9e4))) ))
+    (( BillingAddressData__sv_STREET = jr_p0(jr_str(jr_lit(jls_8587568439210e43))) ))
+    (( BillingAddressData__sv_CITY = jr_p0(jr_str(jr_lit(jls_f87dd175277c7fab))) ))
+    (( BillingAddressData__sv_STATE = jr_p0(jr_str(jr_lit(jls_eb8ea52485bbb68a))) ))
+    (( BillingAddressData__sv_CODE = jr_p0(jr_str(jr_lit(jls_fcfb9ec20d4057db))) ))
+    (( BillingAddressData__sv_COUNTRY = jr_p0(jr_str(jr_lit(jls_1cc22ced35af8344))) ))
     (( 0 )); return
 }
 functions -M BillingAddressData__clinit 0 0

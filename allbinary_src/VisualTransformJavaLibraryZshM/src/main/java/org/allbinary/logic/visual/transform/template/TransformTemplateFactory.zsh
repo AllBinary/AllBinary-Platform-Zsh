@@ -26,7 +26,7 @@ functions -M TransformTemplateFactory__sget_instance 0 0
 TransformTemplateFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformTemplateFactory__clinit() ))
-    (( TransformTemplateFactory__sv_instance = v ))
+    (( TransformTemplateFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformTemplateFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformTemplateFactory__clinit() {
     fi
     (( TransformTemplateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformTemplateFactory__sv_instance = TransformTemplateFactory__new_0() ))
+    (( TransformTemplateFactory__sv_instance = jr_p0(TransformTemplateFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformTemplateFactory__clinit 0 0

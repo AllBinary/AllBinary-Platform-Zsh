@@ -26,7 +26,7 @@ functions -M RegistrationConfiguration__sget_SINGLETON 0 0
 RegistrationConfiguration__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RegistrationConfiguration__clinit() ))
-    (( RegistrationConfiguration__sv_SINGLETON = v ))
+    (( RegistrationConfiguration__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RegistrationConfiguration__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ RegistrationConfiguration__clinit() {
     fi
     (( RegistrationConfiguration__sinit = 1 ))
     (( Object__clinit() ))
-    (( RegistrationConfiguration__sv_SINGLETON = RegistrationConfiguration__new_0() ))
+    (( RegistrationConfiguration__sv_SINGLETON = jr_p0(RegistrationConfiguration__new_0()) ))
     (( 0 )); return
 }
 functions -M RegistrationConfiguration__clinit 0 0

@@ -26,7 +26,7 @@ functions -M GDResources__sget_instance 0 0
 GDResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GDResources__clinit() ))
-    (( GDResources__sv_instance = v ))
+    (( GDResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GDResources__sset_instance 1 1
@@ -36,7 +36,7 @@ GDResources__clinit() {
     fi
     (( GDResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( GDResources__sv_instance = GDResources__new_0() ))
+    (( GDResources__sv_instance = jr_p0(GDResources__new_0()) ))
     (( 0 )); return
 }
 functions -M GDResources__clinit 0 0

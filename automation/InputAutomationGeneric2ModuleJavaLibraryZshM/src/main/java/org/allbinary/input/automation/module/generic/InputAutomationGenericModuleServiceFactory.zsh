@@ -26,7 +26,7 @@ functions -M InputAutomationGenericModuleServiceFactory__sget_inputAutomationGen
 InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationGenericModuleServiceFactory__clinit() ))
-    (( InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = v ))
+    (( InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory 1 1
@@ -36,7 +36,7 @@ InputAutomationGenericModuleServiceFactory__clinit() {
     fi
     (( InputAutomationGenericModuleServiceFactory__sinit = 1 ))
     (( InputAutomationModuleServiceFactory__clinit() ))
-    (( InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = InputAutomationGenericModuleServiceFactory__new_0() ))
+    (( InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jr_p0(InputAutomationGenericModuleServiceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputAutomationGenericModuleServiceFactory__clinit 0 0

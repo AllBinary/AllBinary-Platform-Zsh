@@ -69,7 +69,7 @@ PageValidationView__new_1() {
 functions -M PageValidationView__new_1 1 1
 PageValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_transformInfoEntityInterface=0 l_pageObjectConfigInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N77203=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_stringBuffer=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 l_document=0 l_documentString=0 l_e=0
+    local -i l_isValid=0 l_transformInfoEntityInterface=0 l_pageObjectConfigInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N77203=0 jrl_N77203=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_stringBuffer=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 lk_isValid=0 l_document=0 l_documentString=0 l_e=0
     while true; do
         (( l_isValid = Boolean__sget_TRUE() ))
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -106,7 +106,9 @@ PageValidationView__m_isValid_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N77203 = 1 ))
+        (( jrl_N77203 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77203) ))
             if (( (!jfirst_N77203) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -204,7 +206,8 @@ PageValidationView__m_isValid_0() {
                 break
             fi
             if (( (jt(jb((jm_isValid_0(l_pageValidation) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
-                (( l_isValid = Boolean__sget_FALSE() ))
+                (( l_isValid = jr_lkeep(Boolean__sget_FALSE(), jrl_N77203, jrl_N77203, l_isValid, lk_isValid) ))
+                (( lk_isValid = jr_lktag ))
             elif (( (jexc != 0) )); then
                 break
             fi
@@ -259,6 +262,7 @@ PageValidationView__m_isValid_0() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N77203) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -286,7 +290,7 @@ PageValidationView__m_isValid_0() {
 functions -M PageValidationView__m_isValid_0 1 1
 PageValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_transformInfoEntityInterface=0 l_objectConfig=0 l_httpTransformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N79996=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 jret_N81016=0 l_e=0
+    local -i l_stringBuffer=0 l_transformInfoEntityInterface=0 l_objectConfig=0 l_httpTransformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N79996=0 jrl_N79996=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 jret_N81016=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -314,7 +318,9 @@ PageValidationView__m_validationInfo_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N79996 = 1 ))
+        (( jrl_N79996 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N79996) ))
             if (( (!jfirst_N79996) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -376,6 +382,7 @@ PageValidationView__m_validationInfo_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79996) ))
         if (( (jexc != 0) )); then
             break
         fi

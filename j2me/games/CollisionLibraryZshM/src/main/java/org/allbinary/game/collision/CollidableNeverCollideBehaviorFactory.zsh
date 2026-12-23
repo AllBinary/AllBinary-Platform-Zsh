@@ -26,7 +26,7 @@ functions -M CollidableNeverCollideBehaviorFactory__sget_instanceC 0 0
 CollidableNeverCollideBehaviorFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableNeverCollideBehaviorFactory__clinit() ))
-    (( CollidableNeverCollideBehaviorFactory__sv_instanceC = v ))
+    (( CollidableNeverCollideBehaviorFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableNeverCollideBehaviorFactory__sset_instanceC 1 1
@@ -36,7 +36,7 @@ CollidableNeverCollideBehaviorFactory__clinit() {
     fi
     (( CollidableNeverCollideBehaviorFactory__sinit = 1 ))
     (( CollidableBaseBehaviorFactory__clinit() ))
-    (( CollidableNeverCollideBehaviorFactory__sv_instanceC = CollidableNeverCollideBehaviorFactory__new_0() ))
+    (( CollidableNeverCollideBehaviorFactory__sv_instanceC = jr_p0(CollidableNeverCollideBehaviorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CollidableNeverCollideBehaviorFactory__clinit 0 0

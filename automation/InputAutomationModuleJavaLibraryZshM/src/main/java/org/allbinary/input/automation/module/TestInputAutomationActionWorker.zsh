@@ -78,7 +78,7 @@ TestInputAutomationActionWorker__m_processBetweenWorkers_0() {
 functions -M TestInputAutomationActionWorker__m_processBetweenWorkers_0 1 1
 TestInputAutomationActionWorker__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_set=0 l_inputTypeNameArray=0 l_size=0 l_index=0 jfirst_N71671=0 l_inputTypeNameString=0 l_robot=0
+    local -i l_hashtable=0 l_set=0 l_inputTypeNameArray=0 l_size=0 l_index=0 jfirst_N71671=0 jrl_N71671=0 l_inputTypeNameString=0 l_robot=0
     (( jm_putF_3__hSOS__xString_Any_String(TestInputAutomationActionWorker__uget_logUtil(this), jgetf_START(TestInputAutomationActionWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationActionWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -101,7 +101,9 @@ TestInputAutomationActionWorker__m_process_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71671 = 1 ))
+    (( jrl_N71671 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71671) ))
         if (( (!jfirst_N71671) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -124,6 +126,7 @@ TestInputAutomationActionWorker__m_process_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71671) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

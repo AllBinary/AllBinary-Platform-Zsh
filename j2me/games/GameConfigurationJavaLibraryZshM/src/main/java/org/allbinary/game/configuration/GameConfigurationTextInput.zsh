@@ -26,7 +26,7 @@ functions -M GameConfigurationTextInput__sget_hashtable 0 0
 GameConfigurationTextInput__sset_hashtable() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationTextInput__clinit() ))
-    (( GameConfigurationTextInput__sv_hashtable = v ))
+    (( GameConfigurationTextInput__sv_hashtable = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationTextInput__sset_hashtable 1 1
@@ -39,7 +39,7 @@ functions -M GameConfigurationTextInput__sget_SIMULATOR_IP 0 0
 GameConfigurationTextInput__sset_SIMULATOR_IP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationTextInput__clinit() ))
-    (( GameConfigurationTextInput__sv_SIMULATOR_IP = v ))
+    (( GameConfigurationTextInput__sv_SIMULATOR_IP = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationTextInput__sset_SIMULATOR_IP 1 1
@@ -52,7 +52,7 @@ functions -M GameConfigurationTextInput__sget_SIMULATOR_PORT 0 0
 GameConfigurationTextInput__sset_SIMULATOR_PORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationTextInput__clinit() ))
-    (( GameConfigurationTextInput__sv_SIMULATOR_PORT = v ))
+    (( GameConfigurationTextInput__sv_SIMULATOR_PORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationTextInput__sset_SIMULATOR_PORT 1 1
@@ -62,9 +62,9 @@ GameConfigurationTextInput__clinit() {
     fi
     (( GameConfigurationTextInput__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameConfigurationTextInput__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
-    (( GameConfigurationTextInput__sv_SIMULATOR_IP = GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_2f1ddacfc0090f22)), jr_str(jr_lit(jls_49936267b4966aab))) ))
-    (( GameConfigurationTextInput__sv_SIMULATOR_PORT = GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_45dc74688dfa1aa2)), jr_str(jr_lit(jls_1470bb6a8575bb29))) ))
+    (( GameConfigurationTextInput__sv_hashtable = jr_p0(jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
+    (( GameConfigurationTextInput__sv_SIMULATOR_IP = jr_p0(GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_2f1ddacfc0090f22)), jr_str(jr_lit(jls_49936267b4966aab)))) ))
+    (( GameConfigurationTextInput__sv_SIMULATOR_PORT = jr_p0(GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_45dc74688dfa1aa2)), jr_str(jr_lit(jls_1470bb6a8575bb29)))) ))
     (( 0 )); return
 }
 functions -M GameConfigurationTextInput__clinit 0 0

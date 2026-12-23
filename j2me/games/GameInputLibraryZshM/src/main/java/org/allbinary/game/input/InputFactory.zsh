@@ -26,7 +26,7 @@ functions -M InputFactory__sget_instance 0 0
 InputFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputFactory__clinit() ))
-    (( InputFactory__sv_instance = v ))
+    (( InputFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ InputFactory__clinit() {
     fi
     (( InputFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( InputFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M InputFactory__clinit 0 0
@@ -89,7 +89,7 @@ InputFactory__s_getInstance_0() {
 functions -M InputFactory__s_getInstance_0 0 0
 InputFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N68548=0
+    local -i l_size=0 l_index=0 jfirst_N68548=0 jrl_N68548=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -101,7 +101,9 @@ InputFactory__init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68548 = 1 ))
+    (( jrl_N68548 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68548) ))
         if (( (!jfirst_N68548) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -114,6 +116,7 @@ InputFactory__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68548) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

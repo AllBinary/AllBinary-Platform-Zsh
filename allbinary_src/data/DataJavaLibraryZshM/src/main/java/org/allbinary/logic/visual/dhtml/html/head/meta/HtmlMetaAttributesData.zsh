@@ -26,7 +26,7 @@ functions -M HtmlMetaAttributesData__sget_instance 0 0
 HtmlMetaAttributesData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HtmlMetaAttributesData__clinit() ))
-    (( HtmlMetaAttributesData__sv_instance = v ))
+    (( HtmlMetaAttributesData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HtmlMetaAttributesData__sset_instance 1 1
@@ -36,7 +36,7 @@ HtmlMetaAttributesData__clinit() {
     fi
     (( HtmlMetaAttributesData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HtmlMetaAttributesData__sv_instance = HtmlMetaAttributesData__new_0() ))
+    (( HtmlMetaAttributesData__sv_instance = jr_p0(HtmlMetaAttributesData__new_0()) ))
     (( 0 )); return
 }
 functions -M HtmlMetaAttributesData__clinit 0 0

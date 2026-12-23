@@ -35,6 +35,12 @@ PaymentGatewayHelper__initFields() {
     (( 0 )); return
 }
 functions -M PaymentGatewayHelper__initFields 1 1
+PaymentGatewayHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PaymentGatewayHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M PaymentGatewayHelper__odrop 1 1
 PaymentGatewayHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_e=0
@@ -46,7 +52,7 @@ PaymentGatewayHelper__init_2() {
     fi
     (( PaymentGatewayHelper__initFields(this) ))
     while true; do
-        (( PaymentGatewayHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+        (( PaymentGatewayHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +108,7 @@ PaymentGatewayHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this))) ))
+        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jr_opop(jr_opush(PaymentGatewayHelper__uget_weblisketSession(this)) + jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -150,7 +156,7 @@ PaymentGatewayHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this))) ))
+        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jr_opop(jr_opush(PaymentGatewayHelper__uget_weblisketSession(this)) + jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -226,7 +232,7 @@ PaymentGatewayHelper__m_delete_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this))) ))
+        (( jm_setStoreName_1__hS__xString(l_paymentGatewayInterface, jr_opop(jr_opush(PaymentGatewayHelper__uget_weblisketSession(this)) + jm_getStoreName_0(PaymentGatewayHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -26,7 +26,7 @@ functions -M PartnerIdentifierFileUtil__sget_instance 0 0
 PartnerIdentifierFileUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PartnerIdentifierFileUtil__clinit() ))
-    (( PartnerIdentifierFileUtil__sv_instance = v ))
+    (( PartnerIdentifierFileUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PartnerIdentifierFileUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PartnerIdentifierFileUtil__clinit() {
     fi
     (( PartnerIdentifierFileUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PartnerIdentifierFileUtil__sv_instance = PartnerIdentifierFileUtil__new_0() ))
+    (( PartnerIdentifierFileUtil__sv_instance = jr_p0(PartnerIdentifierFileUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PartnerIdentifierFileUtil__clinit 0 0

@@ -83,7 +83,7 @@ InputAutomationServiceConsumer__new_3() {
 functions -M InputAutomationServiceConsumer__new_3 3 3
 InputAutomationServiceConsumer__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_size=0 l_osgiServiceInterface=0 l_index=0 jfirst_N68844=0
+    local -i l_vector=0 l_size=0 l_osgiServiceInterface=0 l_index=0 jfirst_N68844=0 jrl_N68844=0 lk_osgiServiceInterface=0
     (( jm_putF_3__hSOS__xString_Any_String(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -103,7 +103,9 @@ InputAutomationServiceConsumer__m_process_0() {
     (( l_osgiServiceInterface = 0 ))
     (( l_index = 0 ))
     (( jfirst_N68844 = 1 ))
+    (( jrl_N68844 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68844) ))
         if (( (!jfirst_N68844) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -111,7 +113,8 @@ InputAutomationServiceConsumer__m_process_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_osgiServiceInterface = jm_get_1__hI__xint(l_vector, l_index) ))
+        (( l_osgiServiceInterface = jr_lkeep(jm_get_1__hI__xint(l_vector, l_index), jrl_N68844, jrl_N68844, l_osgiServiceInterface, lk_osgiServiceInterface) ))
+        (( lk_osgiServiceInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,6 +127,7 @@ InputAutomationServiceConsumer__m_process_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68844) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

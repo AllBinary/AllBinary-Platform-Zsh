@@ -25,7 +25,7 @@ functions -M TouchButtonGenericActionResource__sget_instance 0 0
 TouchButtonGenericActionResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonGenericActionResource__clinit() ))
-    (( TouchButtonGenericActionResource__sv_instance = v ))
+    (( TouchButtonGenericActionResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonGenericActionResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonGenericActionResource__clinit() {
     fi
     (( TouchButtonGenericActionResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonGenericActionResource__sv_instance = TouchButtonGenericActionResource__new_0() ))
+    (( TouchButtonGenericActionResource__sv_instance = jr_p0(TouchButtonGenericActionResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonGenericActionResource__clinit 0 0

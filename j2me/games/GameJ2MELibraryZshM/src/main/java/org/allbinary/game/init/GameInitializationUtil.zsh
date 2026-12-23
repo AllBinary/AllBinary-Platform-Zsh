@@ -26,7 +26,7 @@ functions -M GameInitializationUtil__sget_instance 0 0
 GameInitializationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameInitializationUtil__clinit() ))
-    (( GameInitializationUtil__sv_instance = v ))
+    (( GameInitializationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameInitializationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GameInitializationUtil__clinit() {
     fi
     (( GameInitializationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameInitializationUtil__sv_instance = GameInitializationUtil__new_0() ))
+    (( GameInitializationUtil__sv_instance = jr_p0(GameInitializationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GameInitializationUtil__clinit 0 0

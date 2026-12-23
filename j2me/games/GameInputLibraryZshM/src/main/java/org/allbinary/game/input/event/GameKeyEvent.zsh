@@ -26,7 +26,7 @@ functions -M GameKeyEvent__sget_NONE 0 0
 GameKeyEvent__sset_NONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKeyEvent__clinit() ))
-    (( GameKeyEvent__sv_NONE = v ))
+    (( GameKeyEvent__sv_NONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKeyEvent__sset_NONE 1 1
@@ -36,7 +36,7 @@ GameKeyEvent__clinit() {
     fi
     (( GameKeyEvent__sinit = 1 ))
     (( AllBinaryEventObject__clinit() ))
-    (( GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), ((-1)), ((-1)), ((-1)), ((-1)), 0) ))
+    (( GameKeyEvent__sv_NONE = jr_p0(GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), ((-1)), ((-1)), ((-1)), ((-1)), 0)) ))
     (( 0 )); return
 }
 functions -M GameKeyEvent__clinit 0 0

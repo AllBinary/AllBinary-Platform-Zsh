@@ -25,7 +25,7 @@ functions -M NullHealthListener__sget_NULL_HEALTH_LISTENER 0 0
 NullHealthListener__sset_NULL_HEALTH_LISTENER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullHealthListener__clinit() ))
-    (( NullHealthListener__sv_NULL_HEALTH_LISTENER = v ))
+    (( NullHealthListener__sv_NULL_HEALTH_LISTENER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullHealthListener__sset_NULL_HEALTH_LISTENER 1 1
@@ -35,7 +35,7 @@ NullHealthListener__clinit() {
     fi
     (( NullHealthListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullHealthListener__sv_NULL_HEALTH_LISTENER = NullHealthListener__new_0() ))
+    (( NullHealthListener__sv_NULL_HEALTH_LISTENER = jr_p0(NullHealthListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NullHealthListener__clinit 0 0

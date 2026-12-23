@@ -26,7 +26,7 @@ functions -M ImageUnifierUtil__sget_instance 0 0
 ImageUnifierUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageUnifierUtil__clinit() ))
-    (( ImageUnifierUtil__sv_instance = v ))
+    (( ImageUnifierUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageUnifierUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageUnifierUtil__clinit() {
     fi
     (( ImageUnifierUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageUnifierUtil__sv_instance = ImageUnifierUtil__new_0() ))
+    (( ImageUnifierUtil__sv_instance = jr_p0(ImageUnifierUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageUnifierUtil__clinit 0 0
@@ -97,7 +97,7 @@ ImageUnifierUtil__m_getDefaultConfiguration_0() {
 functions -M ImageUnifierUtil__m_getDefaultConfiguration_0 1 1
 ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_imageUnifierProperties=${3/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_imageUnifierProperties=0 l_newBufferedImage=0 l_commonLabels=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N70060=0 l_x=0 l_y=0 l_totalColumnsMinusOne=0
+    local -i l_bufferedImageArray=0 l_imageUnifierProperties=0 l_newBufferedImage=0 l_commonLabels=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N70060=0 jrl_N70060=0 l_x=0 l_y=0 l_totalColumnsMinusOne=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_imageUnifierProperties = p_imageUnifierProperties ))
     (( l_newBufferedImage = jm_create_2__hII__xint_int(ImageUnifierUtil__uget_imageUtil(this), jm_getWidth_0(l_imageUnifierProperties), jm_getHeight_0(l_imageUnifierProperties)) ))
@@ -120,7 +120,9 @@ ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties() {
     (( l_rowIndex = 0 ))
     (( l_index = 0 ))
     (( jfirst_N70060 = 1 ))
+    (( jrl_N70060 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70060) ))
         if (( (!jfirst_N70060) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -153,6 +155,7 @@ ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties() {
             (( l_columnIndex = 0 ))
         fi
     done
+    (( jr_rpopTo(jrl_N70060) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

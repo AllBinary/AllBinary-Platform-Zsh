@@ -53,7 +53,7 @@ InterfaceUtil__new_0() {
 functions -M InterfaceUtil__new_0 0 0
 InterfaceUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_interfaces=0 l_index=0 jfirst_N66899=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_interfaces=0 l_index=0 jfirst_N66899=0 jrl_N66899=0
     (( InterfaceUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -79,7 +79,9 @@ InterfaceUtil__s_viewAll_2__pOS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66899 = 1 ))
+    (( jrl_N66899 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66899) ))
         if (( (!jfirst_N66899) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -100,6 +102,7 @@ InterfaceUtil__s_viewAll_2__pOS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66899) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,14 +112,16 @@ InterfaceUtil__s_viewAll_2__pOS() {
 functions -M InterfaceUtil__s_viewAll_2__pOS 2 2
 InterfaceUtil__s_getClass_2__pSA() {
     local -i p_interfaceName=${1/#$jMIN/$jMINX} p_interfaces=${2/#$jMIN/$jMINX}
-    local -i l_interfaceName=0 l_interfaces=0 l_index=0 jfirst_N67341=0
+    local -i l_interfaceName=0 l_interfaces=0 l_index=0 jfirst_N67341=0 jrl_N67341=0
     (( InterfaceUtil__clinit() ))
     (( l_interfaceName = p_interfaceName ))
     (( l_interfaces = p_interfaces ))
     if (( (jt(jb((jt(jb((jt(jb((l_interfaceName != 0))) && jt(jb((l_interfaces != 0)))))) && jt(jb((jr_alen(l_interfaces) > 0)))))) && (jexc == 0)) )); then
         (( l_index = 0 ))
         (( jfirst_N67341 = 1 ))
+        (( jrl_N67341 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67341) ))
             if (( (!jfirst_N67341) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -125,11 +130,12 @@ InterfaceUtil__s_getClass_2__pSA() {
                 break
             fi
             if (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0))) && (jexc == 0)) )); then
-                (( jr_aget(l_interfaces, l_index) )); return
+                (( jr_rret(jr_aget(l_interfaces, l_index), jrl_N67341) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67341) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -142,7 +148,7 @@ InterfaceUtil__s_getClass_2__pSA() {
 functions -M InterfaceUtil__s_getClass_2__pSA 2 2
 InterfaceUtil__s_isImplemented_2__pOO() {
     local -i p_clazz=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_clazz=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N67718=0
+    local -i l_clazz=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N67718=0 jrl_N67718=0
     (( InterfaceUtil__clinit() ))
     (( l_clazz = p_clazz ))
     (( l_anyType = p_anyType ))
@@ -152,7 +158,9 @@ InterfaceUtil__s_isImplemented_2__pOO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67718 = 1 ))
+    (( jrl_N67718 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67718) ))
         if (( (!jfirst_N67718) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -161,11 +169,12 @@ InterfaceUtil__s_isImplemented_2__pOO() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N67718) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67718) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,7 +184,7 @@ InterfaceUtil__s_isImplemented_2__pOO() {
 functions -M InterfaceUtil__s_isImplemented_2__pOO 2 2
 InterfaceUtil__s_isImplemented_2__pSO() {
     local -i p_className=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_className=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N68053=0
+    local -i l_className=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N68053=0 jrl_N68053=0
     (( InterfaceUtil__clinit() ))
     (( l_className = p_className ))
     (( l_anyType = p_anyType ))
@@ -185,7 +194,9 @@ InterfaceUtil__s_isImplemented_2__pSO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68053 = 1 ))
+    (( jrl_N68053 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68053) ))
         if (( (!jfirst_N68053) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -194,11 +205,12 @@ InterfaceUtil__s_isImplemented_2__pSO() {
             break
         fi
         if (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N68053) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68053) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +220,7 @@ InterfaceUtil__s_isImplemented_2__pSO() {
 functions -M InterfaceUtil__s_isImplemented_2__pSO 2 2
 InterfaceUtil__s_isImplementedView_2__pOO() {
     local -i p_clazz=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_clazz=0 l_anyType=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N68463=0
+    local -i l_clazz=0 l_anyType=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N68463=0 jrl_N68463=0
     (( InterfaceUtil__clinit() ))
     (( l_clazz = p_clazz ))
     (( l_anyType = p_anyType ))
@@ -226,7 +238,9 @@ InterfaceUtil__s_isImplementedView_2__pOO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68463 = 1 ))
+    (( jrl_N68463 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68463) ))
         if (( (!jfirst_N68463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -255,6 +269,7 @@ InterfaceUtil__s_isImplementedView_2__pOO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68463) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

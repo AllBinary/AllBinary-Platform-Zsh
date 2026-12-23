@@ -26,7 +26,7 @@ functions -M ReleaseTouchInputToGameKeyEventAction__sget_instance 0 0
 ReleaseTouchInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ReleaseTouchInputToGameKeyEventAction__clinit() ))
-    (( ReleaseTouchInputToGameKeyEventAction__sv_instance = v ))
+    (( ReleaseTouchInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ReleaseTouchInputToGameKeyEventAction__sset_instance 1 1
@@ -36,7 +36,7 @@ ReleaseTouchInputToGameKeyEventAction__clinit() {
     fi
     (( ReleaseTouchInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( ReleaseTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( ReleaseTouchInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M ReleaseTouchInputToGameKeyEventAction__clinit 0 0

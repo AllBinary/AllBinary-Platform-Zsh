@@ -26,7 +26,7 @@ functions -M InputOutputTypeData__sget_instance 0 0
 InputOutputTypeData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputOutputTypeData__clinit() ))
-    (( InputOutputTypeData__sv_instance = v ))
+    (( InputOutputTypeData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputOutputTypeData__sset_instance 1 1
@@ -36,7 +36,7 @@ InputOutputTypeData__clinit() {
     fi
     (( InputOutputTypeData__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputOutputTypeData__sv_instance = InputOutputTypeData__new_0() ))
+    (( InputOutputTypeData__sv_instance = jr_p0(InputOutputTypeData__new_0()) ))
     (( 0 )); return
 }
 functions -M InputOutputTypeData__clinit 0 0

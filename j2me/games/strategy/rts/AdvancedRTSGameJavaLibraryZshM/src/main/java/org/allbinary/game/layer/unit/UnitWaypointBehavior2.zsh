@@ -26,7 +26,7 @@ functions -M UnitWaypointBehavior2__sget_runningWaypointPathList 0 0
 UnitWaypointBehavior2__sset_runningWaypointPathList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitWaypointBehavior2__clinit() ))
-    (( UnitWaypointBehavior2__sv_runningWaypointPathList = v ))
+    (( UnitWaypointBehavior2__sv_runningWaypointPathList = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitWaypointBehavior2__sset_runningWaypointPathList 1 1
@@ -39,7 +39,7 @@ functions -M UnitWaypointBehavior2__sget_TARGET_DISTANCE 0 0
 UnitWaypointBehavior2__sset_TARGET_DISTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitWaypointBehavior2__clinit() ))
-    (( UnitWaypointBehavior2__sv_TARGET_DISTANCE = v ))
+    (( UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitWaypointBehavior2__sset_TARGET_DISTANCE 1 1
@@ -52,7 +52,7 @@ functions -M UnitWaypointBehavior2__sget_TARGET_LAYER 0 0
 UnitWaypointBehavior2__sset_TARGET_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitWaypointBehavior2__clinit() ))
-    (( UnitWaypointBehavior2__sv_TARGET_LAYER = v ))
+    (( UnitWaypointBehavior2__sv_TARGET_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitWaypointBehavior2__sset_TARGET_LAYER 1 1
@@ -62,9 +62,9 @@ UnitWaypointBehavior2__clinit() {
     fi
     (( UnitWaypointBehavior2__sinit = 1 ))
     (( UnitWaypointBehavior__clinit() ))
-    (( UnitWaypointBehavior2__sv_runningWaypointPathList = BasicArrayListD__new_0() ))
-    (( UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_str(jr_lit(jls_899973e2b4d941ed)) ))
-    (( UnitWaypointBehavior2__sv_TARGET_LAYER = jr_str(jr_lit(jls_771f6e773b37ebf9)) ))
+    (( UnitWaypointBehavior2__sv_runningWaypointPathList = jr_p0(BasicArrayListD__new_0()) ))
+    (( UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_p0(jr_str(jr_lit(jls_899973e2b4d941ed))) ))
+    (( UnitWaypointBehavior2__sv_TARGET_LAYER = jr_p0(jr_str(jr_lit(jls_771f6e773b37ebf9))) ))
     (( 0 )); return
 }
 functions -M UnitWaypointBehavior2__clinit 0 0
@@ -117,6 +117,12 @@ UnitWaypointBehavior2__initFields() {
     (( 0 )); return
 }
 functions -M UnitWaypointBehavior2__initFields 1 1
+UnitWaypointBehavior2__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( UnitWaypointBehavior2__oset_progressTimeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M UnitWaypointBehavior2__odrop 1 1
 UnitWaypointBehavior2__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_fakeWaypoint=${3/#$jMIN/$jMINX}
     local -i l_ownerAdvancedRTSGameLayer=0 l_fakeWaypoint=0 l_features=0
@@ -127,7 +133,7 @@ UnitWaypointBehavior2__init_2() {
         (( 0 )); return
     fi
     (( UnitWaypointBehavior2__initFields(this) ))
-    (( UnitWaypointBehavior2__uset_progressTimeDelayHelper(this, TimeDelayHelper__new_1(5000)) ))
+    (( UnitWaypointBehavior2__oset_progressTimeDelayHelper(this, TimeDelayHelper__new_1(5000)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -331,7 +337,7 @@ UnitWaypointBehavior2__m_teleportIfNoProgress_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     if (( (jt(jb((jt(jm_isTrackingWaypoint_0(this)) || jt(jm_isDestroyed_0(jm_getParentLayer_0(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this))))))) && (jexc == 0)) )); then
-        if (( (jt(jb((jt(jm_isTimeTNT_0(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this))) && jt(jb((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition(this) != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jr_opop(jr_opush(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this)) + jm_isTimeTNT_0(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this)))) && jt(jb((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition(this) != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))))) && (jexc == 0)) )); then
             (( jm_teleportTo_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -681,18 +687,20 @@ UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition() {
 functions -M UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition 2 2
 UnitWaypointBehavior2__m_processTargetList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N89896=0 l_layerInterface=0
+    local -i l_index=0 jfirst_N89899=0 jrl_N89899=0 l_layerInterface=0
     (( UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(jm_getPossibleTargetList_0(this)) - 1)) ))
-    (( jfirst_N89896 = 1 ))
+    (( jfirst_N89899 = 1 ))
+    (( jrl_N89899 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N89896) )); then
+        (( jr_rnext(jrl_N89899) ))
+        if (( (!jfirst_N89899) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N89896 = 0 ))
+        (( jfirst_N89899 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -714,6 +722,7 @@ UnitWaypointBehavior2__m_processTargetList_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N89899) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -848,7 +857,7 @@ UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getCurrentPathGeographicMapCellPosition_0(this) != UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition(this)))) && (jexc == 0)) )); then
-        (( jm_setStartTimeTNT_0(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this)) ))
+        (( jr_opop(jr_opush(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this)) + jm_setStartTimeTNT_0(UnitWaypointBehavior2__uget_progressTimeDelayHelper(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -989,7 +998,7 @@ UnitWaypointBehavior2__m_clearTarget_0() {
 functions -M UnitWaypointBehavior2__m_clearTarget_0 1 1
 UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N94082=0 l_layerInterface=0
+    local -i l_list=0 l_index=0 jfirst_N94086=0 jrl_N94086=0 l_layerInterface=0
     (( l_list = UnitWaypointBehavior2__uget_targetList(this) ))
     if (( (jt(jb((jm_size_0(l_list) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
@@ -997,12 +1006,14 @@ UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N94082 = 1 ))
+    (( jfirst_N94086 = 1 ))
+    (( jrl_N94086 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N94082) )); then
+        (( jr_rnext(jrl_N94086) ))
+        if (( (!jfirst_N94086) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N94082 = 0 ))
+        (( jfirst_N94086 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -1011,11 +1022,12 @@ UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0() {
             break
         fi
         if (( (jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_layerInterface)) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N94086) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N94086) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1198,7 +1210,7 @@ BuildingSteeringVisitor__new_1() {
 functions -M BuildingSteeringVisitor__new_1 1 1
 BuildingSteeringVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_logUtil=0 l_allbinaryLayer=0 l_cellPosition=0 l_clear=0 jret_N96060=0 jret_N96095=0 jret_N96130=0 l_e=0 l_commonStrings=0
+    local -i l_anyType=0 l_logUtil=0 l_allbinaryLayer=0 l_cellPosition=0 l_clear=0 jret_N96064=0 jret_N96099=0 jret_N96134=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -1227,25 +1239,25 @@ BuildingSteeringVisitor__m_visit_1__pO__xAny() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jret_N96060 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+                (( jret_N96064 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jret_N96060 )); return
+                (( jret_N96064 )); return
             fi
-            (( jret_N96095 = jgetf_FALSE(BooleanFactory__s_getInstance_0()) ))
+            (( jret_N96099 = jgetf_FALSE(BooleanFactory__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N96095 )); return
+            (( jret_N96099 )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N96130 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+        (( jret_N96134 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N96130 )); return
+        (( jret_N96134 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

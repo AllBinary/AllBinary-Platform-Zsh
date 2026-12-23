@@ -51,6 +51,12 @@ AllBinaryVisualDebugVibration__initFields() {
     (( 0 )); return
 }
 functions -M AllBinaryVisualDebugVibration__initFields 1 1
+AllBinaryVisualDebugVibration__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AllBinaryVisualDebugVibration__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M AllBinaryVisualDebugVibration__odrop 1 1
 AllBinaryVisualDebugVibration__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryVibrationME__init_0(this) ))
@@ -107,7 +113,7 @@ AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( (jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) + jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)))) && (jexc == 0)) )); then
         (( jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

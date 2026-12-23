@@ -252,7 +252,7 @@ BasicWorkFlow__m_toHashMap_0() {
 functions -M BasicWorkFlow__m_toHashMap_0 1 1
 BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N76457=0 l_name=0 l_value=0 l_e=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N76457=0 jrl_N76457=0 l_name=0 l_value=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_hashMap = jm_toHashMap_0(this) ))
@@ -277,7 +277,9 @@ BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N76457 = 1 ))
+        (( jrl_N76457 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76457) ))
             if (( (!jfirst_N76457) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -298,6 +300,7 @@ BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76457) ))
         if (( (jexc != 0) )); then
             break
         fi

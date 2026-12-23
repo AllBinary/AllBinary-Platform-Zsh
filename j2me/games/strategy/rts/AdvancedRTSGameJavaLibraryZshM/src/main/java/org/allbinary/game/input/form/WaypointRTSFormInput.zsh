@@ -286,7 +286,7 @@ WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroya
 functions -M WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6 6
 WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${2/#$jMIN/$jMINX} p_layerManager=${3/#$jMIN/$jMINX} p_layerInterface=${4/#$jMIN/$jMINX} p_itemIndex=${5/#$jMIN/$jMINX}
-    local -i l_rtsPlayerLayerInterface=0 l_layerManager=0 l_layerInterface=0 l_itemIndex=0 l_geographicMapCellPositionArea=0 l_list=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellType=0 l_index=0 jfirst_N94388=0 l_cost=0 l_capital=0 l_stringBuffer=0 l_geographicMapCellPosition=0 l_waypointLayer=0 l_rtsPlayerGameInput=0 l_advancedRTSPlayerLayerInterface=0 l_waypointAvancedRTSGameLayer=0
+    local -i l_rtsPlayerLayerInterface=0 l_layerManager=0 l_layerInterface=0 l_itemIndex=0 l_geographicMapCellPositionArea=0 l_list=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellType=0 l_index=0 jfirst_N94388=0 jrl_N94388=0 lk_geographicMapCellType=0 l_cost=0 l_capital=0 l_stringBuffer=0 l_geographicMapCellPosition=0 l_waypointLayer=0 l_rtsPlayerGameInput=0 l_advancedRTSPlayerLayerInterface=0 l_waypointAvancedRTSGameLayer=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_layerManager = p_layerManager ))
     (( l_layerInterface = p_layerInterface ))
@@ -339,12 +339,15 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     (( l_geographicMapCellType = 0 ))
     (( l_index = jm_size_0(l_list) ))
     (( jfirst_N94388 = 1 ))
+    (( jrl_N94388 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N94388) ))
         (( jfirst_N94388 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI__xint(l_list, l_index)) ))
+        (( l_geographicMapCellType = jr_lkeep(jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI__xint(l_list, l_index)), jrl_N94388, jrl_N94388, l_geographicMapCellType, lk_geographicMapCellType) ))
+        (( lk_geographicMapCellType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -361,11 +364,12 @@ WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( jr_rret(0, jrl_N94388) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N94388) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

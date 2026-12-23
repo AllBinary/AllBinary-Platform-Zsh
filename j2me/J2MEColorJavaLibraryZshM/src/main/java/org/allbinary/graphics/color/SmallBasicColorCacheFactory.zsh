@@ -26,7 +26,7 @@ functions -M SmallBasicColorCacheFactory__sget_instance 0 0
 SmallBasicColorCacheFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SmallBasicColorCacheFactory__clinit() ))
-    (( SmallBasicColorCacheFactory__sv_instance = v ))
+    (( SmallBasicColorCacheFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SmallBasicColorCacheFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SmallBasicColorCacheFactory__clinit() {
     fi
     (( SmallBasicColorCacheFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SmallBasicColorCacheFactory__sv_instance = SmallBasicColorCacheFactory__new_0() ))
+    (( SmallBasicColorCacheFactory__sv_instance = jr_p0(SmallBasicColorCacheFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SmallBasicColorCacheFactory__clinit 0 0
@@ -61,6 +61,13 @@ SmallBasicColorCacheFactory__initFields() {
     (( 0 )); return
 }
 functions -M SmallBasicColorCacheFactory__initFields 1 1
+SmallBasicColorCacheFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SmallBasicColorCacheFactory__oset_INDEX_TO_COLOR(this, 0) ))
+    (( SmallBasicColorCacheFactory__oset_BASIC_COLOR_ARRAY(this, 0) ))
+    (( 0 )); return
+}
+functions -M SmallBasicColorCacheFactory__odrop 1 1
 SmallBasicColorCacheFactory__s_getInstance_0() {
     (( SmallBasicColorCacheFactory__clinit() ))
     (( SmallBasicColorCacheFactory__sget_instance() )); return
@@ -106,25 +113,28 @@ SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor() {
 functions -M SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor 2 2
 SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAsInt=${2/#$jMIN/$jMINX}
-    local -i l_colorAsInt=0 l_basicColor=0 l_index=0 jfirst_N66921=0 l_ALPHA_MASK=0
+    local -i l_colorAsInt=0 l_basicColor=0 l_index=0 jfirst_N66922=0 jrl_N66922=0 l_ALPHA_MASK=0
     (( l_colorAsInt = p_colorAsInt ))
     (( l_basicColor = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N66921 = 1 ))
+    (( jfirst_N66922 = 1 ))
+    (( jrl_N66922 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N66921) )); then
+        (( jr_rnext(jrl_N66922) ))
+        if (( (!jfirst_N66922) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66921 = 0 ))
+        (( jfirst_N66922 = 0 ))
         if (( (!jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this))))) )); then
             break
         fi
         if (( (jt(jb((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt))) && (jexc == 0)) )); then
-            (( jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index) )); return
+            (( jr_rret(jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index), jrl_N66922) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66922) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

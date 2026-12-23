@@ -25,7 +25,7 @@ functions -M XmlOptionItemData__sget_XML_FILE_STATUS 0 0
 XmlOptionItemData__sset_XML_FILE_STATUS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( XmlOptionItemData__clinit() ))
-    (( XmlOptionItemData__sv_XML_FILE_STATUS = v ))
+    (( XmlOptionItemData__sv_XML_FILE_STATUS = jr_p0(v) ))
     (( v )); return
 }
 functions -M XmlOptionItemData__sset_XML_FILE_STATUS 1 1
@@ -38,7 +38,7 @@ functions -M XmlOptionItemData__sget_OPTION_XML_FILE 0 0
 XmlOptionItemData__sset_OPTION_XML_FILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( XmlOptionItemData__clinit() ))
-    (( XmlOptionItemData__sv_OPTION_XML_FILE = v ))
+    (( XmlOptionItemData__sv_OPTION_XML_FILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M XmlOptionItemData__sset_OPTION_XML_FILE 1 1
@@ -48,8 +48,8 @@ XmlOptionItemData__clinit() {
     fi
     (( XmlOptionItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( XmlOptionItemData__sv_XML_FILE_STATUS = jr_str(jr_lit(jls_3b602b25debf844c)) ))
-    (( XmlOptionItemData__sv_OPTION_XML_FILE = jr_str(jr_lit(jls_8d99c4d12a69bed9)) ))
+    (( XmlOptionItemData__sv_XML_FILE_STATUS = jr_p0(jr_str(jr_lit(jls_3b602b25debf844c))) ))
+    (( XmlOptionItemData__sv_OPTION_XML_FILE = jr_p0(jr_str(jr_lit(jls_8d99c4d12a69bed9))) ))
     (( 0 )); return
 }
 functions -M XmlOptionItemData__clinit 0 0

@@ -25,7 +25,7 @@ functions -M PathFindingInfoFactory__sget_instance 0 0
 PathFindingInfoFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingInfoFactory__clinit() ))
-    (( PathFindingInfoFactory__sv_instance = v ))
+    (( PathFindingInfoFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingInfoFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ PathFindingInfoFactory__clinit() {
     fi
     (( PathFindingInfoFactory__sinit = 1 ))
     (( BasePathFindingInfoFactory__clinit() ))
-    (( PathFindingInfoFactory__sv_instance = PathFindingInfoFactory__new_0() ))
+    (( PathFindingInfoFactory__sv_instance = jr_p0(PathFindingInfoFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PathFindingInfoFactory__clinit 0 0

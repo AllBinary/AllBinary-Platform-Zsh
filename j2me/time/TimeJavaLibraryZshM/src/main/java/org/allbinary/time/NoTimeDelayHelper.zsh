@@ -25,7 +25,7 @@ functions -M NoTimeDelayHelper__sget_SINGLETON 0 0
 NoTimeDelayHelper__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoTimeDelayHelper__clinit() ))
-    (( NoTimeDelayHelper__sv_SINGLETON = v ))
+    (( NoTimeDelayHelper__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoTimeDelayHelper__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoTimeDelayHelper__clinit() {
     fi
     (( NoTimeDelayHelper__sinit = 1 ))
     (( TimeDelayHelper__clinit() ))
-    (( NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0() ))
+    (( NoTimeDelayHelper__sv_SINGLETON = jr_p0(NoTimeDelayHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M NoTimeDelayHelper__clinit 0 0

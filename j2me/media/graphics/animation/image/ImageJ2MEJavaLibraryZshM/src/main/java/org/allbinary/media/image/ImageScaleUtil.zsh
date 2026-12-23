@@ -25,7 +25,7 @@ functions -M ImageScaleUtil__sget_instance 0 0
 ImageScaleUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageScaleUtil__clinit() ))
-    (( ImageScaleUtil__sv_instance = v ))
+    (( ImageScaleUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageScaleUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ImageScaleUtil__clinit() {
     fi
     (( ImageScaleUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageScaleUtil__sv_instance = ImageScaleUtil__new_0() ))
+    (( ImageScaleUtil__sv_instance = jr_p0(ImageScaleUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageScaleUtil__clinit 0 0

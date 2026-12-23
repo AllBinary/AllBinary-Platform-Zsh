@@ -35,6 +35,12 @@ PaymentHelper__initFields() {
     (( 0 )); return
 }
 functions -M PaymentHelper__initFields 1 1
+PaymentHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PaymentHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M PaymentHelper__odrop 1 1
 PaymentHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -49,7 +55,7 @@ PaymentHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( PaymentHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,11 +104,11 @@ PaymentHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), l_paymentInterface) ))
+        (( jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))), l_paymentInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(Integer__s_parseInt_1(jm_getLastId_1__hS__xString(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))))) ))
+        (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(jm_getLastId_1__hS__xString(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,7 +152,7 @@ PaymentHelper__m_select_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(Integer__s_parseInt_1(PaymentHelper__uget_value(this)))) ))
+        (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(PaymentHelper__uget_value(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -190,16 +196,16 @@ PaymentHelper__m_delete_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(Integer__s_parseInt_1(PaymentHelper__uget_value(this)))) ))
+        (( jm_remove_2__hSO__xString_Integer(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(PaymentHelper__uget_value(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_paymentInterface = jm_getDefault_1__hS__xString(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))) ))
+        (( l_paymentInterface = jm_getDefault_1__hS__xString(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_paymentInterface == 0))) )); then
-            (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(Integer__s_parseInt_1(jm_getLastId_1__hS__xString(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))))) ))
+            (( jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(jm_getLastId_1__hS__xString(l_paymentEntity, jr_opop(jr_opush(PaymentHelper__uget_weblisketSession(this)) + jm_getUserName_0(PaymentHelper__uget_weblisketSession(this))))))) ))
             if (( (jexc != 0) )); then
                 break
             fi

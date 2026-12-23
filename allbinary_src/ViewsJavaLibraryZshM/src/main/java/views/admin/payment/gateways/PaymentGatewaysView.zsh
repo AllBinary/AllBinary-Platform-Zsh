@@ -63,7 +63,7 @@ PaymentGatewaysView__new_2() {
 functions -M PaymentGatewaysView__new_2 2 2
 PaymentGatewaysView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_storeName=0 l_paymentGatewaysNode=0 l_size=0 l_index=0 jfirst_N72484=0 l_paymentType=0 l_hashMap=0 l_paymentGatewayNode=0 l_e=0
+    local -i l_document=0 l_storeName=0 l_paymentGatewaysNode=0 l_size=0 l_index=0 jfirst_N72484=0 jrl_N72484=0 l_paymentType=0 l_hashMap=0 l_paymentGatewayNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this)) ))
@@ -80,7 +80,9 @@ PaymentGatewaysView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72484 = 1 ))
+        (( jrl_N72484 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72484) ))
             if (( (!jfirst_N72484) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -109,6 +111,7 @@ PaymentGatewaysView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72484) ))
         if (( (jexc != 0) )); then
             break
         fi

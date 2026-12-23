@@ -26,7 +26,7 @@ functions -M NoMovementFactory__sget_instance 0 0
 NoMovementFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoMovementFactory__clinit() ))
-    (( NoMovementFactory__sv_instance = v ))
+    (( NoMovementFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoMovementFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ NoMovementFactory__clinit() {
     fi
     (( NoMovementFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NoMovementFactory__sv_instance = NoMovementFactory__new_0() ))
+    (( NoMovementFactory__sv_instance = jr_p0(NoMovementFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NoMovementFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M UnitTechnologySingletonFactory__sget_instance 0 0
 UnitTechnologySingletonFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitTechnologySingletonFactory__clinit() ))
-    (( UnitTechnologySingletonFactory__sv_instance = v ))
+    (( UnitTechnologySingletonFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitTechnologySingletonFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ UnitTechnologySingletonFactory__clinit() {
     fi
     (( UnitTechnologySingletonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( UnitTechnologySingletonFactory__sv_instance = UnitTechnologySingletonFactory__new_0() ))
+    (( UnitTechnologySingletonFactory__sv_instance = jr_p0(UnitTechnologySingletonFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M UnitTechnologySingletonFactory__clinit 0 0

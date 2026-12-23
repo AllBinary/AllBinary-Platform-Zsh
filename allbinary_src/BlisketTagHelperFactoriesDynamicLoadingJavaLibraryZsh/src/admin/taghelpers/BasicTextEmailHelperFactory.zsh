@@ -25,7 +25,7 @@ functions -M BasicTextEmailHelperFactory__sget_CLASSNAME 0 0
 BasicTextEmailHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTextEmailHelperFactory__clinit() ))
-    (( BasicTextEmailHelperFactory__sv_CLASSNAME = v ))
+    (( BasicTextEmailHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTextEmailHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BasicTextEmailHelperFactory__sget_FACTORYNAME 0 0
 BasicTextEmailHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTextEmailHelperFactory__clinit() ))
-    (( BasicTextEmailHelperFactory__sv_FACTORYNAME = v ))
+    (( BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTextEmailHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BasicTextEmailHelperFactory__clinit() {
     fi
     (( BasicTextEmailHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicTextEmailHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_5dcef0b8bf1836ad)) ))
-    (( BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_952666e3db08f7b5)) ))
+    (( BasicTextEmailHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_5dcef0b8bf1836ad))) ))
+    (( BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_952666e3db08f7b5))) ))
     (( 0 )); return
 }
 functions -M BasicTextEmailHelperFactory__clinit 0 0

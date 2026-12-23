@@ -26,7 +26,7 @@ functions -M UniqueIdGenerator__sget_EXT 0 0
 UniqueIdGenerator__sset_EXT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UniqueIdGenerator__clinit() ))
-    (( UniqueIdGenerator__sv_EXT = v ))
+    (( UniqueIdGenerator__sv_EXT = jr_p0(v) ))
     (( v )); return
 }
 functions -M UniqueIdGenerator__sset_EXT 1 1
@@ -36,7 +36,7 @@ UniqueIdGenerator__clinit() {
     fi
     (( UniqueIdGenerator__sinit = 1 ))
     (( Object__clinit() ))
-    (( UniqueIdGenerator__sv_EXT = jr_str(jr_lit(jls_e26bbe9e29e314c0)) ))
+    (( UniqueIdGenerator__sv_EXT = jr_p0(jr_str(jr_lit(jls_e26bbe9e29e314c0))) ))
     (( 0 )); return
 }
 functions -M UniqueIdGenerator__clinit 0 0

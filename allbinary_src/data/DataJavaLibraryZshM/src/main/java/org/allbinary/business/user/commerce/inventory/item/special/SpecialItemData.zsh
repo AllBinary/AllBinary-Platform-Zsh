@@ -25,7 +25,7 @@ functions -M SpecialItemData__sget_START_TIME 0 0
 SpecialItemData__sset_START_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpecialItemData__clinit() ))
-    (( SpecialItemData__sv_START_TIME = v ))
+    (( SpecialItemData__sv_START_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpecialItemData__sset_START_TIME 1 1
@@ -38,7 +38,7 @@ functions -M SpecialItemData__sget_END_TIME 0 0
 SpecialItemData__sset_END_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpecialItemData__clinit() ))
-    (( SpecialItemData__sv_END_TIME = v ))
+    (( SpecialItemData__sv_END_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpecialItemData__sset_END_TIME 1 1
@@ -48,8 +48,8 @@ SpecialItemData__clinit() {
     fi
     (( SpecialItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( SpecialItemData__sv_START_TIME = jr_str(jr_lit(jls_b69faaaf95bcb612)) ))
-    (( SpecialItemData__sv_END_TIME = jr_str(jr_lit(jls_1bffc4fa35c493df)) ))
+    (( SpecialItemData__sv_START_TIME = jr_p0(jr_str(jr_lit(jls_b69faaaf95bcb612))) ))
+    (( SpecialItemData__sv_END_TIME = jr_p0(jr_str(jr_lit(jls_1bffc4fa35c493df))) ))
     (( 0 )); return
 }
 functions -M SpecialItemData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION 0 0
 BaseGameInitialization__sset_NULL_BASE_GAME_INITIALIZATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BaseGameInitialization__clinit() ))
-    (( BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = v ))
+    (( BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M BaseGameInitialization__sset_NULL_BASE_GAME_INITIALIZATION 1 1
@@ -36,7 +36,7 @@ BaseGameInitialization__clinit() {
     fi
     (( BaseGameInitialization__sinit = 1 ))
     (( Object__clinit() ))
-    (( BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = BaseGameInitialization__new_2(jr_newArray(0), 0) ))
+    (( BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jr_p0(BaseGameInitialization__new_2(jr_newArray(0), 0)) ))
     (( 0 )); return
 }
 functions -M BaseGameInitialization__clinit 0 0

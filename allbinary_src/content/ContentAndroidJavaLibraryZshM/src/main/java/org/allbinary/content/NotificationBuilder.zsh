@@ -25,7 +25,7 @@ functions -M NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER 0 0
 NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NotificationBuilder__clinit() ))
-    (( NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = v ))
+    (( NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER 1 1
@@ -35,7 +35,7 @@ NotificationBuilder__clinit() {
     fi
     (( NotificationBuilder__sinit = 1 ))
     (( Object__clinit() ))
-    (( NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = NotificationBuilder__new_0() ))
+    (( NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = jr_p0(NotificationBuilder__new_0()) ))
     (( 0 )); return
 }
 functions -M NotificationBuilder__clinit 0 0

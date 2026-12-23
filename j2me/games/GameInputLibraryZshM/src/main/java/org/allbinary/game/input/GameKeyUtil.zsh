@@ -25,7 +25,7 @@ functions -M GameKeyUtil__sget_instance 0 0
 GameKeyUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKeyUtil__clinit() ))
-    (( GameKeyUtil__sv_instance = v ))
+    (( GameKeyUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKeyUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ GameKeyUtil__clinit() {
     fi
     (( GameKeyUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameKeyUtil__sv_instance = GameKeyUtil__new_0() ))
+    (( GameKeyUtil__sv_instance = jr_p0(GameKeyUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M GameKeyUtil__clinit 0 0

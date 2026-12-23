@@ -35,6 +35,12 @@ MetasValidation__initFields() {
     (( 0 )); return
 }
 functions -M MetasValidation__initFields 1 1
+MetasValidation__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MetasValidation__oset_metaValidationVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M MetasValidation__odrop 1 1
 MetasValidation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
     local -i l_storeName=0 l_contentValue=0 l_keywordsMetaValidation=0 l_abstractMetaValidation=0 l_descriptionMetaValidation=0
@@ -48,7 +54,7 @@ MetasValidation__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MetasValidation__uset_metaValidationVector(this, BasicArrayListD__new_0()) ))
+    (( MetasValidation__oset_metaValidationVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,15 +74,15 @@ MetasValidation__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation) ))
+    (( jr_opop(jr_opush(MetasValidation__uget_metaValidationVector(this)) + jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation) ))
+    (( jr_opop(jr_opush(MetasValidation__uget_metaValidationVector(this)) + jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation) ))
+    (( jr_opop(jr_opush(MetasValidation__uget_metaValidationVector(this)) + jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,17 +158,17 @@ MetasValidation__m_isValid_0() {
 functions -M MetasValidation__m_isValid_0 1 1
 MetasValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N74249=0 l_e=0
+    local -i l_stringBuffer=0 jret_N74254=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74249 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N74254 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74249 )); return
+        (( jret_N74254 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -200,13 +206,13 @@ MetasValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M MetasValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 MetasValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_metaArray=0 l_size=0 l_i=0 jfirst_N74833=0 l_metaValidation=0
+    local -i l_document=0 l_node=0 l_metaArray=0 l_size=0 l_i=0 jfirst_N74840=0 jrl_N74840=0 l_metaValidation=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_metaArray = jm_toArrayType_1__hA__xObjectA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this)))) ))
+    (( l_metaArray = jr_opop(jr_opush(MetasValidation__uget_metaValidationVector(this)) + jm_toArrayType_1__hA__xObjectA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jr_opop(jr_opush(MetasValidation__uget_metaValidationVector(this)) + jm_size_0(MetasValidation__uget_metaValidationVector(this)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -215,12 +221,14 @@ MetasValidation__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N74833 = 1 ))
+    (( jfirst_N74840 = 1 ))
+    (( jrl_N74840 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74833) )); then
+        (( jr_rnext(jrl_N74840) ))
+        if (( (!jfirst_N74840) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N74833 = 0 ))
+        (( jfirst_N74840 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -233,6 +241,7 @@ MetasValidation__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74840) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

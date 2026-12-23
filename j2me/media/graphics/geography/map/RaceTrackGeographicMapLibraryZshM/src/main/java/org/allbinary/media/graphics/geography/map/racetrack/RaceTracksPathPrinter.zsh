@@ -52,7 +52,7 @@ RaceTracksPathPrinter__new_0() {
 functions -M RaceTracksPathPrinter__new_0 0 0
 RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N67059=0 l_anyType=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N67059=0 jrl_N67059=0 l_anyType=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
@@ -60,7 +60,9 @@ RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67059 = 1 ))
+    (( jrl_N67059 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67059) ))
         if (( (!jfirst_N67059) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -77,6 +79,7 @@ RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67059) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +88,7 @@ RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList() {
 functions -M RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList 2 2
 RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N67447=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N67447=0 jrl_N67447=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
@@ -93,7 +96,9 @@ RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67447 = 1 ))
+    (( jrl_N67447 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67447) ))
         if (( (!jfirst_N67447) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -110,6 +115,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67447) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

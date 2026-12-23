@@ -11,7 +11,7 @@ functions -M ABStringComponent__sget_NULL_STRING_COMPONENT 0 0
 ABStringComponent__sset_NULL_STRING_COMPONENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ABStringComponent__clinit() ))
-    (( ABStringComponent__sv_NULL_STRING_COMPONENT = v ))
+    (( ABStringComponent__sv_NULL_STRING_COMPONENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M ABStringComponent__sset_NULL_STRING_COMPONENT 1 1
@@ -21,7 +21,7 @@ ABStringComponent__clinit() {
     fi
     (( ABStringComponent__sinit = 1 ))
     (( Object__clinit() ))
-    (( ABStringComponent__sv_NULL_STRING_COMPONENT = ABStringComponent__new_2(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())) ))
+    (( ABStringComponent__sv_NULL_STRING_COMPONENT = jr_p0(ABStringComponent__new_2(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M ABStringComponent__clinit 0 0

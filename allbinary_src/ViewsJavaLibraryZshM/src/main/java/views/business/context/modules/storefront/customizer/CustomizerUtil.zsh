@@ -26,7 +26,7 @@ functions -M CustomizerUtil__sget_instance 0 0
 CustomizerUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CustomizerUtil__clinit() ))
-    (( CustomizerUtil__sv_instance = v ))
+    (( CustomizerUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CustomizerUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ CustomizerUtil__clinit() {
     fi
     (( CustomizerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( CustomizerUtil__sv_instance = CustomizerUtil__new_0() ))
+    (( CustomizerUtil__sv_instance = jr_p0(CustomizerUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M CustomizerUtil__clinit 0 0
@@ -178,7 +178,7 @@ CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransf
 functions -M CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface 2 2
 CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX} p_domNodeInterface=${3/#$jMIN/$jMINX}
-    local -i l_transformInfoInterface=0 l_domNodeInterface=0 l_transformInfoEntityInterface=0 l_allViewsToBeModified=0 l_document=0 l_documentString=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N77030=0 l_transformInfo=0 l_viewNameOfViewToBeModified=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
+    local -i l_transformInfoInterface=0 l_domNodeInterface=0 l_transformInfoEntityInterface=0 l_allViewsToBeModified=0 l_document=0 l_documentString=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N77030=0 jrl_N77030=0 l_transformInfo=0 l_viewNameOfViewToBeModified=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_domNodeInterface = p_domNodeInterface ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -247,7 +247,9 @@ CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77030 = 1 ))
+    (( jrl_N77030 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77030) ))
         if (( (!jfirst_N77030) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -368,6 +370,7 @@ CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N77030) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -404,7 +407,7 @@ CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String() {
 functions -M CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String 3 3
 CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
-    local -i l_transformInfoInterface=0 l_transformInfoObjectConfigInterface=0 l_allViewsToBeModified=0 l_transformInfoEntityInterface=0 l_size=0 l_index=0 jfirst_N79483=0 l_nextTransformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
+    local -i l_transformInfoInterface=0 l_transformInfoObjectConfigInterface=0 l_allViewsToBeModified=0 l_transformInfoEntityInterface=0 l_size=0 l_index=0 jfirst_N79483=0 jrl_N79483=0 l_nextTransformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_00cb29b78dfeecfd))) ))
@@ -432,7 +435,9 @@ CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoIn
     fi
     (( l_index = 0 ))
     (( jfirst_N79483 = 1 ))
+    (( jrl_N79483 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79483) ))
         if (( (!jfirst_N79483) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -453,8 +458,9 @@ CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoIn
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getDataDocument_0(l_specifiedTransformInfoInterface) )); return
+        (( jr_rret(jm_getDataDocument_0(l_specifiedTransformInfoInterface), jrl_N79483) )); return
     done
+    (( jr_rpopTo(jrl_N79483) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

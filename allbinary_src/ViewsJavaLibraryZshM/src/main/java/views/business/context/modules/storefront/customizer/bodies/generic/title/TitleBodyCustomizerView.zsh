@@ -26,7 +26,7 @@ functions -M TitleBodyCustomizerView__sget_NAME 0 0
 TitleBodyCustomizerView__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TitleBodyCustomizerView__clinit() ))
-    (( TitleBodyCustomizerView__sv_NAME = v ))
+    (( TitleBodyCustomizerView__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TitleBodyCustomizerView__sset_NAME 1 1
@@ -36,7 +36,7 @@ TitleBodyCustomizerView__clinit() {
     fi
     (( TitleBodyCustomizerView__sinit = 1 ))
     (( HttpStoreComponentView__clinit() ))
-    (( TitleBodyCustomizerView__sv_NAME = jr_str(jr_lit(jls_94b29531397ac579)) ))
+    (( TitleBodyCustomizerView__sv_NAME = jr_p0(jr_str(jr_lit(jls_94b29531397ac579))) ))
     (( 0 )); return
 }
 functions -M TitleBodyCustomizerView__clinit 0 0

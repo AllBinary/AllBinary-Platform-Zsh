@@ -11,7 +11,7 @@ functions -M OpenGLGLU__sget_instance 0 0
 OpenGLGLU__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLGLU__clinit() ))
-    (( OpenGLGLU__sv_instance = v ))
+    (( OpenGLGLU__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLGLU__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLGLU__clinit() {
     fi
     (( OpenGLGLU__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLGLU__sv_instance = OpenGLGLU__new_0() ))
+    (( OpenGLGLU__sv_instance = jr_p0(OpenGLGLU__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLGLU__clinit 0 0

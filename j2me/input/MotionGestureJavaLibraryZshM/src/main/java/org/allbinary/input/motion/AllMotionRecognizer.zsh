@@ -39,7 +39,7 @@ functions -M AllMotionRecognizer__sget_pointCircularPool 0 0
 AllMotionRecognizer__sset_pointCircularPool() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllMotionRecognizer__clinit() ))
-    (( AllMotionRecognizer__sv_pointCircularPool = v ))
+    (( AllMotionRecognizer__sv_pointCircularPool = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllMotionRecognizer__sset_pointCircularPool 1 1
@@ -50,7 +50,7 @@ AllMotionRecognizer__clinit() {
     (( AllMotionRecognizer__sinit = 1 ))
     (( MotionRecognizer__clinit() ))
     (( AllMotionRecognizer__sv_index = 0 ))
-    (( AllMotionRecognizer__sv_pointCircularPool = GPointCircularPool__new_1(40) ))
+    (( AllMotionRecognizer__sv_pointCircularPool = jr_p0(GPointCircularPool__new_1(40)) ))
     (( 0 )); return
 }
 functions -M AllMotionRecognizer__clinit 0 0

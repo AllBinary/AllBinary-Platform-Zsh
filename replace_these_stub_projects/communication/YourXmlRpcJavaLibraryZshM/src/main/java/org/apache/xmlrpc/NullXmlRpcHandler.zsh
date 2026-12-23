@@ -25,7 +25,7 @@ functions -M NullXmlRpcHandler__sget_NULL_XML_RPC_HANDLER 0 0
 NullXmlRpcHandler__sset_NULL_XML_RPC_HANDLER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullXmlRpcHandler__clinit() ))
-    (( NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = v ))
+    (( NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullXmlRpcHandler__sset_NULL_XML_RPC_HANDLER 1 1
@@ -35,7 +35,7 @@ NullXmlRpcHandler__clinit() {
     fi
     (( NullXmlRpcHandler__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = NullXmlRpcHandler__new_0() ))
+    (( NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = jr_p0(NullXmlRpcHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M NullXmlRpcHandler__clinit 0 0

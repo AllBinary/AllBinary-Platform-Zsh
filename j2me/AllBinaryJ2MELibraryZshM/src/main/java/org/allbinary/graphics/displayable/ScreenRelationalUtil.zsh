@@ -11,7 +11,7 @@ functions -M ScreenRelationalUtil__sget_instance 0 0
 ScreenRelationalUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScreenRelationalUtil__clinit() ))
-    (( ScreenRelationalUtil__sv_instance = v ))
+    (( ScreenRelationalUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScreenRelationalUtil__sset_instance 1 1
@@ -21,7 +21,7 @@ ScreenRelationalUtil__clinit() {
     fi
     (( ScreenRelationalUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ScreenRelationalUtil__sv_instance = ScreenRelationalUtil__new_0() ))
+    (( ScreenRelationalUtil__sv_instance = jr_p0(ScreenRelationalUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__clinit 0 0

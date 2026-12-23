@@ -25,7 +25,7 @@ functions -M GenericProfileActionScriptOutputData__sget_NAME 0 0
 GenericProfileActionScriptOutputData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptOutputData__clinit() ))
-    (( GenericProfileActionScriptOutputData__sv_NAME = v ))
+    (( GenericProfileActionScriptOutputData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptOutputData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M GenericProfileActionScriptOutputData__sget_TYPE 0 0
 GenericProfileActionScriptOutputData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfileActionScriptOutputData__clinit() ))
-    (( GenericProfileActionScriptOutputData__sv_TYPE = v ))
+    (( GenericProfileActionScriptOutputData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfileActionScriptOutputData__sset_TYPE 1 1
@@ -48,8 +48,8 @@ GenericProfileActionScriptOutputData__clinit() {
     fi
     (( GenericProfileActionScriptOutputData__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfileActionScriptOutputData__sv_NAME = jr_str(jr_lit(jls_22f48520aa7ddfd4)) ))
-    (( GenericProfileActionScriptOutputData__sv_TYPE = jr_str(jr_lit(jls_1a580963af1d03b3)) ))
+    (( GenericProfileActionScriptOutputData__sv_NAME = jr_p0(jr_str(jr_lit(jls_22f48520aa7ddfd4))) ))
+    (( GenericProfileActionScriptOutputData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_1a580963af1d03b3))) ))
     (( 0 )); return
 }
 functions -M GenericProfileActionScriptOutputData__clinit 0 0

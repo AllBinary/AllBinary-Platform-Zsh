@@ -25,7 +25,7 @@ functions -M NullEmulatorView__sget_NULL_EMULATOR_VIEW 0 0
 NullEmulatorView__sset_NULL_EMULATOR_VIEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullEmulatorView__clinit() ))
-    (( NullEmulatorView__sv_NULL_EMULATOR_VIEW = v ))
+    (( NullEmulatorView__sv_NULL_EMULATOR_VIEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullEmulatorView__sset_NULL_EMULATOR_VIEW 1 1
@@ -35,7 +35,7 @@ NullEmulatorView__clinit() {
     fi
     (( NullEmulatorView__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullEmulatorView__sv_NULL_EMULATOR_VIEW = NullEmulatorView__new_0() ))
+    (( NullEmulatorView__sv_NULL_EMULATOR_VIEW = jr_p0(NullEmulatorView__new_0()) ))
     (( 0 )); return
 }
 functions -M NullEmulatorView__clinit 0 0

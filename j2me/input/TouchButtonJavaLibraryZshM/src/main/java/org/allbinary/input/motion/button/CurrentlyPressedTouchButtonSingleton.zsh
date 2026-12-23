@@ -26,7 +26,7 @@ functions -M CurrentlyPressedTouchButtonSingleton__sget_instance 0 0
 CurrentlyPressedTouchButtonSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CurrentlyPressedTouchButtonSingleton__clinit() ))
-    (( CurrentlyPressedTouchButtonSingleton__sv_instance = v ))
+    (( CurrentlyPressedTouchButtonSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CurrentlyPressedTouchButtonSingleton__sset_instance 1 1
@@ -36,7 +36,7 @@ CurrentlyPressedTouchButtonSingleton__clinit() {
     fi
     (( CurrentlyPressedTouchButtonSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( CurrentlyPressedTouchButtonSingleton__sv_instance = CurrentlyPressedTouchButtonSingleton__new_0() ))
+    (( CurrentlyPressedTouchButtonSingleton__sv_instance = jr_p0(CurrentlyPressedTouchButtonSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingleton__clinit 0 0

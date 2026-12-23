@@ -111,7 +111,7 @@ WorkFlowsView__m_view_0() {
 functions -M WorkFlowsView__m_view_0 1 1
 WorkFlowsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72968=0 l_workFlowInterface=0 l_e=0
+    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72968=0 jrl_N72968=0 l_workFlowInterface=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0())) ))
@@ -124,7 +124,9 @@ WorkFlowsView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72968 = 1 ))
+        (( jrl_N72968 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72968) ))
             if (( (!jfirst_N72968) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -137,6 +139,7 @@ WorkFlowsView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72968) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M Processor__sget_SINGLETON 0 0
 Processor__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Processor__clinit() ))
-    (( Processor__sv_SINGLETON = v ))
+    (( Processor__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M Processor__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ Processor__clinit() {
     fi
     (( Processor__sinit = 1 ))
     (( Object__clinit() ))
-    (( Processor__sv_SINGLETON = Processor__new_0() ))
+    (( Processor__sv_SINGLETON = jr_p0(Processor__new_0()) ))
     (( 0 )); return
 }
 functions -M Processor__clinit 0 0

@@ -53,7 +53,7 @@ ParamsUtil__new_0() {
 functions -M ParamsUtil__new_0 0 0
 ParamsUtil__s_viewParams_1__pA() {
     local -i p_params=${1/#$jMIN/$jMINX}
-    local -i l_params=0 l_stringBuffer=0 l_index=0 jfirst_N66563=0
+    local -i l_params=0 l_stringBuffer=0 l_index=0 jfirst_N66563=0 jrl_N66563=0
     (( ParamsUtil__clinit() ))
     (( l_params = p_params ))
     if (( jt(jb((l_params != 0))) )); then
@@ -63,7 +63,9 @@ ParamsUtil__s_viewParams_1__pA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N66563 = 1 ))
+        (( jrl_N66563 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66563) ))
             if (( (!jfirst_N66563) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -80,6 +82,7 @@ ParamsUtil__s_viewParams_1__pA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66563) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

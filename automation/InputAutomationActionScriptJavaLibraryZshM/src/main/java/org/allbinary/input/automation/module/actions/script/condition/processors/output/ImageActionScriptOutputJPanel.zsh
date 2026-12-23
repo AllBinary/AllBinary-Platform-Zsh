@@ -78,7 +78,7 @@ ImageActionScriptOutputJPanel__new_1() {
 functions -M ImageActionScriptOutputJPanel__new_1 1 1
 ImageActionScriptOutputJPanel__m_set_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_imageTypes=0 l_vector=0 l_selectedArray=0 l_size=0 l_index=0 jfirst_N69389=0 l_imageType=0
+    local -i l_imageTypes=0 l_vector=0 l_selectedArray=0 l_size=0 l_index=0 jfirst_N69389=0 jrl_N69389=0 l_imageType=0
     (( jm_setImageTypeJlistModel_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -101,7 +101,9 @@ ImageActionScriptOutputJPanel__m_set_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69389 = 1 ))
+    (( jrl_N69389 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69389) ))
         if (( (!jfirst_N69389) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -118,6 +120,7 @@ ImageActionScriptOutputJPanel__m_set_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69389) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -198,7 +201,7 @@ ImageActionScriptOutputJPanel__m_update_0() {
 functions -M ImageActionScriptOutputJPanel__m_update_0 1 1
 ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_defaultListModel=0 l_vector=0 l_size=0 l_index=0 jfirst_N70463=0 l_imageType=0
+    local -i l_defaultListModel=0 l_vector=0 l_size=0 l_index=0 jfirst_N70463=0 jrl_N70463=0 l_imageType=0
     (( l_defaultListModel = DefaultListModel__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -213,7 +216,9 @@ ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70463 = 1 ))
+    (( jrl_N70463 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70463) ))
         if (( (!jfirst_N70463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -230,6 +235,7 @@ ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70463) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M ImagesRatioUtil__sget_instance 0 0
 ImagesRatioUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImagesRatioUtil__clinit() ))
-    (( ImagesRatioUtil__sv_instance = v ))
+    (( ImagesRatioUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImagesRatioUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ImagesRatioUtil__clinit() {
     fi
     (( ImagesRatioUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImagesRatioUtil__sv_instance = ImagesRatioUtil__new_0() ))
+    (( ImagesRatioUtil__sv_instance = jr_p0(ImagesRatioUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ImagesRatioUtil__clinit 0 0
@@ -82,7 +82,7 @@ ImagesRatioUtil__new_0() {
 functions -M ImagesRatioUtil__new_0 0 0
 ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_totalImages=${3/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_totalImages=0 l_end=0 l_ratio=0 l_index=0 jfirst_N69593=0
+    local -i l_bufferedImageArray=0 l_totalImages=0 l_end=0 l_ratio=0 l_index=0 jfirst_N69593=0 jrl_N69593=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_totalImages = p_totalImages ))
     (( l_end = l_totalImages ))
@@ -100,7 +100,9 @@ ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
     fi
     (( l_index = 1 ))
     (( jfirst_N69593 = 1 ))
+    (( jrl_N69593 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69593) ))
         if (( (!jfirst_N69593) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -109,11 +111,12 @@ ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
             break
         fi
         if (( (jt(jb((jf(l_ratio) != jf((jd((jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N69593) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69593) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -123,7 +126,7 @@ ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
 functions -M ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int 3 3
 ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_totalImages=${3/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_totalImages=0 l_ratio=0 l_end=0 l_index=0 jfirst_N70050=0
+    local -i l_bufferedImageArray=0 l_totalImages=0 l_ratio=0 l_end=0 l_index=0 jfirst_N70050=0 jrl_N70050=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_totalImages = p_totalImages ))
     (( l_ratio = jd(0.0) ))
@@ -138,7 +141,9 @@ ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70050 = 1 ))
+    (( jrl_N70050 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70050) ))
         if (( (!jfirst_N70050) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -151,6 +156,7 @@ ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70050) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,7 +166,7 @@ ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int() {
 functions -M ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int 3 3
 ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_ratio=${3/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_ratio=0 l_imageRatio=0 l_point=0 l_newHeight=0 l_newWidth=0 l_commonLabels=0 l_newBufferedImage=0 l_g=0 l_firstColumnBufferedImage=0 l_lastColumnBufferedImage=0 l_index=0 jfirst_N71750=0 l_firstRowBufferedImage=0 l_lastRowBufferedImage=0 jfirst_N72294=0
+    local -i l_bufferedImage=0 l_ratio=0 l_imageRatio=0 l_point=0 l_newHeight=0 l_newWidth=0 l_commonLabels=0 l_newBufferedImage=0 l_g=0 l_firstColumnBufferedImage=0 l_lastColumnBufferedImage=0 l_index=0 jfirst_N71750=0 jrl_N71750=0 l_firstRowBufferedImage=0 l_lastRowBufferedImage=0 jfirst_N72294=0 jrl_N72294=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_ratio = p_ratio ))
     (( l_imageRatio = (jd((jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(jl2d(jm_getHeight_0(l_bufferedImage)))))) ))
@@ -229,7 +235,9 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71750 = 1 ))
+        (( jrl_N71750 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71750) ))
             if (( (!jfirst_N71750) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -246,6 +254,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71750) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -267,7 +276,9 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72294 = 1 ))
+        (( jrl_N72294 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72294) ))
             if (( (!jfirst_N72294) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -284,6 +295,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72294) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -300,7 +312,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
 functions -M ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double 3 3
 ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_totalImages=${3/#$jMIN/$jMINX} p_ratio=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_totalImages=0 l_ratio=0 l_end=0 l_fudgedBufferedImageArray=0 l_index=0 jfirst_N72935=0
+    local -i l_bufferedImageArray=0 l_totalImages=0 l_ratio=0 l_end=0 l_fudgedBufferedImageArray=0 l_index=0 jfirst_N72935=0 jrl_N72935=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_totalImages = p_totalImages ))
     (( l_ratio = p_ratio ))
@@ -319,7 +331,9 @@ ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72935 = 1 ))
+    (( jrl_N72935 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72935) ))
         if (( (!jfirst_N72935) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -332,6 +346,7 @@ ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72935) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

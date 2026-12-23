@@ -35,6 +35,12 @@ ImmediateCommandFormInputProcessor__initFields() {
     (( 0 )); return
 }
 functions -M ImmediateCommandFormInputProcessor__initFields 1 1
+ImmediateCommandFormInputProcessor__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImmediateCommandFormInputProcessor__oset_timeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M ImmediateCommandFormInputProcessor__odrop 1 1
 ImmediateCommandFormInputProcessor__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEventList=${2/#$jMIN/$jMINX} p_playerInputId=${3/#$jMIN/$jMINX} p_gameCommandCanvas=${4/#$jMIN/$jMINX} p_form=${5/#$jMIN/$jMINX}
     local -i l_gameKeyEventList=0 l_playerInputId=0 l_gameCommandCanvas=0 l_form=0
@@ -72,7 +78,7 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) + jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -109,7 +115,7 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() 
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) + jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -146,7 +152,7 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) + jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -183,7 +189,7 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGesture
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
+        if (( (jt(jr_opop(jr_opush(ImmediateCommandFormInputProcessor__uget_timeHelper(this)) + jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break

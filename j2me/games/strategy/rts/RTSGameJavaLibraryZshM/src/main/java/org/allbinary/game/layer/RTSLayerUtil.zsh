@@ -26,7 +26,7 @@ functions -M RTSLayerUtil__sget_instance 0 0
 RTSLayerUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RTSLayerUtil__clinit() ))
-    (( RTSLayerUtil__sv_instance = v ))
+    (( RTSLayerUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RTSLayerUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ RTSLayerUtil__clinit() {
     fi
     (( RTSLayerUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( RTSLayerUtil__sv_instance = RTSLayerUtil__new_0() ))
+    (( RTSLayerUtil__sv_instance = jr_p0(RTSLayerUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M RTSLayerUtil__clinit 0 0
@@ -108,7 +108,7 @@ RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int() {
 functions -M RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int 4 4
 RTSLayerUtil__m_downgrade_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_index=0 jfirst_N80952=0
+    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_index=0 jfirst_N80952=0 jrl_N80952=0 lk_partInterface=0
     (( l_rtsLayer = p_rtsLayer ))
     (( jm_setLevel_1__hI__xint(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1))) ))
     if (( (jexc != 0) )); then
@@ -125,12 +125,15 @@ RTSLayerUtil__m_downgrade_1__pO__xRTSLayer() {
     (( l_partInterface = 0 ))
     (( l_index = l_size ))
     (( jfirst_N80952 = 1 ))
+    (( jrl_N80952 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80952) ))
         (( jfirst_N80952 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( l_partInterface = jr_aget(l_partInterfaceArray, l_index) ))
+        (( l_partInterface = jr_lkeep(jr_aget(l_partInterfaceArray, l_index), jrl_N80952, jrl_N80952, l_partInterface, lk_partInterface) ))
+        (( lk_partInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,6 +142,7 @@ RTSLayerUtil__m_downgrade_1__pO__xRTSLayer() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80952) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -151,7 +155,7 @@ RTSLayerUtil__m_downgrade_1__pO__xRTSLayer() {
 functions -M RTSLayerUtil__m_downgrade_1__pO__xRTSLayer 2 2
 RTSLayerUtil__m_upgrade_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_index=0 jfirst_N81487=0
+    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_index=0 jfirst_N81487=0 jrl_N81487=0 lk_partInterface=0
     (( l_rtsLayer = p_rtsLayer ))
     (( jm_setLevel_1__hI__xint(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1))) ))
     if (( (jexc != 0) )); then
@@ -168,12 +172,15 @@ RTSLayerUtil__m_upgrade_1__pO__xRTSLayer() {
     (( l_partInterface = 0 ))
     (( l_index = l_size ))
     (( jfirst_N81487 = 1 ))
+    (( jrl_N81487 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81487) ))
         (( jfirst_N81487 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( l_partInterface = jr_aget(l_partInterfaceArray, l_index) ))
+        (( l_partInterface = jr_lkeep(jr_aget(l_partInterfaceArray, l_index), jrl_N81487, jrl_N81487, l_partInterface, lk_partInterface) ))
+        (( lk_partInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -182,6 +189,7 @@ RTSLayerUtil__m_upgrade_1__pO__xRTSLayer() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81487) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -218,7 +226,7 @@ RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties() {
 functions -M RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties 2 2
 RTSLayerUtil__m_getCost_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_total=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_weaponProperties=0 l_index=0 jfirst_N82532=0
+    local -i l_rtsLayer=0 l_total=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_weaponProperties=0 l_index=0 jfirst_N82532=0 jrl_N82532=0 lk_partInterface=0 lk_weaponProperties=0
     (( l_rtsLayer = p_rtsLayer ))
     (( l_total = 0 ))
     (( l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer) ))
@@ -233,7 +241,9 @@ RTSLayerUtil__m_getCost_1__pO__xRTSLayer() {
     (( l_weaponProperties = 0 ))
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N82532 = 1 ))
+    (( jrl_N82532 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82532) ))
         if (( (!jfirst_N82532) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -241,11 +251,13 @@ RTSLayerUtil__m_getCost_1__pO__xRTSLayer() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_partInterface = jr_aget(l_partInterfaceArray, l_index) ))
+        (( l_partInterface = jr_lkeep(jr_aget(l_partInterfaceArray, l_index), jrl_N82532, jrl_N82532, l_partInterface, lk_partInterface) ))
+        (( lk_partInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_weaponProperties = jm_getWeaponProperties_0(l_partInterface) ))
+        (( l_weaponProperties = jr_lkeep(jm_getWeaponProperties_0(l_partInterface), jrl_N82532, jrl_N82532, l_weaponProperties, lk_weaponProperties) ))
+        (( lk_weaponProperties = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -254,6 +266,7 @@ RTSLayerUtil__m_getCost_1__pO__xRTSLayer() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82532) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -263,7 +276,7 @@ RTSLayerUtil__m_getCost_1__pO__xRTSLayer() {
 functions -M RTSLayerUtil__m_getCost_1__pO__xRTSLayer 2 2
 RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_downgradeCost=0 l_partInterface=0 l_weaponProperties=0 l_downgradeWeaponCost=0 l_currentWeaponCost=0 l_index=0 jfirst_N83097=0
+    local -i l_rtsLayer=0 l_partInterfaceArray=0 l_size=0 l_downgradeCost=0 l_partInterface=0 l_weaponProperties=0 l_downgradeWeaponCost=0 l_currentWeaponCost=0 l_index=0 jfirst_N83097=0 jrl_N83097=0 lk_partInterface=0 lk_weaponProperties=0
     (( l_rtsLayer = p_rtsLayer ))
     (( l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer) ))
     if (( (jexc != 0) )); then
@@ -280,7 +293,9 @@ RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer() {
     (( l_currentWeaponCost = 0 ))
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N83097 = 1 ))
+    (( jrl_N83097 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N83097) ))
         if (( (!jfirst_N83097) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -288,11 +303,13 @@ RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_partInterface = jr_aget(l_partInterfaceArray, l_index) ))
+        (( l_partInterface = jr_lkeep(jr_aget(l_partInterfaceArray, l_index), jrl_N83097, jrl_N83097, l_partInterface, lk_partInterface) ))
+        (( lk_partInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_weaponProperties = jm_getWeaponProperties_0(l_partInterface) ))
+        (( l_weaponProperties = jr_lkeep(jm_getWeaponProperties_0(l_partInterface), jrl_N83097, jrl_N83097, l_weaponProperties, lk_weaponProperties) ))
+        (( lk_weaponProperties = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -306,6 +323,7 @@ RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer() {
         fi
         (( l_downgradeCost = ji((l_downgradeCost + (ji((l_currentWeaponCost - l_downgradeWeaponCost))))) ))
     done
+    (( jr_rpopTo(jrl_N83097) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,7 +338,7 @@ RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer() {
 functions -M RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer 2 2
 RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_upgradeCost=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_weaponProperties=0 l_upgradedWeaponCost=0 l_currentWeaponCost=0 l_index=0 jfirst_N84015=0
+    local -i l_rtsLayer=0 l_upgradeCost=0 l_partInterfaceArray=0 l_size=0 l_partInterface=0 l_weaponProperties=0 l_upgradedWeaponCost=0 l_currentWeaponCost=0 l_index=0 jfirst_N84015=0 jrl_N84015=0 lk_partInterface=0 lk_weaponProperties=0
     (( l_rtsLayer = p_rtsLayer ))
     (( l_upgradeCost = 0 ))
     (( l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer) ))
@@ -337,7 +355,9 @@ RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer() {
     (( l_currentWeaponCost = 0 ))
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N84015 = 1 ))
+    (( jrl_N84015 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84015) ))
         if (( (!jfirst_N84015) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -345,11 +365,13 @@ RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( l_partInterface = jr_aget(l_partInterfaceArray, l_index) ))
+        (( l_partInterface = jr_lkeep(jr_aget(l_partInterfaceArray, l_index), jrl_N84015, jrl_N84015, l_partInterface, lk_partInterface) ))
+        (( lk_partInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_weaponProperties = jm_getWeaponProperties_0(l_partInterface) ))
+        (( l_weaponProperties = jr_lkeep(jm_getWeaponProperties_0(l_partInterface), jrl_N84015, jrl_N84015, l_weaponProperties, lk_weaponProperties) ))
+        (( lk_weaponProperties = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -363,6 +385,7 @@ RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer() {
         fi
         (( l_upgradeCost = ji((l_upgradeCost + (ji((l_upgradedWeaponCost - l_currentWeaponCost))))) ))
     done
+    (( jr_rpopTo(jrl_N84015) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -376,12 +399,14 @@ RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer() {
 functions -M RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer 2 2
 RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_rtsLayer=0 l_index=0 jfirst_N84653=0
+    local -i l_list=0 l_rtsLayer=0 l_index=0 jfirst_N84653=0 jrl_N84653=0 lk_rtsLayer=0
     (( l_list = p_list ))
     (( l_rtsLayer = 0 ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
     (( jfirst_N84653 = 1 ))
+    (( jrl_N84653 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84653) ))
         if (( (!jfirst_N84653) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -389,7 +414,8 @@ RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_rtsLayer = jm_get_1__hI__xint(l_list, l_index) ))
+        (( l_rtsLayer = jr_lkeep(jm_get_1__hI__xint(l_list, l_index), jrl_N84653, jrl_N84653, l_rtsLayer, lk_rtsLayer) ))
+        (( lk_rtsLayer = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -398,6 +424,7 @@ RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N84653) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M CombatBaseBehavior__sget_NULL_COMBAT_BEHAVIOR 0 0
 CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CombatBaseBehavior__clinit() ))
-    (( CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = v ))
+    (( CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR 1 1
@@ -36,7 +36,7 @@ CombatBaseBehavior__clinit() {
     fi
     (( CombatBaseBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0()) ))
+    (( CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jr_p0(CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M CombatBaseBehavior__clinit 0 0

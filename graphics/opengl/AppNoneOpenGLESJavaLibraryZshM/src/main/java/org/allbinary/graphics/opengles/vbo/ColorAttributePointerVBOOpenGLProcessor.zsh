@@ -25,7 +25,7 @@ functions -M ColorAttributePointerVBOOpenGLProcessor__sget_instance 0 0
 ColorAttributePointerVBOOpenGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAttributePointerVBOOpenGLProcessor__clinit() ))
-    (( ColorAttributePointerVBOOpenGLProcessor__sv_instance = v ))
+    (( ColorAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAttributePointerVBOOpenGLProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ ColorAttributePointerVBOOpenGLProcessor__clinit() {
     fi
     (( ColorAttributePointerVBOOpenGLProcessor__sinit = 1 ))
     (( ObjectThreedOpenGLProcessor__clinit() ))
-    (( ColorAttributePointerVBOOpenGLProcessor__sv_instance = ColorAttributePointerVBOOpenGLProcessor__new_0() ))
+    (( ColorAttributePointerVBOOpenGLProcessor__sv_instance = jr_p0(ColorAttributePointerVBOOpenGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorAttributePointerVBOOpenGLProcessor__clinit 0 0

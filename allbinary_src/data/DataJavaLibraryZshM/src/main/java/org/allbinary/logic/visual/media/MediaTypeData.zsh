@@ -26,7 +26,7 @@ functions -M MediaTypeData__sget_instance 0 0
 MediaTypeData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaTypeData__clinit() ))
-    (( MediaTypeData__sv_instance = v ))
+    (( MediaTypeData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaTypeData__sset_instance 1 1
@@ -36,7 +36,7 @@ MediaTypeData__clinit() {
     fi
     (( MediaTypeData__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaTypeData__sv_instance = MediaTypeData__new_0() ))
+    (( MediaTypeData__sv_instance = jr_p0(MediaTypeData__new_0()) ))
     (( 0 )); return
 }
 functions -M MediaTypeData__clinit 0 0

@@ -25,7 +25,7 @@ functions -M CaptionResources__sget_RESOURCE 0 0
 CaptionResources__sset_RESOURCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CaptionResources__clinit() ))
-    (( CaptionResources__sv_RESOURCE = v ))
+    (( CaptionResources__sv_RESOURCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M CaptionResources__sset_RESOURCE 1 1
@@ -35,7 +35,7 @@ CaptionResources__clinit() {
     fi
     (( CaptionResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( CaptionResources__sv_RESOURCE = jr_str(jr_lit(jls_c17c4b6592f6c164)) ))
+    (( CaptionResources__sv_RESOURCE = jr_p0(jr_str(jr_lit(jls_c17c4b6592f6c164))) ))
     (( 0 )); return
 }
 functions -M CaptionResources__clinit 0 0

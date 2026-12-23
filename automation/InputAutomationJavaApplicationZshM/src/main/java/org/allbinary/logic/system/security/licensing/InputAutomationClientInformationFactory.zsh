@@ -25,7 +25,7 @@ functions -M InputAutomationClientInformationFactory__sget_instance 0 0
 InputAutomationClientInformationFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationClientInformationFactory__clinit() ))
-    (( InputAutomationClientInformationFactory__sv_instance = v ))
+    (( InputAutomationClientInformationFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationClientInformationFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ InputAutomationClientInformationFactory__clinit() {
     fi
     (( InputAutomationClientInformationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationClientInformationFactory__sv_instance = InputAutomationClientInformation__new_0() ))
+    (( InputAutomationClientInformationFactory__sv_instance = jr_p0(InputAutomationClientInformation__new_0()) ))
     (( 0 )); return
 }
 functions -M InputAutomationClientInformationFactory__clinit 0 0

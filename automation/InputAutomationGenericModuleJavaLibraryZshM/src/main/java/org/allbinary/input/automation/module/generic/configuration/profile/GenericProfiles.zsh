@@ -26,7 +26,7 @@ functions -M GenericProfiles__sget_DEFAULT_PROFILES_PATH 0 0
 GenericProfiles__sset_DEFAULT_PROFILES_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfiles__clinit() ))
-    (( GenericProfiles__sv_DEFAULT_PROFILES_PATH = v ))
+    (( GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfiles__sset_DEFAULT_PROFILES_PATH 1 1
@@ -39,7 +39,7 @@ functions -M GenericProfiles__sget_DEFAULT_PROFILE_ACTIONS_PATH 0 0
 GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfiles__clinit() ))
-    (( GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = v ))
+    (( GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH 1 1
@@ -52,7 +52,7 @@ functions -M GenericProfiles__sget_DEFAULT_FILE 0 0
 GenericProfiles__sset_DEFAULT_FILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericProfiles__clinit() ))
-    (( GenericProfiles__sv_DEFAULT_FILE = v ))
+    (( GenericProfiles__sv_DEFAULT_FILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericProfiles__sset_DEFAULT_FILE 1 1
@@ -62,9 +62,9 @@ GenericProfiles__clinit() {
     fi
     (( GenericProfiles__sinit = 1 ))
     (( Object__clinit() ))
-    (( GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_str(jr_lit(jls_e97ccf5b5b719f42)) ))
-    (( GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str(jr_lit(jls_ca8c80ebcce374a2))) ))
-    (( GenericProfiles__sv_DEFAULT_FILE = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str(jr_lit(jls_995a5a0d91057c73))) ))
+    (( GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_p0(jr_str(jr_lit(jls_e97ccf5b5b719f42))) ))
+    (( GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = jr_p0(jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str(jr_lit(jls_ca8c80ebcce374a2)))) ))
+    (( GenericProfiles__sv_DEFAULT_FILE = jr_p0(jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str(jr_lit(jls_995a5a0d91057c73)))) ))
     (( 0 )); return
 }
 functions -M GenericProfiles__clinit 0 0
@@ -172,7 +172,7 @@ GenericProfiles__new_1() {
 functions -M GenericProfiles__new_1 1 1
 GenericProfiles__m_initProfiles_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73288=0 l_profileNameNode=0 l_genericProfile=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73288=0 jrl_N73288=0 l_profileNameNode=0 l_genericProfile=0
     (( l_node = p_node ))
     (( l_nodeList = jm_getChildNodes_0(l_node) ))
     if (( (jexc != 0) )); then
@@ -180,7 +180,9 @@ GenericProfiles__m_initProfiles_1__pO__xNode() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73288 = 1 ))
+    (( jrl_N73288 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73288) ))
         if (( (!jfirst_N73288) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -209,6 +211,7 @@ GenericProfiles__m_initProfiles_1__pO__xNode() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73288) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -291,7 +294,7 @@ GenericProfiles__m_remove_1__pS() {
 functions -M GenericProfiles__m_remove_1__pS 2 2
 GenericProfiles__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74802=0 l_genericProfile=0
+    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74802=0 jrl_N74802=0 l_genericProfile=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME()) ))
     if (( (jexc != 0) )); then
@@ -311,7 +314,9 @@ GenericProfiles__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74802 = 1 ))
+    (( jrl_N74802 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74802) ))
         if (( (!jfirst_N74802) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -328,6 +333,7 @@ GenericProfiles__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74802) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M DestroyableBaseBehavior__sget_instance 0 0
 DestroyableBaseBehavior__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DestroyableBaseBehavior__clinit() ))
-    (( DestroyableBaseBehavior__sv_instance = v ))
+    (( DestroyableBaseBehavior__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DestroyableBaseBehavior__sset_instance 1 1
@@ -35,7 +35,7 @@ DestroyableBaseBehavior__clinit() {
     fi
     (( DestroyableBaseBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( DestroyableBaseBehavior__sv_instance = DestroyableBaseBehavior__new_0() ))
+    (( DestroyableBaseBehavior__sv_instance = jr_p0(DestroyableBaseBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M DestroyableBaseBehavior__clinit 0 0

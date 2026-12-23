@@ -67,6 +67,13 @@ CommandFormInputProcessor__initFields() {
     (( 0 )); return
 }
 functions -M CommandFormInputProcessor__initFields 1 1
+CommandFormInputProcessor__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CommandFormInputProcessor__oset_clickTimeHelper(this, 0) ))
+    (( CommandFormInputProcessor__oset_doubleClickTimeHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M CommandFormInputProcessor__odrop 1 1
 CommandFormInputProcessor__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEventList=${2/#$jMIN/$jMINX} p_playerInputId=${3/#$jMIN/$jMINX} p_gameCanvas=${4/#$jMIN/$jMINX} p_form=${5/#$jMIN/$jMINX}
     local -i l_gameKeyEventList=0 l_playerInputId=0 l_gameCanvas=0 l_form=0
@@ -165,7 +172,7 @@ CommandFormInputProcessor__m_processCommand_0() {
 functions -M CommandFormInputProcessor__m_processCommand_0 1 1
 CommandFormInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N83913=0 l_e=0
+    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N83914=0 jrl_N83914=0 lk_gameKeyEvent=0 l_e=0
     while true; do
         (( l_motionInputsIndex = jm_processMotionInputs_0(this) ))
         if (( (jexc != 0) )); then
@@ -182,16 +189,19 @@ CommandFormInputProcessor__m_processInputList_0() {
         (( l_key = 0 ))
         (( l_gameKeyEvent = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N83913 = 1 ))
+        (( jfirst_N83914 = 1 ))
+        (( jrl_N83914 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N83913) )); then
+            (( jr_rnext(jrl_N83914) ))
+            if (( (!jfirst_N83914) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83913 = 0 ))
+            (( jfirst_N83914 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_gameKeyEvent = jr_keep(jr_aget(jgetf_objectArray(l_list), l_index), l_gameKeyEvent) ))
+            (( l_gameKeyEvent = jr_lkeep(jr_keep(jr_aget(jgetf_objectArray(l_list), l_index), l_gameKeyEvent), jrl_N83914, jrl_N83914, l_gameKeyEvent, lk_gameKeyEvent) ))
+            (( lk_gameKeyEvent = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -209,6 +219,7 @@ CommandFormInputProcessor__m_processInputList_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N83914) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -291,7 +302,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
                     (( 0 )); return
                 fi
                 if (( (jt(jb((l_index == jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this))))) && (jexc == 0)) )); then
-                    if (( (jt(jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this))) && (jexc == 0)) )); then
+                    if (( (jt(jr_opop(jr_opush(CommandFormInputProcessor__uget_clickTimeHelper(this)) + jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this)))) && (jexc == 0)) )); then
                         (( jm_processCommand_0(this) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
@@ -314,7 +325,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
             (( 0 )); return
         fi
         if (( jt(CommandFormInputProcessor__uget_hasPressed(this)) )); then
-            if (( (jt(jnot(jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)))) && (jexc == 0)) )); then
+            if (( (jt(jnot(jr_opop(jr_opush(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)) + jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this))))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_Any_String(CommandFormInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_df8ab06db961d2aa)), this, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -330,7 +341,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setStartTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)) ))
+            (( jr_opop(jr_opush(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)) + jm_setStartTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

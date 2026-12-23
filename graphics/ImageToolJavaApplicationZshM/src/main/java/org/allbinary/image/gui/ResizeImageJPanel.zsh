@@ -41,7 +41,7 @@ ResizeImageJPanel__initFields() {
 functions -M ResizeImageJPanel__initFields 1 1
 ResizeImageJPanel__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX}
-    local -i l_imageProcessorInput=0 l_numberStringArray=0 l_index=0 jfirst_N72831=0 l_araster=0
+    local -i l_imageProcessorInput=0 l_numberStringArray=0 l_index=0 jfirst_N72831=0 jrl_N72831=0 l_araster=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
     (( JPanel__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -63,7 +63,9 @@ ResizeImageJPanel__init_1() {
     fi
     (( l_index = 1 ))
     (( jfirst_N72831 = 1 ))
+    (( jrl_N72831 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72831) ))
         if (( (!jfirst_N72831) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -76,6 +78,7 @@ ResizeImageJPanel__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72831) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -359,7 +362,7 @@ ResizeImageJPanel_1__new_1() {
 functions -M ResizeImageJPanel_1__new_1 1 1
 ResizeImageJPanel_1__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageUtil=0 l_percent=0 l_percentAsFloat=0 l_imageProcessorInput=0 l_files=0 l_generatedBufferedImageArray=0 l_width=0 l_height=0 l_araster=0 l_imagePersistanceUtil=0 l_index=0 jfirst_N74658=0 l_e=0
+    local -i l_logUtil=0 l_imageUtil=0 l_percent=0 l_percentAsFloat=0 l_imageProcessorInput=0 l_files=0 l_generatedBufferedImageArray=0 l_width=0 l_height=0 l_araster=0 l_imagePersistanceUtil=0 l_index=0 jfirst_N74658=0 jrl_N74658=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -435,7 +438,9 @@ ResizeImageJPanel_1__m_run_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N74658 = 1 ))
+        (( jrl_N74658 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74658) ))
             if (( (!jfirst_N74658) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -448,6 +453,7 @@ ResizeImageJPanel_1__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74658) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -501,7 +507,7 @@ ResizeImageJPanel_2__new_1() {
 functions -M ResizeImageJPanel_2__new_1 1 1
 ResizeImageJPanel_2__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N75373=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N75373=0 jrl_N75373=0 lk_bufferedImage=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -522,7 +528,9 @@ ResizeImageJPanel_2__m_run_0() {
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
         (( jfirst_N75373 = 1 ))
+        (( jrl_N75373 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75373) ))
             if (( (!jfirst_N75373) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -530,7 +538,8 @@ ResizeImageJPanel_2__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
+            (( l_bufferedImage = jr_lkeep(jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage), jrl_N75373, jrl_N75373, l_bufferedImage, lk_bufferedImage) ))
+            (( lk_bufferedImage = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -543,6 +552,7 @@ ResizeImageJPanel_2__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75373) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -596,7 +606,7 @@ ResizeImageJPanel_3__new_1() {
 functions -M ResizeImageJPanel_3__new_1 1 1
 ResizeImageJPanel_3__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N76177=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N76177=0 jrl_N76177=0 lk_bufferedImage=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -617,7 +627,9 @@ ResizeImageJPanel_3__m_run_0() {
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
         (( jfirst_N76177 = 1 ))
+        (( jrl_N76177 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76177) ))
             if (( (!jfirst_N76177) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -625,7 +637,8 @@ ResizeImageJPanel_3__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
+            (( l_bufferedImage = jr_lkeep(jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage), jrl_N76177, jrl_N76177, l_bufferedImage, lk_bufferedImage) ))
+            (( lk_bufferedImage = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -638,6 +651,7 @@ ResizeImageJPanel_3__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76177) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -691,7 +705,7 @@ ResizeImageJPanel_4__new_1() {
 functions -M ResizeImageJPanel_4__new_1 1 1
 ResizeImageJPanel_4__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N77033=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N77033=0 jrl_N77033=0 lk_bufferedImage=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -712,7 +726,9 @@ ResizeImageJPanel_4__m_run_0() {
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
         (( jfirst_N77033 = 1 ))
+        (( jrl_N77033 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77033) ))
             if (( (!jfirst_N77033) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -720,7 +736,8 @@ ResizeImageJPanel_4__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
+            (( l_bufferedImage = jr_lkeep(jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage), jrl_N77033, jrl_N77033, l_bufferedImage, lk_bufferedImage) ))
+            (( lk_bufferedImage = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -733,6 +750,7 @@ ResizeImageJPanel_4__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77033) ))
         if (( (jexc != 0) )); then
             break
         fi

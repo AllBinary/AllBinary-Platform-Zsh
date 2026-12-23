@@ -64,7 +64,7 @@ AllBinaryEventCircularPool__new_1() {
 functions -M AllBinaryEventCircularPool__new_1 1 1
 AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryEventObjectFactoryInterface=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryEventObjectFactoryInterface=0 l_size=0 l_index=0 jfirst_N66491=0
+    local -i l_allBinaryEventObjectFactoryInterface=0 l_size=0 l_index=0 jfirst_N66491=0 jrl_N66491=0
     (( l_allBinaryEventObjectFactoryInterface = p_allBinaryEventObjectFactoryInterface ))
     (( jm_setIndex_1__hI__xint(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0) ))
     if (( (jexc != 0) )); then
@@ -76,7 +76,9 @@ AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEv
     fi
     (( l_index = 0 ))
     (( jfirst_N66491 = 1 ))
+    (( jrl_N66491 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66491) ))
         if (( (!jfirst_N66491) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -89,6 +91,7 @@ AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEv
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66491) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

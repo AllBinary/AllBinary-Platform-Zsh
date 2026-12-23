@@ -89,6 +89,12 @@ MusicManager__initFields() {
     (( 0 )); return
 }
 functions -M MusicManager__initFields 1 1
+MusicManager__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MusicManager__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M MusicManager__odrop 1 1
 MusicManager__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_musicServiceClass=${2/#$jMIN/$jMINX} p_songList=${3/#$jMIN/$jMINX}
     local -i l_musicServiceClass=0 l_songList=0
@@ -174,7 +180,7 @@ MusicManager__m_process_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt((jb((jt(jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this))))))) || jt(MusicManager__uget_reset(this))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt((jb((jt(jr_opop(jr_opush(MusicManager__uget_timeDelayHelper(this)) + jm_isTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this))))) && jt(jnot(MusicManager__uget_noDuration(this))))))) || jt(MusicManager__uget_reset(this))))) && (jexc == 0)) )); then
             (( MusicManager__uset_reset(this, 0) ))
             (( MusicManager__uset_noDuration(this, 0) ))
             (( l_endingCurrentSongSound = MusicManager__uget_currentSongSound(this) ))
@@ -318,10 +324,12 @@ MusicManager__m_process_0() {
 functions -M MusicManager__m_process_0 1 1
 MusicManager__m_waitForStateChange_2__pOO__xSound_Sound() {
     local -i this=${1/#$jMIN/$jMINX} p_endingCurrentSongSound=${2/#$jMIN/$jMINX} p_startingCurrentSongSound=${3/#$jMIN/$jMINX}
-    local -i l_endingCurrentSongSound=0 l_startingCurrentSongSound=0
+    local -i l_endingCurrentSongSound=0 l_startingCurrentSongSound=0 jrl_N78727=0
     (( l_endingCurrentSongSound = p_endingCurrentSongSound ))
     (( l_startingCurrentSongSound = p_startingCurrentSongSound ))
+    (( jrl_N78727 = jr_rdepth() ))
     while (( (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N78727) ))
         (( PreLogUtil__s_put_3__hSOS__xString_Any_String(MusicManager__uget_WAITING_FOR_MEDIA_TO_END(this), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
@@ -331,6 +339,7 @@ MusicManager__m_waitForStateChange_2__pOO__xSound_Sound() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78727) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -363,7 +372,7 @@ MusicManager__m_stop_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStartTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), 0) ))
+        (( jr_opop(jr_opush(MusicManager__uget_timeDelayHelper(this)) + jm_setStartTime_1__hL__xlong(MusicManager__uget_timeDelayHelper(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi

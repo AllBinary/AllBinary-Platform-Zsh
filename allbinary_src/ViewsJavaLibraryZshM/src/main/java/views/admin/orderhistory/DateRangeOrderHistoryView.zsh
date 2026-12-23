@@ -208,7 +208,7 @@ DateRangeOrderHistoryView__m_view_0() {
 functions -M DateRangeOrderHistoryView__m_view_0 1 1
 DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_stringBuffer=0 l_node=0 l_orderHistoryVector=0 l_size=0 l_index=0 jfirst_N78962=0 l_orderHistory=0 jfirst_N79565=0 jfirst_N80164=0 jfirst_N80763=0 jfirst_N81362=0 l_e=0
+    local -i l_document=0 l_stringBuffer=0 l_node=0 l_orderHistoryVector=0 l_size=0 l_index=0 jfirst_N78962=0 jrl_N78962=0 l_orderHistory=0 jfirst_N79565=0 jrl_N79565=0 jfirst_N80164=0 jrl_N80164=0 jfirst_N80763=0 jrl_N80763=0 jfirst_N81362=0 jrl_N81362=0 l_e=0
     (( l_document = p_document ))
     while true; do
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -266,7 +266,9 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_index = 0 ))
             (( jfirst_N78962 = 1 ))
+            (( jrl_N78962 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N78962) ))
                 if (( (!jfirst_N78962) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -283,6 +285,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N78962) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -308,7 +311,9 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_index = 0 ))
             (( jfirst_N79565 = 1 ))
+            (( jrl_N79565 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N79565) ))
                 if (( (!jfirst_N79565) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -325,6 +330,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N79565) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -350,7 +356,9 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_index = 0 ))
             (( jfirst_N80164 = 1 ))
+            (( jrl_N80164 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N80164) ))
                 if (( (!jfirst_N80164) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -367,6 +375,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N80164) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -392,7 +401,9 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_index = 0 ))
             (( jfirst_N80763 = 1 ))
+            (( jrl_N80763 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N80763) ))
                 if (( (!jfirst_N80763) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -409,6 +420,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N80763) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -434,7 +446,9 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             fi
             (( l_index = 0 ))
             (( jfirst_N81362 = 1 ))
+            (( jrl_N81362 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N81362) ))
                 if (( (!jfirst_N81362) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -451,6 +465,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N81362) ))
             if (( (jexc != 0) )); then
                 break
             fi

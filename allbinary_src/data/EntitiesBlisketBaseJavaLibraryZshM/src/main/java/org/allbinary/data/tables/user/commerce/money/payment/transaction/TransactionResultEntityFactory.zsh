@@ -26,7 +26,7 @@ functions -M TransactionResultEntityFactory__sget_instance 0 0
 TransactionResultEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransactionResultEntityFactory__clinit() ))
-    (( TransactionResultEntityFactory__sv_instance = v ))
+    (( TransactionResultEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransactionResultEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TransactionResultEntityFactory__clinit() {
     fi
     (( TransactionResultEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransactionResultEntityFactory__sv_instance = TransactionResultEntityFactory__new_0() ))
+    (( TransactionResultEntityFactory__sv_instance = jr_p0(TransactionResultEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TransactionResultEntityFactory__clinit 0 0

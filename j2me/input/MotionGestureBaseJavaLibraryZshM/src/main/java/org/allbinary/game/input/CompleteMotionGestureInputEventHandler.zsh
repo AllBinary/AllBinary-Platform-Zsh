@@ -26,7 +26,7 @@ functions -M CompleteMotionGestureInputEventHandler__sget_SINGLETON 0 0
 CompleteMotionGestureInputEventHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CompleteMotionGestureInputEventHandler__clinit() ))
-    (( CompleteMotionGestureInputEventHandler__sv_SINGLETON = v ))
+    (( CompleteMotionGestureInputEventHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M CompleteMotionGestureInputEventHandler__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ CompleteMotionGestureInputEventHandler__clinit() {
     fi
     (( CompleteMotionGestureInputEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( CompleteMotionGestureInputEventHandler__sv_SINGLETON = CompleteMotionGestureInputEventHandler__new_0() ))
+    (( CompleteMotionGestureInputEventHandler__sv_SINGLETON = jr_p0(CompleteMotionGestureInputEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M CompleteMotionGestureInputEventHandler__clinit 0 0
@@ -49,6 +49,12 @@ CompleteMotionGestureInputEventHandler__initFields() {
     (( 0 )); return
 }
 functions -M CompleteMotionGestureInputEventHandler__initFields 1 1
+CompleteMotionGestureInputEventHandler__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CompleteMotionGestureInputEventHandler__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M CompleteMotionGestureInputEventHandler__odrop 1 1
 CompleteMotionGestureInputEventHandler__s_getInstance_0() {
     (( CompleteMotionGestureInputEventHandler__clinit() ))
     (( CompleteMotionGestureInputEventHandler__sget_SINGLETON() )); return
@@ -80,8 +86,8 @@ CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGest
     local -i this=${1/#$jMIN/$jMINX} p_completeMotionGestureInputEventListener=${2/#$jMIN/$jMINX}
     local -i l_completeMotionGestureInputEventListener=0
     (( l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener ))
-    if (( (jt(jnot(jm_contains_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) ))
+    if (( (jt(jnot(jr_opop(jr_opush(CompleteMotionGestureInputEventHandler__uget_list(this)) + jm_contains_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)))) && (jexc == 0)) )); then
+        (( jr_opop(jr_opush(CompleteMotionGestureInputEventHandler__uget_list(this)) + jm_add_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -93,7 +99,7 @@ CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGest
 functions -M CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener 2 2
 CompleteMotionGestureInputEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(CompleteMotionGestureInputEventHandler__uget_list(this)) ))
+    (( jr_opop(jr_opush(CompleteMotionGestureInputEventHandler__uget_list(this)) + jm_clear_0(CompleteMotionGestureInputEventHandler__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +114,7 @@ CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerIn
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jr_opop(jr_opush(CompleteMotionGestureInputEventHandler__uget_list(this)) + jm_remove_1__hO__xAny(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,12 +127,14 @@ CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerIn
 functions -M CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N67855=0 l_completeMotionGestureInputEventListener=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N67860=0 jrl_N67860=0 l_completeMotionGestureInputEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
-    (( l_index = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this)) ))
-    (( jfirst_N67855 = 1 ))
+    (( l_index = jr_opop(jr_opush(CompleteMotionGestureInputEventHandler__uget_list(this)) + jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this))) ))
+    (( jfirst_N67860 = 1 ))
+    (( jrl_N67860 = jr_rdepth() ))
     while true; do
-        (( jfirst_N67855 = 0 ))
+        (( jr_rnext(jrl_N67860) ))
+        (( jfirst_N67860 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -153,6 +161,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67860) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

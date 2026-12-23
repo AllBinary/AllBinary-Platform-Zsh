@@ -152,7 +152,7 @@ Replace__m_all_1__pS() {
 functions -M Replace__m_all_1__pS 2 2
 Replace__m_upTo_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_replace=${2/#$jMIN/$jMINX} p_total=${3/#$jMIN/$jMINX}
-    local -i l_replace=0 l_total=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_keys=0 l_values=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N70951=0 l_foundTotal=0 l_index=0 l_nextKey=0 l_end=0 l_nextSecondKey=0 l_begin2=0 l_begin=0 l_end2=0
+    local -i l_replace=0 l_total=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_keys=0 l_values=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N70951=0 jrl_N70951=0 lk_keys=0 lk_values=0 l_foundTotal=0 l_index=0 l_nextKey=0 l_end=0 l_nextSecondKey=0 l_begin2=0 jrl_N71277=0 l_begin=0 lk_nextKey=0 lk_replace=0 lk_nextSecondKey=0 l_end2=0
     (( l_replace = p_replace ))
     (( l_total = p_total ))
     (( l_newStringBuffer = StringMaker__new_0() ))
@@ -172,7 +172,9 @@ Replace__m_upTo_2__pSI() {
     fi
     (( l_index2 = 0 ))
     (( jfirst_N70951 = 1 ))
+    (( jrl_N70951 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70951) ))
         if (( (!jfirst_N70951) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
@@ -180,11 +182,13 @@ Replace__m_upTo_2__pSI() {
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
-        (( l_keys = jr_aget(l_keyArray, l_index2) ))
+        (( l_keys = jr_lkeep(jr_aget(l_keyArray, l_index2), jrl_N70951, jrl_N70951, l_keys, lk_keys) ))
+        (( lk_keys = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys) ))
+        (( l_values = jr_lkeep(jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys), jrl_N70951, jrl_N70951, l_values, lk_values) ))
+        (( lk_values = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -194,7 +198,9 @@ Replace__m_upTo_2__pSI() {
         (( l_end = 0 ))
         (( l_nextSecondKey = 0 ))
         (( l_begin2 = 0 ))
+        (( jrl_N71277 = jr_rdepth() ))
         while (( (jt(jb((l_index < jm_length_0(l_replace)))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N71277) ))
             (( l_begin = jm_indexOf_2__hSI(l_replace, jr_aget(l_keys, 0), l_index) ))
             if (( (jexc != 0) )); then
                 break
@@ -207,7 +213,8 @@ Replace__m_upTo_2__pSI() {
                         break
                     fi
                 fi
-                (( l_nextKey = jr_aget(l_keys, 0) ))
+                (( l_nextKey = jr_lkeep(jr_aget(l_keys, 0), jrl_N71277, jrl_N71277, l_nextKey, lk_nextKey) ))
+                (( lk_nextKey = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -235,12 +242,14 @@ Replace__m_upTo_2__pSI() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_replace = jm_toString_0(l_newStringBuffer) ))
+                (( l_replace = jr_lkeep(jm_toString_0(l_newStringBuffer), jrl_N70951, jrl_N71277, l_replace, lk_replace) ))
+                (( lk_replace = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jb((jr_alen(l_keys) > 1))) && (jexc == 0)) )); then
-                    (( l_nextSecondKey = jr_aget(l_keys, 1) ))
+                    (( l_nextSecondKey = jr_lkeep(jr_aget(l_keys, 1), jrl_N71277, jrl_N71277, l_nextSecondKey, lk_nextSecondKey) ))
+                    (( lk_nextSecondKey = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -273,7 +282,8 @@ Replace__m_upTo_2__pSI() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( l_replace = jm_toString_0(l_newStringBuffer) ))
+                        (( l_replace = jr_lkeep(jm_toString_0(l_newStringBuffer), jrl_N70951, jrl_N71277, l_replace, lk_replace) ))
+                        (( lk_replace = jr_lktag ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -289,10 +299,12 @@ Replace__m_upTo_2__pSI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71277) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70951) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -312,7 +324,7 @@ Replace__m_upTo_2__pSI() {
 functions -M Replace__m_upTo_2__pSI 3 3
 Replace__m_line_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_replace=${2/#$jMIN/$jMINX}
-    local -i l_replace=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N73359=0 l_index=0 l_begin=0 l_end=0
+    local -i l_replace=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N73359=0 jrl_N73359=0 lk_key=0 lk_value=0 l_index=0 jrl_N73536=0 l_begin=0 l_end=0 lk_replace=0
     (( l_replace = p_replace ))
     (( l_newStringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -331,7 +343,9 @@ Replace__m_line_1__pS() {
     fi
     (( l_index2 = 0 ))
     (( jfirst_N73359 = 1 ))
+    (( jrl_N73359 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73359) ))
         if (( (!jfirst_N73359) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
@@ -339,16 +353,20 @@ Replace__m_line_1__pS() {
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
-        (( l_key = jr_aget(l_keyArray, l_index2) ))
+        (( l_key = jr_lkeep(jr_aget(l_keyArray, l_index2), jrl_N73359, jrl_N73359, l_key, lk_key) ))
+        (( lk_key = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_get_1__hS(Replace__uget_hashMap(this), l_key) ))
+        (( l_value = jr_lkeep(jm_get_1__hS(Replace__uget_hashMap(this), l_key), jrl_N73359, jrl_N73359, l_value, lk_value) ))
+        (( lk_value = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
+        (( jrl_N73536 = jr_rdepth() ))
         while (( (jt(jb((l_index < jm_length_0(l_replace)))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N73536) ))
             (( jm_delete_2__hII__xint_int(l_newStringBuffer, 0, jm_length_0(l_newStringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -379,7 +397,8 @@ Replace__m_line_1__pS() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_replace = jm_toString_0(l_newStringBuffer) ))
+                    (( l_replace = jr_lkeep(jm_toString_0(l_newStringBuffer), jrl_N73359, jrl_N73536, l_replace, lk_replace) ))
+                    (( lk_replace = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -389,10 +408,12 @@ Replace__m_line_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73536) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73359) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M GenericBodyCustomizerView__sget_NAME 0 0
 GenericBodyCustomizerView__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericBodyCustomizerView__clinit() ))
-    (( GenericBodyCustomizerView__sv_NAME = v ))
+    (( GenericBodyCustomizerView__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericBodyCustomizerView__sset_NAME 1 1
@@ -36,7 +36,7 @@ GenericBodyCustomizerView__clinit() {
     fi
     (( GenericBodyCustomizerView__sinit = 1 ))
     (( HttpStoreComponentView__clinit() ))
-    (( GenericBodyCustomizerView__sv_NAME = jr_str(jr_lit(jls_94b29531397ac579)) ))
+    (( GenericBodyCustomizerView__sv_NAME = jr_p0(jr_str(jr_lit(jls_94b29531397ac579))) ))
     (( 0 )); return
 }
 functions -M GenericBodyCustomizerView__clinit 0 0

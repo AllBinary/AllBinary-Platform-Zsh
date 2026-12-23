@@ -31,6 +31,12 @@ LivesHudWidget__initFields() {
     (( 0 )); return
 }
 functions -M LivesHudWidget__initFields 1 1
+LivesHudWidget__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LivesHudWidget__oset_xArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M LivesHudWidget__odrop 1 1
 LivesHudWidget__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_lifeInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
     local -i l_animationInterface=0 l_lifeInterface=0 l_location=0 l_direction=0 l_size=0
@@ -48,7 +54,7 @@ LivesHudWidget__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LivesHudWidget__uset_xArray(this, jr_newArray(l_size)) ))
+    (( LivesHudWidget__oset_xArray(this, jr_newArray(l_size)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,7 +81,7 @@ LivesHudWidget__new_4() {
 functions -M LivesHudWidget__new_4 4 4
 LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_maxLives=0 l_index=0 jfirst_N69897=0
+    local -i l_graphics=0 l_maxLives=0 l_index=0 jfirst_N69899=0 jrl_N69899=0
     (( l_graphics = p_graphics ))
     (( BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
@@ -86,12 +92,14 @@ LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69897 = 1 ))
+    (( jfirst_N69899 = 1 ))
+    (( jrl_N69899 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69897) )); then
+        (( jr_rnext(jrl_N69899) ))
+        if (( (!jfirst_N69899) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69897 = 0 ))
+        (( jfirst_N69899 = 0 ))
         if (( (!jt(jb((l_index < l_maxLives)))) )); then
             break
         fi
@@ -100,6 +108,7 @@ LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69899) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,16 +141,18 @@ LivesHudWidget__m_setX_1__pI() {
 functions -M LivesHudWidget__m_setX_1__pI 2 2
 LivesHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N70444=0
+    local -i l_graphics=0 l_index=0 jfirst_N70446=0 jrl_N70446=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jm_get_0(jm_getLifeInterface_0(this)) ))
-    (( jfirst_N70444 = 1 ))
+    (( jfirst_N70446 = 1 ))
+    (( jrl_N70446 = jr_rdepth() ))
     while true; do
-        (( jfirst_N70444 = 0 ))
+        (( jr_rnext(jrl_N70446) ))
+        (( jfirst_N70446 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -150,6 +161,7 @@ LivesHudWidget__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70446) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

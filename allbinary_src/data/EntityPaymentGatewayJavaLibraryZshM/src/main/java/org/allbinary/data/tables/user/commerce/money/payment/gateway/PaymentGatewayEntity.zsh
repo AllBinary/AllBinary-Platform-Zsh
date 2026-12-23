@@ -380,7 +380,7 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentT
 functions -M PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType 3 3
 PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_paymentGatewayNameVector=0 l_paymentGatewayVector=0 l_size=0 l_i=0 jfirst_N81455=0 l_paymentTypeString=0 l_paymentType=0 jret_N81340=0 l_e=0
+    local -i l_storeName=0 l_paymentGatewayNameVector=0 l_paymentGatewayVector=0 l_size=0 l_i=0 jfirst_N81455=0 jrl_N81455=0 l_paymentTypeString=0 l_paymentType=0 jret_N81340=0 l_e=0
     (( l_storeName = p_storeName ))
     while true; do
         (( l_paymentGatewayNameVector = BasicArrayListD__new_0() ))
@@ -402,7 +402,9 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
             fi
             (( l_i = 0 ))
             (( jfirst_N81455 = 1 ))
+            (( jrl_N81455 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N81455) ))
                 if (( (!jfirst_N81455) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
@@ -423,6 +425,7 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N81455) ))
             if (( (jexc != 0) )); then
                 break
             fi

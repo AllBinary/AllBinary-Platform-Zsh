@@ -35,6 +35,13 @@ OrderHistoryHelper__initFields() {
     (( 0 )); return
 }
 functions -M OrderHistoryHelper__initFields 1 1
+OrderHistoryHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( OrderHistoryHelper__oset_weblisketSession(this, 0) ))
+    (( OrderHistoryHelper__oset_streetAddress(this, 0) ))
+    (( 0 )); return
+}
+functions -M OrderHistoryHelper__odrop 1 1
 OrderHistoryHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_propertiesHashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_propertiesHashMap=0 l_pageContext=0 l_storeName=0

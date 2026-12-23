@@ -26,7 +26,7 @@ functions -M StylesData__sget_instance 0 0
 StylesData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StylesData__clinit() ))
-    (( StylesData__sv_instance = v ))
+    (( StylesData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StylesData__sset_instance 1 1
@@ -36,7 +36,7 @@ StylesData__clinit() {
     fi
     (( StylesData__sinit = 1 ))
     (( Object__clinit() ))
-    (( StylesData__sv_instance = StylesData__new_0() ))
+    (( StylesData__sv_instance = jr_p0(StylesData__new_0()) ))
     (( 0 )); return
 }
 functions -M StylesData__clinit 0 0

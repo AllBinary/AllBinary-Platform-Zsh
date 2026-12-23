@@ -66,7 +66,7 @@ GraphicsAnalysisUtil__new_0() {
 functions -M GraphicsAnalysisUtil__new_0 0 0
 GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX} p_min_x=${2/#$jMIN/$jMINX} p_max_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_min_x=0 l_max_x=0 l_y=0 l_index=0 jfirst_N67178=0 l_colorInteger=0 l_automaticCacheInterface=0 l_colorCacheable=0 l_color=0
+    local -i l_bufferedImage=0 l_min_x=0 l_max_x=0 l_y=0 l_index=0 jfirst_N67178=0 jrl_N67178=0 l_colorInteger=0 l_automaticCacheInterface=0 l_colorCacheable=0 l_color=0
     (( GraphicsAnalysisUtil__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_min_x = p_min_x ))
@@ -74,7 +74,9 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
     (( l_y = p_y ))
     (( l_index = jm_intValue_0(l_max_x) ))
     (( jfirst_N67178 = 1 ))
+    (( jrl_N67178 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67178) ))
         if (( (!jfirst_N67178) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -103,9 +105,10 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
         elif (( (jexc != 0) )); then
             break
         else
-            (( jl2d(ji((l_index - jm_intValue_0(l_min_x)))) )); return
+            (( jr_rret(jl2d(ji((l_index - jm_intValue_0(l_min_x)))), jrl_N67178) )); return
         fi
     done
+    (( jr_rpopTo(jrl_N67178) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

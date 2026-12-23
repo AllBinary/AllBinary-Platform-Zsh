@@ -26,7 +26,7 @@ functions -M FullScreenPaintableFactory__sget_instance 0 0
 FullScreenPaintableFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FullScreenPaintableFactory__clinit() ))
-    (( FullScreenPaintableFactory__sv_instance = v ))
+    (( FullScreenPaintableFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FullScreenPaintableFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ FullScreenPaintableFactory__clinit() {
     fi
     (( FullScreenPaintableFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( FullScreenPaintableFactory__sv_instance = FullScreenPaintableFactory__new_0() ))
+    (( FullScreenPaintableFactory__sv_instance = jr_p0(FullScreenPaintableFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M FullScreenPaintableFactory__clinit 0 0

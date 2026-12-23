@@ -25,7 +25,7 @@ functions -M OpenGLESImageTranslate__sget_instance 0 0
 OpenGLESImageTranslate__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImageTranslate__clinit() ))
-    (( OpenGLESImageTranslate__sv_instance = v ))
+    (( OpenGLESImageTranslate__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImageTranslate__sset_instance 1 1
@@ -35,7 +35,7 @@ OpenGLESImageTranslate__clinit() {
     fi
     (( OpenGLESImageTranslate__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImageTranslate__sv_instance = OpenGLESImageTranslate__new_0() ))
+    (( OpenGLESImageTranslate__sv_instance = jr_p0(OpenGLESImageTranslate__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESImageTranslate__clinit 0 0

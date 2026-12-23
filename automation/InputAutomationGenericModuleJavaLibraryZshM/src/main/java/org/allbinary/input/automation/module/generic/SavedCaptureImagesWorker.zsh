@@ -108,7 +108,7 @@ SavedCaptureImagesWorker__m_setRunning_1__pZ() {
 functions -M SavedCaptureImagesWorker__m_setRunning_1__pZ 2 2
 SavedCaptureImagesWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_timeHelper=0 l_frame=0 l_filePathStringBuffer=0 l_filePath=0 l_file=0 l_bufferedImage=0 l_capturedImageEvent=0 l_e=0
+    local -i l_timeHelper=0 jrl_N72284=0 l_frame=0 l_filePathStringBuffer=0 l_filePath=0 l_file=0 l_bufferedImage=0 l_capturedImageEvent=0 l_e=0
     while true; do
         (( jm_putF_3__hSOS__xString_Any_String(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_START(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
@@ -122,7 +122,9 @@ SavedCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N72284 = jr_rdepth() ))
         while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N72284) ))
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break
@@ -194,6 +196,7 @@ SavedCaptureImagesWorker__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72284) ))
         if (( (jexc != 0) )); then
             break
         fi

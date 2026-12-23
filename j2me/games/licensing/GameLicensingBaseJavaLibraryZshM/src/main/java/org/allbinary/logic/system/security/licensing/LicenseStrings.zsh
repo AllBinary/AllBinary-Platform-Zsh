@@ -26,7 +26,7 @@ functions -M LicenseStrings__sget_instance 0 0
 LicenseStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseStrings__clinit() ))
-    (( LicenseStrings__sv_instance = v ))
+    (( LicenseStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ LicenseStrings__clinit() {
     fi
     (( LicenseStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( LicenseStrings__sv_instance = LicenseStrings__new_0() ))
+    (( LicenseStrings__sv_instance = jr_p0(LicenseStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M LicenseStrings__clinit 0 0

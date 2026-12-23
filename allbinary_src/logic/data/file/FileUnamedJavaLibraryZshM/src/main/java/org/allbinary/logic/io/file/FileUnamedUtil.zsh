@@ -26,7 +26,7 @@ functions -M FileUnamedUtil__sget_instance 0 0
 FileUnamedUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileUnamedUtil__clinit() ))
-    (( FileUnamedUtil__sv_instance = v ))
+    (( FileUnamedUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileUnamedUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ FileUnamedUtil__clinit() {
     fi
     (( FileUnamedUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileUnamedUtil__sv_instance = FileUnamedUtil__new_0() ))
+    (( FileUnamedUtil__sv_instance = jr_p0(FileUnamedUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FileUnamedUtil__clinit 0 0

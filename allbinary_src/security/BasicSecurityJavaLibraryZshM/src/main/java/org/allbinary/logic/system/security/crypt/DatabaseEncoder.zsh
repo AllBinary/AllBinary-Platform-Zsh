@@ -53,7 +53,7 @@ DatabaseEncoder__new_0() {
 functions -M DatabaseEncoder__new_0 0 0
 DatabaseEncoder__s_encode_1__pA() {
     local -i p_value=${1/#$jMIN/$jMINX}
-    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N69134=0 jret_N69430=0 l_e=0 l_commonStrings=0
+    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N69134=0 jrl_N69134=0 jret_N69430=0 l_e=0 l_commonStrings=0
     (( DatabaseEncoder__clinit() ))
     (( l_value = p_value ))
     while true; do
@@ -64,7 +64,9 @@ DatabaseEncoder__s_encode_1__pA() {
         fi
         (( l_index = 0 ))
         (( jfirst_N69134 = 1 ))
+        (( jrl_N69134 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69134) ))
             if (( (!jfirst_N69134) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -85,6 +87,7 @@ DatabaseEncoder__s_encode_1__pA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69134) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,7 +119,7 @@ DatabaseEncoder__s_encode_1__pA() {
 functions -M DatabaseEncoder__s_encode_1__pA 1 1
 DatabaseEncoder__s_decode_1__pS() {
     local -i p_value=${1/#$jMIN/$jMINX}
-    local -i l_value=0 l_tokenizer=0 l_vector=0 l_size=0 l_decode=0 l_byteOfData=0 l_index=0 jfirst_N70029=0 l_e=0 l_commonStrings=0
+    local -i l_value=0 l_tokenizer=0 l_vector=0 l_size=0 l_decode=0 l_byteOfData=0 l_index=0 jfirst_N70029=0 jrl_N70029=0 lk_byteOfData=0 l_e=0 l_commonStrings=0
     (( DatabaseEncoder__clinit() ))
     (( l_value = p_value ))
     while true; do
@@ -139,7 +142,9 @@ DatabaseEncoder__s_decode_1__pS() {
         (( l_byteOfData = 0 ))
         (( l_index = 0 ))
         (( jfirst_N70029 = 1 ))
+        (( jrl_N70029 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70029) ))
             if (( (!jfirst_N70029) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -147,7 +152,8 @@ DatabaseEncoder__s_decode_1__pS() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_byteOfData = jr_keep(jr_aget(jgetf_objectArray(l_vector), l_index), l_byteOfData) ))
+            (( l_byteOfData = jr_lkeep(jr_keep(jr_aget(jgetf_objectArray(l_vector), l_index), l_byteOfData), jrl_N70029, jrl_N70029, l_byteOfData, lk_byteOfData) ))
+            (( lk_byteOfData = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,6 +162,7 @@ DatabaseEncoder__s_decode_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70029) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M InventoryData__sget_INVENTORY 0 0
 InventoryData__sset_INVENTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventoryData__clinit() ))
-    (( InventoryData__sv_INVENTORY = v ))
+    (( InventoryData__sv_INVENTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventoryData__sset_INVENTORY 1 1
@@ -35,7 +35,7 @@ InventoryData__clinit() {
     fi
     (( InventoryData__sinit = 1 ))
     (( Object__clinit() ))
-    (( InventoryData__sv_INVENTORY = jr_str(jr_lit(jls_ad145ee41467bbd1)) ))
+    (( InventoryData__sv_INVENTORY = jr_p0(jr_str(jr_lit(jls_ad145ee41467bbd1))) ))
     (( 0 )); return
 }
 functions -M InventoryData__clinit 0 0

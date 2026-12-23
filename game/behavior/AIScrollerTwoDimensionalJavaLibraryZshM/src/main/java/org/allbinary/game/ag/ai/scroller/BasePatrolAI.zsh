@@ -26,7 +26,7 @@ functions -M BasePatrolAI__sget_MAX_DISTANCE 0 0
 BasePatrolAI__sset_MAX_DISTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasePatrolAI__clinit() ))
-    (( BasePatrolAI__sv_MAX_DISTANCE = v ))
+    (( BasePatrolAI__sv_MAX_DISTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasePatrolAI__sset_MAX_DISTANCE 1 1
@@ -39,7 +39,7 @@ functions -M BasePatrolAI__sget_DIRECTION_ARRAY 0 0
 BasePatrolAI__sset_DIRECTION_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasePatrolAI__clinit() ))
-    (( BasePatrolAI__sv_DIRECTION_ARRAY = v ))
+    (( BasePatrolAI__sv_DIRECTION_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasePatrolAI__sset_DIRECTION_ARRAY 1 1
@@ -52,7 +52,7 @@ functions -M BasePatrolAI__sget_FIRING_DISTANCE 0 0
 BasePatrolAI__sset_FIRING_DISTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasePatrolAI__clinit() ))
-    (( BasePatrolAI__sv_FIRING_DISTANCE = v ))
+    (( BasePatrolAI__sv_FIRING_DISTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasePatrolAI__sset_FIRING_DISTANCE 1 1
@@ -65,7 +65,7 @@ functions -M BasePatrolAI__sget_SPEED 0 0
 BasePatrolAI__sset_SPEED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasePatrolAI__clinit() ))
-    (( BasePatrolAI__sv_SPEED = v ))
+    (( BasePatrolAI__sv_SPEED = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasePatrolAI__sset_SPEED 1 1
@@ -75,10 +75,10 @@ BasePatrolAI__clinit() {
     fi
     (( BasePatrolAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
-    (( BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
-    (( BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 4) ))
-    (( BasePatrolAI__sv_SPEED = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 5) ))
+    (( BasePatrolAI__sv_MAX_DISTANCE = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2)) ))
+    (( BasePatrolAI__sv_DIRECTION_ARRAY = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3)) ))
+    (( BasePatrolAI__sv_FIRING_DISTANCE = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 4)) ))
+    (( BasePatrolAI__sv_SPEED = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 5)) ))
     (( 0 )); return
 }
 functions -M BasePatrolAI__clinit 0 0

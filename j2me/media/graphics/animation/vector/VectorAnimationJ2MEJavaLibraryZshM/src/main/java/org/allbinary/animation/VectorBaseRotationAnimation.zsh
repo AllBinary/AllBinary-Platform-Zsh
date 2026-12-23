@@ -132,7 +132,7 @@ VectorBaseRotationAnimation__m_getSequence_0() {
 functions -M VectorBaseRotationAnimation__m_getSequence_0 1 1
 VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 l_e=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 jrl_N70020=0 lk_nextPoint=0 lk_point=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -154,12 +154,16 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
         (( l_index = ji((l_size - 2)) ))
+        (( jrl_N70020 = jr_rdepth() ))
         while (( jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0))) )); do
-            (( l_nextPoint = jr_keep(jr_aget(l_currentPointsFrame, l_index), l_nextPoint) ))
+            (( jr_rnext(jrl_N70020) ))
+            (( l_nextPoint = jr_lkeep(jr_keep(jr_aget(l_currentPointsFrame, l_index), l_nextPoint), jrl_N70020, jrl_N70020, l_nextPoint, lk_nextPoint) ))
+            (( lk_nextPoint = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_point = jr_keep(jr_aget(l_currentPointsFrame, ji((l_index + 1))), l_point) ))
+            (( l_point = jr_lkeep(jr_keep(jr_aget(l_currentPointsFrame, ji((l_index + 1))), l_point), jrl_N70020, jrl_N70020, l_point, lk_point) ))
+            (( lk_point = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -180,6 +184,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                 (( l_index = ji((l_index - 1)) ))
             fi
         done
+        (( jr_rpopTo(jrl_N70020) ))
         if (( (jexc != 0) )); then
             break
         fi

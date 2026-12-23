@@ -26,7 +26,7 @@ functions -M PreLogUtil__sget_LOG_SUCCESS 0 0
 PreLogUtil__sset_LOG_SUCCESS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PreLogUtil__clinit() ))
-    (( PreLogUtil__sv_LOG_SUCCESS = v ))
+    (( PreLogUtil__sv_LOG_SUCCESS = jr_p0(v) ))
     (( v )); return
 }
 functions -M PreLogUtil__sset_LOG_SUCCESS 1 1
@@ -36,7 +36,7 @@ PreLogUtil__clinit() {
     fi
     (( PreLogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PreLogUtil__sv_LOG_SUCCESS = jr_str(jr_lit(jls_d167195c8da661db)) ))
+    (( PreLogUtil__sv_LOG_SUCCESS = jr_p0(jr_str(jr_lit(jls_d167195c8da661db))) ))
     (( 0 )); return
 }
 functions -M PreLogUtil__clinit 0 0

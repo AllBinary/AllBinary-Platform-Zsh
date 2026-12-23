@@ -37,7 +37,7 @@ InputAutomationModuleConfigurations__initFields() {
 functions -M InputAutomationModuleConfigurations__initFields 1 1
 InputAutomationModuleConfigurations__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78512=0 l_node=0
+    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78512=0 jrl_N78512=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_file = p_file ))
     (( Object__init_0(this) ))
@@ -88,7 +88,9 @@ InputAutomationModuleConfigurations__init_2() {
         fi
         (( l_index = 0 ))
         (( jfirst_N78512 = 1 ))
+        (( jrl_N78512 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78512) ))
             if (( (!jfirst_N78512) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -105,6 +107,7 @@ InputAutomationModuleConfigurations__init_2() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78512) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -128,7 +131,7 @@ InputAutomationModuleConfigurations__new_2() {
 functions -M InputAutomationModuleConfigurations__new_2 2 2
 InputAutomationModuleConfigurations__init_b_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_document=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N79018=0 l_node=0
+    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N79018=0 jrl_N79018=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_document = p_document ))
     (( Object__init_0(this) ))
@@ -150,7 +153,9 @@ InputAutomationModuleConfigurations__init_b_2() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79018 = 1 ))
+    (( jrl_N79018 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79018) ))
         if (( (!jfirst_N79018) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -167,6 +172,7 @@ InputAutomationModuleConfigurations__init_b_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79018) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +193,7 @@ InputAutomationModuleConfigurations__new_b_2() {
 functions -M InputAutomationModuleConfigurations__new_b_2 2 2
 InputAutomationModuleConfigurations__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfigurationList=${2/#$jMIN/$jMINX}
-    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79441=0
+    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79441=0 jrl_N79441=0 lk_inputAutomationModuleConfiguration=0
     (( l_inputAutomationModuleConfigurationList = p_inputAutomationModuleConfigurationList ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -205,7 +211,9 @@ InputAutomationModuleConfigurations__init_1() {
     (( l_inputAutomationModuleConfiguration = 0 ))
     (( l_index = 0 ))
     (( jfirst_N79441 = 1 ))
+    (( jrl_N79441 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79441) ))
         if (( (!jfirst_N79441) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -213,7 +221,8 @@ InputAutomationModuleConfigurations__init_1() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_inputAutomationModuleConfiguration = jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index) ))
+        (( l_inputAutomationModuleConfiguration = jr_lkeep(jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index), jrl_N79441, jrl_N79441, l_inputAutomationModuleConfiguration, lk_inputAutomationModuleConfiguration) ))
+        (( lk_inputAutomationModuleConfiguration = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -222,6 +231,7 @@ InputAutomationModuleConfigurations__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79441) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

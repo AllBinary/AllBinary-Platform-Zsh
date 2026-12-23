@@ -25,7 +25,7 @@ functions -M InputAutomationModulesData__sget_NAME 0 0
 InputAutomationModulesData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationModulesData__clinit() ))
-    (( InputAutomationModulesData__sv_NAME = v ))
+    (( InputAutomationModulesData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationModulesData__sset_NAME 1 1
@@ -35,7 +35,7 @@ InputAutomationModulesData__clinit() {
     fi
     (( InputAutomationModulesData__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputAutomationModulesData__sv_NAME = jr_str(jr_lit(jls_a2842adb83a5d921)) ))
+    (( InputAutomationModulesData__sv_NAME = jr_p0(jr_str(jr_lit(jls_a2842adb83a5d921))) ))
     (( 0 )); return
 }
 functions -M InputAutomationModulesData__clinit 0 0

@@ -25,7 +25,7 @@ functions -M MidletExitProcessorFactory__sget_instance 0 0
 MidletExitProcessorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MidletExitProcessorFactory__clinit() ))
-    (( MidletExitProcessorFactory__sv_instance = v ))
+    (( MidletExitProcessorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MidletExitProcessorFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ MidletExitProcessorFactory__clinit() {
     fi
     (( MidletExitProcessorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MidletExitProcessorFactory__sv_instance = MidletExitProcessorFactory__new_0() ))
+    (( MidletExitProcessorFactory__sv_instance = jr_p0(MidletExitProcessorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MidletExitProcessorFactory__clinit 0 0

@@ -155,7 +155,7 @@ CategoryProperties__m_getValue_0() {
 functions -M CategoryProperties__m_getValue_0 1 1
 CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryHierarchyInterface=0 l_abPathData=0 l_pathStringBuffer=0 l_list=0 l_nextParentCategoryInterface=0 l_depthIndex=0 l_size=0 l_index=0 jfirst_N74000=0
+    local -i l_categoryHierarchyInterface=0 l_abPathData=0 l_pathStringBuffer=0 l_list=0 l_nextParentCategoryInterface=0 l_depthIndex=0 jrl_N73213=0 lk_nextParentCategoryInterface=0 l_size=0 l_index=0 jfirst_N74000=0 jrl_N74000=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
     (( l_abPathData = AbPathData__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -175,7 +175,9 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     fi
     if (( (jt(jb((this != jm_getProperties_0(l_nextParentCategoryInterface)))) && (jexc == 0)) )); then
         (( l_depthIndex = 0 ))
+        (( jrl_N73213 = jr_rdepth() ))
         while (( jt(jb((l_nextParentCategoryInterface != 0))) )); do
+            (( jr_rnext(jrl_N73213) ))
             if (( (jt(jm_isRealRoot_0(jm_getProperties_0(l_nextParentCategoryInterface))) && (jexc == 0)) )); then
                 break
             elif (( (jexc != 0) )); then
@@ -203,7 +205,8 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_nextParentCategoryInterface = jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)) ))
+            (( l_nextParentCategoryInterface = jr_lkeep(jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)), jrl_N73213, jrl_N73213, l_nextParentCategoryInterface, lk_nextParentCategoryInterface) ))
+            (( lk_nextParentCategoryInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -215,6 +218,7 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N73213) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -235,7 +239,9 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74000 = 1 ))
+    (( jrl_N74000 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74000) ))
         if (( (!jfirst_N74000) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -248,6 +254,7 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74000) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

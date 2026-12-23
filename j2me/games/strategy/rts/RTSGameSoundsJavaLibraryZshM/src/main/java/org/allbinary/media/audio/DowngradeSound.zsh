@@ -24,7 +24,7 @@ functions -M DowngradeSound__sget_soundInterface 0 0
 DowngradeSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DowngradeSound__clinit() ))
-    (( DowngradeSound__sv_soundInterface = v ))
+    (( DowngradeSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M DowngradeSound__sset_soundInterface 1 1
@@ -34,7 +34,7 @@ DowngradeSound__clinit() {
     fi
     (( DowngradeSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( DowngradeSound__sv_soundInterface = DowngradeSound__new_0() ))
+    (( DowngradeSound__sv_soundInterface = jr_p0(DowngradeSound__new_0()) ))
     (( 0 )); return
 }
 functions -M DowngradeSound__clinit 0 0

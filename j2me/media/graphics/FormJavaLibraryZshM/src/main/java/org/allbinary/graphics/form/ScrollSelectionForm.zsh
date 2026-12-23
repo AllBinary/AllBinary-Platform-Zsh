@@ -26,7 +26,7 @@ functions -M ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM 0 0
 ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollSelectionForm__clinit() ))
-    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = v ))
+    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM 1 1
@@ -39,7 +39,7 @@ functions -M ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM 0 0
 ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollSelectionForm__clinit() ))
-    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = v ))
+    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM 1 1
@@ -52,7 +52,7 @@ functions -M ScrollSelectionForm__sget_INSIDE_FORM 0 0
 ScrollSelectionForm__sset_INSIDE_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollSelectionForm__clinit() ))
-    (( ScrollSelectionForm__sv_INSIDE_FORM = v ))
+    (( ScrollSelectionForm__sv_INSIDE_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollSelectionForm__sset_INSIDE_FORM 1 1
@@ -65,7 +65,7 @@ functions -M ScrollSelectionForm__sget_IS_IN_FORM 0 0
 ScrollSelectionForm__sset_IS_IN_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollSelectionForm__clinit() ))
-    (( ScrollSelectionForm__sv_IS_IN_FORM = v ))
+    (( ScrollSelectionForm__sv_IS_IN_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollSelectionForm__sset_IS_IN_FORM 1 1
@@ -78,7 +78,7 @@ functions -M ScrollSelectionForm__sget_GET_SELECTED_INDEX 0 0
 ScrollSelectionForm__sset_GET_SELECTED_INDEX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollSelectionForm__clinit() ))
-    (( ScrollSelectionForm__sv_GET_SELECTED_INDEX = v ))
+    (( ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollSelectionForm__sset_GET_SELECTED_INDEX 1 1
@@ -88,11 +88,11 @@ ScrollSelectionForm__clinit() {
     fi
     (( ScrollSelectionForm__sinit = 1 ))
     (( PaintableForm__clinit() ))
-    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( ScrollSelectionForm__sv_INSIDE_FORM = jr_str(jr_lit(jls_6e8688b2b4bc389b)) ))
-    (( ScrollSelectionForm__sv_IS_IN_FORM = jr_str(jr_lit(jls_c76d095e326b3733)) ))
-    (( ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_str(jr_lit(jls_891a75c83e3161f0)) ))
+    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( ScrollSelectionForm__sv_INSIDE_FORM = jr_p0(jr_str(jr_lit(jls_6e8688b2b4bc389b))) ))
+    (( ScrollSelectionForm__sv_IS_IN_FORM = jr_p0(jr_str(jr_lit(jls_c76d095e326b3733))) ))
+    (( ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_p0(jr_str(jr_lit(jls_891a75c83e3161f0))) ))
     (( 0 )); return
 }
 functions -M ScrollSelectionForm__clinit 0 0
@@ -408,7 +408,7 @@ ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint() {
 functions -M ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint 2 2
 ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
-    local -i l_item=0 l_nextItem=0 l_size=0 l_index=0 jfirst_N84968=0
+    local -i l_item=0 l_nextItem=0 l_size=0 l_index=0 jfirst_N84968=0 jrl_N84968=0 lk_nextItem=0
     (( l_item = p_item ))
     (( l_nextItem = 0 ))
     (( l_size = jm_size_0(this) ))
@@ -417,7 +417,9 @@ ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem() {
     fi
     (( l_index = 0 ))
     (( jfirst_N84968 = 1 ))
+    (( jrl_N84968 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84968) ))
         if (( (!jfirst_N84968) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -425,14 +427,16 @@ ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextItem = jm_get_1__hI__xint(this, l_index) ))
+        (( l_nextItem = jr_lkeep(jm_get_1__hI__xint(this, l_index), jrl_N84968, jrl_N84968, l_nextItem, lk_nextItem) ))
+        (( lk_nextItem = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_nextItem == l_item))) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N84968) )); return
         fi
     done
+    (( jr_rpopTo(jrl_N84968) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -448,7 +452,7 @@ ScrollSelectionForm__m_getStartIndex_0() {
 functions -M ScrollSelectionForm__m_getStartIndex_0 1 1
 ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
-    local -i l_point=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_formTypeFactory=0 l_commonLabels=0 l_stringBuffer=0 l_item=0 l_width=0 l_height=0 l_diffX=0 l_index=0 jfirst_N86074=0
+    local -i l_point=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_formTypeFactory=0 l_commonLabels=0 l_stringBuffer=0 l_item=0 l_width=0 l_height=0 l_diffX=0 l_index=0 jfirst_N86074=0 jrl_N86074=0 lk_item=0
     (( l_point = p_point ))
     (( l_start = jm_getStartIndex_0(this) ))
     if (( (jexc != 0) )); then
@@ -508,7 +512,9 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
     (( l_diffX = 0 ))
     (( l_index = l_start ))
     (( jfirst_N86074 = 1 ))
+    (( jrl_N86074 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N86074) ))
         if (( (!jfirst_N86074) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -516,7 +522,8 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_item = jm_get_1__hI__xint(this, l_index) ))
+        (( l_item = jr_lkeep(jm_get_1__hI__xint(this, l_index), jrl_N86074, jrl_N86074, l_item, lk_item) ))
+        (( lk_item = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -561,7 +568,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N86074) )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -594,6 +601,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N86074) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

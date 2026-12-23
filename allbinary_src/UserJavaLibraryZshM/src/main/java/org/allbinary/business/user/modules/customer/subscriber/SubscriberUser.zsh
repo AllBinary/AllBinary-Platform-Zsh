@@ -31,6 +31,12 @@ SubscriberUser__initFields() {
     (( 0 )); return
 }
 functions -M SubscriberUser__initFields 1 1
+SubscriberUser__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SubscriberUser__oset_subscription(this, 0) ))
+    (( 0 )); return
+}
+functions -M SubscriberUser__odrop 1 1
 SubscriberUser__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( User__init_0(this) ))
@@ -38,7 +44,7 @@ SubscriberUser__init_0() {
         (( 0 )); return
     fi
     (( SubscriberUser__initFields(this) ))
-    (( SubscriberUser__uset_subscription(this, Subscription__new_0()) ))
+    (( SubscriberUser__oset_subscription(this, Subscription__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,7 +71,7 @@ SubscriberUser__init_1() {
         (( 0 )); return
     fi
     (( SubscriberUser__initFields(this) ))
-    (( SubscriberUser__uset_subscription(this, Subscription__new_0()) ))
+    (( SubscriberUser__oset_subscription(this, Subscription__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +118,7 @@ SubscriberUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
 functions -M SubscriberUser__m_updateSession_1__pO__xWeblisketSessionInterface 2 2
 SubscriberUser__m_isSessionValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_isSubscribed_0(SubscriberUser__uget_subscription(this)) )); return
+    (( jr_opop(jr_opush(SubscriberUser__uget_subscription(this)) + jm_isSubscribed_0(SubscriberUser__uget_subscription(this))) )); return
     (( 0 )); return
 }
 functions -M SubscriberUser__m_isSessionValid_0 1 1

@@ -26,7 +26,7 @@ functions -M CommonPhoneStrings__sget_instance 0 0
 CommonPhoneStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommonPhoneStrings__clinit() ))
-    (( CommonPhoneStrings__sv_instance = v ))
+    (( CommonPhoneStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommonPhoneStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ CommonPhoneStrings__clinit() {
     fi
     (( CommonPhoneStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommonPhoneStrings__sv_instance = CommonPhoneStrings__new_0() ))
+    (( CommonPhoneStrings__sv_instance = jr_p0(CommonPhoneStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M CommonPhoneStrings__clinit 0 0

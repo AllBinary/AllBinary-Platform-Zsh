@@ -39,6 +39,13 @@ InventoryHelper__initFields() {
     (( 0 )); return
 }
 functions -M InventoryHelper__initFields 1 1
+InventoryHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InventoryHelper__oset_weblisketSession(this, 0) ))
+    (( InventoryHelper__oset_streetAddress(this, 0) ))
+    (( 0 )); return
+}
+functions -M InventoryHelper__odrop 1 1
 InventoryHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_propertiesHashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_propertiesHashMap=0 l_pageContext=0 l_storeName=0 l_xslFile=0 l_storeFrontInterface=0 l_contentType=0 l_searchParams=0

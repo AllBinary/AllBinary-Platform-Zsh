@@ -53,7 +53,7 @@ LongUtil__new_0() {
 functions -M LongUtil__new_0 0 0
 LongUtil__s_fillIn_1__pS() {
     local -i p_end=${1/#$jMIN/$jMINX}
-    local -i l_end=0 l_frameStringBuffer=0 l_commonPhoneStrings=0 l_size=0 l_index=0 jfirst_N66428=0
+    local -i l_end=0 l_frameStringBuffer=0 l_commonPhoneStrings=0 l_size=0 l_index=0 jfirst_N66428=0 jrl_N66428=0
     (( LongUtil__clinit() ))
     (( l_end = p_end ))
     (( l_frameStringBuffer = StringMaker__new_0() ))
@@ -71,7 +71,9 @@ LongUtil__s_fillIn_1__pS() {
         fi
         (( l_index = 0 ))
         (( jfirst_N66428 = 1 ))
+        (( jrl_N66428 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66428) ))
             if (( (!jfirst_N66428) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -84,6 +86,7 @@ LongUtil__s_fillIn_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66428) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

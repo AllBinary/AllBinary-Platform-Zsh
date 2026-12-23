@@ -25,7 +25,7 @@ functions -M BasicGroupItemData__sget_ITEM_ONE 0 0
 BasicGroupItemData__sset_ITEM_ONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_ONE = v ))
+    (( BasicGroupItemData__sv_ITEM_ONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_ONE 1 1
@@ -38,7 +38,7 @@ functions -M BasicGroupItemData__sget_ITEM_TWO 0 0
 BasicGroupItemData__sset_ITEM_TWO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_TWO = v ))
+    (( BasicGroupItemData__sv_ITEM_TWO = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_TWO 1 1
@@ -51,7 +51,7 @@ functions -M BasicGroupItemData__sget_ITEM_THREE 0 0
 BasicGroupItemData__sset_ITEM_THREE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_THREE = v ))
+    (( BasicGroupItemData__sv_ITEM_THREE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_THREE 1 1
@@ -64,7 +64,7 @@ functions -M BasicGroupItemData__sget_ITEM_FOUR 0 0
 BasicGroupItemData__sset_ITEM_FOUR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_FOUR = v ))
+    (( BasicGroupItemData__sv_ITEM_FOUR = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_FOUR 1 1
@@ -77,7 +77,7 @@ functions -M BasicGroupItemData__sget_ITEM_FIVE 0 0
 BasicGroupItemData__sset_ITEM_FIVE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_FIVE = v ))
+    (( BasicGroupItemData__sv_ITEM_FIVE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_FIVE 1 1
@@ -90,7 +90,7 @@ functions -M BasicGroupItemData__sget_ITEM_SIX 0 0
 BasicGroupItemData__sset_ITEM_SIX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_SIX = v ))
+    (( BasicGroupItemData__sv_ITEM_SIX = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_SIX 1 1
@@ -103,7 +103,7 @@ functions -M BasicGroupItemData__sget_ITEM_SEVEN 0 0
 BasicGroupItemData__sset_ITEM_SEVEN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_SEVEN = v ))
+    (( BasicGroupItemData__sv_ITEM_SEVEN = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_SEVEN 1 1
@@ -116,7 +116,7 @@ functions -M BasicGroupItemData__sget_ITEM_EIGHT 0 0
 BasicGroupItemData__sset_ITEM_EIGHT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_EIGHT = v ))
+    (( BasicGroupItemData__sv_ITEM_EIGHT = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_EIGHT 1 1
@@ -129,7 +129,7 @@ functions -M BasicGroupItemData__sget_ITEM_NINE 0 0
 BasicGroupItemData__sset_ITEM_NINE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_NINE = v ))
+    (( BasicGroupItemData__sv_ITEM_NINE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_NINE 1 1
@@ -142,7 +142,7 @@ functions -M BasicGroupItemData__sget_ITEM_TEN 0 0
 BasicGroupItemData__sset_ITEM_TEN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGroupItemData__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_TEN = v ))
+    (( BasicGroupItemData__sv_ITEM_TEN = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGroupItemData__sset_ITEM_TEN 1 1
@@ -152,16 +152,16 @@ BasicGroupItemData__clinit() {
     fi
     (( BasicGroupItemData__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGroupItemData__sv_ITEM_ONE = jr_str(jr_lit(jls_e5cfa2c293c31d1f)) ))
-    (( BasicGroupItemData__sv_ITEM_TWO = jr_str(jr_lit(jls_572603209b31d4b2)) ))
-    (( BasicGroupItemData__sv_ITEM_THREE = jr_str(jr_lit(jls_fb7bdaab5a21b8c0)) ))
-    (( BasicGroupItemData__sv_ITEM_FOUR = jr_str(jr_lit(jls_4933404609d7f059)) ))
-    (( BasicGroupItemData__sv_ITEM_FIVE = jr_str(jr_lit(jls_2ef5a09cbc2fdcbe)) ))
-    (( BasicGroupItemData__sv_ITEM_SIX = jr_str(jr_lit(jls_6810ee0e3f73c01c)) ))
-    (( BasicGroupItemData__sv_ITEM_SEVEN = jr_str(jr_lit(jls_e28b0f7fc49f26a7)) ))
-    (( BasicGroupItemData__sv_ITEM_EIGHT = jr_str(jr_lit(jls_c724fdc62a918d3a)) ))
-    (( BasicGroupItemData__sv_ITEM_NINE = jr_str(jr_lit(jls_01f9e669e2595937)) ))
-    (( BasicGroupItemData__sv_ITEM_TEN = jr_str(jr_lit(jls_2b5b1fe6d87ecab1)) ))
+    (( BasicGroupItemData__sv_ITEM_ONE = jr_p0(jr_str(jr_lit(jls_e5cfa2c293c31d1f))) ))
+    (( BasicGroupItemData__sv_ITEM_TWO = jr_p0(jr_str(jr_lit(jls_572603209b31d4b2))) ))
+    (( BasicGroupItemData__sv_ITEM_THREE = jr_p0(jr_str(jr_lit(jls_fb7bdaab5a21b8c0))) ))
+    (( BasicGroupItemData__sv_ITEM_FOUR = jr_p0(jr_str(jr_lit(jls_4933404609d7f059))) ))
+    (( BasicGroupItemData__sv_ITEM_FIVE = jr_p0(jr_str(jr_lit(jls_2ef5a09cbc2fdcbe))) ))
+    (( BasicGroupItemData__sv_ITEM_SIX = jr_p0(jr_str(jr_lit(jls_6810ee0e3f73c01c))) ))
+    (( BasicGroupItemData__sv_ITEM_SEVEN = jr_p0(jr_str(jr_lit(jls_e28b0f7fc49f26a7))) ))
+    (( BasicGroupItemData__sv_ITEM_EIGHT = jr_p0(jr_str(jr_lit(jls_c724fdc62a918d3a))) ))
+    (( BasicGroupItemData__sv_ITEM_NINE = jr_p0(jr_str(jr_lit(jls_01f9e669e2595937))) ))
+    (( BasicGroupItemData__sv_ITEM_TEN = jr_p0(jr_str(jr_lit(jls_2b5b1fe6d87ecab1))) ))
     (( 0 )); return
 }
 functions -M BasicGroupItemData__clinit 0 0

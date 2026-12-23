@@ -25,7 +25,7 @@ functions -M ColorUtil__sget_instance 0 0
 ColorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorUtil__clinit() ))
-    (( ColorUtil__sv_instance = v ))
+    (( ColorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ ColorUtil__clinit() {
     fi
     (( ColorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorUtil__sv_instance = ColorUtil__new_0() ))
+    (( ColorUtil__sv_instance = jr_p0(ColorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorUtil__clinit 0 0

@@ -26,7 +26,7 @@ functions -M ScreenListenerHandler__sget_instance 0 0
 ScreenListenerHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScreenListenerHandler__clinit() ))
-    (( ScreenListenerHandler__sv_instance = v ))
+    (( ScreenListenerHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScreenListenerHandler__sset_instance 1 1
@@ -36,7 +36,7 @@ ScreenListenerHandler__clinit() {
     fi
     (( ScreenListenerHandler__sinit = 1 ))
     (( Object__clinit() ))
-    (( ScreenListenerHandler__sv_instance = ScreenListenerHandler__new_0() ))
+    (( ScreenListenerHandler__sv_instance = jr_p0(ScreenListenerHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M ScreenListenerHandler__clinit 0 0

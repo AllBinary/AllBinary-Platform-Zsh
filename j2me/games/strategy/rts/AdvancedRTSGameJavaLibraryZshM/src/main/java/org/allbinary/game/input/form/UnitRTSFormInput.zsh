@@ -25,7 +25,7 @@ functions -M UnitRTSFormInput__sget_DECAL_ID 0 0
 UnitRTSFormInput__sset_DECAL_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitRTSFormInput__clinit() ))
-    (( UnitRTSFormInput__sv_DECAL_ID = v ))
+    (( UnitRTSFormInput__sv_DECAL_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitRTSFormInput__sset_DECAL_ID 1 1
@@ -35,7 +35,7 @@ UnitRTSFormInput__clinit() {
     fi
     (( UnitRTSFormInput__sinit = 1 ))
     (( RTSFormInput__clinit() ))
-    (( UnitRTSFormInput__sv_DECAL_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 23) ))
+    (( UnitRTSFormInput__sv_DECAL_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 23)) ))
     (( 0 )); return
 }
 functions -M UnitRTSFormInput__clinit 0 0

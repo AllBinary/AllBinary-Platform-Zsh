@@ -25,7 +25,7 @@ functions -M ColorAtActionScriptConditionData__sget_NAME 0 0
 ColorAtActionScriptConditionData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_NAME = v ))
+    (( ColorAtActionScriptConditionData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M ColorAtActionScriptConditionData__sget_LOCATION_X 0 0
 ColorAtActionScriptConditionData__sset_LOCATION_X() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_LOCATION_X = v ))
+    (( ColorAtActionScriptConditionData__sv_LOCATION_X = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_LOCATION_X 1 1
@@ -51,7 +51,7 @@ functions -M ColorAtActionScriptConditionData__sget_LOCATION_Y 0 0
 ColorAtActionScriptConditionData__sset_LOCATION_Y() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_LOCATION_Y = v ))
+    (( ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_LOCATION_Y 1 1
@@ -64,7 +64,7 @@ functions -M ColorAtActionScriptConditionData__sget_MIN_RED 0 0
 ColorAtActionScriptConditionData__sset_MIN_RED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MIN_RED = v ))
+    (( ColorAtActionScriptConditionData__sv_MIN_RED = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MIN_RED 1 1
@@ -77,7 +77,7 @@ functions -M ColorAtActionScriptConditionData__sget_MAX_RED 0 0
 ColorAtActionScriptConditionData__sset_MAX_RED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MAX_RED = v ))
+    (( ColorAtActionScriptConditionData__sv_MAX_RED = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MAX_RED 1 1
@@ -90,7 +90,7 @@ functions -M ColorAtActionScriptConditionData__sget_MIN_GREEN 0 0
 ColorAtActionScriptConditionData__sset_MIN_GREEN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MIN_GREEN = v ))
+    (( ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MIN_GREEN 1 1
@@ -103,7 +103,7 @@ functions -M ColorAtActionScriptConditionData__sget_MAX_GREEN 0 0
 ColorAtActionScriptConditionData__sset_MAX_GREEN() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MAX_GREEN = v ))
+    (( ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MAX_GREEN 1 1
@@ -116,7 +116,7 @@ functions -M ColorAtActionScriptConditionData__sget_MIN_BLUE 0 0
 ColorAtActionScriptConditionData__sset_MIN_BLUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MIN_BLUE = v ))
+    (( ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MIN_BLUE 1 1
@@ -129,7 +129,7 @@ functions -M ColorAtActionScriptConditionData__sget_MAX_BLUE 0 0
 ColorAtActionScriptConditionData__sset_MAX_BLUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionData__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_MAX_BLUE = v ))
+    (( ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptConditionData__sset_MAX_BLUE 1 1
@@ -139,15 +139,15 @@ ColorAtActionScriptConditionData__clinit() {
     fi
     (( ColorAtActionScriptConditionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorAtActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_99169b9aa0fb0797)) ))
-    (( ColorAtActionScriptConditionData__sv_LOCATION_X = jr_str(jr_lit(jls_3afecb6d8a7824d1)) ))
-    (( ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_str(jr_lit(jls_d9c9ac86f54c1aaf)) ))
-    (( ColorAtActionScriptConditionData__sv_MIN_RED = jr_str(jr_lit(jls_ac08c50dfc013f05)) ))
-    (( ColorAtActionScriptConditionData__sv_MAX_RED = jr_str(jr_lit(jls_3ea4cfac80d00915)) ))
-    (( ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_str(jr_lit(jls_545b25c29c5bddad)) ))
-    (( ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_str(jr_lit(jls_534548e3fab8ba27)) ))
-    (( ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_str(jr_lit(jls_ba042f5da7943ecc)) ))
-    (( ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_str(jr_lit(jls_3d820a5c52f21604)) ))
+    (( ColorAtActionScriptConditionData__sv_NAME = jr_p0(jr_str(jr_lit(jls_99169b9aa0fb0797))) ))
+    (( ColorAtActionScriptConditionData__sv_LOCATION_X = jr_p0(jr_str(jr_lit(jls_3afecb6d8a7824d1))) ))
+    (( ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_p0(jr_str(jr_lit(jls_d9c9ac86f54c1aaf))) ))
+    (( ColorAtActionScriptConditionData__sv_MIN_RED = jr_p0(jr_str(jr_lit(jls_ac08c50dfc013f05))) ))
+    (( ColorAtActionScriptConditionData__sv_MAX_RED = jr_p0(jr_str(jr_lit(jls_3ea4cfac80d00915))) ))
+    (( ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_p0(jr_str(jr_lit(jls_545b25c29c5bddad))) ))
+    (( ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_p0(jr_str(jr_lit(jls_534548e3fab8ba27))) ))
+    (( ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_p0(jr_str(jr_lit(jls_ba042f5da7943ecc))) ))
+    (( ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_p0(jr_str(jr_lit(jls_3d820a5c52f21604))) ))
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionData__clinit 0 0

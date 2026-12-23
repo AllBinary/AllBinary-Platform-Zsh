@@ -25,7 +25,7 @@ functions -M DisplayInBrowserContraintsData__sget_NAME 0 0
 DisplayInBrowserContraintsData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInBrowserContraintsData__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_NAME = v ))
+    (( DisplayInBrowserContraintsData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInBrowserContraintsData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M DisplayInBrowserContraintsData__sget_FRAMEABLE 0 0
 DisplayInBrowserContraintsData__sset_FRAMEABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInBrowserContraintsData__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_FRAMEABLE = v ))
+    (( DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInBrowserContraintsData__sset_FRAMEABLE 1 1
@@ -51,7 +51,7 @@ functions -M DisplayInBrowserContraintsData__sget_MOUNTABLE 0 0
 DisplayInBrowserContraintsData__sset_MOUNTABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInBrowserContraintsData__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_MOUNTABLE = v ))
+    (( DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInBrowserContraintsData__sset_MOUNTABLE 1 1
@@ -64,7 +64,7 @@ functions -M DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE 0 0
 DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInBrowserContraintsData__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = v ))
+    (( DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE 1 1
@@ -77,7 +77,7 @@ functions -M DisplayInBrowserContraintsData__sget_MOUNTABLELINK 0 0
 DisplayInBrowserContraintsData__sset_MOUNTABLELINK() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DisplayInBrowserContraintsData__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_MOUNTABLELINK = v ))
+    (( DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_p0(v) ))
     (( v )); return
 }
 functions -M DisplayInBrowserContraintsData__sset_MOUNTABLELINK 1 1
@@ -87,11 +87,11 @@ DisplayInBrowserContraintsData__clinit() {
     fi
     (( DisplayInBrowserContraintsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( DisplayInBrowserContraintsData__sv_NAME = jr_str(jr_lit(jls_4ddf917e376f3ff0)) ))
-    (( DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_str(jr_lit(jls_a290883f32015ba3)) ))
-    (( DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_str(jr_lit(jls_11a8078a511465f4)) ))
-    (( DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_str(jr_lit(jls_7605e9dfd0338135)) ))
-    (( DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_str(jr_lit(jls_05337ff3d4803744)) ))
+    (( DisplayInBrowserContraintsData__sv_NAME = jr_p0(jr_str(jr_lit(jls_4ddf917e376f3ff0))) ))
+    (( DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_p0(jr_str(jr_lit(jls_a290883f32015ba3))) ))
+    (( DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_p0(jr_str(jr_lit(jls_11a8078a511465f4))) ))
+    (( DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_p0(jr_str(jr_lit(jls_7605e9dfd0338135))) ))
+    (( DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_p0(jr_str(jr_lit(jls_05337ff3d4803744))) ))
     (( 0 )); return
 }
 functions -M DisplayInBrowserContraintsData__clinit 0 0

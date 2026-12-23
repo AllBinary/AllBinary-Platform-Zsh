@@ -25,7 +25,7 @@ functions -M InputMappingEventHandler__sget_gameKeyEventHandler 0 0
 InputMappingEventHandler__sset_gameKeyEventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputMappingEventHandler__clinit() ))
-    (( InputMappingEventHandler__sv_gameKeyEventHandler = v ))
+    (( InputMappingEventHandler__sv_gameKeyEventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputMappingEventHandler__sset_gameKeyEventHandler 1 1
@@ -35,7 +35,7 @@ InputMappingEventHandler__clinit() {
     fi
     (( InputMappingEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( InputMappingEventHandler__sv_gameKeyEventHandler = InputMappingEventHandler__new_0() ))
+    (( InputMappingEventHandler__sv_gameKeyEventHandler = jr_p0(InputMappingEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M InputMappingEventHandler__clinit 0 0

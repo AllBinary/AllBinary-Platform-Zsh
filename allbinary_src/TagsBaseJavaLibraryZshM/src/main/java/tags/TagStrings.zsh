@@ -26,7 +26,7 @@ functions -M TagStrings__sget_instance 0 0
 TagStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TagStrings__clinit() ))
-    (( TagStrings__sv_instance = v ))
+    (( TagStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TagStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ TagStrings__clinit() {
     fi
     (( TagStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( TagStrings__sv_instance = TagStrings__new_0() ))
+    (( TagStrings__sv_instance = jr_p0(TagStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M TagStrings__clinit 0 0

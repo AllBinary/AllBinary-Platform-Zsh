@@ -26,7 +26,7 @@ functions -M LocalPlayerInputIdFactory__sget_instance 0 0
 LocalPlayerInputIdFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LocalPlayerInputIdFactory__clinit() ))
-    (( LocalPlayerInputIdFactory__sv_instance = v ))
+    (( LocalPlayerInputIdFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LocalPlayerInputIdFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LocalPlayerInputIdFactory__clinit() {
     fi
     (( LocalPlayerInputIdFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LocalPlayerInputIdFactory__sv_instance = LocalPlayerInputIdFactory__new_0() ))
+    (( LocalPlayerInputIdFactory__sv_instance = jr_p0(LocalPlayerInputIdFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LocalPlayerInputIdFactory__clinit 0 0
@@ -73,21 +73,30 @@ LocalPlayerInputIdFactory__initFields() {
     (( 0 )); return
 }
 functions -M LocalPlayerInputIdFactory__initFields 1 1
+LocalPlayerInputIdFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LocalPlayerInputIdFactory__oset_deviceIdToplayerId(this, 0) ))
+    (( LocalPlayerInputIdFactory__oset_playerIdToDeviceId(this, 0) ))
+    (( 0 )); return
+}
+functions -M LocalPlayerInputIdFactory__odrop 1 1
 LocalPlayerInputIdFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67726=0
+    local -i l_index=0 jfirst_N67727=0 jrl_N67727=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( LocalPlayerInputIdFactory__initFields(this) ))
     (( l_index = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1)) ))
-    (( jfirst_N67726 = 1 ))
+    (( jfirst_N67727 = 1 ))
+    (( jrl_N67727 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N67726) )); then
+        (( jr_rnext(jrl_N67727) ))
+        if (( (!jfirst_N67727) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67726 = 0 ))
+        (( jfirst_N67727 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -96,6 +105,7 @@ LocalPlayerInputIdFactory__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67727) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +139,7 @@ LocalPlayerInputIdFactory__m_getDeviceId_1__pI() {
 functions -M LocalPlayerInputIdFactory__m_getDeviceId_1__pI 2 2
 LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_deviceId=${2/#$jMIN/$jMINX}
-    local -i l_deviceId=0 l_index=0 l_playerInputId=0 jfirst_N68117=0
+    local -i l_deviceId=0 l_index=0 l_playerInputId=0 jfirst_N68118=0 jrl_N68118=0
     (( l_deviceId = p_deviceId ))
     (( l_index = 0 ))
     if (( jt(jb((l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)))) )); then
@@ -142,21 +152,24 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
         fi
     else
         (( l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1)) ))
-        (( jfirst_N68117 = 1 ))
+        (( jfirst_N68118 = 1 ))
+        (( jrl_N68118 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N68117) )); then
+            (( jr_rnext(jrl_N68118) ))
+            if (( (!jfirst_N68118) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N68117 = 0 ))
+            (( jfirst_N68118 = 0 ))
             if (( (!jt(jb((l_index >= 0)))) )); then
                 break
             fi
             if (( (jt(jb((jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId))) && (jexc == 0)) )); then
-                (( l_index )); return
+                (( jr_rret(l_index, jrl_N68118) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68118) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -192,15 +205,17 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
 functions -M LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI 2 2
 LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_total=0 l_index=0 jfirst_N69122=0
+    local -i l_total=0 l_index=0 jfirst_N69123=0 jrl_N69123=0
     (( l_total = 0 ))
     (( l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1)) ))
-    (( jfirst_N69122 = 1 ))
+    (( jfirst_N69123 = 1 ))
+    (( jrl_N69123 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69122) )); then
+        (( jr_rnext(jrl_N69123) ))
+        if (( (!jfirst_N69123) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69122 = 0 ))
+        (( jfirst_N69123 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -210,6 +225,7 @@ LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69123) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

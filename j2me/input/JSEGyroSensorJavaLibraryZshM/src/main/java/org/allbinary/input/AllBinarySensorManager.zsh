@@ -26,7 +26,7 @@ functions -M AllBinarySensorManager__sget_instance 0 0
 AllBinarySensorManager__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinarySensorManager__clinit() ))
-    (( AllBinarySensorManager__sv_instance = v ))
+    (( AllBinarySensorManager__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinarySensorManager__sset_instance 1 1
@@ -36,7 +36,7 @@ AllBinarySensorManager__clinit() {
     fi
     (( AllBinarySensorManager__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinarySensorManager__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( AllBinarySensorManager__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M AllBinarySensorManager__clinit 0 0

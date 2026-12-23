@@ -26,7 +26,7 @@ functions -M XmlOptionItemsEntityFactory__sget_instance 0 0
 XmlOptionItemsEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( XmlOptionItemsEntityFactory__clinit() ))
-    (( XmlOptionItemsEntityFactory__sv_instance = v ))
+    (( XmlOptionItemsEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M XmlOptionItemsEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ XmlOptionItemsEntityFactory__clinit() {
     fi
     (( XmlOptionItemsEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( XmlOptionItemsEntityFactory__sv_instance = XmlOptionItemsEntityFactory__new_0() ))
+    (( XmlOptionItemsEntityFactory__sv_instance = jr_p0(XmlOptionItemsEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M XmlOptionItemsEntityFactory__clinit 0 0

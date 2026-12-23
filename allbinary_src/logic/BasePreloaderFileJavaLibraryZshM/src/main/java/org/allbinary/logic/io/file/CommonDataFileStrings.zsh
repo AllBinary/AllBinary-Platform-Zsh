@@ -26,7 +26,7 @@ functions -M CommonDataFileStrings__sget_instance 0 0
 CommonDataFileStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommonDataFileStrings__clinit() ))
-    (( CommonDataFileStrings__sv_instance = v ))
+    (( CommonDataFileStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommonDataFileStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ CommonDataFileStrings__clinit() {
     fi
     (( CommonDataFileStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommonDataFileStrings__sv_instance = CommonDataFileStrings__new_0() ))
+    (( CommonDataFileStrings__sv_instance = jr_p0(CommonDataFileStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M CommonDataFileStrings__clinit 0 0

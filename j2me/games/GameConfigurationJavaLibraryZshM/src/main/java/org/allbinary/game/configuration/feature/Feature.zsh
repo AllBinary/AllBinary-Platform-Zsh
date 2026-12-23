@@ -26,7 +26,7 @@ functions -M Feature__sget_hashtable 0 0
 Feature__sset_hashtable() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Feature__clinit() ))
-    (( Feature__sv_hashtable = v ))
+    (( Feature__sv_hashtable = jr_p0(v) ))
     (( v )); return
 }
 functions -M Feature__sset_hashtable 1 1
@@ -36,7 +36,7 @@ Feature__clinit() {
     fi
     (( Feature__sinit = 1 ))
     (( Object__clinit() ))
-    (( Feature__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
+    (( Feature__sv_hashtable = jr_p0(jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M Feature__clinit 0 0

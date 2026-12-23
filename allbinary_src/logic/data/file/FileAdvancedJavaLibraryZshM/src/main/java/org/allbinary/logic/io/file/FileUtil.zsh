@@ -26,7 +26,7 @@ functions -M FileUtil__sget_instance 0 0
 FileUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileUtil__clinit() ))
-    (( FileUtil__sv_instance = v ))
+    (( FileUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ FileUtil__clinit() {
     fi
     (( FileUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileUtil__sv_instance = FileUtil__new_0() ))
+    (( FileUtil__sv_instance = jr_p0(FileUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FileUtil__clinit 0 0
@@ -795,7 +795,7 @@ FileUtil__s_getNewDirectory_1__pO() {
 functions -M FileUtil__s_getNewDirectory_1__pO 1 1
 FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_toDirectoryAbPath=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX} p_current=${6/#$jMIN/$jMINX} p_total=${7/#$jMIN/$jMINX}
-    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N82377=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
+    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N82377=0 jrl_N82377=0 lk_nextFile=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
     (( l_toDirectoryAbPath = p_toDirectoryAbPath ))
     (( l_overwriteNewer = p_overwriteNewer ))
@@ -878,7 +878,9 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
     (( l_nextFile = 0 ))
     (( l_index = l_start ))
     (( jfirst_N82377 = 1 ))
+    (( jrl_N82377 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82377) ))
         if (( (!jfirst_N82377) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -886,7 +888,8 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
         if (( (!jt(jb((l_index < l_end)))) )); then
             break
         fi
-        (( l_nextFile = jm_get_1__hI__xint(l_fileList, l_index) ))
+        (( l_nextFile = jr_lkeep(jm_get_1__hI__xint(l_fileList, l_index), jrl_N82377, jrl_N82377, l_nextFile, lk_nextFile) ))
+        (( lk_nextFile = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -925,6 +928,7 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N82377) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -933,7 +937,7 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
 functions -M FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int 7 7
 FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N84623=0 l_e=0
+    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N84623=0 jrl_N84623=0 lk_file=0 l_e=0
     (( l_fromFile = p_fromFile ))
     (( l_to = p_to ))
     while true; do
@@ -1028,7 +1032,9 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
         (( l_file = 0 ))
         (( l_index = 0 ))
         (( jfirst_N84623 = 1 ))
+        (( jrl_N84623 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N84623) ))
             if (( (!jfirst_N84623) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -1036,7 +1042,8 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_file = jr_keep(jr_aget(l_fileArray, l_index), l_file) ))
+            (( l_file = jr_lkeep(jr_keep(jr_aget(l_fileArray, l_index), l_file), jrl_N84623, jrl_N84623, l_file, lk_file) ))
+            (( lk_file = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1061,6 +1068,7 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N84623) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1110,7 +1118,7 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
 functions -M FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile 3 3
 FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_fromAbPath=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N86871=0 l_aFile=0 l_e=0
+    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N86871=0 jrl_N86871=0 l_aFile=0 l_e=0
     (( l_fromAbPath = p_fromAbPath ))
     (( l_to = p_to ))
     (( l_COPY = jr_str(jr_lit(jls_7f8615ad1d00bf74)) ))
@@ -1267,7 +1275,9 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                 fi
                 (( l_index = 0 ))
                 (( jfirst_N86871 = 1 ))
+                (( jrl_N86871 = jr_rdepth() ))
                 while true; do
+                    (( jr_rnext(jrl_N86871) ))
                     if (( (!jfirst_N86871) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
@@ -1304,6 +1314,7 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                         fi
                     fi
                 done
+                (( jr_rpopTo(jrl_N86871) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1389,7 +1400,7 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
 functions -M FileUtil__m_copy_2__pOO__xAbPath_AbPath 3 3
 FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_skipFiles=${3/#$jMIN/$jMINX}
-    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N89068=0
+    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N89068=0 jrl_N89068=0 lk_skipFile=0
     (( l_file = p_file ))
     (( l_skipFiles = p_skipFiles ))
     (( l_size = jr_alen(l_skipFiles) ))
@@ -1399,7 +1410,9 @@ FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
     (( l_skipFile = 0 ))
     (( l_index = 0 ))
     (( jfirst_N89068 = 1 ))
+    (( jrl_N89068 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N89068) ))
         if (( (!jfirst_N89068) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -1407,16 +1420,18 @@ FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_skipFile = jr_aget(l_skipFiles, l_index) ))
+        (( l_skipFile = jr_lkeep(jr_aget(l_skipFiles, l_index), jrl_N89068, jrl_N89068, l_skipFile, lk_skipFile) ))
+        (( lk_skipFile = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getPath_0(l_file), l_skipFile) == 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N89068) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N89068) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

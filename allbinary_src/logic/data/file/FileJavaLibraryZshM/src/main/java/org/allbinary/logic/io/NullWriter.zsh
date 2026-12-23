@@ -25,7 +25,7 @@ functions -M NullWriter__sget_NULL_WRITER 0 0
 NullWriter__sset_NULL_WRITER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullWriter__clinit() ))
-    (( NullWriter__sv_NULL_WRITER = v ))
+    (( NullWriter__sv_NULL_WRITER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullWriter__sset_NULL_WRITER 1 1
@@ -35,7 +35,7 @@ NullWriter__clinit() {
     fi
     (( NullWriter__sinit = 1 ))
     (( Writer__clinit() ))
-    (( NullWriter__sv_NULL_WRITER = NullWriter__new_0() ))
+    (( NullWriter__sv_NULL_WRITER = jr_p0(NullWriter__new_0()) ))
     (( 0 )); return
 }
 functions -M NullWriter__clinit 0 0

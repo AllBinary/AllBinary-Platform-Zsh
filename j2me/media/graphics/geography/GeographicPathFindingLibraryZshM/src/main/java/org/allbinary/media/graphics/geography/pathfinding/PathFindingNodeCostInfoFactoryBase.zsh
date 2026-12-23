@@ -25,7 +25,7 @@ functions -M PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COS
 PathFindingNodeCostInfoFactoryBase__sset_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathFindingNodeCostInfoFactoryBase__clinit() ))
-    (( PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = v ))
+    (( PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathFindingNodeCostInfoFactoryBase__sset_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE 1 1
@@ -35,7 +35,7 @@ PathFindingNodeCostInfoFactoryBase__clinit() {
     fi
     (( PathFindingNodeCostInfoFactoryBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = PathFindingNodeCostInfoFactoryBase__new_0() ))
+    (( PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = jr_p0(PathFindingNodeCostInfoFactoryBase__new_0()) ))
     (( 0 )); return
 }
 functions -M PathFindingNodeCostInfoFactoryBase__clinit 0 0

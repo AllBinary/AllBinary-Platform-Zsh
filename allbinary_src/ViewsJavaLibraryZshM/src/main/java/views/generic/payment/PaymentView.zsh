@@ -61,7 +61,7 @@ PaymentView__new_1() {
 functions -M PaymentView__new_1 1 1
 PaymentView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_paymentNode=0 l_paymentVector=0 l_size=0 l_index=0 jfirst_N72975=0 l_payment=0 l_e=0
+    local -i l_document=0 l_paymentNode=0 l_paymentVector=0 l_size=0 l_index=0 jfirst_N72975=0 jrl_N72975=0 l_payment=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_paymentNode = jm_createElement_1__hS(l_document, PaymentData__sget_PAYMENT()) ))
@@ -82,7 +82,9 @@ PaymentView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72975 = 1 ))
+        (( jrl_N72975 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72975) ))
             if (( (!jfirst_N72975) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -99,6 +101,7 @@ PaymentView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72975) ))
         if (( (jexc != 0) )); then
             break
         fi

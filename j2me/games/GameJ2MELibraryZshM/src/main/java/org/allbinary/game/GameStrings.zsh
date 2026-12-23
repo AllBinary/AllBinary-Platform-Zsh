@@ -26,7 +26,7 @@ functions -M GameStrings__sget_instance 0 0
 GameStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameStrings__clinit() ))
-    (( GameStrings__sv_instance = v ))
+    (( GameStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ GameStrings__clinit() {
     fi
     (( GameStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameStrings__sv_instance = GameStrings__new_0() ))
+    (( GameStrings__sv_instance = jr_p0(GameStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M GameStrings__clinit 0 0

@@ -26,7 +26,7 @@ functions -M CompleteMotionGestureInputToGameMotionGestureInput__sget_instance 0
 CompleteMotionGestureInputToGameMotionGestureInput__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CompleteMotionGestureInputToGameMotionGestureInput__clinit() ))
-    (( CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = v ))
+    (( CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CompleteMotionGestureInputToGameMotionGestureInput__sset_instance 1 1
@@ -36,7 +36,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__clinit() {
     fi
     (( CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1 ))
     (( Object__clinit() ))
-    (( CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = CompleteMotionGestureInputToGameMotionGestureInput__new_0() ))
+    (( CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = jr_p0(CompleteMotionGestureInputToGameMotionGestureInput__new_0()) ))
     (( 0 )); return
 }
 functions -M CompleteMotionGestureInputToGameMotionGestureInput__clinit 0 0

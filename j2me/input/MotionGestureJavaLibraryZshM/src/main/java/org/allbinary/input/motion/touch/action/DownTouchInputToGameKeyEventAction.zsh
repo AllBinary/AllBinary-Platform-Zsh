@@ -25,7 +25,7 @@ functions -M DownTouchInputToGameKeyEventAction__sget_instance 0 0
 DownTouchInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownTouchInputToGameKeyEventAction__clinit() ))
-    (( DownTouchInputToGameKeyEventAction__sv_instance = v ))
+    (( DownTouchInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownTouchInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ DownTouchInputToGameKeyEventAction__clinit() {
     fi
     (( DownTouchInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( DownTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( DownTouchInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M DownTouchInputToGameKeyEventAction__clinit 0 0

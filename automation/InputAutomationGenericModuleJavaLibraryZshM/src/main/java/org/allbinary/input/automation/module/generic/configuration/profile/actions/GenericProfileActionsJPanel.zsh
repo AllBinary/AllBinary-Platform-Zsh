@@ -402,7 +402,7 @@ GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__x
 functions -M GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent 2 2
 GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
-    local -i l_evt=0 l_anyType=0 l_index=0 jfirst_N76763=0 l_nextSelectedValueString=0 l_e=0
+    local -i l_evt=0 l_anyType=0 l_index=0 jfirst_N76763=0 jrl_N76763=0 l_nextSelectedValueString=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
         (( l_anyType = jm_getSelectedValues_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)) ))
@@ -411,7 +411,9 @@ GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xAction
         fi
         (( l_index = 0 ))
         (( jfirst_N76763 = 1 ))
+        (( jrl_N76763 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76763) ))
             if (( (!jfirst_N76763) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -428,6 +430,7 @@ GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xAction
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N76763) ))
         if (( (jexc != 0) )); then
             break
         fi

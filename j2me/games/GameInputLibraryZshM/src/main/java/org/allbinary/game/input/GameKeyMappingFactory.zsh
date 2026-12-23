@@ -26,7 +26,7 @@ functions -M GameKeyMappingFactory__sget_instance 0 0
 GameKeyMappingFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameKeyMappingFactory__clinit() ))
-    (( GameKeyMappingFactory__sv_instance = v ))
+    (( GameKeyMappingFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameKeyMappingFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameKeyMappingFactory__clinit() {
     fi
     (( GameKeyMappingFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameKeyMappingFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameKeyMappingFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameKeyMappingFactory__clinit 0 0
@@ -49,6 +49,12 @@ GameKeyMappingFactory__initFields() {
     (( 0 )); return
 }
 functions -M GameKeyMappingFactory__initFields 1 1
+GameKeyMappingFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( GameKeyMappingFactory__oset_intKeyToGameKey(this, 0) ))
+    (( 0 )); return
+}
+functions -M GameKeyMappingFactory__odrop 1 1
 GameKeyMappingFactory__s_getInstance_0() {
     (( GameKeyMappingFactory__clinit() ))
     if (( (jt(jb((GameKeyMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then

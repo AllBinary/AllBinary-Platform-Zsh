@@ -26,7 +26,7 @@ functions -M VectorMirrorGenerator__sget_instance 0 0
 VectorMirrorGenerator__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VectorMirrorGenerator__clinit() ))
-    (( VectorMirrorGenerator__sv_instance = v ))
+    (( VectorMirrorGenerator__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M VectorMirrorGenerator__sset_instance 1 1
@@ -36,7 +36,7 @@ VectorMirrorGenerator__clinit() {
     fi
     (( VectorMirrorGenerator__sinit = 1 ))
     (( Object__clinit() ))
-    (( VectorMirrorGenerator__sv_instance = VectorMirrorGenerator__new_0() ))
+    (( VectorMirrorGenerator__sv_instance = jr_p0(VectorMirrorGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M VectorMirrorGenerator__clinit 0 0
@@ -82,7 +82,7 @@ VectorMirrorGenerator__new_0() {
 functions -M VectorMirrorGenerator__new_0 0 0
 VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX}
-    local -i l_points=0 l_width=0 l_pointFactory=0 l_pointBasicArrayList=0 l_nextPoints=0 l_size2=0 l_size=0 l_pointsBasicArrayList=0 l_frame=0 jfirst_N68742=0 l_index=0 jfirst_N68887=0 jfirst_N69221=0 l_newPoints=0 l_e=0 l_commonStrings=0
+    local -i l_points=0 l_width=0 l_pointFactory=0 l_pointBasicArrayList=0 l_nextPoints=0 l_size2=0 l_size=0 l_pointsBasicArrayList=0 l_frame=0 jfirst_N68742=0 jrl_N68742=0 lk_nextPoints=0 lk_pointBasicArrayList=0 l_index=0 jfirst_N68887=0 jrl_N68887=0 jfirst_N69221=0 jrl_N69221=0 l_newPoints=0 l_e=0 l_commonStrings=0
     (( l_points = p_points ))
     (( l_width = p_width ))
     while true; do
@@ -103,7 +103,9 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
         fi
         (( l_frame = 0 ))
         (( jfirst_N68742 = 1 ))
+        (( jrl_N68742 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68742) ))
             if (( (!jfirst_N68742) )); then
                 (( l_frame = ji((l_frame + 1)) ))
             fi
@@ -111,7 +113,8 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             if (( (!jt(jb((l_frame < l_size)))) )); then
                 break
             fi
-            (( l_nextPoints = jr_keep(jr_aget(l_points, l_frame), l_nextPoints) ))
+            (( l_nextPoints = jr_lkeep(jr_keep(jr_aget(l_points, l_frame), l_nextPoints), jrl_N68742, jrl_N68742, l_nextPoints, lk_nextPoints) ))
+            (( lk_nextPoints = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -119,13 +122,16 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_pointBasicArrayList = jr_keep(BasicArrayListS__new_1(l_size2), l_pointBasicArrayList) ))
+            (( l_pointBasicArrayList = jr_lkeep(jr_keep(BasicArrayListS__new_1(l_size2), l_pointBasicArrayList), jrl_N68742, jrl_N68742, l_pointBasicArrayList, lk_pointBasicArrayList) ))
+            (( lk_pointBasicArrayList = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_index = 0 ))
             (( jfirst_N68887 = 1 ))
+            (( jrl_N68887 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N68887) ))
                 if (( (!jfirst_N68887) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -138,6 +144,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N68887) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -146,12 +153,15 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68742) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
         (( jfirst_N69221 = 1 ))
+        (( jrl_N69221 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69221) ))
             if (( (!jfirst_N69221) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -164,6 +174,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69221) ))
         if (( (jexc != 0) )); then
             break
         fi

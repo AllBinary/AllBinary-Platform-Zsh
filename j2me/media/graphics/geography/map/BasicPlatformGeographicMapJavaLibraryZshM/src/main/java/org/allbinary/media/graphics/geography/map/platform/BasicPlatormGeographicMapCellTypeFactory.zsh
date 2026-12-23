@@ -37,7 +37,7 @@ BasicPlatormGeographicMapCellTypeFactory__initFields() {
 functions -M BasicPlatormGeographicMapCellTypeFactory__initFields 1 1
 BasicPlatormGeographicMapCellTypeFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_tileTypeToTileIdsMap=${2/#$jMIN/$jMINX} p_maxTileId=${3/#$jMIN/$jMINX}
-    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_BLOCK_CELL_TYPE=0 l_JUMP_THRU_CELL_TYPE=0 l_LADDER_CELL_TYPE=0 l_PLATFORM=0 l_JUMP_TRHU=0 l_LADDER=0 l_enumeration=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0
+    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_BLOCK_CELL_TYPE=0 l_JUMP_THRU_CELL_TYPE=0 l_LADDER_CELL_TYPE=0 l_PLATFORM=0 l_JUMP_TRHU=0 l_LADDER=0 l_enumeration=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0 jrl_N68636=0 lk_key=0 lk_idsWithTypeList=0 lk_basicPlatormGeographicMapCellType=0 lk_BLOCK_CELL_TYPE=0 lk_JUMP_THRU_CELL_TYPE=0 lk_LADDER_CELL_TYPE=0
     (( l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap ))
     (( l_maxTileId = p_maxTileId ))
     (( GeographicMapCellTypeFactory__init_0(this) ))
@@ -74,8 +74,11 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
     (( l_idsWithTypeList = 0 ))
     (( l_key = 0 ))
     (( l_basicPlatormGeographicMapCellType = 0 ))
+    (( jrl_N68636 = jr_rdepth() ))
     while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-        (( l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ))
+        (( jr_rnext(jrl_N68636) ))
+        (( l_key = jr_lkeep(jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration), jrl_N68636, jrl_N68636, l_key, lk_key) ))
+        (( lk_key = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -83,30 +86,36 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_idsWithTypeList = jm_get_1__hO__xAny(l_tileTypeToTileIdsMap, l_key) ))
+        (( l_idsWithTypeList = jr_lkeep(jm_get_1__hO__xAny(l_tileTypeToTileIdsMap, l_key), jrl_N68636, jrl_N68636, l_idsWithTypeList, lk_idsWithTypeList) ))
+        (( lk_idsWithTypeList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_basicPlatormGeographicMapCellType = BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList) ))
+        (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList), jrl_N68636, jrl_N68636, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+        (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_equals_1__hS(l_key, l_PLATFORM)) && (jexc == 0)) )); then
-            (( l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_BLOCK_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N68636, jrl_N68636, l_BLOCK_CELL_TYPE, lk_BLOCK_CELL_TYPE) ))
+            (( lk_BLOCK_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_equals_1__hS(l_key, l_JUMP_TRHU)) && (jexc == 0)) )); then
-            (( l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_JUMP_THRU_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N68636, jrl_N68636, l_JUMP_THRU_CELL_TYPE, lk_JUMP_THRU_CELL_TYPE) ))
+            (( lk_JUMP_THRU_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_equals_1__hS(l_key, l_LADDER)) && (jexc == 0)) )); then
-            (( l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_LADDER_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N68636, jrl_N68636, l_LADDER_CELL_TYPE, lk_LADDER_CELL_TYPE) ))
+            (( lk_LADDER_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68636) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -130,7 +130,7 @@ NameSpaceRequestParams__new_b_1() {
 functions -M NameSpaceRequestParams__new_b_1 1 1
 NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX} p_packageName=${3/#$jMIN/$jMINX} p_packagePropertiesHashMap=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_packageName=0 l_packagePropertiesHashMap=0 l_node=0 l_propertyKeySet=0 l_propertyKeySetArray=0 l_size=0 l_index=0 jfirst_N73107=0 l_propertyName=0 l_propertyValue=0 l_propertyNode=0
+    local -i l_document=0 l_packageName=0 l_packagePropertiesHashMap=0 l_node=0 l_propertyKeySet=0 l_propertyKeySetArray=0 l_size=0 l_index=0 jfirst_N73107=0 jrl_N73107=0 l_propertyName=0 l_propertyValue=0 l_propertyNode=0
     (( l_document = p_document ))
     (( l_packageName = p_packageName ))
     (( l_packagePropertiesHashMap = p_packagePropertiesHashMap ))
@@ -152,7 +152,9 @@ NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap() 
     fi
     (( l_index = 0 ))
     (( jfirst_N73107 = 1 ))
+    (( jrl_N73107 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73107) ))
         if (( (!jfirst_N73107) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -177,6 +179,7 @@ NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap() 
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73107) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -292,7 +295,7 @@ NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document() {
 functions -M NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document 4 4
 NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX} p_node=${3/#$jMIN/$jMINX} p_nextPackagePropertiesHashMap=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_nextPackagePropertiesHashMap=0 l_propertyNameSet=0 l_propertyNameSetArray=0 l_size=0 l_index=0 jfirst_N75821=0 l_nextPropertyName=0 l_propertyValue=0 l_valueNode=0 l_existingElementNodeTextNodeValue=0 l_newPropertyNode=0
+    local -i l_document=0 l_node=0 l_nextPackagePropertiesHashMap=0 l_propertyNameSet=0 l_propertyNameSetArray=0 l_size=0 l_index=0 jfirst_N75821=0 jrl_N75821=0 l_nextPropertyName=0 l_propertyValue=0 l_valueNode=0 l_existingElementNodeTextNodeValue=0 l_newPropertyNode=0
     (( l_document = p_document ))
     (( l_node = p_node ))
     (( l_nextPackagePropertiesHashMap = p_nextPackagePropertiesHashMap ))
@@ -318,7 +321,9 @@ NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75821 = 1 ))
+    (( jrl_N75821 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75821) ))
         if (( (!jfirst_N75821) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -386,6 +391,7 @@ NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N75821) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -441,7 +447,7 @@ NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node() {
 functions -M NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node 3 3
 NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_nextPackagePropertiesHashMap=${2/#$jMIN/$jMINX} p_elementNodeVector=${3/#$jMIN/$jMINX}
-    local -i l_nextPackagePropertiesHashMap=0 l_elementNodeVector=0 l_size=0 l_index=0 jfirst_N78104=0 l_existingElementNode=0
+    local -i l_nextPackagePropertiesHashMap=0 l_elementNodeVector=0 l_size=0 l_index=0 jfirst_N78104=0 jrl_N78104=0 l_existingElementNode=0
     (( l_nextPackagePropertiesHashMap = p_nextPackagePropertiesHashMap ))
     (( l_elementNodeVector = p_elementNodeVector ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -458,7 +464,9 @@ NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArr
     fi
     (( l_index = 0 ))
     (( jfirst_N78104 = 1 ))
+    (( jrl_N78104 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78104) ))
         if (( (!jfirst_N78104) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -471,11 +479,12 @@ NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArr
             break
         fi
         if (( (jt(jm_isElementValueTextNodeEqual_2__hOO__xHashMap_Node(this, l_nextPackagePropertiesHashMap, l_existingElementNode)) && (jexc == 0)) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N78104) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78104) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -485,7 +494,7 @@ NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArr
 functions -M NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList 3 3
 NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX} p_rootNode=${3/#$jMIN/$jMINX} p_nameSpaceRequestParam=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_rootNode=0 l_nameSpaceRequestParam=0 l_node=0 l_packageVector=0 l_size=0 l_index=0 jfirst_N78579=0 l_nextPackageName=0 l_nextPackagePropertiesHashMap=0 l_elementNodeVector=0 l_isElementValueTextNodeUniqueIndex=0 l_nextNode=0 l_nodeNameDuplicateNode=0
+    local -i l_document=0 l_rootNode=0 l_nameSpaceRequestParam=0 l_node=0 l_packageVector=0 l_size=0 l_index=0 jfirst_N78579=0 jrl_N78579=0 l_nextPackageName=0 l_nextPackagePropertiesHashMap=0 l_elementNodeVector=0 l_isElementValueTextNodeUniqueIndex=0 l_nextNode=0 lk_node=0 l_nodeNameDuplicateNode=0
     (( l_document = p_document ))
     (( l_rootNode = p_rootNode ))
     (( l_nameSpaceRequestParam = p_nameSpaceRequestParam ))
@@ -500,7 +509,9 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
     fi
     (( l_index = 1 ))
     (( jfirst_N78579 = 1 ))
+    (( jrl_N78579 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78579) ))
         if (( (!jfirst_N78579) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -549,7 +560,8 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_node = l_nextNode ))
+            (( l_node = jr_lkeep(l_nextNode, jrl_N78579, jrl_N78579, l_node, lk_node) ))
+            (( lk_node = jr_lktag ))
             if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_Any_String(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_34d11a46454a453b)), jm_getNodeName_0(l_node)), this, jr_str(jr_lit(jls_c5048b1ad8a38642))) ))
                 if (( (jexc != 0) )); then
@@ -581,7 +593,8 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_node = l_nextNode ))
+            (( l_node = jr_lkeep(l_nextNode, jrl_N78579, jrl_N78579, l_node, lk_node) ))
+            (( lk_node = jr_lktag ))
             if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_Any_String(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e74f578d09279595)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jr_str(jr_lit(jls_c5048b1ad8a38642))) ))
                 if (( (jexc != 0) )); then
@@ -605,7 +618,8 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_node = jm_addNewProperties_3__hOOO__xDocument_Node_HashMap(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap) ))
+            (( l_node = jr_lkeep(jm_addNewProperties_3__hOOO__xDocument_Node_HashMap(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap), jrl_N78579, jrl_N78579, l_node, lk_node) ))
+            (( lk_node = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -619,6 +633,7 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N78579) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -628,7 +643,7 @@ NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestPa
 functions -M NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam 4 4
 NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_document=${4/#$jMIN/$jMINX}
-    local -i l_key=0 l_value=0 l_document=0 l_nameSpaceRequestParam=0 l_packageVector=0 l_size=0 l_index=0 jfirst_N81324=0 l_packageName=0 l_packagePropertiesHashMap=0 l_rootNode=0
+    local -i l_key=0 l_value=0 l_document=0 l_nameSpaceRequestParam=0 l_packageVector=0 l_size=0 l_index=0 jfirst_N81324=0 jrl_N81324=0 l_packageName=0 l_packagePropertiesHashMap=0 l_rootNode=0
     (( l_key = p_key ))
     (( l_value = p_value ))
     (( l_document = p_document ))
@@ -654,7 +669,9 @@ NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document() {
     fi
     (( l_index = 0 ))
     (( jfirst_N81324 = 1 ))
+    (( jrl_N81324 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81324) ))
         if (( (!jfirst_N81324) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -675,9 +692,10 @@ NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document() {
             break
         fi
         if (( jt(jb((l_index < ji((l_size - 1))))) )); then
-            (( jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam(this, l_document, l_rootNode, l_nameSpaceRequestParam) )); return
+            (( jr_rret(jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam(this, l_document, l_rootNode, l_nameSpaceRequestParam), jrl_N81324) )); return
         fi
     done
+    (( jr_rpopTo(jrl_N81324) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -687,7 +705,7 @@ NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document() {
 functions -M NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document 4 4
 NameSpaceRequestParams__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_keySize=0 l_i=0 jfirst_N82318=0 l_key=0 l_anyType=0 l_className=0 l_value=0 l_values=0
+    local -i l_document=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_keySize=0 l_i=0 jfirst_N82318=0 jrl_N82318=0 l_key=0 l_anyType=0 l_className=0 l_value=0 lk_document=0 l_values=0
     (( l_document = DomDocumentHelper__s_create_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -718,7 +736,9 @@ NameSpaceRequestParams__m_toHashMap_0() {
     fi
     (( l_i = 0 ))
     (( jfirst_N82318 = 1 ))
+    (( jrl_N82318 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82318) ))
         if (( (!jfirst_N82318) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -767,7 +787,8 @@ NameSpaceRequestParams__m_toHashMap_0() {
             elif (( (jexc != 0) )); then
                 break
             else
-                (( l_document = jm_addNameSpace_3__hSSO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(l_value), l_document) ))
+                (( l_document = jr_lkeep(jm_addNameSpace_3__hSSO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(l_value), l_document), jrl_N82318, jrl_N82318, l_document, lk_document) ))
+                (( lk_document = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -795,7 +816,8 @@ NameSpaceRequestParams__m_toHashMap_0() {
             elif (( (jexc != 0) )); then
                 break
             else
-                (( l_document = jm_addNameSpace_3__hSSO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)), l_document) ))
+                (( l_document = jr_lkeep(jm_addNameSpace_3__hSSO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)), l_document), jrl_N82318, jrl_N82318, l_document, lk_document) ))
+                (( lk_document = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -804,6 +826,7 @@ NameSpaceRequestParams__m_toHashMap_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82318) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

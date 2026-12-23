@@ -26,7 +26,7 @@ functions -M PointsDomUtil__sget_instance 0 0
 PointsDomUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PointsDomUtil__clinit() ))
-    (( PointsDomUtil__sv_instance = v ))
+    (( PointsDomUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PointsDomUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PointsDomUtil__clinit() {
     fi
     (( PointsDomUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PointsDomUtil__sv_instance = PointsDomUtil__new_0() ))
+    (( PointsDomUtil__sv_instance = jr_p0(PointsDomUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PointsDomUtil__clinit 0 0
@@ -97,7 +97,7 @@ PointsDomUtil__s_getInstance_0() {
 functions -M PointsDomUtil__s_getInstance_0 0 0
 PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasDom=${2/#$jMIN/$jMINX} p_pointVector=${3/#$jMIN/$jMINX}
-    local -i l_canvasDom=0 l_pointVector=0 l_tempPointVector=0 l_document=0 l_linesNode=0 l_size2=0 l_size=0 l_firstPoint=0 l_rotatedFirstPoint=0 l_index=0 l_lineNode=0 l_rotatedSecondPoint=0 l_secondPoint=0 l_pointOneNode=0 l_pointTwoNode=0 l_rotatedPointOneNode=0 l_rotatedPointTwoNode=0
+    local -i l_canvasDom=0 l_pointVector=0 l_tempPointVector=0 l_document=0 l_linesNode=0 l_size2=0 l_size=0 l_firstPoint=0 l_rotatedFirstPoint=0 l_index=0 jrl_N71750=0 l_lineNode=0 l_rotatedSecondPoint=0 l_secondPoint=0 l_pointOneNode=0 l_pointTwoNode=0 l_rotatedPointOneNode=0 l_rotatedPointTwoNode=0 lk_firstPoint=0 lk_rotatedFirstPoint=0
     (( l_canvasDom = p_canvasDom ))
     (( l_pointVector = p_pointVector ))
     (( l_tempPointVector = jm_doTransforms_3__hOOO__xBasicArrayList_Double_GPoint(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))) ))
@@ -134,7 +134,9 @@ PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList() {
         fi
         (( l_index = ji((l_index + 1)) ))
     fi
+    (( jrl_N71750 = jr_rdepth() ))
     while (( jt(jb((jt(jb((l_index < l_size))) && jt(jb((l_index < l_size2)))))) )); do
+        (( jr_rnext(jrl_N71750) ))
         (( l_lineNode = jm_createElement_1__hS(l_document, PointsDomUtil__uget_LINE(this)) ))
         if (( (jexc != 0) )); then
             break
@@ -179,14 +181,17 @@ PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_firstPoint = l_secondPoint ))
-        (( l_rotatedFirstPoint = l_rotatedSecondPoint ))
+        (( l_firstPoint = jr_lkeep(l_secondPoint, jrl_N71750, jrl_N71750, l_firstPoint, lk_firstPoint) ))
+        (( lk_firstPoint = jr_lktag ))
+        (( l_rotatedFirstPoint = jr_lkeep(l_rotatedSecondPoint, jrl_N71750, jrl_N71750, l_rotatedFirstPoint, lk_rotatedFirstPoint) ))
+        (( lk_rotatedFirstPoint = jr_lktag ))
         (( jm_appendChild_1__hO__xNode(l_linesNode, l_lineNode) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = ji((l_index + 1)) ))
     done
+    (( jr_rpopTo(jrl_N71750) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M AlwaysRepaintBehavior__sget_instanceC 0 0
 AlwaysRepaintBehavior__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AlwaysRepaintBehavior__clinit() ))
-    (( AlwaysRepaintBehavior__sv_instanceC = v ))
+    (( AlwaysRepaintBehavior__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M AlwaysRepaintBehavior__sset_instanceC 1 1
@@ -36,7 +36,7 @@ AlwaysRepaintBehavior__clinit() {
     fi
     (( AlwaysRepaintBehavior__sinit = 1 ))
     (( RepaintBehavior__clinit() ))
-    (( AlwaysRepaintBehavior__sv_instanceC = AlwaysRepaintBehavior__new_0() ))
+    (( AlwaysRepaintBehavior__sv_instanceC = jr_p0(AlwaysRepaintBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M AlwaysRepaintBehavior__clinit 0 0

@@ -11,7 +11,7 @@ functions -M NullDisplayable__sget_SINGLETON 0 0
 NullDisplayable__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullDisplayable__clinit() ))
-    (( NullDisplayable__sv_SINGLETON = v ))
+    (( NullDisplayable__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullDisplayable__sset_SINGLETON 1 1
@@ -21,7 +21,7 @@ NullDisplayable__clinit() {
     fi
     (( NullDisplayable__sinit = 1 ))
     (( Canvas__clinit() ))
-    (( NullDisplayable__sv_SINGLETON = NullDisplayable__new_0() ))
+    (( NullDisplayable__sv_SINGLETON = jr_p0(NullDisplayable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullDisplayable__clinit 0 0

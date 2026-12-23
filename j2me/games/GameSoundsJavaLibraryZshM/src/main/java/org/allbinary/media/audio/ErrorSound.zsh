@@ -25,7 +25,7 @@ functions -M ErrorSound__sget_soundInterface 0 0
 ErrorSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ErrorSound__clinit() ))
-    (( ErrorSound__sv_soundInterface = v ))
+    (( ErrorSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ErrorSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ ErrorSound__clinit() {
     fi
     (( ErrorSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( ErrorSound__sv_soundInterface = ErrorSound__new_0() ))
+    (( ErrorSound__sv_soundInterface = jr_p0(ErrorSound__new_0()) ))
     (( 0 )); return
 }
 functions -M ErrorSound__clinit 0 0

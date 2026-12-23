@@ -93,7 +93,7 @@ PathAnimation__m_nextFrame_0() {
 functions -M PathAnimation__m_nextFrame_0 1 1
 PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N77062=0 l_e=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N77062=0 jrl_N77062=0 lk_geographicMapCellPosition=0 lk_point=0 lk_nextPoint=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -131,7 +131,9 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                 (( l_start = ji((l_size - 2)) ))
                 (( l_index = 0 ))
                 (( jfirst_N77062 = 1 ))
+                (( jrl_N77062 = jr_rdepth() ))
                 while true; do
+                    (( jr_rnext(jrl_N77062) ))
                     if (( (!jfirst_N77062) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
@@ -169,19 +171,23 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                             break
                         fi
                     fi
-                    (( l_geographicMapCellPosition = jr_keep(jm_get_1__hI__xint(l_list, l_index), l_geographicMapCellPosition) ))
+                    (( l_geographicMapCellPosition = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_list, l_index), l_geographicMapCellPosition), jrl_N77062, jrl_N77062, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+                    (( lk_geographicMapCellPosition = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_point = jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_point) ))
+                    (( l_point = jr_lkeep(jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_point), jrl_N77062, jrl_N77062, l_point, lk_point) ))
+                    (( lk_point = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_geographicMapCellPosition = jr_keep(jm_get_1__hI__xint(l_list, ji((l_index + 1))), l_geographicMapCellPosition) ))
+                    (( l_geographicMapCellPosition = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_list, ji((l_index + 1))), l_geographicMapCellPosition), jrl_N77062, jrl_N77062, l_geographicMapCellPosition, lk_geographicMapCellPosition) ))
+                    (( lk_geographicMapCellPosition = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_nextPoint = jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_nextPoint) ))
+                    (( l_nextPoint = jr_lkeep(jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_nextPoint), jrl_N77062, jrl_N77062, l_nextPoint, lk_nextPoint) ))
+                    (( lk_nextPoint = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -190,6 +196,7 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                         break
                     fi
                 done
+                (( jr_rpopTo(jrl_N77062) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

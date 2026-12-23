@@ -25,7 +25,7 @@ functions -M RemoteHighScoresProcessorFactory__sget_SINGLETON 0 0
 RemoteHighScoresProcessorFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RemoteHighScoresProcessorFactory__clinit() ))
-    (( RemoteHighScoresProcessorFactory__sv_SINGLETON = v ))
+    (( RemoteHighScoresProcessorFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RemoteHighScoresProcessorFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ RemoteHighScoresProcessorFactory__clinit() {
     fi
     (( RemoteHighScoresProcessorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RemoteHighScoresProcessorFactory__sv_SINGLETON = RemoteHighScoresProcessor__new_0() ))
+    (( RemoteHighScoresProcessorFactory__sv_SINGLETON = jr_p0(RemoteHighScoresProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M RemoteHighScoresProcessorFactory__clinit 0 0

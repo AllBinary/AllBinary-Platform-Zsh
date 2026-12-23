@@ -123,17 +123,20 @@ GameInput__m_clear_0() {
 functions -M GameInput__m_clear_0 1 1
 GameInput__m_removeNonAIInputGameKeyEvents_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_gameKeyEvent=0 l_index=0 jfirst_N69160=0
+    local -i l_list=0 l_gameKeyEvent=0 l_index=0 jfirst_N69160=0 jrl_N69160=0 lk_gameKeyEvent=0
     (( l_list = GameInput__uget_gameKeyEventList(this) ))
     (( l_gameKeyEvent = 0 ))
     (( l_index = jm_size_0(l_list) ))
     (( jfirst_N69160 = 1 ))
+    (( jrl_N69160 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69160) ))
         (( jfirst_N69160 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index) ))
+        (( l_gameKeyEvent = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_index), jrl_N69160, jrl_N69160, l_gameKeyEvent, lk_gameKeyEvent) ))
+        (( lk_gameKeyEvent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,6 +149,7 @@ GameInput__m_removeNonAIInputGameKeyEvents_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69160) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +158,7 @@ GameInput__m_removeNonAIInputGameKeyEvents_0() {
 functions -M GameInput__m_removeNonAIInputGameKeyEvents_0 1 1
 GameInput__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_removeList=0 l_list=0 l_size=0 l_index=0 jfirst_N69564=0 l_anyType=0 l_index2=0 jfirst_N69637=0
+    local -i l_removeList=0 l_list=0 l_size=0 l_index=0 jfirst_N69564=0 jrl_N69564=0 l_anyType=0 l_index2=0 jfirst_N69637=0 jrl_N69637=0
     (( l_removeList = GameInput__uget_removalGameKeyEventList(this) ))
     (( l_list = GameInput__uget_gameKeyEventList(this) ))
     (( l_size = jm_size_0(l_removeList) ))
@@ -163,7 +167,9 @@ GameInput__m_update_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69564 = 1 ))
+    (( jrl_N69564 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69564) ))
         if (( (!jfirst_N69564) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -177,7 +183,9 @@ GameInput__m_update_0() {
         fi
         (( l_index2 = jm_size_0(l_list) ))
         (( jfirst_N69637 = 1 ))
+        (( jrl_N69637 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69637) ))
             (( jfirst_N69637 = 0 ))
             if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
@@ -191,10 +199,12 @@ GameInput__m_update_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69637) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69564) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

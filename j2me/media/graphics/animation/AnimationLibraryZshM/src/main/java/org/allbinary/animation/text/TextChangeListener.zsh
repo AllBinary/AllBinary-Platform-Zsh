@@ -25,7 +25,7 @@ functions -M TextChangeListener__sget_instance 0 0
 TextChangeListener__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TextChangeListener__clinit() ))
-    (( TextChangeListener__sv_instance = v ))
+    (( TextChangeListener__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TextChangeListener__sset_instance 1 1
@@ -35,7 +35,7 @@ TextChangeListener__clinit() {
     fi
     (( TextChangeListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( TextChangeListener__sv_instance = TextChangeListener__new_0() ))
+    (( TextChangeListener__sv_instance = jr_p0(TextChangeListener__new_0()) ))
     (( 0 )); return
 }
 functions -M TextChangeListener__clinit 0 0

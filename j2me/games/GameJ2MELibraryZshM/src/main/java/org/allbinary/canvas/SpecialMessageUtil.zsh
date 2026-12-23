@@ -25,7 +25,7 @@ functions -M SpecialMessageUtil__sget_SINGLETON 0 0
 SpecialMessageUtil__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpecialMessageUtil__clinit() ))
-    (( SpecialMessageUtil__sv_SINGLETON = v ))
+    (( SpecialMessageUtil__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpecialMessageUtil__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ SpecialMessageUtil__clinit() {
     fi
     (( SpecialMessageUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( SpecialMessageUtil__sv_SINGLETON = SpecialMessageUtil__new_0() ))
+    (( SpecialMessageUtil__sv_SINGLETON = jr_p0(SpecialMessageUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M SpecialMessageUtil__clinit 0 0

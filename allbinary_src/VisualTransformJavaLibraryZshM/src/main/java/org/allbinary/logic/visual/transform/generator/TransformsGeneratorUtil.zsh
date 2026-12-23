@@ -26,7 +26,7 @@ functions -M TransformsGeneratorUtil__sget_instance 0 0
 TransformsGeneratorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformsGeneratorUtil__clinit() ))
-    (( TransformsGeneratorUtil__sv_instance = v ))
+    (( TransformsGeneratorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformsGeneratorUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformsGeneratorUtil__clinit() {
     fi
     (( TransformsGeneratorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformsGeneratorUtil__sv_instance = TransformsGeneratorUtil__new_0() ))
+    (( TransformsGeneratorUtil__sv_instance = jr_p0(TransformsGeneratorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformsGeneratorUtil__clinit 0 0
@@ -112,7 +112,7 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClien
 functions -M TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String 4 4
 TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoObjectConfigInterface=${3/#$jMIN/$jMINX} p_transformInfoInterface=${4/#$jMIN/$jMINX} p_group=${5/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoObjectConfigInterface=0 l_transformInfoInterface=0 l_group=0 l_transformInfoObjectConfigComponentVector=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N70938=0 l_transformInfoObjectConfigComponent=0
+    local -i l_abeClientInformation=0 l_transformInfoObjectConfigInterface=0 l_transformInfoInterface=0 l_group=0 l_transformInfoObjectConfigComponentVector=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N70938=0 jrl_N70938=0 l_transformInfoObjectConfigComponent=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
@@ -171,7 +171,9 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClie
     fi
     (( l_index = 0 ))
     (( jfirst_N70938 = 1 ))
+    (( jrl_N70938 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70938) ))
         if (( (!jfirst_N70938) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -188,6 +190,7 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClie
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70938) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

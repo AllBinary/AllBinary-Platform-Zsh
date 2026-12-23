@@ -149,11 +149,13 @@ SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer() {
 functions -M SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer 2 2
 SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyChanged=0 l_index=0 jfirst_N91121=0 l_rtsLayer=0 l_capital=0 l_upgradeCost=0 l_rtsPlayerGameInput=0
+    local -i l_anyChanged=0 l_index=0 jfirst_N91121=0 jrl_N91121=0 l_rtsLayer=0 l_capital=0 l_upgradeCost=0 l_rtsPlayerGameInput=0
     (( l_anyChanged = 0 ))
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)) ))
     (( jfirst_N91121 = 1 ))
+    (( jrl_N91121 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N91121) ))
         if (( (!jfirst_N91121) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -216,6 +218,7 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N91121) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -234,11 +237,13 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_upgrade_0 1 1
 SelectedRTSLayersPlayerGameInput__m_downgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyChanged=0 l_index=0 jfirst_N92088=0 l_rtsLayer=0 l_downgradeCost=0 l_capital=0 l_rtsPlayerGameInput=0
+    local -i l_anyChanged=0 l_index=0 jfirst_N92088=0 jrl_N92088=0 l_rtsLayer=0 l_downgradeCost=0 l_capital=0 l_rtsPlayerGameInput=0
     (( l_anyChanged = 0 ))
     (( l_index = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) ))
     (( jfirst_N92088 = 1 ))
+    (( jrl_N92088 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N92088) ))
         (( jfirst_N92088 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -281,6 +286,7 @@ SelectedRTSLayersPlayerGameInput__m_downgrade_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N92088) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -329,7 +335,7 @@ SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI() {
 functions -M SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI 2 2
 SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N93270=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N93270=0 jrl_N93270=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( l_size = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this)) ))
@@ -339,7 +345,9 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager()
         (( l_key = 0 ))
         (( l_index = 0 ))
         (( jfirst_N93270 = 1 ))
+        (( jrl_N93270 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N93270) ))
             if (( (!jfirst_N93270) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -360,6 +368,7 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager()
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N93270) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -507,7 +516,7 @@ SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0 1 1
 SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N95406=0 l_rtsLayer=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N95406=0 jrl_N95406=0 l_rtsLayer=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -526,7 +535,9 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
     fi
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)) ))
     (( jfirst_N95406 = 1 ))
+    (( jrl_N95406 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N95406) ))
         if (( (!jfirst_N95406) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -543,6 +554,7 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N95406) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -551,7 +563,7 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 1 1
 SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N95855=0 l_rtsLayer=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N95855=0 jrl_N95855=0 l_rtsLayer=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -570,7 +582,9 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
     fi
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)) ))
     (( jfirst_N95855 = 1 ))
+    (( jrl_N95855 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N95855) ))
         if (( (!jfirst_N95855) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -587,6 +601,7 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N95855) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -599,10 +614,12 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 1 1
 SelectedRTSLayersPlayerGameInput__m_deselectAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N96131=0 l_rtsLayer=0
+    local -i l_index=0 jfirst_N96131=0 jrl_N96131=0 l_rtsLayer=0
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)) ))
     (( jfirst_N96131 = 1 ))
+    (( jrl_N96131 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N96131) ))
         if (( (!jfirst_N96131) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -619,6 +636,7 @@ SelectedRTSLayersPlayerGameInput__m_deselectAll_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N96131) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

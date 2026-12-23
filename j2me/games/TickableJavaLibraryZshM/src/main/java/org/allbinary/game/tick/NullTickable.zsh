@@ -26,7 +26,7 @@ functions -M NullTickable__sget_SINGLETON 0 0
 NullTickable__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullTickable__clinit() ))
-    (( NullTickable__sv_SINGLETON = v ))
+    (( NullTickable__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullTickable__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ NullTickable__clinit() {
     fi
     (( NullTickable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullTickable__sv_SINGLETON = NullTickable__new_0() ))
+    (( NullTickable__sv_SINGLETON = jr_p0(NullTickable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullTickable__clinit 0 0

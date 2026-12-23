@@ -26,7 +26,7 @@ functions -M GameConfigurationSingleton__sget_SINGLETON 0 0
 GameConfigurationSingleton__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationSingleton__clinit() ))
-    (( GameConfigurationSingleton__sv_SINGLETON = v ))
+    (( GameConfigurationSingleton__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationSingleton__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ GameConfigurationSingleton__clinit() {
     fi
     (( GameConfigurationSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameConfigurationSingleton__sv_SINGLETON = GameConfigurationSingleton__new_0() ))
+    (( GameConfigurationSingleton__sv_SINGLETON = jr_p0(GameConfigurationSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M GameConfigurationSingleton__clinit 0 0

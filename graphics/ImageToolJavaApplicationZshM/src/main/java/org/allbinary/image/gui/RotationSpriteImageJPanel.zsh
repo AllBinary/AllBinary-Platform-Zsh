@@ -289,7 +289,7 @@ RotationSpriteImageJPanel_1__new_1() {
 functions -M RotationSpriteImageJPanel_1__new_1 1 1
 RotationSpriteImageJPanel_1__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_generatedBufferedImageArray=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71859=0 l_totalFrames=0 l_totalAngle=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
+    local -i l_logUtil=0 l_generatedBufferedImageArray=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71859=0 jrl_N71859=0 l_totalFrames=0 l_totalAngle=0 lk_generatedBufferedImageArray=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -306,7 +306,9 @@ RotationSpriteImageJPanel_1__m_run_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71859 = 1 ))
+        (( jrl_N71859 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71859) ))
             if (( (!jfirst_N71859) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -322,7 +324,8 @@ RotationSpriteImageJPanel_1__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_generatedBufferedImageArray = jr_keep(jm_getRotatedImages_3__hOII__xImage_int_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalFrames), jm_intValue_0(l_totalAngle)), l_generatedBufferedImageArray) ))
+            (( l_generatedBufferedImageArray = jr_lkeep(jr_keep(jm_getRotatedImages_3__hOII__xImage_int_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalFrames), jm_intValue_0(l_totalAngle)), l_generatedBufferedImageArray), jrl_N71859, jrl_N71859, l_generatedBufferedImageArray, lk_generatedBufferedImageArray) ))
+            (( lk_generatedBufferedImageArray = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -371,6 +374,7 @@ RotationSpriteImageJPanel_1__m_run_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71859) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -26,7 +26,7 @@ functions -M OpenGLESGraphicsCompositeFactory__sget_instance 0 0
 OpenGLESGraphicsCompositeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESGraphicsCompositeFactory__clinit() ))
-    (( OpenGLESGraphicsCompositeFactory__sv_instance = v ))
+    (( OpenGLESGraphicsCompositeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESGraphicsCompositeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLESGraphicsCompositeFactory__clinit() {
     fi
     (( OpenGLESGraphicsCompositeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESGraphicsCompositeFactory__sv_instance = OpenGLESGraphicsCompositeFactory__new_0() ))
+    (( OpenGLESGraphicsCompositeFactory__sv_instance = jr_p0(OpenGLESGraphicsCompositeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESGraphicsCompositeFactory__clinit 0 0

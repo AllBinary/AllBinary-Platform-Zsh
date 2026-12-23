@@ -25,7 +25,7 @@ functions -M GeographicMapCellHistoryProgressBase__sget_instance 0 0
 GeographicMapCellHistoryProgressBase__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellHistoryProgressBase__clinit() ))
-    (( GeographicMapCellHistoryProgressBase__sv_instance = v ))
+    (( GeographicMapCellHistoryProgressBase__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellHistoryProgressBase__sset_instance 1 1
@@ -35,7 +35,7 @@ GeographicMapCellHistoryProgressBase__clinit() {
     fi
     (( GeographicMapCellHistoryProgressBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapCellHistoryProgressBase__sv_instance = GeographicMapCellHistoryProgressBase__new_0() ))
+    (( GeographicMapCellHistoryProgressBase__sv_instance = jr_p0(GeographicMapCellHistoryProgressBase__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellHistoryProgressBase__clinit 0 0

@@ -26,7 +26,7 @@ functions -M GameTickDisplayInfoSingleton__sget_instance 0 0
 GameTickDisplayInfoSingleton__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameTickDisplayInfoSingleton__clinit() ))
-    (( GameTickDisplayInfoSingleton__sv_instance = v ))
+    (( GameTickDisplayInfoSingleton__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameTickDisplayInfoSingleton__sset_instance 1 1
@@ -36,7 +36,7 @@ GameTickDisplayInfoSingleton__clinit() {
     fi
     (( GameTickDisplayInfoSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameTickDisplayInfoSingleton__sv_instance = GameTickDisplayInfoSingleton__new_0() ))
+    (( GameTickDisplayInfoSingleton__sv_instance = jr_p0(GameTickDisplayInfoSingleton__new_0()) ))
     (( 0 )); return
 }
 functions -M GameTickDisplayInfoSingleton__clinit 0 0

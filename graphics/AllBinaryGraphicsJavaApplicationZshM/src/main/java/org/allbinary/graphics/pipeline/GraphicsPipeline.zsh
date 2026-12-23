@@ -56,7 +56,7 @@ GraphicsPipeline__new_1() {
 functions -M GraphicsPipeline__new_1 1 1
 GraphicsPipeline__m_rotateTheta_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_aTheta=${2/#$jMIN/$jMINX}
-    local -i l_aTheta=0 l_newVector=0 l_size=0 l_index=0 jfirst_N67026=0 l_secondPoint=0 l_secondX=0 l_secondY=0 l_point=0
+    local -i l_aTheta=0 l_newVector=0 l_size=0 l_index=0 jfirst_N67026=0 jrl_N67026=0 l_secondPoint=0 l_secondX=0 l_secondY=0 l_point=0
     (( l_aTheta = p_aTheta ))
     (( l_newVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -68,7 +68,9 @@ GraphicsPipeline__m_rotateTheta_1__pD() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67026 = 1 ))
+    (( jrl_N67026 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67026) ))
         if (( (!jfirst_N67026) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -97,6 +99,7 @@ GraphicsPipeline__m_rotateTheta_1__pD() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67026) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

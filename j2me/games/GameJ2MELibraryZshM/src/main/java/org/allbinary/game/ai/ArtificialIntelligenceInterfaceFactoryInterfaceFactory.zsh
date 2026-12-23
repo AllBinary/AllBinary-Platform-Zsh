@@ -26,7 +26,7 @@ functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLE
 ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() ))
-    (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = v ))
+    (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() {
     fi
     (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0() ))
+    (( ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = jr_p0(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit 0 0

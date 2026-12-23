@@ -26,7 +26,7 @@ functions -M StatusFactory__sget_instance 0 0
 StatusFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StatusFactory__clinit() ))
-    (( StatusFactory__sv_instance = v ))
+    (( StatusFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StatusFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ StatusFactory__clinit() {
     fi
     (( StatusFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StatusFactory__sv_instance = StatusFactory__new_0() ))
+    (( StatusFactory__sv_instance = jr_p0(StatusFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M StatusFactory__clinit 0 0

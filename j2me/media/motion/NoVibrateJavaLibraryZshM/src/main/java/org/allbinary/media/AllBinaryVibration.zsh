@@ -25,7 +25,7 @@ functions -M AllBinaryVibration__sget_VIBRATION 0 0
 AllBinaryVibration__sset_VIBRATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryVibration__clinit() ))
-    (( AllBinaryVibration__sv_VIBRATION = v ))
+    (( AllBinaryVibration__sv_VIBRATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryVibration__sset_VIBRATION 1 1
@@ -35,7 +35,7 @@ AllBinaryVibration__clinit() {
     fi
     (( AllBinaryVibration__sinit = 1 ))
     (( AllBinaryVibrationME__clinit() ))
-    (( AllBinaryVibration__sv_VIBRATION = AllBinaryNoVibration__sget_NO_VIBRATION() ))
+    (( AllBinaryVibration__sv_VIBRATION = jr_p0(AllBinaryNoVibration__sget_NO_VIBRATION()) ))
     (( 0 )); return
 }
 functions -M AllBinaryVibration__clinit 0 0

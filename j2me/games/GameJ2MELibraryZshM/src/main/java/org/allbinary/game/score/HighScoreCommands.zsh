@@ -26,7 +26,7 @@ functions -M HighScoreCommands__sget_instance 0 0
 HighScoreCommands__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HighScoreCommands__clinit() ))
-    (( HighScoreCommands__sv_instance = v ))
+    (( HighScoreCommands__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HighScoreCommands__sset_instance 1 1
@@ -36,7 +36,7 @@ HighScoreCommands__clinit() {
     fi
     (( HighScoreCommands__sinit = 1 ))
     (( Object__clinit() ))
-    (( HighScoreCommands__sv_instance = HighScoreCommands__new_0() ))
+    (( HighScoreCommands__sv_instance = jr_p0(HighScoreCommands__new_0()) ))
     (( 0 )); return
 }
 functions -M HighScoreCommands__clinit 0 0

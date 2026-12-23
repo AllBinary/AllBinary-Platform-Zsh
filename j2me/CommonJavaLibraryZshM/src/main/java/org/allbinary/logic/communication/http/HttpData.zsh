@@ -26,7 +26,7 @@ functions -M HttpData__sget_instance 0 0
 HttpData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HttpData__clinit() ))
-    (( HttpData__sv_instance = v ))
+    (( HttpData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HttpData__sset_instance 1 1
@@ -36,7 +36,7 @@ HttpData__clinit() {
     fi
     (( HttpData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HttpData__sv_instance = HttpData__new_0() ))
+    (( HttpData__sv_instance = jr_p0(HttpData__new_0()) ))
     (( 0 )); return
 }
 functions -M HttpData__clinit 0 0

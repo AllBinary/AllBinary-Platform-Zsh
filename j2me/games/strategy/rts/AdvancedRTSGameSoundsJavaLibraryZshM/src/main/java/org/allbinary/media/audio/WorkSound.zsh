@@ -24,7 +24,7 @@ functions -M WorkSound__sget_soundInterface 0 0
 WorkSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkSound__clinit() ))
-    (( WorkSound__sv_soundInterface = v ))
+    (( WorkSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkSound__sset_soundInterface 1 1
@@ -34,7 +34,7 @@ WorkSound__clinit() {
     fi
     (( WorkSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( WorkSound__sv_soundInterface = WorkSound__new_0() ))
+    (( WorkSound__sv_soundInterface = jr_p0(WorkSound__new_0()) ))
     (( 0 )); return
 }
 functions -M WorkSound__clinit 0 0

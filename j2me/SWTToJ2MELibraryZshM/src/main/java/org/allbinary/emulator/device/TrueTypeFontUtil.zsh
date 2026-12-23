@@ -26,7 +26,7 @@ functions -M TrueTypeFontUtil__sget_instance 0 0
 TrueTypeFontUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TrueTypeFontUtil__clinit() ))
-    (( TrueTypeFontUtil__sv_instance = v ))
+    (( TrueTypeFontUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TrueTypeFontUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ TrueTypeFontUtil__clinit() {
     fi
     (( TrueTypeFontUtil__sinit = 1 ))
     (( TrueTypeFontUtilBase__clinit() ))
-    (( TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0() ))
+    (( TrueTypeFontUtil__sv_instance = jr_p0(TrueTypeFontUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__clinit 0 0
@@ -53,6 +53,12 @@ TrueTypeFontUtil__initFields() {
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__initFields 1 1
+TrueTypeFontUtil__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TrueTypeFontUtil__oset_widthFloatArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M TrueTypeFontUtil__odrop 1 1
 TrueTypeFontUtil__s_getInstance_0() {
     (( TrueTypeFontUtil__clinit() ))
     (( TrueTypeFontUtil__sget_instance() )); return
@@ -67,14 +73,14 @@ TrueTypeFontUtil__init_0() {
     fi
     (( TrueTypeFontUtil__initFields(this) ))
     if (( (jt(AvianUtil__s_isAvian_0()) && (jexc == 0)) )); then
-        (( TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOfN(111, jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(961.0), jd(961.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(952.0), jd(952.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0))) ))
+        (( TrueTypeFontUtil__oset_widthFloatArray(this, jr_arrayOfN(111, jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(961.0), jd(961.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(952.0), jd(952.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOfN(99, jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0))) ))
+        (( TrueTypeFontUtil__oset_widthFloatArray(this, jr_arrayOfN(99, jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -188,7 +194,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
 functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5 5
 TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_image=0 l_imageLoader=0 l_width=0 l_height=0 l_pixels=0 l_imageData=0 l_index=0 jfirst_N82713=0 l_row=0 jfirst_N82854=0
+    local -i l_image=0 l_imageLoader=0 l_width=0 l_height=0 l_pixels=0 l_imageData=0 l_index=0 jfirst_N82716=0 jrl_N82716=0 l_row=0 jfirst_N82857=0 jrl_N82857=0
     (( l_image = jm_getFontBitmap_3__hSIO__xString_int_BasicColor(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -218,12 +224,14 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82713 = 1 ))
+    (( jfirst_N82716 = 1 ))
+    (( jrl_N82716 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N82713) )); then
+        (( jr_rnext(jrl_N82716) ))
+        if (( (!jfirst_N82716) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82713 = 0 ))
+        (( jfirst_N82716 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_pixels))))) || (jexc != 0)) )); then
             break
         fi
@@ -232,16 +240,19 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82716) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_row = 0 ))
-    (( jfirst_N82854 = 1 ))
+    (( jfirst_N82857 = 1 ))
+    (( jrl_N82857 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N82854) )); then
+        (( jr_rnext(jrl_N82857) ))
+        if (( (!jfirst_N82857) )); then
             (( l_row = ji((l_row + 1)) ))
         fi
-        (( jfirst_N82854 = 0 ))
+        (( jfirst_N82857 = 0 ))
         if (( (!jt(jb((l_row < l_height)))) )); then
             break
         fi
@@ -250,6 +261,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82857) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -270,7 +282,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
 functions -M TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1 1
 TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_cellSize=${3/#$jMIN/$jMINX} p_basicColor=${4/#$jMIN/$jMINX}
-    local -i l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_image=0 l_graphics=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N84061=0
+    local -i l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_image=0 l_graphics=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N84064=0 jrl_N84064=0
     (( l_filename = p_filename ))
     (( l_cellSize = p_cellSize ))
     (( l_basicColor = p_basicColor ))
@@ -300,12 +312,14 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor() {
     (( l_x = 0 ))
     (( l_y = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N84061 = 1 ))
+    (( jfirst_N84064 = 1 ))
+    (( jrl_N84064 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N84061) )); then
+        (( jr_rnext(jrl_N84064) ))
+        if (( (!jfirst_N84064) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84061 = 0 ))
+        (( jfirst_N84064 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi
@@ -363,6 +377,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N84064) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -372,7 +387,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor() {
 functions -M TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor 4 4
 TrueTypeFontUtil__m_getFontWidths_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX}
-    local -i l_filename=0 l_fontSize=0 l_commonStrings=0 l_index=0 jfirst_N85472=0 l_shortPatternIndex=0 l_w=0
+    local -i l_filename=0 l_fontSize=0 l_commonStrings=0 l_index=0 jfirst_N85475=0 jrl_N85475=0 l_shortPatternIndex=0 l_w=0
     (( l_filename = p_filename ))
     (( l_fontSize = p_fontSize ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -380,12 +395,14 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N85472 = 1 ))
+    (( jfirst_N85475 = 1 ))
+    (( jrl_N85475 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N85472) )); then
+        (( jr_rnext(jrl_N85475) ))
+        if (( (!jfirst_N85475) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N85472 = 0 ))
+        (( jfirst_N85475 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi
@@ -467,6 +484,7 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N85475) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

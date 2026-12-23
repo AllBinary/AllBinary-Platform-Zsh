@@ -51,6 +51,12 @@ MultiSelectPaintable__initFields() {
     (( 0 )); return
 }
 functions -M MultiSelectPaintable__initFields 1 1
+MultiSelectPaintable__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MultiSelectPaintable__oset_rootNameList(this, 0) ))
+    (( 0 )); return
+}
+functions -M MultiSelectPaintable__odrop 1 1
 MultiSelectPaintable__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SelectionHudPaintable__init_0(this) ))
@@ -97,7 +103,7 @@ MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N77915=0 l_rtsLayer=0 l_COMMA_SEP=0 l_stringBuffer=0 jfirst_N78338=0 l_rootName=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N77916=0 jrl_N77916=0 l_rtsLayer=0 l_COMMA_SEP=0 l_stringBuffer=0 jfirst_N78341=0 jrl_N78341=0 l_rootName=0
     (( l_list = p_list ))
     (( jm_clear_0(this) ))
     if (( (jexc != 0) )); then
@@ -112,12 +118,14 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N77915 = 1 ))
+    (( jfirst_N77916 = 1 ))
+    (( jrl_N77916 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N77915) )); then
+        (( jr_rnext(jrl_N77916) ))
+        if (( (!jfirst_N77916) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77915 = 0 ))
+        (( jfirst_N77916 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -125,8 +133,8 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_contains_1__hO__xAny(MultiSelectPaintable__uget_rootNameList(this), jm_getRootName_0(l_rtsLayer)))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xAny(MultiSelectPaintable__uget_rootNameList(this), jm_getRootName_0(l_rtsLayer)) ))
+        if (( (jt(jnot(jr_opop(jr_opush(MultiSelectPaintable__uget_rootNameList(this)) + jm_contains_1__hO__xAny(MultiSelectPaintable__uget_rootNameList(this), jm_getRootName_0(l_rtsLayer))))) && (jexc == 0)) )); then
+            (( jr_opop(jr_opush(MultiSelectPaintable__uget_rootNameList(this)) + jm_add_1__hO__xAny(MultiSelectPaintable__uget_rootNameList(this), jm_getRootName_0(l_rtsLayer))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -134,6 +142,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77916) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,17 +154,19 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_index = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1)) ))
-    (( jfirst_N78338 = 1 ))
+    (( l_index = ji((jr_opop(jr_opush(MultiSelectPaintable__uget_rootNameList(this)) + jm_size_0(MultiSelectPaintable__uget_rootNameList(this))) - 1)) ))
+    (( jfirst_N78341 = 1 ))
+    (( jrl_N78341 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N78338) )); then
+        (( jr_rnext(jrl_N78341) ))
+        if (( (!jfirst_N78341) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N78338 = 0 ))
+        (( jfirst_N78341 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_rootName = jm_get_1__hI__xint(MultiSelectPaintable__uget_rootNameList(this), l_index) ))
+        (( l_rootName = jr_opop(jr_opush(MultiSelectPaintable__uget_rootNameList(this)) + jm_get_1__hI__xint(MultiSelectPaintable__uget_rootNameList(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -170,6 +181,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N78341) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,7 +194,7 @@ MultiSelectPaintable__m_update_1__pO__xBasicArrayList() {
 functions -M MultiSelectPaintable__m_update_1__pO__xBasicArrayList 2 2
 MultiSelectPaintable__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(MultiSelectPaintable__uget_rootNameList(this)) ))
+    (( jr_opop(jr_opush(MultiSelectPaintable__uget_rootNameList(this)) + jm_clear_0(MultiSelectPaintable__uget_rootNameList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M GameTypeFactory__sget_instance 0 0
 GameTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameTypeFactory__clinit() ))
-    (( GameTypeFactory__sv_instance = v ))
+    (( GameTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GameTypeFactory__clinit() {
     fi
     (( GameTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameTypeFactory__sv_instance = GameTypeFactory__new_0() ))
+    (( GameTypeFactory__sv_instance = jr_p0(GameTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameTypeFactory__clinit 0 0

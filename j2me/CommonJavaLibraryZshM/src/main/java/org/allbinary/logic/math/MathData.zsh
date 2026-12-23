@@ -26,7 +26,7 @@ functions -M MathData__sget_instance 0 0
 MathData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MathData__clinit() ))
-    (( MathData__sv_instance = v ))
+    (( MathData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MathData__sset_instance 1 1
@@ -36,7 +36,7 @@ MathData__clinit() {
     fi
     (( MathData__sinit = 1 ))
     (( Object__clinit() ))
-    (( MathData__sv_instance = MathData__new_0() ))
+    (( MathData__sv_instance = jr_p0(MathData__new_0()) ))
     (( 0 )); return
 }
 functions -M MathData__clinit 0 0

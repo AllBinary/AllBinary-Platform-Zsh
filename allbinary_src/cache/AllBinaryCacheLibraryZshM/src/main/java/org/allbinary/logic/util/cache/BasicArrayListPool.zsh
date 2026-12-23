@@ -81,11 +81,13 @@ BasicArrayListPool__m_remove_1__pO__xAny() {
 functions -M BasicArrayListPool__m_remove_1__pO__xAny 2 2
 BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_usedList=${2/#$jMIN/$jMINX}
-    local -i l_usedList=0 l_index=0 jfirst_N67228=0 l_anyType=0
+    local -i l_usedList=0 l_index=0 jfirst_N67228=0 jrl_N67228=0 l_anyType=0
     (( l_usedList = p_usedList ))
     (( l_index = jm_size_0(l_usedList) ))
     (( jfirst_N67228 = 1 ))
+    (( jrl_N67228 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67228) ))
         (( jfirst_N67228 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -99,6 +101,7 @@ BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67228) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,11 +114,13 @@ BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
 functions -M BasicArrayListPool__m_addAll_1__pO__xBasicArrayList 2 2
 BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_usedList=${2/#$jMIN/$jMINX}
-    local -i l_usedList=0 l_index=0 jfirst_N67505=0 l_list=0
+    local -i l_usedList=0 l_index=0 jfirst_N67505=0 jrl_N67505=0 l_list=0
     (( l_usedList = p_usedList ))
     (( l_index = jm_size_0(l_usedList) ))
     (( jfirst_N67505 = 1 ))
+    (( jrl_N67505 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67505) ))
         (( jfirst_N67505 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -137,6 +142,7 @@ BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67505) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

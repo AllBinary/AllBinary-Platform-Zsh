@@ -12,7 +12,7 @@ functions -M ViewSwapper__sget_NULL_VIEW_ARRAY 0 0
 ViewSwapper__sset_NULL_VIEW_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ViewSwapper__clinit() ))
-    (( ViewSwapper__sv_NULL_VIEW_ARRAY = v ))
+    (( ViewSwapper__sv_NULL_VIEW_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M ViewSwapper__sset_NULL_VIEW_ARRAY 1 1
@@ -22,7 +22,7 @@ ViewSwapper__clinit() {
     fi
     (( ViewSwapper__sinit = 1 ))
     (( Object__clinit() ))
-    (( ViewSwapper__sv_NULL_VIEW_ARRAY = jr_newArray(0) ))
+    (( ViewSwapper__sv_NULL_VIEW_ARRAY = jr_p0(jr_newArray(0)) ))
     (( 0 )); return
 }
 functions -M ViewSwapper__clinit 0 0
@@ -88,7 +88,7 @@ ViewSwapper__m_setTopViewArray_1__pA__xViewA() {
 functions -M ViewSwapper__m_setTopViewArray_1__pA__xViewA 2 2
 ViewSwapper__m_setMainView_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_viewGroup=0 l_index=0 jfirst_N66464=0 jfirst_N66625=0 jfirst_N66856=0 jfirst_N67123=0
+    local -i l_id=0 l_viewGroup=0 l_index=0 jfirst_N66464=0 jrl_N66464=0 jfirst_N66625=0 jrl_N66625=0 jfirst_N66856=0 jrl_N66856=0 jfirst_N67123=0 jrl_N67123=0
     (( l_id = p_id ))
     (( l_viewGroup = jm_findViewById_1__hI(ViewSwapper__uget_activity(this), ViewSwapper__uget_rootViewId(this)) ))
     if (( (jexc != 0) )); then
@@ -97,7 +97,9 @@ ViewSwapper__m_setMainView_1__pI() {
     if (( jt(jb((l_id != ViewSwapper__uget_currentMainViewId(this)))) )); then
         (( l_index = 0 ))
         (( jfirst_N66464 = 1 ))
+        (( jrl_N66464 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66464) ))
             if (( (!jfirst_N66464) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -110,12 +112,15 @@ ViewSwapper__m_setMainView_1__pI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66464) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
         (( jfirst_N66625 = 1 ))
+        (( jrl_N66625 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66625) ))
             if (( (!jfirst_N66625) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -132,12 +137,15 @@ ViewSwapper__m_setMainView_1__pI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66625) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
         (( jfirst_N66856 = 1 ))
+        (( jrl_N66856 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66856) ))
             if (( (!jfirst_N66856) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -155,12 +163,15 @@ ViewSwapper__m_setMainView_1__pI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66856) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
         (( jfirst_N67123 = 1 ))
+        (( jrl_N67123 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67123) ))
             if (( (!jfirst_N67123) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -173,6 +184,7 @@ ViewSwapper__m_setMainView_1__pI() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67123) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

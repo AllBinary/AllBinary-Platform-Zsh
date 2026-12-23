@@ -26,7 +26,7 @@ functions -M TagWorkFlowFactory__sget_instance 0 0
 TagWorkFlowFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TagWorkFlowFactory__clinit() ))
-    (( TagWorkFlowFactory__sv_instance = v ))
+    (( TagWorkFlowFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TagWorkFlowFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TagWorkFlowFactory__clinit() {
     fi
     (( TagWorkFlowFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TagWorkFlowFactory__sv_instance = TagWorkFlowFactory__new_0() ))
+    (( TagWorkFlowFactory__sv_instance = jr_p0(TagWorkFlowFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TagWorkFlowFactory__clinit 0 0

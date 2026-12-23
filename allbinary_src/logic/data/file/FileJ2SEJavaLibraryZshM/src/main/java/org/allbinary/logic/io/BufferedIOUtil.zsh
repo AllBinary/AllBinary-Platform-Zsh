@@ -52,7 +52,7 @@ BufferedIOUtil__new_0() {
 functions -M BufferedIOUtil__new_0 0 0
 BufferedIOUtil__s_copy_2__pOO() {
     local -i p_backupFile=${1/#$jMIN/$jMINX} p_backupFileBak=${2/#$jMIN/$jMINX}
-    local -i l_backupFile=0 l_backupFileBak=0 l_line=0 l_tmpOut=0 l_tmpIn=0
+    local -i l_backupFile=0 l_backupFileBak=0 l_line=0 l_tmpOut=0 l_tmpIn=0 jrl_N67591=0 lk_line=0
     (( BufferedIOUtil__clinit() ))
     (( l_backupFile = p_backupFile ))
     (( l_backupFileBak = p_backupFileBak ))
@@ -68,8 +68,11 @@ BufferedIOUtil__s_copy_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N67591 = jr_rdepth() ))
     while (( (jt(jm_ready_0(l_tmpIn)) && (jexc == 0)) )); do
-        (( l_line = jm_readLine_0(l_tmpIn) ))
+        (( jr_rnext(jrl_N67591) ))
+        (( l_line = jr_lkeep(jm_readLine_0(l_tmpIn), jrl_N67591, jrl_N67591, l_line, lk_line) ))
+        (( lk_line = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,6 +85,7 @@ BufferedIOUtil__s_copy_2__pOO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67591) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

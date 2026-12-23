@@ -35,6 +35,12 @@ BasicAIProcessor__initFields() {
     (( 0 )); return
 }
 functions -M BasicAIProcessor__initFields 1 1
+BasicAIProcessor__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasicAIProcessor__oset_basicAI(this, 0) ))
+    (( 0 )); return
+}
+functions -M BasicAIProcessor__odrop 1 1
 BasicAIProcessor__init_6() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_geographicMapCellHistory=${3/#$jMIN/$jMINX} p_geographicMapCellPathHistoryInfo=${4/#$jMIN/$jMINX} p_chosenPathList=${5/#$jMIN/$jMINX} p_angleInfo=${6/#$jMIN/$jMINX} p_seed=${7/#$jMIN/$jMINX}
     local -i l_name=0 l_geographicMapCellHistory=0 l_geographicMapCellPathHistoryInfo=0 l_chosenPathList=0 l_angleInfo=0 l_seed=0
@@ -61,7 +67,7 @@ BasicAIProcessor__init_6() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicAIProcessor__uset_basicAI(this, BasicDirectionAIHelper__new_2(jm_getName_0(this), l_angleInfo)) ))
+    (( BasicAIProcessor__oset_basicAI(this, BasicDirectionAIHelper__new_2(jm_getName_0(this), l_angleInfo)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +145,7 @@ BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPo
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_keyDirection = jm_getAIKeyPressedFromDirection_1__hO__xDirection(BasicAIProcessor__uget_basicAI(this), l_geographicMapDirectionData) ))
+    (( l_keyDirection = jr_opop(jr_opush(BasicAIProcessor__uget_basicAI(this)) + jm_getAIKeyPressedFromDirection_1__hO__xDirection(BasicAIProcessor__uget_basicAI(this), l_geographicMapDirectionData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

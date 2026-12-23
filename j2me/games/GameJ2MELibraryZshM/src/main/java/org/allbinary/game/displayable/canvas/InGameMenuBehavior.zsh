@@ -25,7 +25,7 @@ functions -M InGameMenuBehavior__sget_instanceC 0 0
 InGameMenuBehavior__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameMenuBehavior__clinit() ))
-    (( InGameMenuBehavior__sv_instanceC = v ))
+    (( InGameMenuBehavior__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameMenuBehavior__sset_instanceC 1 1
@@ -35,7 +35,7 @@ InGameMenuBehavior__clinit() {
     fi
     (( InGameMenuBehavior__sinit = 1 ))
     (( BaseMenuBehavior__clinit() ))
-    (( InGameMenuBehavior__sv_instanceC = InGameMenuBehavior__new_0() ))
+    (( InGameMenuBehavior__sv_instanceC = jr_p0(InGameMenuBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M InGameMenuBehavior__clinit 0 0

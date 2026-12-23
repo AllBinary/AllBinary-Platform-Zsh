@@ -108,7 +108,7 @@ functions -M FrameQuality__sget_NAMES 0 0
 FrameQuality__sset_NAMES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FrameQuality__clinit() ))
-    (( FrameQuality__sv_NAMES = v ))
+    (( FrameQuality__sv_NAMES = jr_p0(v) ))
     (( v )); return
 }
 functions -M FrameQuality__sset_NAMES 1 1
@@ -162,7 +162,7 @@ FrameQuality__clinit() {
     (( FrameQuality__sv_NONE = 0 ))
     (( FrameQuality__sv_DEMO = 1 ))
     (( FrameQuality__sv_GAME_START = 2 ))
-    (( FrameQuality__sv_NAMES = jr_arrayOfN(5, jr_str(jr_lit(jls_f6e8c5c5f8c768e0)), jr_str(jr_lit(jls_967f687a01a35fae)), jr_str(jr_lit(jls_449c583ed6c975be)), jr_str(jr_lit(jls_5a431a020fd0cc09)), jr_str(jr_lit(jls_eb2c5d082575de98))) ))
+    (( FrameQuality__sv_NAMES = jr_p0(jr_arrayOfN(5, jr_str(jr_lit(jls_f6e8c5c5f8c768e0)), jr_str(jr_lit(jls_967f687a01a35fae)), jr_str(jr_lit(jls_449c583ed6c975be)), jr_str(jr_lit(jls_5a431a020fd0cc09)), jr_str(jr_lit(jls_eb2c5d082575de98)))) ))
     (( FrameQuality__sv_WINDOW_MS = 3000 ))
     (( FrameQuality__sv_CLOCK_TOLERANCE_MS = 1 ))
     (( FrameQuality__sv_LATE_LIMIT_PERCENT = 20 ))

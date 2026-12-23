@@ -32,7 +32,7 @@ GPointCircularPool__initFields() {
 functions -M GPointCircularPool__initFields 1 1
 GPointCircularPool__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N66465=0
+    local -i l_size=0 l_index=0 jfirst_N66465=0 jrl_N66465=0
     (( l_size = p_size ))
     (( BaseCircularPool__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -49,7 +49,9 @@ GPointCircularPool__init_1() {
     fi
     (( l_index = ji((l_size - 1)) ))
     (( jfirst_N66465 = 1 ))
+    (( jrl_N66465 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66465) ))
         if (( (!jfirst_N66465) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -62,6 +64,7 @@ GPointCircularPool__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66465) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

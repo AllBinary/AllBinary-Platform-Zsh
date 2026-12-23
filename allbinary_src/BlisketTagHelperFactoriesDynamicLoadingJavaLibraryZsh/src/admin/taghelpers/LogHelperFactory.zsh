@@ -25,7 +25,7 @@ functions -M LogHelperFactory__sget_CLASSNAME 0 0
 LogHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogHelperFactory__clinit() ))
-    (( LogHelperFactory__sv_CLASSNAME = v ))
+    (( LogHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M LogHelperFactory__sget_FACTORYNAME 0 0
 LogHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogHelperFactory__clinit() ))
-    (( LogHelperFactory__sv_FACTORYNAME = v ))
+    (( LogHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ LogHelperFactory__clinit() {
     fi
     (( LogHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_1fc8017151b18118)) ))
-    (( LogHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_7b4c682890716644)) ))
+    (( LogHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_1fc8017151b18118))) ))
+    (( LogHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_7b4c682890716644))) ))
     (( 0 )); return
 }
 functions -M LogHelperFactory__clinit 0 0

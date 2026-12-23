@@ -26,7 +26,7 @@ functions -M AnimationFactoryImageScaleUtil__sget_instance 0 0
 AnimationFactoryImageScaleUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AnimationFactoryImageScaleUtil__clinit() ))
-    (( AnimationFactoryImageScaleUtil__sv_instance = v ))
+    (( AnimationFactoryImageScaleUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AnimationFactoryImageScaleUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AnimationFactoryImageScaleUtil__clinit() {
     fi
     (( AnimationFactoryImageScaleUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AnimationFactoryImageScaleUtil__sv_instance = AnimationFactoryImageScaleUtil__new_0() ))
+    (( AnimationFactoryImageScaleUtil__sv_instance = jr_p0(AnimationFactoryImageScaleUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AnimationFactoryImageScaleUtil__clinit 0 0

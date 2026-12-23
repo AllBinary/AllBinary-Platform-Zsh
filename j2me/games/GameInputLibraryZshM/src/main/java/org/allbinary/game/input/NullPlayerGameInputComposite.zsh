@@ -25,7 +25,7 @@ functions -M NullPlayerGameInputComposite__sget_NULL_PLAYER_GAME_INPUT_COMPOSITE
 NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullPlayerGameInputComposite__clinit() ))
-    (( NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = v ))
+    (( NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE 1 1
@@ -35,7 +35,7 @@ NullPlayerGameInputComposite__clinit() {
     fi
     (( NullPlayerGameInputComposite__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = NullPlayerGameInputComposite__new_0() ))
+    (( NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = jr_p0(NullPlayerGameInputComposite__new_0()) ))
     (( 0 )); return
 }
 functions -M NullPlayerGameInputComposite__clinit 0 0

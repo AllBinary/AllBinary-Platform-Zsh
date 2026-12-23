@@ -26,7 +26,7 @@ functions -M NullServiceReferenceFactory__sget_instance 0 0
 NullServiceReferenceFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullServiceReferenceFactory__clinit() ))
-    (( NullServiceReferenceFactory__sv_instance = v ))
+    (( NullServiceReferenceFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullServiceReferenceFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ NullServiceReferenceFactory__clinit() {
     fi
     (( NullServiceReferenceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullServiceReferenceFactory__sv_instance = NullServiceReferenceFactory__new_0() ))
+    (( NullServiceReferenceFactory__sv_instance = jr_p0(NullServiceReferenceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NullServiceReferenceFactory__clinit 0 0

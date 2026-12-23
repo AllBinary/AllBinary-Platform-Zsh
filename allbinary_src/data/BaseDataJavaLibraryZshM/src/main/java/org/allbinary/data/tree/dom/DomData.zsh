@@ -25,7 +25,7 @@ functions -M DomData__sget_ID 0 0
 DomData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DomData__clinit() ))
-    (( DomData__sv_ID = v ))
+    (( DomData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M DomData__sset_ID 1 1
@@ -38,7 +38,7 @@ functions -M DomData__sget_CHILD 0 0
 DomData__sset_CHILD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DomData__clinit() ))
-    (( DomData__sv_CHILD = v ))
+    (( DomData__sv_CHILD = jr_p0(v) ))
     (( v )); return
 }
 functions -M DomData__sset_CHILD 1 1
@@ -51,7 +51,7 @@ functions -M DomData__sget_NAME 0 0
 DomData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DomData__clinit() ))
-    (( DomData__sv_NAME = v ))
+    (( DomData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M DomData__sset_NAME 1 1
@@ -64,7 +64,7 @@ functions -M DomData__sget_VALUE 0 0
 DomData__sset_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DomData__clinit() ))
-    (( DomData__sv_VALUE = v ))
+    (( DomData__sv_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M DomData__sset_VALUE 1 1
@@ -77,7 +77,7 @@ functions -M DomData__sget_INDEX 0 0
 DomData__sset_INDEX() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DomData__clinit() ))
-    (( DomData__sv_INDEX = v ))
+    (( DomData__sv_INDEX = jr_p0(v) ))
     (( v )); return
 }
 functions -M DomData__sset_INDEX 1 1
@@ -87,11 +87,11 @@ DomData__clinit() {
     fi
     (( DomData__sinit = 1 ))
     (( Object__clinit() ))
-    (( DomData__sv_ID = jr_str(jr_lit(jls_4b68129f6621c419)) ))
-    (( DomData__sv_CHILD = jr_str(jr_lit(jls_75689e0ec408c2cd)) ))
-    (( DomData__sv_NAME = jr_str(jr_lit(jls_6d3180078c082563)) ))
-    (( DomData__sv_VALUE = jr_str(jr_lit(jls_248f804c1dca767b)) ))
-    (( DomData__sv_INDEX = jr_str(jr_lit(jls_e1bdda4185f0b95e)) ))
+    (( DomData__sv_ID = jr_p0(jr_str(jr_lit(jls_4b68129f6621c419))) ))
+    (( DomData__sv_CHILD = jr_p0(jr_str(jr_lit(jls_75689e0ec408c2cd))) ))
+    (( DomData__sv_NAME = jr_p0(jr_str(jr_lit(jls_6d3180078c082563))) ))
+    (( DomData__sv_VALUE = jr_p0(jr_str(jr_lit(jls_248f804c1dca767b))) ))
+    (( DomData__sv_INDEX = jr_p0(jr_str(jr_lit(jls_e1bdda4185f0b95e))) ))
     (( 0 )); return
 }
 functions -M DomData__clinit 0 0

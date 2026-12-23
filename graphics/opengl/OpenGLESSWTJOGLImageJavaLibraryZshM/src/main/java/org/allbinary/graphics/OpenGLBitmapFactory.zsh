@@ -12,7 +12,7 @@ functions -M OpenGLBitmapFactory__sget_instance 0 0
 OpenGLBitmapFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLBitmapFactory__clinit() ))
-    (( OpenGLBitmapFactory__sv_instance = v ))
+    (( OpenGLBitmapFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLBitmapFactory__sset_instance 1 1
@@ -22,7 +22,7 @@ OpenGLBitmapFactory__clinit() {
     fi
     (( OpenGLBitmapFactory__sinit = 1 ))
     (( PlatformBitmapBaseFactory__clinit() ))
-    (( OpenGLBitmapFactory__sv_instance = OpenGLBitmapFactory__new_0() ))
+    (( OpenGLBitmapFactory__sv_instance = jr_p0(OpenGLBitmapFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLBitmapFactory__clinit 0 0

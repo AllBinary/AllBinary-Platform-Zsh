@@ -26,7 +26,7 @@ functions -M IntermissionFactory__sget_instance 0 0
 IntermissionFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( IntermissionFactory__clinit() ))
-    (( IntermissionFactory__sv_instance = v ))
+    (( IntermissionFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M IntermissionFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ IntermissionFactory__clinit() {
     fi
     (( IntermissionFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( IntermissionFactory__sv_instance = IntermissionFactory__new_0() ))
+    (( IntermissionFactory__sv_instance = jr_p0(IntermissionFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M IntermissionFactory__clinit 0 0

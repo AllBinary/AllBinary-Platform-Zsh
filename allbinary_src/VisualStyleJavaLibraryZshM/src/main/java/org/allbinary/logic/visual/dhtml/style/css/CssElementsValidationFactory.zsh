@@ -53,7 +53,7 @@ CssElementsValidationFactory__new_0() {
 functions -M CssElementsValidationFactory__new_0 0 0
 CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
     local -i p_cssElementStyleNodeList=${1/#$jMIN/$jMINX}
-    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N69508=0
+    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N69508=0 jrl_N69508=0 lk_cssElementStyleNode=0 lk_cssValidationInterface=0
     (( CssElementsValidationFactory__clinit() ))
     (( l_cssElementStyleNodeList = p_cssElementStyleNodeList ))
     (( l_styles = BasicArrayListD__new_0() ))
@@ -68,7 +68,9 @@ CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
     (( l_cssValidationInterface = 0 ))
     (( l_index = 0 ))
     (( jfirst_N69508 = 1 ))
+    (( jrl_N69508 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69508) ))
         if (( (!jfirst_N69508) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -76,11 +78,13 @@ CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_cssElementStyleNode = jm_get_1__hI__xint(l_cssElementStyleNodeList, l_index) ))
+        (( l_cssElementStyleNode = jr_lkeep(jm_get_1__hI__xint(l_cssElementStyleNodeList, l_index), jrl_N69508, jrl_N69508, l_cssElementStyleNode, lk_cssElementStyleNode) ))
+        (( lk_cssElementStyleNode = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode) ))
+        (( l_cssValidationInterface = jr_lkeep(CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode), jrl_N69508, jrl_N69508, l_cssValidationInterface, lk_cssValidationInterface) ))
+        (( lk_cssValidationInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -89,6 +93,7 @@ CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69508) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

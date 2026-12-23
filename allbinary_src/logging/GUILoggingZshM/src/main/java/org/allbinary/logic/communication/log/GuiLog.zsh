@@ -26,7 +26,7 @@ functions -M GuiLog__sget_instance 0 0
 GuiLog__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GuiLog__clinit() ))
-    (( GuiLog__sv_instance = v ))
+    (( GuiLog__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GuiLog__sset_instance 1 1
@@ -36,7 +36,7 @@ GuiLog__clinit() {
     fi
     (( GuiLog__sinit = 1 ))
     (( Object__clinit() ))
-    (( GuiLog__sv_instance = GuiLog__new_0() ))
+    (( GuiLog__sv_instance = jr_p0(GuiLog__new_0()) ))
     (( 0 )); return
 }
 functions -M GuiLog__clinit 0 0

@@ -25,7 +25,7 @@ functions -M TimeUtil__sget_instance 0 0
 TimeUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeUtil__clinit() ))
-    (( TimeUtil__sv_instance = v ))
+    (( TimeUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeUtil__sset_instance 1 1
@@ -38,7 +38,7 @@ functions -M TimeUtil__sget_calendar 0 0
 TimeUtil__sset_calendar() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeUtil__clinit() ))
-    (( TimeUtil__sv_calendar = v ))
+    (( TimeUtil__sv_calendar = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeUtil__sset_calendar 1 1
@@ -48,8 +48,8 @@ TimeUtil__clinit() {
     fi
     (( TimeUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TimeUtil__sv_instance = TimeUtil__new_0() ))
-    (( TimeUtil__sv_calendar = Calendar__s_getInstance_0() ))
+    (( TimeUtil__sv_instance = jr_p0(TimeUtil__new_0()) ))
+    (( TimeUtil__sv_calendar = jr_p0(Calendar__s_getInstance_0()) ))
     (( 0 )); return
 }
 functions -M TimeUtil__clinit 0 0

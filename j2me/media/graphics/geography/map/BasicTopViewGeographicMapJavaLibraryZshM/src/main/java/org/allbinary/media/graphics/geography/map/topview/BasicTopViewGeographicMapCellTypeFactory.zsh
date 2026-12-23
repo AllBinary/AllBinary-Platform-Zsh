@@ -33,7 +33,7 @@ BasicTopViewGeographicMapCellTypeFactory__initFields() {
 functions -M BasicTopViewGeographicMapCellTypeFactory__initFields 1 1
 BasicTopViewGeographicMapCellTypeFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_tileTypeToTileIdsMap=${2/#$jMIN/$jMINX} p_maxTileId=${3/#$jMIN/$jMINX}
-    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_basicTopViewGeographicMapStrings=0 l_geographicMapCellTypeFactory=0 l_geographicMapCellTypeArray=0 l_type=0 l_BLOCK_CELL_TYPE=0 l_OFF_MAP_CELL_TYPE=0 l_FLOOR_CELL_TYPE=0 l_DOOR_CELL_TYPE=0 l_STAIRS_UP_CELL_TYPE=0 l_STAIRS_DOWN_CELL_TYPE=0 l_OTHER_CELL_TYPE=0 l_keyArray=0 l_size=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0 l_index=0 jfirst_N69481=0
+    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_basicTopViewGeographicMapStrings=0 l_geographicMapCellTypeFactory=0 l_geographicMapCellTypeArray=0 l_type=0 l_BLOCK_CELL_TYPE=0 l_OFF_MAP_CELL_TYPE=0 l_FLOOR_CELL_TYPE=0 l_DOOR_CELL_TYPE=0 l_STAIRS_UP_CELL_TYPE=0 l_STAIRS_DOWN_CELL_TYPE=0 l_OTHER_CELL_TYPE=0 l_keyArray=0 l_size=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0 l_index=0 jfirst_N69481=0 jrl_N69481=0 lk_key=0 lk_idsWithTypeList=0 lk_basicPlatormGeographicMapCellType=0 lk_BLOCK_CELL_TYPE=0 lk_OFF_MAP_CELL_TYPE=0 lk_FLOOR_CELL_TYPE=0 lk_DOOR_CELL_TYPE=0 lk_STAIRS_UP_CELL_TYPE=0 lk_STAIRS_DOWN_CELL_TYPE=0 lk_OTHER_CELL_TYPE=0
     (( l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap ))
     (( l_maxTileId = p_maxTileId ))
     (( GeographicMapCellTypeFactory__init_0(this) ))
@@ -96,7 +96,9 @@ BasicTopViewGeographicMapCellTypeFactory__init_2() {
     (( l_basicPlatormGeographicMapCellType = 0 ))
     (( l_index = 0 ))
     (( jfirst_N69481 = 1 ))
+    (( jrl_N69481 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69481) ))
         if (( (!jfirst_N69481) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -104,72 +106,89 @@ BasicTopViewGeographicMapCellTypeFactory__init_2() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_key = jr_aget(l_keyArray, l_index) ))
+        (( l_key = jr_lkeep(jr_aget(l_keyArray, l_index), jrl_N69481, jrl_N69481, l_key, lk_key) ))
+        (( lk_key = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_idsWithTypeList = jm_get_1__hO__xAny(l_tileTypeToTileIdsMap, l_key) ))
+        (( l_idsWithTypeList = jr_lkeep(jm_get_1__hO__xAny(l_tileTypeToTileIdsMap, l_key), jrl_N69481, jrl_N69481, l_idsWithTypeList, lk_idsWithTypeList) ))
+        (( lk_idsWithTypeList = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_equals_1__hS(l_key, jgetf_WALL(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_WALL(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1000) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_WALL(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1000), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_BLOCK_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_BLOCK_CELL_TYPE, lk_BLOCK_CELL_TYPE) ))
+            (( lk_BLOCK_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_OFF_MAP(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_OFF_MAP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1001) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_OFF_MAP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1001), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_OFF_MAP_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_OFF_MAP_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_OFF_MAP_CELL_TYPE, lk_OFF_MAP_CELL_TYPE) ))
+            (( lk_OFF_MAP_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_FLOOR(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_FLOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_FLOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_FLOOR_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_FLOOR_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_FLOOR_CELL_TYPE, lk_FLOOR_CELL_TYPE) ))
+            (( lk_FLOOR_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_DOOR(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_DOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_DOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_DOOR_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_DOOR_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_DOOR_CELL_TYPE, lk_DOOR_CELL_TYPE) ))
+            (( lk_DOOR_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_STAIRS_UP(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_UP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_UP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_STAIRS_UP_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_STAIRS_UP_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_STAIRS_UP_CELL_TYPE, lk_STAIRS_UP_CELL_TYPE) ))
+            (( lk_STAIRS_UP_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_STAIRS_DOWN(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_DOWN(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_DOWN(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_STAIRS_DOWN_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_STAIRS_DOWN_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_STAIRS_DOWN_CELL_TYPE, lk_STAIRS_DOWN_CELL_TYPE) ))
+            (( lk_STAIRS_DOWN_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jm_equals_1__hS(l_key, jgetf_OTHER(l_basicTopViewGeographicMapStrings))) && (jexc == 0)) )); then
-            (( l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_OTHER(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1) ))
+            (( l_basicPlatormGeographicMapCellType = jr_lkeep(BasicTopViewGeographicMapCellType__new_3(jgetf_OTHER(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1), jrl_N69481, jrl_N69481, l_basicPlatormGeographicMapCellType, lk_basicPlatormGeographicMapCellType) ))
+            (( lk_basicPlatormGeographicMapCellType = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_OTHER_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+            (( l_OTHER_CELL_TYPE = jr_lkeep(l_basicPlatormGeographicMapCellType, jrl_N69481, jrl_N69481, l_OTHER_CELL_TYPE, lk_OTHER_CELL_TYPE) ))
+            (( lk_OTHER_CELL_TYPE = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69481) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

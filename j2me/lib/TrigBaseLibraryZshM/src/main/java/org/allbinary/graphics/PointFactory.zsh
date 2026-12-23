@@ -26,7 +26,7 @@ functions -M PointFactory__sget_instance 0 0
 PointFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PointFactory__clinit() ))
-    (( PointFactory__sv_instance = v ))
+    (( PointFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PointFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PointFactory__clinit() {
     fi
     (( PointFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PointFactory__sv_instance = PointFactory__new_0() ))
+    (( PointFactory__sv_instance = jr_p0(PointFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PointFactory__clinit 0 0

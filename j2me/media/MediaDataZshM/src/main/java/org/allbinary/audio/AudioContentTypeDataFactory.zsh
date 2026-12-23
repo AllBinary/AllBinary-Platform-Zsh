@@ -26,7 +26,7 @@ functions -M AudioContentTypeDataFactory__sget_instance 0 0
 AudioContentTypeDataFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AudioContentTypeDataFactory__clinit() ))
-    (( AudioContentTypeDataFactory__sv_instance = v ))
+    (( AudioContentTypeDataFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AudioContentTypeDataFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AudioContentTypeDataFactory__clinit() {
     fi
     (( AudioContentTypeDataFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AudioContentTypeDataFactory__sv_instance = AudioContentTypeDataFactory__new_0() ))
+    (( AudioContentTypeDataFactory__sv_instance = jr_p0(AudioContentTypeDataFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AudioContentTypeDataFactory__clinit 0 0

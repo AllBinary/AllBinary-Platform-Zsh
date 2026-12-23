@@ -26,7 +26,7 @@ functions -M RaceTrackRandomDropCellPositionGenerator__sget_SINGLETON 0 0
 RaceTrackRandomDropCellPositionGenerator__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackRandomDropCellPositionGenerator__clinit() ))
-    (( RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = v ))
+    (( RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackRandomDropCellPositionGenerator__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ RaceTrackRandomDropCellPositionGenerator__clinit() {
     fi
     (( RaceTrackRandomDropCellPositionGenerator__sinit = 1 ))
     (( RaceTrackDropCellPositionGenerator__clinit() ))
-    (( RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = RaceTrackRandomDropCellPositionGenerator__new_0() ))
+    (( RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = jr_p0(RaceTrackRandomDropCellPositionGenerator__new_0()) ))
     (( 0 )); return
 }
 functions -M RaceTrackRandomDropCellPositionGenerator__clinit 0 0

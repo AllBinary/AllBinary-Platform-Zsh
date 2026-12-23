@@ -26,7 +26,7 @@ functions -M ImageAnalysis__sget_instance 0 0
 ImageAnalysis__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageAnalysis__clinit() ))
-    (( ImageAnalysis__sv_instance = v ))
+    (( ImageAnalysis__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageAnalysis__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageAnalysis__clinit() {
     fi
     (( ImageAnalysis__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageAnalysis__sv_instance = ImageAnalysis__new_0() ))
+    (( ImageAnalysis__sv_instance = jr_p0(ImageAnalysis__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageAnalysis__clinit 0 0
@@ -78,7 +78,7 @@ ImageAnalysis__new_0() {
 functions -M ImageAnalysis__new_0 0 0
 ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_colorRangeInterface=${3/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_colorRangeInterface=0 l_commonStrings=0 l_imageAnalysisResultsArray=0 l_index=0 jfirst_N69419=0
+    local -i l_bufferedImageArray=0 l_colorRangeInterface=0 l_commonStrings=0 l_imageAnalysisResultsArray=0 l_index=0 jfirst_N69419=0 jrl_N69419=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_colorRangeInterface = p_colorRangeInterface ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -95,7 +95,9 @@ ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69419 = 1 ))
+    (( jrl_N69419 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69419) ))
         if (( (!jfirst_N69419) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -108,6 +110,7 @@ ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69419) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +120,7 @@ ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface() {
 functions -M ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface 3 3
 ImageAnalysis__s_process_2__pOO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX} p_colorRangeInterface=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_colorRangeInterface=0 l_imageAnalysisResults=0 l_redTotal=0 l_greenTotal=0 l_blueTotal=0 l_indexY=0 jfirst_N69851=0 l_indexX=0 jfirst_N69859=0 l_keyInteger=0 l_colorCacheable=0 l_color=0 l_totalPixels=0 l_colorAverage=0
+    local -i l_bufferedImage=0 l_colorRangeInterface=0 l_imageAnalysisResults=0 l_redTotal=0 l_greenTotal=0 l_blueTotal=0 l_indexY=0 jfirst_N69851=0 jrl_N69851=0 l_indexX=0 jfirst_N69859=0 jrl_N69859=0 l_keyInteger=0 l_colorCacheable=0 l_color=0 l_totalPixels=0 l_colorAverage=0
     (( ImageAnalysis__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_colorRangeInterface = p_colorRangeInterface ))
@@ -130,7 +133,9 @@ ImageAnalysis__s_process_2__pOO() {
     (( l_blueTotal = 0 ))
     (( l_indexY = 0 ))
     (( jfirst_N69851 = 1 ))
+    (( jrl_N69851 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69851) ))
         if (( (!jfirst_N69851) )); then
             (( l_indexY = ji((l_indexY + 1)) ))
         fi
@@ -140,7 +145,9 @@ ImageAnalysis__s_process_2__pOO() {
         fi
         (( l_indexX = 0 ))
         (( jfirst_N69859 = 1 ))
+        (( jrl_N69859 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69859) ))
             if (( (!jfirst_N69859) )); then
                 (( l_indexX = ji((l_indexX + 1)) ))
             fi
@@ -181,10 +188,12 @@ ImageAnalysis__s_process_2__pOO() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69859) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69851) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

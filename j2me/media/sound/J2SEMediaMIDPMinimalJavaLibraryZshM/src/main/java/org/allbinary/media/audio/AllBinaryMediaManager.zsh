@@ -25,7 +25,7 @@ functions -M AllBinaryMediaManager__sget_THIS 0 0
 AllBinaryMediaManager__sset_THIS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryMediaManager__clinit() ))
-    (( AllBinaryMediaManager__sv_THIS = v ))
+    (( AllBinaryMediaManager__sv_THIS = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryMediaManager__sset_THIS 1 1
@@ -38,7 +38,7 @@ functions -M AllBinaryMediaManager__sget_CREATE_PLAYER 0 0
 AllBinaryMediaManager__sset_CREATE_PLAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryMediaManager__clinit() ))
-    (( AllBinaryMediaManager__sv_CREATE_PLAYER = v ))
+    (( AllBinaryMediaManager__sv_CREATE_PLAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryMediaManager__sset_CREATE_PLAYER 1 1
@@ -48,8 +48,8 @@ AllBinaryMediaManager__clinit() {
     fi
     (( AllBinaryMediaManager__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryMediaManager__sv_THIS = jr_str(jr_lit(jls_5754207a68de9cb3)) ))
-    (( AllBinaryMediaManager__sv_CREATE_PLAYER = jr_str(jr_lit(jls_ddeabf4d307a47a1)) ))
+    (( AllBinaryMediaManager__sv_THIS = jr_p0(jr_str(jr_lit(jls_5754207a68de9cb3))) ))
+    (( AllBinaryMediaManager__sv_CREATE_PLAYER = jr_p0(jr_str(jr_lit(jls_ddeabf4d307a47a1))) ))
     (( 0 )); return
 }
 functions -M AllBinaryMediaManager__clinit 0 0

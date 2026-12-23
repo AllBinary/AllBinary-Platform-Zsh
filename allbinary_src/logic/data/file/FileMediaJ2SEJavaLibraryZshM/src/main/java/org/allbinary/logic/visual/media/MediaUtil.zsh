@@ -12,7 +12,7 @@ functions -M MediaUtil__sget_instance 0 0
 MediaUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MediaUtil__clinit() ))
-    (( MediaUtil__sv_instance = v ))
+    (( MediaUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MediaUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ MediaUtil__clinit() {
     fi
     (( MediaUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( MediaUtil__sv_instance = MediaUtil__new_0() ))
+    (( MediaUtil__sv_instance = jr_p0(MediaUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M MediaUtil__clinit 0 0
@@ -212,7 +212,7 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
 functions -M MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int 7 7
 MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N74106=0 l_propertyObject=0
+    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N74106=0 jrl_N74106=0 l_propertyObject=0
     (( MediaUtil__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
@@ -226,7 +226,9 @@ MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     if (( jt(jb((l_propertyStringArray != 0))) )); then
         (( l_index = 0 ))
         (( jfirst_N74106 = 1 ))
+        (( jrl_N74106 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74106) ))
             if (( (!jfirst_N74106) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -243,6 +245,7 @@ MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74106) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

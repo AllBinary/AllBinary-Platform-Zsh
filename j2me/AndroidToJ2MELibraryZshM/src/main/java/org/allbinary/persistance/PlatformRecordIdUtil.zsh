@@ -26,7 +26,7 @@ functions -M PlatformRecordIdUtil__sget_instance 0 0
 PlatformRecordIdUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlatformRecordIdUtil__clinit() ))
-    (( PlatformRecordIdUtil__sv_instance = v ))
+    (( PlatformRecordIdUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlatformRecordIdUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ PlatformRecordIdUtil__clinit() {
     fi
     (( PlatformRecordIdUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlatformRecordIdUtil__sv_instance = PlatformRecordIdUtil__new_0() ))
+    (( PlatformRecordIdUtil__sv_instance = jr_p0(PlatformRecordIdUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PlatformRecordIdUtil__clinit 0 0

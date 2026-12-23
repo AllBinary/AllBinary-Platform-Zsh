@@ -71,6 +71,12 @@ HtmlSelect__initFields() {
     (( 0 )); return
 }
 functions -M HtmlSelect__initFields 1 1
+HtmlSelect__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HtmlSelect__oset_options(this, 0) ))
+    (( 0 )); return
+}
+functions -M HtmlSelect__odrop 1 1
 HtmlSelect__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_before=${2/#$jMIN/$jMINX} p_size=${3/#$jMIN/$jMINX} p_name=${4/#$jMIN/$jMINX} p_after=${5/#$jMIN/$jMINX}
     local -i l_before=0 l_size=0 l_name=0 l_after=0
@@ -87,7 +93,7 @@ HtmlSelect__init_4() {
     (( HtmlSelect__uset_size(this, l_size) ))
     (( HtmlSelect__uset_name(this, l_name) ))
     (( HtmlSelect__uset_after(this, l_after) ))
-    (( HtmlSelect__uset_options(this, BasicArrayListD__new_0()) ))
+    (( HtmlSelect__oset_options(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,7 +116,7 @@ HtmlSelect__m_addOption_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( jm_add_1__hO__xAny(HtmlSelect__uget_options(this), l_key) ))
+    (( jr_opop(jr_opush(HtmlSelect__uget_options(this)) + jm_add_1__hO__xAny(HtmlSelect__uget_options(this), l_key)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,14 +125,16 @@ HtmlSelect__m_addOption_1__pS() {
 functions -M HtmlSelect__m_addOption_1__pS 2 2
 HtmlSelect__m_addOptions_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_fileName=${2/#$jMIN/$jMINX}
-    local -i l_fileName=0 l_lineReader=0 l_option=0 l_e=0
+    local -i l_fileName=0 l_lineReader=0 jrl_N69889=0 l_option=0 l_e=0
     (( l_fileName = p_fileName ))
     while true; do
         (( l_lineReader = LineReader__new_1(l_fileName) ))
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N69889 = jr_rdepth() ))
         while (( (jt(jm_hasNext_0(l_lineReader)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N69889) ))
             (( l_option = jm_next_0(l_lineReader) ))
             if (( (jexc != 0) )); then
                 break
@@ -136,6 +144,7 @@ HtmlSelect__m_addOptions_1__pS() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69889) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -179,7 +188,7 @@ HtmlSelect__m_setMultiple_1__pZ() {
 functions -M HtmlSelect__m_setMultiple_1__pZ 2 2
 HtmlSelect__m_getOptions_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_optionsArray=0 l_optionsSize=0 l_i=0 jfirst_N70517=0 l_value=0
+    local -i l_stringUtil=0 l_result=0 l_optionsArray=0 l_optionsSize=0 l_i=0 jfirst_N70521=0 jrl_N70521=0 l_value=0 lk_result=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -188,7 +197,7 @@ HtmlSelect__m_getOptions_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_optionsArray = jm_toArray_0(HtmlSelect__uget_options(this)) ))
+    (( l_optionsArray = jr_opop(jr_opush(HtmlSelect__uget_options(this)) + jm_toArray_0(HtmlSelect__uget_options(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -197,12 +206,14 @@ HtmlSelect__m_getOptions_0() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N70517 = 1 ))
+    (( jfirst_N70521 = 1 ))
+    (( jrl_N70521 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70517) )); then
+        (( jr_rnext(jrl_N70521) ))
+        if (( (!jfirst_N70521) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N70517 = 0 ))
+        (( jfirst_N70521 = 0 ))
         if (( (!jt(jb((l_i < l_optionsSize)))) )); then
             break
         fi
@@ -211,14 +222,19 @@ HtmlSelect__m_getOptions_0() {
             break
         fi
         if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
-            (( l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this)) ))
-            (( l_result = jr_concat(l_result, HtmlSelect__uget_END(this)) ))
-            (( l_result = jr_concat(l_result, l_value) ))
-            (( l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this)) ))
+            (( l_result = jr_lkeep(jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this)), jrl_N70521, jrl_N70521, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, HtmlSelect__uget_END(this)), jrl_N70521, jrl_N70521, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_value), jrl_N70521, jrl_N70521, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this)), jrl_N70521, jrl_N70521, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70521) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -228,7 +244,7 @@ HtmlSelect__m_getOptions_0() {
 functions -M HtmlSelect__m_getOptions_0 1 1
 HtmlSelect__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N71440=0 l_key=0 l_value=0
+    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N71444=0 jrl_N71444=0 l_key=0 l_value=0 lk_result=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -254,12 +270,14 @@ HtmlSelect__m_toString_0() {
     (( l_result = jr_concat(l_result, HtmlSelect__uget_size(this)) ))
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
     (( l_i = 0 ))
-    (( jfirst_N71440 = 1 ))
+    (( jfirst_N71444 = 1 ))
+    (( jrl_N71444 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71440) )); then
+        (( jr_rnext(jrl_N71444) ))
+        if (( (!jfirst_N71444) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N71440 = 0 ))
+        (( jfirst_N71444 = 0 ))
         if (( (!jt(jb((l_i < l_attributeSize)))) )); then
             break
         fi
@@ -272,14 +290,19 @@ HtmlSelect__m_toString_0() {
             break
         fi
         if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
-            (( l_result = jr_concat(l_result, l_key) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
-            (( l_result = jr_concat(l_result, l_value) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_key), jrl_N71444, jrl_N71444, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))), jrl_N71444, jrl_N71444, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_value), jrl_N71444, jrl_N71444, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))), jrl_N71444, jrl_N71444, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71444) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

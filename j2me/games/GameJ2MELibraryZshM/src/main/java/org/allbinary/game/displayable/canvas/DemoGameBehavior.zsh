@@ -26,7 +26,7 @@ functions -M DemoGameBehavior__sget_instance 0 0
 DemoGameBehavior__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DemoGameBehavior__clinit() ))
-    (( DemoGameBehavior__sv_instance = v ))
+    (( DemoGameBehavior__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DemoGameBehavior__sset_instance 1 1
@@ -36,7 +36,7 @@ DemoGameBehavior__clinit() {
     fi
     (( DemoGameBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( DemoGameBehavior__sv_instance = DemoGameBehavior__new_0() ))
+    (( DemoGameBehavior__sv_instance = jr_p0(DemoGameBehavior__new_0()) ))
     (( 0 )); return
 }
 functions -M DemoGameBehavior__clinit 0 0

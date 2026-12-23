@@ -26,7 +26,7 @@ functions -M NoDecimalTrigTable__sget_instance 0 0
 NoDecimalTrigTable__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoDecimalTrigTable__clinit() ))
-    (( NoDecimalTrigTable__sv_instance = v ))
+    (( NoDecimalTrigTable__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoDecimalTrigTable__sset_instance 1 1
@@ -36,7 +36,7 @@ NoDecimalTrigTable__clinit() {
     fi
     (( NoDecimalTrigTable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NoDecimalTrigTable__sv_instance = NoDecimalTrigTable__new_0() ))
+    (( NoDecimalTrigTable__sv_instance = jr_p0(NoDecimalTrigTable__new_0()) ))
     (( 0 )); return
 }
 functions -M NoDecimalTrigTable__clinit 0 0
@@ -53,6 +53,14 @@ NoDecimalTrigTable__initFields() {
     (( 0 )); return
 }
 functions -M NoDecimalTrigTable__initFields 1 1
+NoDecimalTrigTable__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( NoDecimalTrigTable__oset_noDecimalSin(this, 0) ))
+    (( NoDecimalTrigTable__oset_noDecimalCos(this, 0) ))
+    (( NoDecimalTrigTable__oset_noDecimalTan(this, 0) ))
+    (( 0 )); return
+}
+functions -M NoDecimalTrigTable__odrop 1 1
 NoDecimalTrigTable__s_getInstance_0() {
     (( NoDecimalTrigTable__clinit() ))
     (( NoDecimalTrigTable__sget_instance() )); return
@@ -72,15 +80,15 @@ NoDecimalTrigTable__init_0() {
         (( 0 )); return
     fi
     (( l_MAX_VALUE = (Integer__sget_MAX_VALUE()) ))
-    (( NoDecimalTrigTable__uset_noDecimalSin(this, jr_newArray(l_TOTAL_ANGLE)) ))
+    (( NoDecimalTrigTable__oset_noDecimalSin(this, jr_newArray(l_TOTAL_ANGLE)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NoDecimalTrigTable__uset_noDecimalCos(this, jr_newArray(l_TOTAL_ANGLE)) ))
+    (( NoDecimalTrigTable__oset_noDecimalCos(this, jr_newArray(l_TOTAL_ANGLE)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NoDecimalTrigTable__uset_noDecimalTan(this, jr_newArray(ji((l_TOTAL_ANGLE + 1)))) ))
+    (( NoDecimalTrigTable__oset_noDecimalTan(this, jr_newArray(ji((l_TOTAL_ANGLE + 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -4448,7 +4456,7 @@ NoDecimalTrigTable__m_tan_1__pI() {
 functions -M NoDecimalTrigTable__m_tan_1__pI 2 2
 NoDecimalTrigTable__m_antiTan_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX} p_dy=${3/#$jMIN/$jMINX}
-    local -i l_dx=0 l_dy=0 l_MAX_VALUE=0 l_MIN_VALUE=0 l_ratio=0 l_dxl=0 l_index=0 jfirst_N121101=0 jfirst_N120848=0 jfirst_N120417=0 jfirst_N120164=0 l_stringBuffer=0
+    local -i l_dx=0 l_dy=0 l_MAX_VALUE=0 l_MIN_VALUE=0 l_ratio=0 l_dxl=0 l_index=0 jfirst_N121105=0 jrl_N121105=0 jfirst_N120852=0 jrl_N120852=0 jfirst_N120421=0 jrl_N120421=0 jfirst_N120168=0 jrl_N120168=0 l_stringBuffer=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_MAX_VALUE = (Integer__sget_MAX_VALUE()) ))
@@ -4469,22 +4477,24 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
     fi
     if (( jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy < 0))))))) )); then
         (( l_index = 180 ))
-        (( jfirst_N121101 = 1 ))
+        (( jfirst_N121105 = 1 ))
+        (( jrl_N121105 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N121101) )); then
+            (( jr_rnext(jrl_N121105) ))
+            if (( (!jfirst_N121105) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N121101 = 0 ))
+            (( jfirst_N121105 = 0 ))
             if (( (!jt(jb((l_index > 90)))) )); then
                 break
             fi
             if (( (jt(jb((l_ratio <= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) && (jexc == 0)) )); then
                 if (( (jt(jb((l_ratio > jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1)))))) && (jexc == 0)) )); then
-                    (( (jr_i16(l_index)) )); return
+                    (( jr_rret((jr_i16(l_index)), jrl_N121105) )); return
                 elif (( (jexc != 0) )); then
                     break
                 elif (( (jt(jb((jt(jb((jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))) == l_MAX_VALUE))) && jt(jb((l_ratio > l_MIN_VALUE)))))) && (jexc == 0)) )); then
-                    (( (jr_i16(l_index)) )); return
+                    (( jr_rret((jr_i16(l_index)), jrl_N121105) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
@@ -4492,47 +4502,53 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N121105) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy <= 0))))))) )); then
         (( l_index = 270 ))
-        (( jfirst_N120848 = 1 ))
+        (( jfirst_N120852 = 1 ))
+        (( jrl_N120852 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N120848) )); then
+            (( jr_rnext(jrl_N120852) ))
+            if (( (!jfirst_N120852) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N120848 = 0 ))
+            (( jfirst_N120852 = 0 ))
             if (( (!jt(jb((l_index > 180)))) )); then
                 break
             fi
             if (( (jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) && jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))) && (jexc == 0)) )); then
-                (( (jr_i16(l_index)) )); return
+                (( jr_rret((jr_i16(l_index)), jrl_N120852) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N120852) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy > 0))))))) )); then
         (( l_index = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1))) ))
-        (( jfirst_N120417 = 1 ))
+        (( jfirst_N120421 = 1 ))
+        (( jrl_N120421 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N120417) )); then
+            (( jr_rnext(jrl_N120421) ))
+            if (( (!jfirst_N120421) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N120417 = 0 ))
+            (( jfirst_N120421 = 0 ))
             if (( ((!jt(jb((l_index > 270)))) || (jexc != 0)) )); then
                 break
             fi
             if (( (jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) && (jexc == 0)) )); then
                 if (( (jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1)))))) && (jexc == 0)) )); then
-                    (( (jr_i16(l_index)) )); return
+                    (( jr_rret((jr_i16(l_index)), jrl_N120421) )); return
                 elif (( (jexc != 0) )); then
                     break
                 elif (( (jt(jb((jt(jb((jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))) == l_MAX_VALUE))) && jt(jb((l_ratio >= l_MIN_VALUE)))))) && (jexc == 0)) )); then
-                    (( (jr_i16(l_index)) )); return
+                    (( jr_rret((jr_i16(l_index)), jrl_N120421) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
@@ -4540,26 +4556,30 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N120421) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy >= 0))))))) )); then
         (( l_index = 90 ))
-        (( jfirst_N120164 = 1 ))
+        (( jfirst_N120168 = 1 ))
+        (( jrl_N120168 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N120164) )); then
+            (( jr_rnext(jrl_N120168) ))
+            if (( (!jfirst_N120168) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N120164 = 0 ))
+            (( jfirst_N120168 = 0 ))
             if (( (!jt(jb((l_index > 0)))) )); then
                 break
             fi
             if (( (jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) && jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))) && (jexc == 0)) )); then
-                (( (jr_i16(l_index)) )); return
+                (( jr_rret((jr_i16(l_index)), jrl_N120168) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N120168) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -4609,7 +4629,7 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
 functions -M NoDecimalTrigTable__m_antiTan_2__pII 3 3
 NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     local -i this=${1/#$jMIN/$jMINX} p_screenX=${2/#$jMIN/$jMINX} p_screenY=${3/#$jMIN/$jMINX} p_targetX=${4/#$jMIN/$jMINX} p_targetY=${5/#$jMIN/$jMINX}
-    local -i l_screenX=0 l_screenY=0 l_targetX=0 l_targetY=0 l_METHOD_NAME=0 l_TARGET_ANGLE=0 l_stringMaker=0 l_targetX2=0 l_targetY2=0 l_screenX2=0 l_screenY2=0 l_dx=0 l_dy=0 l_angleOfTarget=0 l_angleFactory=0 l_angle=0 l_index=0 jfirst_N123356=0 l_index2=0 jfirst_N123364=0
+    local -i l_screenX=0 l_screenY=0 l_targetX=0 l_targetY=0 l_METHOD_NAME=0 l_TARGET_ANGLE=0 l_stringMaker=0 l_targetX2=0 l_targetY2=0 l_screenX2=0 l_screenY2=0 l_dx=0 l_dy=0 l_angleOfTarget=0 l_angleFactory=0 l_angle=0 l_index=0 jfirst_N123360=0 jrl_N123360=0 l_index2=0 jfirst_N123368=0 jrl_N123368=0 lk_angle=0
     (( l_screenX = p_screenX ))
     (( l_screenY = p_screenY ))
     (( l_targetX = p_targetX ))
@@ -4675,22 +4695,26 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     fi
     (( l_angle = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N123356 = 1 ))
+    (( jfirst_N123360 = 1 ))
+    (( jrl_N123360 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N123356) )); then
+        (( jr_rnext(jrl_N123360) ))
+        if (( (!jfirst_N123360) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N123356 = 0 ))
+        (( jfirst_N123360 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_dx))))) || (jexc != 0)) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N123364 = 1 ))
+        (( jfirst_N123368 = 1 ))
+        (( jrl_N123368 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N123364) )); then
+            (( jr_rnext(jrl_N123368) ))
+            if (( (!jfirst_N123368) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N123364 = 0 ))
+            (( jfirst_N123368 = 0 ))
             if (( ((!jt(jb((l_index2 < jr_alen(l_dy))))) || (jexc != 0)) )); then
                 break
             fi
@@ -4698,7 +4722,8 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_angle = jm_getAt_1__hI__xint(l_angleFactory, l_angleOfTarget) ))
+            (( l_angle = jr_lkeep(jm_getAt_1__hI__xint(l_angleFactory, l_angleOfTarget), jrl_N123360, jrl_N123368, l_angle, lk_angle) ))
+            (( lk_angle = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -4711,10 +4736,12 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N123368) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N123360) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

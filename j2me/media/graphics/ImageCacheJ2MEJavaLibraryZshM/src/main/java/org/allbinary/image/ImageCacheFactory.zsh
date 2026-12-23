@@ -25,7 +25,7 @@ functions -M ImageCacheFactory__sget_IMAGE_CACHE 0 0
 ImageCacheFactory__sset_IMAGE_CACHE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCacheFactory__clinit() ))
-    (( ImageCacheFactory__sv_IMAGE_CACHE = v ))
+    (( ImageCacheFactory__sv_IMAGE_CACHE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCacheFactory__sset_IMAGE_CACHE 1 1
@@ -35,7 +35,7 @@ ImageCacheFactory__clinit() {
     fi
     (( ImageCacheFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageCacheFactory__sv_IMAGE_CACHE = ImageCache__new_0() ))
+    (( ImageCacheFactory__sv_IMAGE_CACHE = jr_p0(ImageCache__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCacheFactory__clinit 0 0

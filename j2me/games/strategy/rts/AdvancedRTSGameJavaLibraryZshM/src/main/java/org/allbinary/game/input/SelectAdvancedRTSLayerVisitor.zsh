@@ -58,7 +58,7 @@ SelectAdvancedRTSLayerVisitor__new_1() {
 functions -M SelectAdvancedRTSLayerVisitor__new_1 1 1
 SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78995=0
+    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78995=0 jrl_N78995=0 lk_currentRTSLayer=0 lk_unitLayer=0
     (( l_anyType = p_anyType ))
     (( l_selectedLayer = l_anyType ))
     if (( (jt(jb((jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())))))) && (jexc == 0)) )); then
@@ -75,7 +75,9 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
         (( l_unitLayer = 0 ))
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
         (( jfirst_N78995 = 1 ))
+        (( jrl_N78995 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78995) ))
             if (( (!jfirst_N78995) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -83,12 +85,14 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_currentRTSLayer = jm_get_1__hI__xint(l_list, l_index) ))
+            (( l_currentRTSLayer = jr_lkeep(jm_get_1__hI__xint(l_list, l_index), jrl_N78995, jrl_N78995, l_currentRTSLayer, lk_currentRTSLayer) ))
+            (( lk_currentRTSLayer = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()))) && (jexc == 0)) )); then
-                (( l_unitLayer = l_currentRTSLayer ))
+                (( l_unitLayer = jr_lkeep(l_currentRTSLayer, jrl_N78995, jrl_N78995, l_unitLayer, lk_unitLayer) ))
+                (( lk_unitLayer = jr_lktag ))
                 (( jm_setParentLayer_1__hO__xPathFindingLayerInterface(l_unitLayer, l_rtsGameLayer) ))
                 if (( (jexc != 0) )); then
                     break
@@ -101,6 +105,7 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78995) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

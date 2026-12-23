@@ -26,7 +26,7 @@ functions -M URIResolverStrings__sget_instance 0 0
 URIResolverStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( URIResolverStrings__clinit() ))
-    (( URIResolverStrings__sv_instance = v ))
+    (( URIResolverStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M URIResolverStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ URIResolverStrings__clinit() {
     fi
     (( URIResolverStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( URIResolverStrings__sv_instance = URIResolverStrings__new_0() ))
+    (( URIResolverStrings__sv_instance = jr_p0(URIResolverStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M URIResolverStrings__clinit 0 0

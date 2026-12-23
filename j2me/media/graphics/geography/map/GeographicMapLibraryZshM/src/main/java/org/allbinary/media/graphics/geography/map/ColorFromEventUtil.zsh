@@ -26,7 +26,7 @@ functions -M ColorFromEventUtil__sget_instance 0 0
 ColorFromEventUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorFromEventUtil__clinit() ))
-    (( ColorFromEventUtil__sv_instance = v ))
+    (( ColorFromEventUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorFromEventUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ColorFromEventUtil__clinit() {
     fi
     (( ColorFromEventUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorFromEventUtil__sv_instance = ColorFromEventUtil__new_0() ))
+    (( ColorFromEventUtil__sv_instance = jr_p0(ColorFromEventUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorFromEventUtil__clinit 0 0

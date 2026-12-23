@@ -26,7 +26,7 @@ functions -M BasicGameResources__sget_stringBuffer 0 0
 BasicGameResources__sset_stringBuffer() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicGameResources__clinit() ))
-    (( BasicGameResources__sv_stringBuffer = v ))
+    (( BasicGameResources__sv_stringBuffer = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicGameResources__sset_stringBuffer 1 1
@@ -36,7 +36,7 @@ BasicGameResources__clinit() {
     fi
     (( BasicGameResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicGameResources__sv_stringBuffer = StringMaker__new_0() ))
+    (( BasicGameResources__sv_stringBuffer = jr_p0(StringMaker__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicGameResources__clinit 0 0

@@ -39,9 +39,15 @@ LicenseClientAndServerTest__initFields() {
     (( 0 )); return
 }
 functions -M LicenseClientAndServerTest__initFields 1 1
+LicenseClientAndServerTest__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LicenseClientAndServerTest__oset_vector(this, 0) ))
+    (( 0 )); return
+}
+functions -M LicenseClientAndServerTest__odrop 1 1
 LicenseClientAndServerTest__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_options=${2/#$jMIN/$jMINX}
-    local -i l_options=0 l_index=0 jfirst_N69585=0 l_file=0 l_reader=0 l_lineNumberReader=0
+    local -i l_options=0 l_index=0 jfirst_N69586=0 jrl_N69586=0 l_file=0 l_reader=0 l_lineNumberReader=0 jrl_N69974=0
     (( l_options = p_options ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -53,20 +59,23 @@ LicenseClientAndServerTest__init_1() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N69585 = 1 ))
+    (( jfirst_N69586 = 1 ))
+    (( jrl_N69586 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69585) )); then
+        (( jr_rnext(jrl_N69586) ))
+        if (( (!jfirst_N69586) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69585 = 0 ))
+        (( jfirst_N69586 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_options))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hO__xAny(LicenseClientAndServerTest__uget_vector(this), jr_aget(l_options, l_index)) ))
+        (( jr_opop(jr_opush(LicenseClientAndServerTest__uget_vector(this)) + jm_add_1__hO__xAny(LicenseClientAndServerTest__uget_vector(this), jr_aget(l_options, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69586) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,12 +92,15 @@ LicenseClientAndServerTest__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( jrl_N69974 = jr_rdepth() ))
         while (( (jt(jm_ready_0(l_lineNumberReader)) && (jexc == 0)) )); do
-            (( jm_add_1__hO__xAny(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader)) ))
+            (( jr_rnext(jrl_N69974) ))
+            (( jr_opop(jr_opush(LicenseClientAndServerTest__uget_vector(this)) + jm_add_1__hO__xAny(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69974) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -112,7 +124,7 @@ LicenseClientAndServerTest__new_1() {
 functions -M LicenseClientAndServerTest__new_1 1 1
 LicenseClientAndServerTest__m_test_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_list=0 l_TESTING=0 l_PROCESSING=0 l_END=0 l_RESULT=0 l_size=0 l_index=0 jfirst_N70441=0 l_serverName=0 l_licenseInitInfo=0 l_abeClientInformation=0 l_xmlRpcAbeLicenseClient=0 l_abeLicenseInterface=0 l_e=0
+    local -i l_stringBuffer=0 l_list=0 l_TESTING=0 l_PROCESSING=0 l_END=0 l_RESULT=0 l_size=0 l_index=0 jfirst_N70445=0 jrl_N70445=0 l_serverName=0 l_licenseInitInfo=0 l_abeClientInformation=0 l_xmlRpcAbeLicenseClient=0 l_abeLicenseInterface=0 l_e=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -126,17 +138,19 @@ LicenseClientAndServerTest__m_test_0() {
         (( l_PROCESSING = jr_str(jr_lit(jls_b3b36e479e745f70)) ))
         (( l_END = jr_str(jr_lit(jls_c5c56e707e4d41cd)) ))
         (( l_RESULT = jr_str(jr_lit(jls_560ad90b8c0b51f8)) ))
-        (( l_size = jm_size_0(LicenseClientAndServerTest__uget_vector(this)) ))
+        (( l_size = jr_opop(jr_opush(LicenseClientAndServerTest__uget_vector(this)) + jm_size_0(LicenseClientAndServerTest__uget_vector(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N70441 = 1 ))
+        (( jfirst_N70445 = 1 ))
+        (( jrl_N70445 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N70441) )); then
+            (( jr_rnext(jrl_N70445) ))
+            if (( (!jfirst_N70445) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70441 = 0 ))
+            (( jfirst_N70445 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -144,7 +158,7 @@ LicenseClientAndServerTest__m_test_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_serverName = jm_get_1__hI__xint(LicenseClientAndServerTest__uget_vector(this), l_index) ))
+            (( l_serverName = jr_opop(jr_opush(LicenseClientAndServerTest__uget_vector(this)) + jm_get_1__hI__xint(LicenseClientAndServerTest__uget_vector(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -213,6 +227,7 @@ LicenseClientAndServerTest__m_test_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70445) ))
         if (( (jexc != 0) )); then
             break
         fi

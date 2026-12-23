@@ -25,7 +25,7 @@ functions -M RollRightOrientationInputToGameKeyEventAction__sget_instance 0 0
 RollRightOrientationInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RollRightOrientationInputToGameKeyEventAction__clinit() ))
-    (( RollRightOrientationInputToGameKeyEventAction__sv_instance = v ))
+    (( RollRightOrientationInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RollRightOrientationInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ RollRightOrientationInputToGameKeyEventAction__clinit() {
     fi
     (( RollRightOrientationInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( RollRightOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( RollRightOrientationInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M RollRightOrientationInputToGameKeyEventAction__clinit 0 0

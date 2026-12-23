@@ -39,6 +39,12 @@ CompositeGroup__initFields() {
     (( 0 )); return
 }
 functions -M CompositeGroup__initFields 1 1
+CompositeGroup__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CompositeGroup__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M CompositeGroup__odrop 1 1
 CompositeGroup__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0
@@ -66,7 +72,7 @@ CompositeGroup__new_1() {
 functions -M CompositeGroup__new_1 1 1
 CompositeGroup__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(CompositeGroup__uget_list(this)) ))
+    (( jr_opop(jr_opush(CompositeGroup__uget_list(this)) + jm_clear_0(CompositeGroup__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +115,7 @@ CompositeGroup__m_add_1__pO__xGroup() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface) ))
+    (( jr_opop(jr_opush(CompositeGroup__uget_list(this)) + jm_add_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +126,7 @@ CompositeGroup__m_isInGroup_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0
     (( l_groupInterface = p_groupInterface ))
-    if (( (jt(jm_contains_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface)) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(CompositeGroup__uget_list(this)) + jm_contains_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

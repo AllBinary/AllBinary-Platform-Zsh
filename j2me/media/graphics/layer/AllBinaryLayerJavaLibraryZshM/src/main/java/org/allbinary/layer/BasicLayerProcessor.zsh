@@ -26,7 +26,7 @@ functions -M BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR 0 0
 BasicLayerProcessor__sset_NULL_LAYER_PROCESSOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicLayerProcessor__clinit() ))
-    (( BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = v ))
+    (( BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicLayerProcessor__sset_NULL_LAYER_PROCESSOR 1 1
@@ -36,7 +36,7 @@ BasicLayerProcessor__clinit() {
     fi
     (( BasicLayerProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = BasicLayerProcessor__new_0() ))
+    (( BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = jr_p0(BasicLayerProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicLayerProcessor__clinit 0 0

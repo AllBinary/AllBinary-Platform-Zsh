@@ -26,7 +26,7 @@ functions -M AdminRoleFactory__sget_instance 0 0
 AdminRoleFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdminRoleFactory__clinit() ))
-    (( AdminRoleFactory__sv_instance = v ))
+    (( AdminRoleFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdminRoleFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AdminRoleFactory__clinit() {
     fi
     (( AdminRoleFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdminRoleFactory__sv_instance = AdminRoleFactory__new_0() ))
+    (( AdminRoleFactory__sv_instance = jr_p0(AdminRoleFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AdminRoleFactory__clinit 0 0

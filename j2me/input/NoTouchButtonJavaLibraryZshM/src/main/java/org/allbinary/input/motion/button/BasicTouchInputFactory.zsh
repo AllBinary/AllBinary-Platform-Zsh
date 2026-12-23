@@ -26,7 +26,7 @@ functions -M BasicTouchInputFactory__sget_instance 0 0
 BasicTouchInputFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTouchInputFactory__clinit() ))
-    (( BasicTouchInputFactory__sv_instance = v ))
+    (( BasicTouchInputFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTouchInputFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicTouchInputFactory__clinit() {
     fi
     (( BasicTouchInputFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicTouchInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( BasicTouchInputFactory__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M BasicTouchInputFactory__clinit 0 0
@@ -202,7 +202,7 @@ BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping() {
 functions -M BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping 2 2
 BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_inputToGameKeyMapping=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_inputToGameKeyMapping=0 l_index=0 jfirst_N71495=0 l_touchButtonInput=0
+    local -i l_list=0 l_inputToGameKeyMapping=0 l_index=0 jfirst_N71495=0 jrl_N71495=0 l_touchButtonInput=0
     (( l_list = p_list ))
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
     (( jm_putF_3__hSOS__xString_Any_String(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1))) ))
@@ -211,7 +211,9 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
     fi
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
     (( jfirst_N71495 = 1 ))
+    (( jrl_N71495 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71495) ))
         if (( (!jfirst_N71495) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -228,6 +230,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71495) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

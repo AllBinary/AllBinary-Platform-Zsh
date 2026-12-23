@@ -11,7 +11,7 @@ functions -M OpenGLGLUUtils__sget_instance 0 0
 OpenGLGLUUtils__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLGLUUtils__clinit() ))
-    (( OpenGLGLUUtils__sv_instance = v ))
+    (( OpenGLGLUUtils__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLGLUUtils__sset_instance 1 1
@@ -21,7 +21,7 @@ OpenGLGLUUtils__clinit() {
     fi
     (( OpenGLGLUUtils__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLGLUUtils__sv_instance = OpenGLGLUUtils__new_0() ))
+    (( OpenGLGLUUtils__sv_instance = jr_p0(OpenGLGLUUtils__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLGLUUtils__clinit 0 0

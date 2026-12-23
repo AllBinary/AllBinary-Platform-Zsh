@@ -25,7 +25,7 @@ functions -M MobileClientInformation__sget_DESC 0 0
 MobileClientInformation__sset_DESC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MobileClientInformation__clinit() ))
-    (( MobileClientInformation__sv_DESC = v ))
+    (( MobileClientInformation__sv_DESC = jr_p0(v) ))
     (( v )); return
 }
 functions -M MobileClientInformation__sset_DESC 1 1
@@ -38,7 +38,7 @@ functions -M MobileClientInformation__sget_ANDROID_DESC 0 0
 MobileClientInformation__sset_ANDROID_DESC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MobileClientInformation__clinit() ))
-    (( MobileClientInformation__sv_ANDROID_DESC = v ))
+    (( MobileClientInformation__sv_ANDROID_DESC = jr_p0(v) ))
     (( v )); return
 }
 functions -M MobileClientInformation__sset_ANDROID_DESC 1 1
@@ -48,8 +48,8 @@ MobileClientInformation__clinit() {
     fi
     (( MobileClientInformation__sinit = 1 ))
     (( AbeClientInformation__clinit() ))
-    (( MobileClientInformation__sv_DESC = jr_str(jr_lit(jls_e496a3d28b396617)) ))
-    (( MobileClientInformation__sv_ANDROID_DESC = jr_concat(jr_str(jr_lit(jls_a9e74461cf426477)), MobileClientInformation__sget_DESC()) ))
+    (( MobileClientInformation__sv_DESC = jr_p0(jr_str(jr_lit(jls_e496a3d28b396617))) ))
+    (( MobileClientInformation__sv_ANDROID_DESC = jr_p0(jr_concat(jr_str(jr_lit(jls_a9e74461cf426477)), MobileClientInformation__sget_DESC())) ))
     (( 0 )); return
 }
 functions -M MobileClientInformation__clinit 0 0

@@ -53,7 +53,7 @@ DomSearchHelper__new_0() {
 functions -M DomSearchHelper__new_0 0 0
 DomSearchHelper__s_getNodeNoThrow_2__pSO() {
     local -i p_nodeName=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N68268=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N68268=0 jrl_N68268=0 l_node=0
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
@@ -63,7 +63,9 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68268 = 1 ))
+    (( jrl_N68268 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68268) ))
         if (( (!jfirst_N68268) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -76,11 +78,12 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
-            (( l_node )); return
+            (( jr_rret(l_node, jrl_N68268) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68268) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +149,7 @@ DomSearchHelper__s_getAllNodes_2__pSO() {
 functions -M DomSearchHelper__s_getAllNodes_2__pSO 2 2
 DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
     local -i p_nodeName=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_nodeVector=0 l_numberOfNodes=0 l_index=0 jfirst_N69366=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_nodeVector=0 l_numberOfNodes=0 l_index=0 jfirst_N69366=0 jrl_N69366=0 l_node=0
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
@@ -160,7 +163,9 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69366 = 1 ))
+    (( jrl_N69366 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69366) ))
         if (( (!jfirst_N69366) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -181,6 +186,7 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69366) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

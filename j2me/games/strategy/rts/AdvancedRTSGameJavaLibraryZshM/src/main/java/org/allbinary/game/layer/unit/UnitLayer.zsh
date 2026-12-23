@@ -26,7 +26,7 @@ functions -M UnitLayer__sget_partialPositionList 0 0
 UnitLayer__sset_partialPositionList() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitLayer__clinit() ))
-    (( UnitLayer__sv_partialPositionList = v ))
+    (( UnitLayer__sv_partialPositionList = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitLayer__sset_partialPositionList 1 1
@@ -51,7 +51,7 @@ functions -M UnitLayer__sget_MOVE 0 0
 UnitLayer__sset_MOVE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitLayer__clinit() ))
-    (( UnitLayer__sv_MOVE = v ))
+    (( UnitLayer__sv_MOVE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitLayer__sset_MOVE 1 1
@@ -61,9 +61,9 @@ UnitLayer__clinit() {
     fi
     (( UnitLayer__sinit = 1 ))
     (( AdvancedRTSGameLayer__clinit() ))
-    (( UnitLayer__sv_partialPositionList = BasicArrayListS__new_1(4) ))
+    (( UnitLayer__sv_partialPositionList = jr_p0(BasicArrayListS__new_1(4)) ))
     (( UnitLayer__sv_SENSOR_RANGE_MULTIPLIER = 6 ))
-    (( UnitLayer__sv_MOVE = jr_str(jr_lit(jls_5b2f8b9ff7f81746)) ))
+    (( UnitLayer__sv_MOVE = jr_p0(jr_str(jr_lit(jls_5b2f8b9ff7f81746))) ))
     (( 0 )); return
 }
 functions -M UnitLayer__clinit 0 0
@@ -362,7 +362,7 @@ UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
 functions -M UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2 2
 UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N107010=0 l_index2=0 jfirst_N107018=0 l_geographicMapCellPosition=0
+    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N107010=0 jrl_N107010=0 l_index2=0 jfirst_N107018=0 jrl_N107018=0 l_geographicMapCellPosition=0
     if (( (jt(jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0())) && (jexc == 0)) )); then
         (( l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this) ))
         if (( (jexc != 0) )); then
@@ -430,7 +430,9 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
         fi
         (( l_index = ji((l_lastColumn - 1)) ))
         (( jfirst_N107010 = 1 ))
+        (( jrl_N107010 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N107010) ))
             if (( (!jfirst_N107010) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -440,7 +442,9 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
             fi
             (( l_index2 = ji((l_lastRow - 1)) ))
             (( jfirst_N107018 = 1 ))
+            (( jrl_N107018 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N107018) ))
                 if (( (!jfirst_N107018) )); then
                     (( l_index2 = ji((l_index2 - 1)) ))
                 fi
@@ -461,10 +465,12 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N107018) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N107010) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -539,7 +545,7 @@ UnitLayer__m_setSelected_1__pZ() {
 functions -M UnitLayer__m_setSelected_1__pZ 2 2
 UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathsList=${2/#$jMIN/$jMINX}
-    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N108220=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
+    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N108220=0 jrl_N108220=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
     (( l_pathsList = p_pathsList ))
     (( jm_setClosestGeographicMapCellHistory_2__hOO__xPathFindingLayerInterface_BasicArrayList(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList) ))
     if (( (jexc != 0) )); then
@@ -550,7 +556,9 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     (( l_currentDistance = Integer__sget_MAX_VALUE() ))
     (( l_index = ji((jm_size_0(l_pathsList) - 1)) ))
     (( jfirst_N108220 = 1 ))
+    (( jrl_N108220 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N108220) ))
         if (( (!jfirst_N108220) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -575,6 +583,7 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
             (( l_closestIndex = l_index ))
         fi
     done
+    (( jr_rpopTo(jrl_N108220) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -936,7 +945,7 @@ UnitLayer__m_initInputProcessors_0() {
 functions -M UnitLayer__m_initInputProcessors_0 1 1
 UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N113467=0 l_anyType=0 l_key=0
+    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N113467=0 jrl_N113467=0 l_anyType=0 l_key=0
     (( l_layerManager = p_layerManager ))
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
@@ -948,7 +957,9 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     fi
     (( l_index = 0 ))
     (( jfirst_N113467 = 1 ))
+    (( jrl_N113467 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N113467) ))
         if (( (!jfirst_N113467) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -969,6 +980,7 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N113467) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1332,7 +1344,7 @@ UnitLayer__m_handleDeltalY_2__pII() {
 functions -M UnitLayer__m_handleDeltalY_2__pII 3 3
 UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX} p_dy=${3/#$jMIN/$jMINX} p_targetAngle=${4/#$jMIN/$jMINX}
-    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N119414=0 l_steeringVisitor=0 l_anyType=0
+    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N119414=0 jrl_N119414=0 l_steeringVisitor=0 l_anyType=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_targetAngle = p_targetAngle ))
@@ -1343,7 +1355,9 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
         (( jfirst_N119414 = 1 ))
+        (( jrl_N119414 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N119414) ))
             if (( (!jfirst_N119414) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -1366,6 +1380,7 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N119414) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

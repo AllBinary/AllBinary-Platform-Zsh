@@ -52,7 +52,7 @@ PrimitiveArrayToString__new_0() {
 functions -M PrimitiveArrayToString__new_0 0 0
 PrimitiveArrayToString__s_toString_1__pA() {
     local -i p_floats=${1/#$jMIN/$jMINX}
-    local -i l_floats=0 l_stringBuffer=0 l_index=0 jfirst_N66073=0
+    local -i l_floats=0 l_stringBuffer=0 l_index=0 jfirst_N66073=0 jrl_N66073=0
     (( PrimitiveArrayToString__clinit() ))
     (( l_floats = p_floats ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -61,7 +61,9 @@ PrimitiveArrayToString__s_toString_1__pA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66073 = 1 ))
+    (( jrl_N66073 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66073) ))
         if (( (!jfirst_N66073) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -74,6 +76,7 @@ PrimitiveArrayToString__s_toString_1__pA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66073) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -31,6 +31,12 @@ HtmlTags__initFields() {
     (( 0 )); return
 }
 functions -M HtmlTags__initFields 1 1
+HtmlTags__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HtmlTags__oset_htmlTagVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M HtmlTags__odrop 1 1
 HtmlTags__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -38,7 +44,7 @@ HtmlTags__init_0() {
         (( 0 )); return
     fi
     (( HtmlTags__initFields(this) ))
-    (( HtmlTags__uset_htmlTagVector(this, BasicArrayListD__new_0()) ))
+    (( HtmlTags__oset_htmlTagVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -60,7 +66,7 @@ HtmlTags__m_get_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(HtmlTags__uget_htmlTagVector(this), l_index) )); return
+    (( jr_opop(jr_opush(HtmlTags__uget_htmlTagVector(this)) + jm_get_1__hI__xint(HtmlTags__uget_htmlTagVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M HtmlTags__m_get_1__pI 2 2
@@ -68,7 +74,7 @@ HtmlTags__m_add_1__pO__xHtmlTag() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlTag=${2/#$jMIN/$jMINX}
     local -i l_htmlTag=0
     (( l_htmlTag = p_htmlTag ))
-    (( jm_add_1__hO__xAny(HtmlTags__uget_htmlTagVector(this), l_htmlTag) ))
+    (( jr_opop(jr_opush(HtmlTags__uget_htmlTagVector(this)) + jm_add_1__hO__xAny(HtmlTags__uget_htmlTagVector(this), l_htmlTag)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +83,7 @@ HtmlTags__m_add_1__pO__xHtmlTag() {
 functions -M HtmlTags__m_add_1__pO__xHtmlTag 2 2
 HtmlTags__m_size_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_size_0(HtmlTags__uget_htmlTagVector(this)) )); return
+    (( jr_opop(jr_opush(HtmlTags__uget_htmlTagVector(this)) + jm_size_0(HtmlTags__uget_htmlTagVector(this))) )); return
     (( 0 )); return
 }
 functions -M HtmlTags__m_size_0 1 1

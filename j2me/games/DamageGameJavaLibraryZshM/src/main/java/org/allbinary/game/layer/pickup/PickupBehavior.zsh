@@ -26,7 +26,7 @@ functions -M PickupBehavior__sget_NULL_PICKUP_BEHAVIOR 0 0
 PickupBehavior__sset_NULL_PICKUP_BEHAVIOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PickupBehavior__clinit() ))
-    (( PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = v ))
+    (( PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M PickupBehavior__sset_NULL_PICKUP_BEHAVIOR 1 1
@@ -36,7 +36,7 @@ PickupBehavior__clinit() {
     fi
     (( PickupBehavior__sinit = 1 ))
     (( Object__clinit() ))
-    (( PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M PickupBehavior__clinit 0 0
@@ -225,7 +225,7 @@ PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_i
 functions -M PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int 3 3
 PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA() {
     local -i this=${1/#$jMIN/$jMINX} p_pickedUpLayerTypeArray=${2/#$jMIN/$jMINX}
-    local -i l_pickedUpLayerTypeArray=0 l_collidableDestroyableDamageableLayer=0 l_partInterfaceArray=0 l_size=0 l_nextCountedLayerInterfaceFactory=0 l_countedPickedUpLayerInterfaceFactory=0 l_index=0 jfirst_N74997=0 l_index2=0 jfirst_N75117=0
+    local -i l_pickedUpLayerTypeArray=0 l_collidableDestroyableDamageableLayer=0 l_partInterfaceArray=0 l_size=0 l_nextCountedLayerInterfaceFactory=0 l_countedPickedUpLayerInterfaceFactory=0 l_index=0 jfirst_N74997=0 jrl_N74997=0 lk_nextCountedLayerInterfaceFactory=0 lk_countedPickedUpLayerInterfaceFactory=0 l_index2=0 jfirst_N75117=0 jrl_N75117=0
     (( l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray ))
     (( l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this) ))
     (( l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer) ))
@@ -240,7 +240,9 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
     (( l_countedPickedUpLayerInterfaceFactory = 0 ))
     (( l_index = PickupBehavior__uget_countedIndex(this) ))
     (( jfirst_N74997 = 1 ))
+    (( jrl_N74997 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74997) ))
         if (( (!jfirst_N74997) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -248,24 +250,28 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index) ))
+        (( l_nextCountedLayerInterfaceFactory = jr_lkeep(jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index), jrl_N74997, jrl_N74997, l_nextCountedLayerInterfaceFactory, lk_nextCountedLayerInterfaceFactory) ))
+        (( lk_nextCountedLayerInterfaceFactory = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_countedPickedUpLayerInterfaceFactory = jm_getCountedPickedUpLayerInterfaceFactory_0(l_nextCountedLayerInterfaceFactory) ))
+        (( l_countedPickedUpLayerInterfaceFactory = jr_lkeep(jm_getCountedPickedUpLayerInterfaceFactory_0(l_nextCountedLayerInterfaceFactory), jrl_N74997, jrl_N74997, l_countedPickedUpLayerInterfaceFactory, lk_countedPickedUpLayerInterfaceFactory) ))
+        (( lk_countedPickedUpLayerInterfaceFactory = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index2 = jr_alen(l_pickedUpLayerTypeArray) ))
         (( jfirst_N75117 = 1 ))
+        (( jrl_N75117 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N75117) ))
             (( jfirst_N75117 = 0 ))
             if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             if (( (jt(jb((jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory) == jr_aget(l_pickedUpLayerTypeArray, l_index2)))) && (jexc == 0)) )); then
                 if (( (jt(jb((jm_getTotal_0(l_nextCountedLayerInterfaceFactory) > 0))) && (jexc == 0)) )); then
-                    (( l_nextCountedLayerInterfaceFactory )); return
+                    (( jr_rret(l_nextCountedLayerInterfaceFactory, jrl_N74997) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
@@ -273,10 +279,12 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N75117) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74997) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -286,7 +294,7 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUp
 functions -M PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA 2 2
 PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_slotIndex=${2/#$jMIN/$jMINX}
-    local -i l_slotIndex=0 l_currentSlot=0 l_collidableDestroyableDamageableLayer=0 l_partInterfaceArray=0 l_size=0 l_nextCountedLayerInterfaceFactory=0 l_index=0 jfirst_N75732=0
+    local -i l_slotIndex=0 l_currentSlot=0 l_collidableDestroyableDamageableLayer=0 l_partInterfaceArray=0 l_size=0 l_nextCountedLayerInterfaceFactory=0 l_index=0 jfirst_N75732=0 jrl_N75732=0 lk_nextCountedLayerInterfaceFactory=0
     (( l_slotIndex = p_slotIndex ))
     (( l_currentSlot = 0 ))
     (( l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this) ))
@@ -301,7 +309,9 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI() {
     (( l_nextCountedLayerInterfaceFactory = 0 ))
     (( l_index = PickupBehavior__uget_countedIndex(this) ))
     (( jfirst_N75732 = 1 ))
+    (( jrl_N75732 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75732) ))
         if (( (!jfirst_N75732) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -309,13 +319,14 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index) ))
+        (( l_nextCountedLayerInterfaceFactory = jr_lkeep(jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index), jrl_N75732, jrl_N75732, l_nextCountedLayerInterfaceFactory, lk_nextCountedLayerInterfaceFactory) ))
+        (( lk_nextCountedLayerInterfaceFactory = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_getTotal_0(l_nextCountedLayerInterfaceFactory) > 0))) && (jexc == 0)) )); then
             if (( jt(jb((l_currentSlot == l_slotIndex))) )); then
-                (( l_nextCountedLayerInterfaceFactory )); return
+                (( jr_rret(l_nextCountedLayerInterfaceFactory, jrl_N75732) )); return
             else
                 (( l_currentSlot = ji((l_currentSlot + 1)) ))
             fi
@@ -323,6 +334,7 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75732) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

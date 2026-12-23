@@ -25,7 +25,7 @@ functions -M PostGameCommandFactory__sget_instance 0 0
 PostGameCommandFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PostGameCommandFactory__clinit() ))
-    (( PostGameCommandFactory__sv_instance = v ))
+    (( PostGameCommandFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PostGameCommandFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ PostGameCommandFactory__clinit() {
     fi
     (( PostGameCommandFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PostGameCommandFactory__sv_instance = PostGameCommandFactory__new_0() ))
+    (( PostGameCommandFactory__sv_instance = jr_p0(PostGameCommandFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PostGameCommandFactory__clinit 0 0

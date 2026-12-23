@@ -25,7 +25,7 @@ functions -M PointsUtil__sget_instance 0 0
 PointsUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PointsUtil__clinit() ))
-    (( PointsUtil__sv_instance = v ))
+    (( PointsUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PointsUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ PointsUtil__clinit() {
     fi
     (( PointsUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PointsUtil__sv_instance = PointsUtil__new_0() ))
+    (( PointsUtil__sv_instance = jr_p0(PointsUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M PointsUtil__clinit 0 0
@@ -72,7 +72,7 @@ PointsUtil__s_getInstance_0() {
 functions -M PointsUtil__s_getInstance_0 0 0
 PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_points=0 l_x=0 l_y=0 l_size=0 l_newPoints=0 l_index=0 jfirst_N66046=0 l_size2=0 l_index2=0 jfirst_N66196=0
+    local -i l_points=0 l_x=0 l_y=0 l_size=0 l_newPoints=0 l_index=0 jfirst_N66046=0 jrl_N66046=0 l_size2=0 l_index2=0 jfirst_N66196=0 jrl_N66196=0
     (( l_points = p_points ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -86,7 +86,9 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66046 = 1 ))
+    (( jrl_N66046 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66046) ))
         if (( (!jfirst_N66046) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -104,7 +106,9 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N66196 = 1 ))
+        (( jrl_N66196 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66196) ))
             if (( (!jfirst_N66196) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -134,10 +138,12 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N66196) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66046) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,7 +162,7 @@ PointsUtil__m_adjust_2__pAI__xintAA_int() {
 functions -M PointsUtil__m_adjust_2__pAI__xintAA_int 3 3
 PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_points=0 l_x=0 l_y=0 l_newPoints=0 l_index2=0 jfirst_N67218=0
+    local -i l_points=0 l_x=0 l_y=0 l_newPoints=0 l_index2=0 jfirst_N67218=0 jrl_N67218=0
     (( l_points = p_points ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -166,7 +172,9 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
     fi
     (( l_index2 = 0 ))
     (( jfirst_N67218 = 1 ))
+    (( jrl_N67218 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67218) ))
         if (( (!jfirst_N67218) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
@@ -196,6 +204,7 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67218) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

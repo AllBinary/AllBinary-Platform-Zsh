@@ -25,7 +25,7 @@ functions -M SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CE
 SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SimpleGeographicMapCellPositionFactory__clinit() ))
-    (( SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = v ))
+    (( SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = jr_p0(v) ))
     (( v )); return
 }
 functions -M SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION 1 1
@@ -35,7 +35,7 @@ SimpleGeographicMapCellPositionFactory__clinit() {
     fi
     (( SimpleGeographicMapCellPositionFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1))) ))
+    (( SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = jr_p0(GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)))) ))
     (( 0 )); return
 }
 functions -M SimpleGeographicMapCellPositionFactory__clinit 0 0

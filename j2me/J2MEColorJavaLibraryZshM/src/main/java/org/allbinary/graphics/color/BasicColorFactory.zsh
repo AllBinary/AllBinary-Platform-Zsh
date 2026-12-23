@@ -26,7 +26,7 @@ functions -M BasicColorFactory__sget_instance 0 0
 BasicColorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicColorFactory__clinit() ))
-    (( BasicColorFactory__sv_instance = v ))
+    (( BasicColorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicColorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicColorFactory__clinit() {
     fi
     (( BasicColorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicColorFactory__sv_instance = BasicColorFactory__new_0() ))
+    (( BasicColorFactory__sv_instance = jr_p0(BasicColorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicColorFactory__clinit 0 0

@@ -39,6 +39,12 @@ QuoteHelper__initFields() {
     (( 0 )); return
 }
 functions -M QuoteHelper__initFields 1 1
+QuoteHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( QuoteHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M QuoteHelper__odrop 1 1
 QuoteHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_storeName=0
@@ -64,7 +70,7 @@ QuoteHelper__init_2() {
             (( 0 )); return
         fi
     fi
-    (( QuoteHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( QuoteHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,13 +231,13 @@ QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest() {
 functions -M QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest 2 2
 QuoteHelper__m_email_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_quoteRequestEntity=0 l_userName=0 l_vector=0 l_id=0 l_size=0 l_index=0 jfirst_N79971=0 l_nextId=0 l_quoteRequest=0 l_e=0
+    local -i l_quoteRequestEntity=0 l_userName=0 l_vector=0 l_id=0 l_size=0 l_index=0 jfirst_N79974=0 jrl_N79974=0 l_nextId=0 l_quoteRequest=0 l_e=0
     while true; do
         (( l_quoteRequestEntity = jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_userName = jm_getUserName_0(QuoteHelper__uget_weblisketSession(this)) ))
+        (( l_userName = jr_opop(jr_opush(QuoteHelper__uget_weblisketSession(this)) + jm_getUserName_0(QuoteHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -245,12 +251,14 @@ QuoteHelper__m_email_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N79971 = 1 ))
+        (( jfirst_N79974 = 1 ))
+        (( jrl_N79974 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N79971) )); then
+            (( jr_rnext(jrl_N79974) ))
+            if (( (!jfirst_N79974) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N79971 = 0 ))
+            (( jfirst_N79974 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -262,6 +270,7 @@ QuoteHelper__m_email_0() {
                 (( l_id = l_nextId ))
             fi
         done
+        (( jr_rpopTo(jrl_N79974) ))
         if (( (jexc != 0) )); then
             break
         fi

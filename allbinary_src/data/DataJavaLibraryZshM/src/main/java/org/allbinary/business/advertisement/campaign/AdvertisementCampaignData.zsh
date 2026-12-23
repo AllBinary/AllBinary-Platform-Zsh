@@ -26,7 +26,7 @@ functions -M AdvertisementCampaignData__sget_instance 0 0
 AdvertisementCampaignData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdvertisementCampaignData__clinit() ))
-    (( AdvertisementCampaignData__sv_instance = v ))
+    (( AdvertisementCampaignData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdvertisementCampaignData__sset_instance 1 1
@@ -36,7 +36,7 @@ AdvertisementCampaignData__clinit() {
     fi
     (( AdvertisementCampaignData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdvertisementCampaignData__sv_instance = AdvertisementCampaignData__new_0() ))
+    (( AdvertisementCampaignData__sv_instance = jr_p0(AdvertisementCampaignData__new_0()) ))
     (( 0 )); return
 }
 functions -M AdvertisementCampaignData__clinit 0 0

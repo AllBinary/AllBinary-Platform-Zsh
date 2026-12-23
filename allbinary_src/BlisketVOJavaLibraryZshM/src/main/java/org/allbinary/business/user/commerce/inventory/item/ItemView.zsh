@@ -60,7 +60,7 @@ ItemView__new_2() {
 functions -M ItemView__new_2 2 2
 ItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_basicItemView=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N70792=0 l_name=0 l_value=0 l_shippingAddressNode=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_basicItemView=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N70792=0 jrl_N70792=0 l_name=0 l_value=0 l_shippingAddressNode=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMap_0(ItemView__uget_itemInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -96,7 +96,9 @@ ItemView__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70792 = 1 ))
+    (( jrl_N70792 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70792) ))
         if (( (!jfirst_N70792) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -121,6 +123,7 @@ ItemView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70792) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

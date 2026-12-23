@@ -25,7 +25,7 @@ functions -M FontDebugFactory__sget_instance 0 0
 FontDebugFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FontDebugFactory__clinit() ))
-    (( FontDebugFactory__sv_instance = v ))
+    (( FontDebugFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FontDebugFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ FontDebugFactory__clinit() {
     fi
     (( FontDebugFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( FontDebugFactory__sv_instance = FontDebugFactory__new_0() ))
+    (( FontDebugFactory__sv_instance = jr_p0(FontDebugFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M FontDebugFactory__clinit 0 0

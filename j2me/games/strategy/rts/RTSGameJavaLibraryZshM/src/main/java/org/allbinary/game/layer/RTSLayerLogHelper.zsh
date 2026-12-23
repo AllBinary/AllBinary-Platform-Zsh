@@ -25,7 +25,7 @@ functions -M RTSLayerLogHelper__sget_instance 0 0
 RTSLayerLogHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RTSLayerLogHelper__clinit() ))
-    (( RTSLayerLogHelper__sv_instance = v ))
+    (( RTSLayerLogHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RTSLayerLogHelper__sset_instance 1 1
@@ -35,7 +35,7 @@ RTSLayerLogHelper__clinit() {
     fi
     (( RTSLayerLogHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( RTSLayerLogHelper__sv_instance = RTSLayerLogHelper__new_0() ))
+    (( RTSLayerLogHelper__sv_instance = jr_p0(RTSLayerLogHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M RTSLayerLogHelper__clinit 0 0

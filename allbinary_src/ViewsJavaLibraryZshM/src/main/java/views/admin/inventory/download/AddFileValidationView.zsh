@@ -26,7 +26,7 @@ functions -M AddFileValidationView__sget_ADDPRODUCT 0 0
 AddFileValidationView__sset_ADDPRODUCT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AddFileValidationView__clinit() ))
-    (( AddFileValidationView__sv_ADDPRODUCT = v ))
+    (( AddFileValidationView__sv_ADDPRODUCT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AddFileValidationView__sset_ADDPRODUCT 1 1
@@ -39,7 +39,7 @@ functions -M AddFileValidationView__sget_ADDANOTHERDOWNLOADABLE 0 0
 AddFileValidationView__sset_ADDANOTHERDOWNLOADABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AddFileValidationView__clinit() ))
-    (( AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE = v ))
+    (( AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AddFileValidationView__sset_ADDANOTHERDOWNLOADABLE 1 1
@@ -49,8 +49,8 @@ AddFileValidationView__clinit() {
     fi
     (( AddFileValidationView__sinit = 1 ))
     (( DownloadableInventoryItemView__clinit() ))
-    (( AddFileValidationView__sv_ADDPRODUCT = jr_str(jr_lit(jls_12ccedd7d4d72bfe)) ))
-    (( AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE = jr_str(jr_lit(jls_214445fbd4ff2db9)) ))
+    (( AddFileValidationView__sv_ADDPRODUCT = jr_p0(jr_str(jr_lit(jls_12ccedd7d4d72bfe))) ))
+    (( AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE = jr_p0(jr_str(jr_lit(jls_214445fbd4ff2db9))) ))
     (( 0 )); return
 }
 functions -M AddFileValidationView__clinit 0 0

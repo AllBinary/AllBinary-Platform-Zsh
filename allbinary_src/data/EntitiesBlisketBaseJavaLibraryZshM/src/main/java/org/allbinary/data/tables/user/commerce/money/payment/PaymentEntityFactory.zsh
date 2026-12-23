@@ -26,7 +26,7 @@ functions -M PaymentEntityFactory__sget_instance 0 0
 PaymentEntityFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentEntityFactory__clinit() ))
-    (( PaymentEntityFactory__sv_instance = v ))
+    (( PaymentEntityFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentEntityFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ PaymentEntityFactory__clinit() {
     fi
     (( PaymentEntityFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PaymentEntityFactory__sv_instance = PaymentEntityFactory__new_0() ))
+    (( PaymentEntityFactory__sv_instance = jr_p0(PaymentEntityFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PaymentEntityFactory__clinit 0 0

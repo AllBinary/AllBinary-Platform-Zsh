@@ -26,7 +26,7 @@ functions -M GDLazyResources__sget_instance 0 0
 GDLazyResources__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GDLazyResources__clinit() ))
-    (( GDLazyResources__sv_instance = v ))
+    (( GDLazyResources__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GDLazyResources__sset_instance 1 1
@@ -36,7 +36,7 @@ GDLazyResources__clinit() {
     fi
     (( GDLazyResources__sinit = 1 ))
     (( Object__clinit() ))
-    (( GDLazyResources__sv_instance = GDLazyResources__new_0() ))
+    (( GDLazyResources__sv_instance = jr_p0(GDLazyResources__new_0()) ))
     (( 0 )); return
 }
 functions -M GDLazyResources__clinit 0 0

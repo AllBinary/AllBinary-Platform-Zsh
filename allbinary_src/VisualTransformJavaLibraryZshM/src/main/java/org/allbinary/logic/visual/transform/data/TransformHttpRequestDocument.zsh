@@ -26,7 +26,7 @@ functions -M TransformHttpRequestDocument__sget_language 0 0
 TransformHttpRequestDocument__sset_language() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformHttpRequestDocument__clinit() ))
-    (( TransformHttpRequestDocument__sv_language = v ))
+    (( TransformHttpRequestDocument__sv_language = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformHttpRequestDocument__sset_language 1 1
@@ -39,7 +39,7 @@ functions -M TransformHttpRequestDocument__sget_local 0 0
 TransformHttpRequestDocument__sset_local() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformHttpRequestDocument__clinit() ))
-    (( TransformHttpRequestDocument__sv_local = v ))
+    (( TransformHttpRequestDocument__sv_local = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformHttpRequestDocument__sset_local 1 1
@@ -49,8 +49,8 @@ TransformHttpRequestDocument__clinit() {
     fi
     (( TransformHttpRequestDocument__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformHttpRequestDocument__sv_language = jr_str(jr_lit(jls_80605705e4d20797)) ))
-    (( TransformHttpRequestDocument__sv_local = jr_str(jr_lit(jls_bc63fa823c2a8e82)) ))
+    (( TransformHttpRequestDocument__sv_language = jr_p0(jr_str(jr_lit(jls_80605705e4d20797))) ))
+    (( TransformHttpRequestDocument__sv_local = jr_p0(jr_str(jr_lit(jls_bc63fa823c2a8e82))) ))
     (( 0 )); return
 }
 functions -M TransformHttpRequestDocument__clinit 0 0

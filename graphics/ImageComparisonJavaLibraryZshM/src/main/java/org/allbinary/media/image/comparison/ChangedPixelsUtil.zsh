@@ -73,7 +73,7 @@ functions -M ChangedPixelsUtil__sget_CLEAR_INT_ARRAY 0 0
 ChangedPixelsUtil__sset_CLEAR_INT_ARRAY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ChangedPixelsUtil__clinit() ))
-    (( ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = v ))
+    (( ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_p0(v) ))
     (( v )); return
 }
 functions -M ChangedPixelsUtil__sset_CLEAR_INT_ARRAY 1 1
@@ -87,7 +87,7 @@ ChangedPixelsUtil__clinit() {
     (( ChangedPixelsUtil__sv_START_Y = 0 ))
     (( ChangedPixelsUtil__sv_OFFSET = 0 ))
     (( ChangedPixelsUtil__sv_SCAN_SIZE = 0 ))
-    (( ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_newArray(ji((1800 * 1600))) ))
+    (( ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_p0(jr_newArray(ji((1800 * 1600)))) ))
     (( 0 )); return
 }
 functions -M ChangedPixelsUtil__clinit 0 0
@@ -119,7 +119,7 @@ ChangedPixelsUtil__new_0() {
 functions -M ChangedPixelsUtil__new_0 0 0
 ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
     local -i p_imageComparisonInfo=${1/#$jMIN/$jMINX}
-    local -i l_imageComparisonInfo=0 l_bufferedImageCacheables=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N68529=0 l_bufferedImageCacheable=0 l_vector=0 l_size=0 jfirst_N69046=0 l_pixelDelta=0
+    local -i l_imageComparisonInfo=0 l_bufferedImageCacheables=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N68529=0 jrl_N68529=0 l_bufferedImageCacheable=0 l_vector=0 l_size=0 jfirst_N69046=0 jrl_N69046=0 l_pixelDelta=0
     (( ChangedPixelsUtil__clinit() ))
     (( l_imageComparisonInfo = p_imageComparisonInfo ))
     (( l_bufferedImageCacheables = 0 ))
@@ -141,7 +141,9 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N68529 = 1 ))
+    (( jrl_N68529 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68529) ))
         if (( (!jfirst_N68529) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -162,6 +164,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68529) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,7 +178,9 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69046 = 1 ))
+    (( jrl_N69046 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69046) ))
         if (( (!jfirst_N69046) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -208,6 +213,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69046) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

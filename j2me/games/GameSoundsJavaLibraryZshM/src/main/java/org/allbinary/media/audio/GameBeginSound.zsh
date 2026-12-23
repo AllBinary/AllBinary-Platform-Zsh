@@ -25,7 +25,7 @@ functions -M GameBeginSound__sget_soundInterface 0 0
 GameBeginSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameBeginSound__clinit() ))
-    (( GameBeginSound__sv_soundInterface = v ))
+    (( GameBeginSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameBeginSound__sset_soundInterface 1 1
@@ -35,7 +35,7 @@ GameBeginSound__clinit() {
     fi
     (( GameBeginSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( GameBeginSound__sv_soundInterface = GameBeginSound__new_0() ))
+    (( GameBeginSound__sv_soundInterface = jr_p0(GameBeginSound__new_0()) ))
     (( 0 )); return
 }
 functions -M GameBeginSound__clinit 0 0

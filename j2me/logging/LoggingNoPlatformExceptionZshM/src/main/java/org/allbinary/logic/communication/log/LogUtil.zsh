@@ -25,7 +25,7 @@ functions -M LogUtil__sget_instance 0 0
 LogUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogUtil__clinit() ))
-    (( LogUtil__sv_instance = v ))
+    (( LogUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ LogUtil__clinit() {
     fi
     (( LogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogUtil__sv_instance = LogUtil__new_0() ))
+    (( LogUtil__sv_instance = jr_p0(LogUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LogUtil__clinit 0 0

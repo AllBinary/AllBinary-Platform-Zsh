@@ -58,7 +58,7 @@ HighScoreRunnable__new_1() {
 functions -M HighScoreRunnable__new_1 1 1
 HighScoreRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonStrings=0 l_logUtil=0 l_highScoresCanvas=0 l_isHTML=0 l_stringMaker=0 l_systemWrapper=0 l_currentTimeMillis=0 l_e=0
+    local -i l_commonStrings=0 l_logUtil=0 l_highScoresCanvas=0 l_isHTML=0 jrl_N79049=0 l_stringMaker=0 l_systemWrapper=0 l_currentTimeMillis=0 jrl_N79470=0 l_e=0
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -74,9 +74,11 @@ HighScoreRunnable__m_run_0() {
             break
         fi
         if (( jt(jnot(l_isHTML)) )); then
+            (( jrl_N79049 = jr_rdepth() ))
             while (( (jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) && (jexc == 0)) )); do
-                :
+                (( jr_rnext(jrl_N79049) ))
             done
+            (( jr_rpopTo(jrl_N79049) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -106,9 +108,11 @@ HighScoreRunnable__m_run_0() {
             break
         fi
         if (( jt(jnot(l_isHTML)) )); then
+            (( jrl_N79470 = jr_rdepth() ))
             while (( (jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) && (jexc == 0)) )); do
-                :
+                (( jr_rnext(jrl_N79470) ))
             done
+            (( jr_rpopTo(jrl_N79470) ))
             if (( (jexc != 0) )); then
                 break
             fi

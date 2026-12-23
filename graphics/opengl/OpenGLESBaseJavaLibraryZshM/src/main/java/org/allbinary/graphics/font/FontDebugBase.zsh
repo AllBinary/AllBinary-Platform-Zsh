@@ -12,7 +12,7 @@ functions -M FontDebugBase__sget_instanceBase 0 0
 FontDebugBase__sset_instanceBase() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FontDebugBase__clinit() ))
-    (( FontDebugBase__sv_instanceBase = v ))
+    (( FontDebugBase__sv_instanceBase = jr_p0(v) ))
     (( v )); return
 }
 functions -M FontDebugBase__sset_instanceBase 1 1
@@ -22,7 +22,7 @@ FontDebugBase__clinit() {
     fi
     (( FontDebugBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( FontDebugBase__sv_instanceBase = FontDebugBase__new_0() ))
+    (( FontDebugBase__sv_instanceBase = jr_p0(FontDebugBase__new_0()) ))
     (( 0 )); return
 }
 functions -M FontDebugBase__clinit 0 0

@@ -26,7 +26,7 @@ functions -M FileUploadData__sget_instance 0 0
 FileUploadData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileUploadData__clinit() ))
-    (( FileUploadData__sv_instance = v ))
+    (( FileUploadData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileUploadData__sset_instance 1 1
@@ -36,7 +36,7 @@ FileUploadData__clinit() {
     fi
     (( FileUploadData__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileUploadData__sv_instance = FileUploadData__new_0() ))
+    (( FileUploadData__sv_instance = jr_p0(FileUploadData__new_0()) ))
     (( 0 )); return
 }
 functions -M FileUploadData__clinit 0 0

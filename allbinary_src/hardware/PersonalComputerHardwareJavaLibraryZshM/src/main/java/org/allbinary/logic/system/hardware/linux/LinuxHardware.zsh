@@ -26,7 +26,7 @@ functions -M LinuxHardware__sget_PCIFILE 0 0
 LinuxHardware__sset_PCIFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinuxHardware__clinit() ))
-    (( LinuxHardware__sv_PCIFILE = v ))
+    (( LinuxHardware__sv_PCIFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinuxHardware__sset_PCIFILE 1 1
@@ -36,7 +36,7 @@ LinuxHardware__clinit() {
     fi
     (( LinuxHardware__sinit = 1 ))
     (( Object__clinit() ))
-    (( LinuxHardware__sv_PCIFILE = jr_str(jr_lit(jls_3c07571b8be2fde5)) ))
+    (( LinuxHardware__sv_PCIFILE = jr_p0(jr_str(jr_lit(jls_3c07571b8be2fde5))) ))
     (( 0 )); return
 }
 functions -M LinuxHardware__clinit 0 0
@@ -61,6 +61,23 @@ LinuxHardware__initFields() {
     (( 0 )); return
 }
 functions -M LinuxHardware__initFields 1 1
+LinuxHardware__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LinuxHardware__oset_componentInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_videoInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_hardDriveControllerInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_cpuInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_usbInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_ethernetInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_multimediaInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_fireWireInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_bridgeInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_hardDriveInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_macInterfaceVector(this, 0) ))
+    (( LinuxHardware__oset_monitorInterfaceVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M LinuxHardware__odrop 1 1
 LinuxHardware__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
@@ -101,7 +118,7 @@ LinuxHardware__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)) < LinuxHardware__uget_MINHARDWARE(this)))) && (jexc == 0)) )); then
+    if (( (jt(jb((jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_size_0(LinuxHardware__uget_componentInterfaceVector(this))) < LinuxHardware__uget_MINHARDWARE(this)))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_d829a1fa991e3ba0)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -114,11 +131,11 @@ LinuxHardware__init_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_cpu != 0))) )); then
-        (( jm_add_1__hO__xAny(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu) ))
+        (( jr_opop(jr_opush(LinuxHardware__uget_cpuInterfaceVector(this)) + jm_add_1__hO__xAny(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAny(LinuxHardware__uget_componentInterfaceVector(this), l_cpu) ))
+        (( jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_add_1__hO__xAny(LinuxHardware__uget_componentInterfaceVector(this), l_cpu)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -181,55 +198,55 @@ LinuxHardware__m_init_1__pS() {
 functions -M LinuxHardware__m_init_1__pS 2 2
 LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
     local -i this=${1/#$jMIN/$jMINX} p_lineNumberReader=${2/#$jMIN/$jMINX} p_filePath=${3/#$jMIN/$jMINX}
-    local -i l_lineNumberReader=0 l_filePath=0 l_pciFile=0 l_fileVector=0 l_file=0 l_nextLine=0 l_componentData=0 l_componentType=0 l_componentInterface=0 jsave_N91517=0
+    local -i l_lineNumberReader=0 l_filePath=0 l_pciFile=0 l_fileVector=0 l_file=0 l_nextLine=0 jrl_N92982=0 lk_nextLine=0 jrl_N93107=0 l_componentData=0 l_componentType=0 jrl_N93542=0 l_componentInterface=0 jsave_N91521=0
     (( l_lineNumberReader = p_lineNumberReader ))
     (( l_filePath = p_filePath ))
     while true; do
-        (( LinuxHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_componentInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_videoInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_videoInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_hardDriveControllerInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_hardDriveControllerInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_cpuInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_cpuInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_usbInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_usbInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_ethernetInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_ethernetInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_multimediaInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_multimediaInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_fireWireInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_fireWireInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_bridgeInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_bridgeInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_hardDriveInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_hardDriveInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_macInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_macInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( LinuxHardware__uset_monitorInterfaceVector(this, BasicArrayListD__new_0()) ))
+        (( LinuxHardware__oset_monitorInterfaceVector(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -278,27 +295,33 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
             if (( (jexc != 0) )); then
                 break
             fi
+            (( jrl_N92982 = jr_rdepth() ))
             while (( jt(jb((l_nextLine != 0))) )); do
+                (( jr_rnext(jrl_N92982) ))
                 if (( (jt(jm_isNextHardware_1__hS__xString(this, l_nextLine)) && (jexc == 0)) )); then
                     break
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( l_nextLine = jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine) ))
+                (( l_nextLine = jr_lkeep(jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine), jrl_N92982, jrl_N92982, l_nextLine, lk_nextLine) ))
+                (( lk_nextLine = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N92982) ))
             if (( (jexc != 0) )); then
                 break
             fi
+            (( jrl_N93107 = jr_rdepth() ))
             while (( (jt(jm_isNextHardware_1__hS__xString(this, l_nextLine)) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N93107) ))
                 (( l_componentData = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_Any_String(LinuxHardware__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4061eab97816f755)), jr_strOfLong(jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(LinuxHardware__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4061eab97816f755)), jr_strOfLong(jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_size_0(LinuxHardware__uget_componentInterfaceVector(this))))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -313,7 +336,8 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_nextLine = jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine) ))
+                (( l_nextLine = jr_lkeep(jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine), jrl_N93107, jrl_N93107, l_nextLine, lk_nextLine) ))
+                (( lk_nextLine = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -321,7 +345,9 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+                (( jrl_N93542 = jr_rdepth() ))
                 while (( jt(1) )); do
+                    (( jr_rnext(jrl_N93542) ))
                     (( jm_append_1__hS__xString(l_componentData, l_nextLine) ))
                     if (( (jexc != 0) )); then
                         break
@@ -330,7 +356,8 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_nextLine = jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine) ))
+                    (( l_nextLine = jr_lkeep(jr_keep(jm_readLine_0(l_lineNumberReader), l_nextLine), jrl_N93107, jrl_N93542, l_nextLine, lk_nextLine) ))
+                    (( lk_nextLine = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -340,6 +367,7 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
                         break
                     fi
                 done
+                (( jr_rpopTo(jrl_N93542) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -348,12 +376,13 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
                     break
                 fi
                 if (( jt(jb((l_componentInterface != 0))) )); then
-                    (( jm_add_1__hO__xAny(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface) ))
+                    (( jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_add_1__hO__xAny(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
             done
+            (( jr_rpopTo(jrl_N93107) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -373,7 +402,7 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
         fi
         break
     done
-    (( jsave_N91517 = jexc ))
+    (( jsave_N91521 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_lineNumberReader != 0))) )); then
         (( jm_close_0(l_lineNumberReader) ))
@@ -382,7 +411,7 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N91517 ))
+        (( jexc = jsave_N91521 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -394,7 +423,7 @@ LinuxHardware__m_getMultimedia_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_multimediaInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_multimediaInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_multimediaInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getMultimedia_1__pI 2 2
@@ -402,7 +431,7 @@ LinuxHardware__m_getBridge_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_bridgeInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_bridgeInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_bridgeInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getBridge_1__pI 2 2
@@ -410,7 +439,7 @@ LinuxHardware__m_getCpu_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_cpuInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_cpuInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_cpuInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getCpu_1__pI 2 2
@@ -418,7 +447,7 @@ LinuxHardware__m_getEthernet_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_ethernetInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_ethernetInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_ethernetInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getEthernet_1__pI 2 2
@@ -426,7 +455,7 @@ LinuxHardware__m_getFireWire_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_fireWireInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_fireWireInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_fireWireInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getFireWire_1__pI 2 2
@@ -434,7 +463,7 @@ LinuxHardware__m_getHardDriveController_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_hardDriveControllerInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_hardDriveControllerInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_hardDriveControllerInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getHardDriveController_1__pI 2 2
@@ -442,7 +471,7 @@ LinuxHardware__m_getHardDrive_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_hardDriveInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_hardDriveInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_hardDriveInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getHardDrive_1__pI 2 2
@@ -450,7 +479,7 @@ LinuxHardware__m_getMachineAccessControlAddress_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_macInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_macInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_macInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getMachineAccessControlAddress_1__pI 2 2
@@ -458,7 +487,7 @@ LinuxHardware__m_getMonitor_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_monitorInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_monitorInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_monitorInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getMonitor_1__pI 2 2
@@ -466,7 +495,7 @@ LinuxHardware__m_getUsb_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_usbInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_usbInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_usbInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getUsb_1__pI 2 2
@@ -474,7 +503,7 @@ LinuxHardware__m_getVideo_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_videoInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_videoInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_videoInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getVideo_1__pI 2 2
@@ -482,32 +511,34 @@ LinuxHardware__m_getComponent_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI__xint(LinuxHardware__uget_componentInterfaceVector(this), l_index) )); return
+    (( jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_componentInterfaceVector(this), l_index)) )); return
     (( 0 )); return
 }
 functions -M LinuxHardware__m_getComponent_1__pI 2 2
 LinuxHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N95414=0 l_componentInterface=0
+    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N95445=0 jrl_N95445=0 l_componentInterface=0
     (( l_hardwareBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_size = jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)) ))
+    (( l_size = jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_size_0(LinuxHardware__uget_componentInterfaceVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N95414 = 1 ))
+    (( jfirst_N95445 = 1 ))
+    (( jrl_N95445 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N95414) )); then
+        (( jr_rnext(jrl_N95445) ))
+        if (( (!jfirst_N95445) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N95414 = 0 ))
+        (( jfirst_N95445 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_componentInterface = jm_get_1__hI__xint(LinuxHardware__uget_componentInterfaceVector(this), l_index) ))
+        (( l_componentInterface = jr_opop(jr_opush(LinuxHardware__uget_componentInterfaceVector(this)) + jm_get_1__hI__xint(LinuxHardware__uget_componentInterfaceVector(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -532,6 +563,7 @@ LinuxHardware__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N95445) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

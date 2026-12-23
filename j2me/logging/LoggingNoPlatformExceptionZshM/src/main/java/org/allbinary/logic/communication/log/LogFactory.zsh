@@ -25,7 +25,7 @@ functions -M LogFactory__sget_LOG 0 0
 LogFactory__sset_LOG() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogFactory__clinit() ))
-    (( LogFactory__sv_LOG = v ))
+    (( LogFactory__sv_LOG = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogFactory__sset_LOG 1 1
@@ -35,7 +35,7 @@ LogFactory__clinit() {
     fi
     (( LogFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogFactory__sv_LOG = Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( LogFactory__sv_LOG = jr_p0(Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M LogFactory__clinit 0 0

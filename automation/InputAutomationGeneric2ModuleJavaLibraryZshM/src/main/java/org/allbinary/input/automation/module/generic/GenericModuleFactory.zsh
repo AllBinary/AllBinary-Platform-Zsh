@@ -25,7 +25,7 @@ functions -M GenericModuleFactory__sget_NAME 0 0
 GenericModuleFactory__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GenericModuleFactory__clinit() ))
-    (( GenericModuleFactory__sv_NAME = v ))
+    (( GenericModuleFactory__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M GenericModuleFactory__sset_NAME 1 1
@@ -35,7 +35,7 @@ GenericModuleFactory__clinit() {
     fi
     (( GenericModuleFactory__sinit = 1 ))
     (( AbstractInputAutomationFactory__clinit() ))
-    (( GenericModuleFactory__sv_NAME = jr_concat(jr_str(jr_lit(jls_d66959f867f37e7f)), InputAutomationModuleData__sget_MODULE_NAME_END()) ))
+    (( GenericModuleFactory__sv_NAME = jr_p0(jr_concat(jr_str(jr_lit(jls_d66959f867f37e7f)), InputAutomationModuleData__sget_MODULE_NAME_END())) ))
     (( 0 )); return
 }
 functions -M GenericModuleFactory__clinit 0 0

@@ -238,7 +238,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
 functions -M HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager 2 2
 HumanRTSPlayerGameInput__m_makeSelection_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_rtsLayerList=0 l_rectX1=0 l_rectY1=0 l_rectX2=0 l_rectY2=0 l_stringBuffer=0 l_rtsLayer=0 l_index=0 jfirst_N101553=0 l_viewPosition=0 l_gameLayer=0 l_lastRTSLayer=0
+    local -i l_rtsLayerList=0 l_rectX1=0 l_rectY1=0 l_rectX2=0 l_rectY2=0 l_stringBuffer=0 l_rtsLayer=0 l_index=0 jfirst_N101553=0 jrl_N101553=0 lk_rtsLayer=0 l_viewPosition=0 l_gameLayer=0 l_lastRTSLayer=0
     (( l_rtsLayerList = jgetf_rtsLayerList(jm_getPlayerOwnedRTSLayers_0(jm_getRtsPlayerLayerInterface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -316,7 +316,9 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
     (( l_rtsLayer = 0 ))
     (( l_index = ji((jm_size_0(l_rtsLayerList) - 1)) ))
     (( jfirst_N101553 = 1 ))
+    (( jrl_N101553 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N101553) ))
         if (( (!jfirst_N101553) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -324,7 +326,8 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_rtsLayer = jm_get_1__hI__xint(l_rtsLayerList, l_index) ))
+        (( l_rtsLayer = jr_lkeep(jm_get_1__hI__xint(l_rtsLayerList, l_index), jrl_N101553, jrl_N101553, l_rtsLayer, lk_rtsLayer) ))
+        (( lk_rtsLayer = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -385,6 +388,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N101553) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -418,11 +422,13 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
 functions -M HumanRTSPlayerGameInput__m_makeSelection_0 1 1
 HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_index=0 jfirst_N103047=0 l_motionGestureEvent=0 l_motionGestureInput=0 l_point=0
+    local -i l_layerManager=0 l_index=0 jfirst_N103047=0 jrl_N103047=0 l_motionGestureEvent=0 l_motionGestureInput=0 l_point=0
     (( l_layerManager = p_layerManager ))
     (( l_index = ji((jm_size_0(jm_getMotionGestureInputList_0(this)) - 1)) ))
     (( jfirst_N103047 = 1 ))
+    (( jrl_N103047 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N103047) ))
         if (( (!jfirst_N103047) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -467,6 +473,7 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
             (( HumanRTSPlayerGameInput__uset_endPoint(this, l_point) ))
         fi
     done
+    (( jr_rpopTo(jrl_N103047) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

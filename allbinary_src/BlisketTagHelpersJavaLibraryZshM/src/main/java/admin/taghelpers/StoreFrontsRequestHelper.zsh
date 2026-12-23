@@ -39,6 +39,13 @@ StoreFrontsRequestHelper__initFields() {
     (( 0 )); return
 }
 functions -M StoreFrontsRequestHelper__initFields 1 1
+StoreFrontsRequestHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( StoreFrontsRequestHelper__oset_weblisketSession(this, 0) ))
+    (( StoreFrontsRequestHelper__oset_portion(this, 0) ))
+    (( 0 )); return
+}
+functions -M StoreFrontsRequestHelper__odrop 1 1
 StoreFrontsRequestHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -54,11 +61,11 @@ StoreFrontsRequestHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFrontsRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( StoreFrontsRequestHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFrontsRequestHelper__uset_portion(this, Portion__new_1(l_hashMap)) ))
+    (( StoreFrontsRequestHelper__oset_portion(this, Portion__new_1(l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,7 +90,7 @@ StoreFrontsRequestHelper__new_2() {
 functions -M StoreFrontsRequestHelper__new_2 2 2
 StoreFrontsRequestHelper__m_getFormData_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( StoreFrontsRequestHelper__uset_storeName(this, jm_getStoreName_0(StoreFrontsRequestHelper__uget_weblisketSession(this))) ))
+    (( StoreFrontsRequestHelper__uset_storeName(this, jr_opop(jr_opush(StoreFrontsRequestHelper__uget_weblisketSession(this)) + jm_getStoreName_0(StoreFrontsRequestHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,7 +208,7 @@ StoreFrontsRequestHelper__m_sendStoreCreatedEmails_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS__xString(l_stringBuffer, jm_getUserName_0(StoreFrontsRequestHelper__uget_weblisketSession(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_opop(jr_opush(StoreFrontsRequestHelper__uget_weblisketSession(this)) + jm_getUserName_0(StoreFrontsRequestHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -256,7 +263,7 @@ StoreFrontsRequestHelper__m_install_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this)))) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jr_opop(jr_opush(StoreFrontsRequestHelper__uget_portion(this)) + jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -264,7 +271,7 @@ StoreFrontsRequestHelper__m_install_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this)))) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jr_opop(jr_opush(StoreFrontsRequestHelper__uget_portion(this)) + jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -272,7 +279,7 @@ StoreFrontsRequestHelper__m_install_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_install_2__hII__xint_int(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this)))) ))
+        (( jm_install_2__hII__xint_int(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jr_opop(jr_opush(StoreFrontsRequestHelper__uget_portion(this)) + jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this)))), jm_intValue_0(jr_opop(jr_opush(StoreFrontsRequestHelper__uget_portion(this)) + jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -25,7 +25,7 @@ functions -M CombatGameCanvas__sget_basicLayerProcessor 0 0
 CombatGameCanvas__sset_basicLayerProcessor() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CombatGameCanvas__clinit() ))
-    (( CombatGameCanvas__sv_basicLayerProcessor = v ))
+    (( CombatGameCanvas__sv_basicLayerProcessor = jr_p0(v) ))
     (( v )); return
 }
 functions -M CombatGameCanvas__sset_basicLayerProcessor 1 1
@@ -35,7 +35,7 @@ CombatGameCanvas__clinit() {
     fi
     (( CombatGameCanvas__sinit = 1 ))
     (( AllBinaryGameCanvas__clinit() ))
-    (( CombatGameCanvas__sv_basicLayerProcessor = jr_newArray(0) ))
+    (( CombatGameCanvas__sv_basicLayerProcessor = jr_p0(jr_newArray(0)) ))
     (( 0 )); return
 }
 functions -M CombatGameCanvas__clinit 0 0
@@ -150,14 +150,16 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
 functions -M CombatGameCanvas__m_initConfigurablePortion_1__pI 2 2
 CombatGameCanvas__m_processPlayingGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84656=0
+    local -i l_index=0 jfirst_N84656=0 jrl_N84656=0
     (( AllBinaryGameCanvas__m_processPlayingGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
     (( jfirst_N84656 = 1 ))
+    (( jrl_N84656 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84656) ))
         (( jfirst_N84656 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -167,6 +169,7 @@ CombatGameCanvas__m_processPlayingGame_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N84656) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,14 +178,16 @@ CombatGameCanvas__m_processPlayingGame_0() {
 functions -M CombatGameCanvas__m_processPlayingGame_0 1 1
 CombatGameCanvas__m_cleanupGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84882=0
+    local -i l_index=0 jfirst_N84882=0 jrl_N84882=0
     (( AllBinaryGameCanvas__m_cleanupGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
     (( jfirst_N84882 = 1 ))
+    (( jrl_N84882 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N84882) ))
         (( jfirst_N84882 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -192,6 +197,7 @@ CombatGameCanvas__m_cleanupGame_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N84882) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M ImageStrings__sget_instance 0 0
 ImageStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageStrings__clinit() ))
-    (( ImageStrings__sv_instance = v ))
+    (( ImageStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ ImageStrings__clinit() {
     fi
     (( ImageStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( ImageStrings__sv_instance = ImageStrings__new_0() ))
+    (( ImageStrings__sv_instance = jr_p0(ImageStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageStrings__clinit 0 0

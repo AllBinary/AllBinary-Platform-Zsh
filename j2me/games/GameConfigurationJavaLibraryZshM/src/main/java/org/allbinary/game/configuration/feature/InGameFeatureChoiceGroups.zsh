@@ -26,7 +26,7 @@ functions -M InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive 0 
 InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameFeatureChoiceGroups__clinit() ))
-    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v ))
+    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive 1 1
@@ -39,7 +39,7 @@ functions -M InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple 0 0
 InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InGameFeatureChoiceGroups__clinit() ))
-    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v ))
+    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = jr_p0(v) ))
     (( v )); return
 }
 functions -M InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple 1 1
@@ -49,8 +49,8 @@ InGameFeatureChoiceGroups__clinit() {
     fi
     (( InGameFeatureChoiceGroups__sinit = 1 ))
     (( Object__clinit() ))
-    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = InGameFeatureChoiceGroups__new_0() ))
-    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = InGameFeatureChoiceGroups__new_0() ))
+    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jr_p0(InGameFeatureChoiceGroups__new_0()) ))
+    (( InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = jr_p0(InGameFeatureChoiceGroups__new_0()) ))
     (( 0 )); return
 }
 functions -M InGameFeatureChoiceGroups__clinit 0 0

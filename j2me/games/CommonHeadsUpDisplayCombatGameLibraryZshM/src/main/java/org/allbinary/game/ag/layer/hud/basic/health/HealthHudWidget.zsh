@@ -51,6 +51,12 @@ HealthHudWidget__initFields() {
     (( 0 )); return
 }
 functions -M HealthHudWidget__initFields 1 1
+HealthHudWidget__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HealthHudWidget__oset_xArray(this, 0) ))
+    (( 0 )); return
+}
+functions -M HealthHudWidget__odrop 1 1
 HealthHudWidget__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_healthInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
     local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0
@@ -82,7 +88,7 @@ HealthHudWidget__init_4() {
         (( 0 )); return
     fi
     (( HealthHudWidget__uset_updateMaxHeight(this, 16) ))
-    (( HealthHudWidget__uset_xArray(this, jr_newArray(30)) ))
+    (( HealthHudWidget__oset_xArray(this, jr_newArray(30)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,15 +113,17 @@ HealthHudWidget__new_4() {
 functions -M HealthHudWidget__new_4 4 4
 HealthHudWidget__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N70291=0
+    local -i l_index=0 jfirst_N70293=0 jrl_N70293=0
     if (( jt(jb((HealthHudWidget__uget_xArray(this) != 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N70291 = 1 ))
+        (( jfirst_N70293 = 1 ))
+        (( jrl_N70293 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N70291) )); then
+            (( jr_rnext(jrl_N70293) ))
+            if (( (!jfirst_N70293) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70291 = 0 ))
+            (( jfirst_N70293 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(HealthHudWidget__uget_xArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
@@ -124,6 +132,7 @@ HealthHudWidget__m_update_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70293) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -174,19 +183,21 @@ HealthHudWidget__m_onHealthChange_0() {
 functions -M HealthHudWidget__m_onHealthChange_0 1 1
 HealthHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N71493=0
+    local -i l_graphics=0 l_index=0 jfirst_N71495=0 jrl_N71495=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71493 = 1 ))
+    (( jfirst_N71495 = 1 ))
+    (( jrl_N71495 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71493) )); then
+        (( jr_rnext(jrl_N71495) ))
+        if (( (!jfirst_N71495) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71493 = 0 ))
+        (( jfirst_N71495 = 0 ))
         if (( (!jt(jb((l_index < HealthHudWidget__uget_max(this))))) )); then
             break
         fi
@@ -199,6 +210,7 @@ HealthHudWidget__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71495) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M TestRemoteHighScoresNotFinished__sget_PATH 0 0
 TestRemoteHighScoresNotFinished__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TestRemoteHighScoresNotFinished__clinit() ))
-    (( TestRemoteHighScoresNotFinished__sv_PATH = v ))
+    (( TestRemoteHighScoresNotFinished__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M TestRemoteHighScoresNotFinished__sset_PATH 1 1
@@ -35,7 +35,7 @@ TestRemoteHighScoresNotFinished__clinit() {
     fi
     (( TestRemoteHighScoresNotFinished__sinit = 1 ))
     (( Object__clinit() ))
-    (( TestRemoteHighScoresNotFinished__sv_PATH = jr_str(jr_lit(jls_448cecc07ca08f6e)) ))
+    (( TestRemoteHighScoresNotFinished__sv_PATH = jr_p0(jr_str(jr_lit(jls_448cecc07ca08f6e))) ))
     (( 0 )); return
 }
 functions -M TestRemoteHighScoresNotFinished__clinit 0 0

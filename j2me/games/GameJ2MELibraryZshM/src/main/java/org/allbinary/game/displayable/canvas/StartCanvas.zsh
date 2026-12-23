@@ -38,7 +38,7 @@ functions -M StartCanvas__sget_BOT_GAME_STATS 0 0
 StartCanvas__sset_BOT_GAME_STATS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StartCanvas__clinit() ))
-    (( StartCanvas__sv_BOT_GAME_STATS = v ))
+    (( StartCanvas__sv_BOT_GAME_STATS = jr_p0(v) ))
     (( v )); return
 }
 functions -M StartCanvas__sset_BOT_GAME_STATS 1 1
@@ -49,7 +49,7 @@ StartCanvas__clinit() {
     (( StartCanvas__sinit = 1 ))
     (( RunnableCanvas__clinit() ))
     (( StartCanvas__sv_id = 0 ))
-    (( StartCanvas__sv_BOT_GAME_STATS = jr_str(jr_lit(jls_fd22ae7529f718ea)) ))
+    (( StartCanvas__sv_BOT_GAME_STATS = jr_p0(jr_str(jr_lit(jls_fd22ae7529f718ea))) ))
     (( 0 )); return
 }
 functions -M StartCanvas__clinit 0 0
@@ -178,6 +178,12 @@ StartCanvas__initFields() {
     (( 0 )); return
 }
 functions -M StartCanvas__initFields 1 1
+StartCanvas__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( StartCanvas__oset_timeDelayHelper(this, 0) ))
+    (( 0 )); return
+}
+functions -M StartCanvas__odrop 1 1
 StartCanvas__init_7() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX} p_highScoresFactoryInterface=${4/#$jMIN/$jMINX} p_paintable=${5/#$jMIN/$jMINX} p_overlayPaintable=${6/#$jMIN/$jMINX} p_gameInitializationInterfaceFactoryInterface=${7/#$jMIN/$jMINX} p_isContinue=${8/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commandListener=0 l_highScoresFactoryInterface=0 l_paintable=0 l_overlayPaintable=0 l_gameInitializationInterfaceFactoryInterface=0 l_isContinue=0
@@ -399,7 +405,7 @@ StartCanvas__m_getCustomCommands_0() {
 functions -M StartCanvas__m_getCustomCommands_0 1 1
 StartCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
-    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N100787=0
+    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N100788=0 jrl_N100788=0
     (( l_cmdListener = p_cmdListener ))
     (( jm_removeAllCommands_0(this) ))
     if (( (jexc != 0) )); then
@@ -414,12 +420,14 @@ StartCanvas__m_initCommands_1__pO__xCommandListener() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N100787 = 1 ))
+    (( jfirst_N100788 = 1 ))
+    (( jrl_N100788 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N100787) )); then
+        (( jr_rnext(jrl_N100788) ))
+        if (( (!jfirst_N100788) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N100787 = 0 ))
+        (( jfirst_N100788 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -428,6 +436,7 @@ StartCanvas__m_initCommands_1__pO__xCommandListener() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N100788) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -967,7 +976,7 @@ StartCanvas__m_process_0() {
             (( 0 )); return
         fi
         if (( (jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < 1))) && (jexc == 0)) )); then
-            (( jm_setStartTimeTNT_0(StartCanvas__uget_timeDelayHelper(this)) ))
+            (( jr_opop(jr_opush(StartCanvas__uget_timeDelayHelper(this)) + jm_setStartTimeTNT_0(StartCanvas__uget_timeDelayHelper(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1006,7 +1015,7 @@ StartCanvas__m_processGame_0() {
 functions -M StartCanvas__m_processGame_0 1 1
 StartCanvas__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_progressCanvas=0 l_e=0
+    local -i l_progressCanvas=0 jrl_N108110=0 l_e=0
     (( jm_putF_3__hSOS__xString_Any_String(StartCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(StartCanvas__uget_commonStrings(this)), this, jgetf_RUN(StartCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1070,7 +1079,9 @@ StartCanvas__m_run_0() {
         elif (( (jexc != 0) )); then
             break
         else
+            (( jrl_N108110 = jr_rdepth() ))
             while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N108110) ))
                 (( jm_setStartTimeTNT_0(StartCanvas__uget_loopTimeHelper(this)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -1084,6 +1095,7 @@ StartCanvas__m_run_0() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N108110) ))
             if (( (jexc != 0) )); then
                 break
             fi

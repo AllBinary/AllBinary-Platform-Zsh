@@ -26,7 +26,7 @@ functions -M JavaHelpUtil__sget_instance 0 0
 JavaHelpUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( JavaHelpUtil__clinit() ))
-    (( JavaHelpUtil__sv_instance = v ))
+    (( JavaHelpUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M JavaHelpUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ JavaHelpUtil__clinit() {
     fi
     (( JavaHelpUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( JavaHelpUtil__sv_instance = JavaHelpUtil__new_0() ))
+    (( JavaHelpUtil__sv_instance = jr_p0(JavaHelpUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M JavaHelpUtil__clinit 0 0

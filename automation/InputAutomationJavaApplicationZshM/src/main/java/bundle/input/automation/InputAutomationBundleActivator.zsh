@@ -26,7 +26,7 @@ functions -M InputAutomationBundleActivator__sget_moduleManagementThread 0 0
 InputAutomationBundleActivator__sset_moduleManagementThread() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationBundleActivator__clinit() ))
-    (( InputAutomationBundleActivator__sv_moduleManagementThread = v ))
+    (( InputAutomationBundleActivator__sv_moduleManagementThread = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationBundleActivator__sset_moduleManagementThread 1 1
@@ -39,7 +39,7 @@ functions -M InputAutomationBundleActivator__sget_bundleContext 0 0
 InputAutomationBundleActivator__sset_bundleContext() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputAutomationBundleActivator__clinit() ))
-    (( InputAutomationBundleActivator__sv_bundleContext = v ))
+    (( InputAutomationBundleActivator__sv_bundleContext = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputAutomationBundleActivator__sset_bundleContext 1 1

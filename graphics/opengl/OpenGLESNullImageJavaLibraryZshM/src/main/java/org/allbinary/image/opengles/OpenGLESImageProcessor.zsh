@@ -25,7 +25,7 @@ functions -M OpenGLESImageProcessor__sget_instance 0 0
 OpenGLESImageProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImageProcessor__clinit() ))
-    (( OpenGLESImageProcessor__sv_instance = v ))
+    (( OpenGLESImageProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImageProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ OpenGLESImageProcessor__clinit() {
     fi
     (( OpenGLESImageProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImageProcessor__sv_instance = OpenGLESImageProcessor__new_0() ))
+    (( OpenGLESImageProcessor__sv_instance = jr_p0(OpenGLESImageProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESImageProcessor__clinit 0 0

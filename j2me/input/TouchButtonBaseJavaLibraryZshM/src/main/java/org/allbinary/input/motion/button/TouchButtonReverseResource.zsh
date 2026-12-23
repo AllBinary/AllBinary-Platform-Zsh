@@ -25,7 +25,7 @@ functions -M TouchButtonReverseResource__sget_instance 0 0
 TouchButtonReverseResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonReverseResource__clinit() ))
-    (( TouchButtonReverseResource__sv_instance = v ))
+    (( TouchButtonReverseResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonReverseResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonReverseResource__clinit() {
     fi
     (( TouchButtonReverseResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonReverseResource__sv_instance = TouchButtonReverseResource__new_0() ))
+    (( TouchButtonReverseResource__sv_instance = jr_p0(TouchButtonReverseResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonReverseResource__clinit 0 0

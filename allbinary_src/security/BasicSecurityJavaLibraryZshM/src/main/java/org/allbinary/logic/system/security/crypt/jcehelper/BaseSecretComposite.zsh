@@ -25,7 +25,7 @@ functions -M BaseSecretComposite__sget_NULL_SECRET_COMPOSITE 0 0
 BaseSecretComposite__sset_NULL_SECRET_COMPOSITE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BaseSecretComposite__clinit() ))
-    (( BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = v ))
+    (( BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BaseSecretComposite__sset_NULL_SECRET_COMPOSITE 1 1
@@ -35,7 +35,7 @@ BaseSecretComposite__clinit() {
     fi
     (( BaseSecretComposite__sinit = 1 ))
     (( Object__clinit() ))
-    (( BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = BaseSecretComposite__new_0() ))
+    (( BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jr_p0(BaseSecretComposite__new_0()) ))
     (( 0 )); return
 }
 functions -M BaseSecretComposite__clinit 0 0

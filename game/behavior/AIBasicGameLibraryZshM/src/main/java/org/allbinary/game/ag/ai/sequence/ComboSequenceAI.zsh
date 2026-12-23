@@ -58,7 +58,7 @@ ComboSequenceAI__new_3() {
 functions -M ComboSequenceAI__new_3 3 3
 ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_artificialIntelligenceInterfaceArray=0 l_size=0 l_index=0 jfirst_N70284=0
+    local -i l_allBinaryLayerManager=0 l_artificialIntelligenceInterfaceArray=0 l_size=0 l_index=0 jfirst_N70284=0 jrl_N70284=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this) ))
     if (( (jexc != 0) )); then
@@ -70,7 +70,9 @@ ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70284 = 1 ))
+    (( jrl_N70284 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70284) ))
         if (( (!jfirst_N70284) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -87,6 +89,7 @@ ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70284) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

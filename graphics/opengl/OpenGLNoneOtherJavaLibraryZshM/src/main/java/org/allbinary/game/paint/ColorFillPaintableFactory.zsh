@@ -25,7 +25,7 @@ functions -M ColorFillPaintableFactory__sget_instance 0 0
 ColorFillPaintableFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorFillPaintableFactory__clinit() ))
-    (( ColorFillPaintableFactory__sv_instance = v ))
+    (( ColorFillPaintableFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorFillPaintableFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ColorFillPaintableFactory__clinit() {
     fi
     (( ColorFillPaintableFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorFillPaintableFactory__sv_instance = ColorFillPaintableFactory__new_0() ))
+    (( ColorFillPaintableFactory__sv_instance = jr_p0(ColorFillPaintableFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorFillPaintableFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M TrackingEventHandler__sget_instance 0 0
 TrackingEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TrackingEventHandler__clinit() ))
-    (( TrackingEventHandler__sv_instance = v ))
+    (( TrackingEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TrackingEventHandler__sset_instance 1 1
@@ -35,7 +35,7 @@ TrackingEventHandler__clinit() {
     fi
     (( TrackingEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( TrackingEventHandler__sv_instance = TrackingEventHandler__new_0() ))
+    (( TrackingEventHandler__sv_instance = jr_p0(TrackingEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M TrackingEventHandler__clinit 0 0

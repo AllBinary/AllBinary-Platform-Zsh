@@ -26,7 +26,7 @@ functions -M DownKeyEventHandler__sget_instance 0 0
 DownKeyEventHandler__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownKeyEventHandler__clinit() ))
-    (( DownKeyEventHandler__sv_instance = v ))
+    (( DownKeyEventHandler__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownKeyEventHandler__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M DownKeyEventHandler__sget_instanceArray 0 0
 DownKeyEventHandler__sset_instanceArray() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DownKeyEventHandler__clinit() ))
-    (( DownKeyEventHandler__sv_instanceArray = v ))
+    (( DownKeyEventHandler__sv_instanceArray = jr_p0(v) ))
     (( v )); return
 }
 functions -M DownKeyEventHandler__sset_instanceArray 1 1
@@ -49,8 +49,8 @@ DownKeyEventHandler__clinit() {
     fi
     (( DownKeyEventHandler__sinit = 1 ))
     (( DownKeyEventHandlerBase__clinit() ))
-    (( DownKeyEventHandler__sv_instance = DownKeyEventHandler__new_0() ))
-    (( DownKeyEventHandler__sv_instanceArray = jr_arrayOfN(6, DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0()) ))
+    (( DownKeyEventHandler__sv_instance = jr_p0(DownKeyEventHandler__new_0()) ))
+    (( DownKeyEventHandler__sv_instanceArray = jr_p0(jr_arrayOfN(6, DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0())) ))
     (( 0 )); return
 }
 functions -M DownKeyEventHandler__clinit 0 0
@@ -112,14 +112,16 @@ DownKeyEventHandler__new_0() {
 functions -M DownKeyEventHandler__new_0 0 0
 DownKeyEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67505=0
+    local -i l_index=0 jfirst_N67505=0 jrl_N67505=0
     (( DownKeyEventHandlerBase__m_removeAllListeners_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N67505 = 1 ))
+    (( jrl_N67505 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67505) ))
         if (( (!jfirst_N67505) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -132,6 +134,7 @@ DownKeyEventHandler__m_removeAllListeners_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67505) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,7 +143,7 @@ DownKeyEventHandler__m_removeAllListeners_0() {
 functions -M DownKeyEventHandler__m_removeAllListeners_0 1 1
 DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67741=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67741=0 jrl_N67741=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
@@ -148,7 +151,9 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterfa
     fi
     (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N67741 = 1 ))
+    (( jrl_N67741 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67741) ))
         if (( (!jfirst_N67741) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -161,6 +166,7 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterfa
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67741) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +175,7 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterfa
 functions -M DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2 2
 DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N68011=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N68011=0 jrl_N68011=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
@@ -177,7 +183,9 @@ DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     fi
     (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
     (( jfirst_N68011 = 1 ))
+    (( jrl_N68011 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68011) ))
         if (( (!jfirst_N68011) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -190,6 +198,7 @@ DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68011) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

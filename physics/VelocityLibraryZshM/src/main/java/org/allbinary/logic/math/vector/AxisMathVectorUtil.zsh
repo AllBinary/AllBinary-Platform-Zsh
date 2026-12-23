@@ -26,7 +26,7 @@ functions -M AxisMathVectorUtil__sget_instance 0 0
 AxisMathVectorUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AxisMathVectorUtil__clinit() ))
-    (( AxisMathVectorUtil__sv_instance = v ))
+    (( AxisMathVectorUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AxisMathVectorUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AxisMathVectorUtil__clinit() {
     fi
     (( AxisMathVectorUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AxisMathVectorUtil__sv_instance = AxisMathVectorUtil__new_0() ))
+    (( AxisMathVectorUtil__sv_instance = jr_p0(AxisMathVectorUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AxisMathVectorUtil__clinit 0 0

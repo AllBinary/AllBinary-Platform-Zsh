@@ -11,7 +11,7 @@ functions -M EnableFacesShaderOpenGLProcessor__sget_instance 0 0
 EnableFacesShaderOpenGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EnableFacesShaderOpenGLProcessor__clinit() ))
-    (( EnableFacesShaderOpenGLProcessor__sv_instance = v ))
+    (( EnableFacesShaderOpenGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M EnableFacesShaderOpenGLProcessor__sset_instance 1 1
@@ -21,7 +21,7 @@ EnableFacesShaderOpenGLProcessor__clinit() {
     fi
     (( EnableFacesShaderOpenGLProcessor__sinit = 1 ))
     (( ObjectThreedOpenGLProcessor__clinit() ))
-    (( EnableFacesShaderOpenGLProcessor__sv_instance = EnableFacesShaderOpenGLProcessor__new_0() ))
+    (( EnableFacesShaderOpenGLProcessor__sv_instance = jr_p0(EnableFacesShaderOpenGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M EnableFacesShaderOpenGLProcessor__clinit 0 0

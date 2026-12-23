@@ -25,7 +25,7 @@ functions -M DataOutputStreamFactory__sget_instance 0 0
 DataOutputStreamFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DataOutputStreamFactory__clinit() ))
-    (( DataOutputStreamFactory__sv_instance = v ))
+    (( DataOutputStreamFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DataOutputStreamFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ DataOutputStreamFactory__clinit() {
     fi
     (( DataOutputStreamFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DataOutputStreamFactory__sv_instance = DataOutputStreamFactory__new_0() ))
+    (( DataOutputStreamFactory__sv_instance = jr_p0(DataOutputStreamFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DataOutputStreamFactory__clinit 0 0

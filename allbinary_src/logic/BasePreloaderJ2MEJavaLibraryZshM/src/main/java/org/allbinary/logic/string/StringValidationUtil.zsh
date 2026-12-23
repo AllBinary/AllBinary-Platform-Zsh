@@ -26,7 +26,7 @@ functions -M StringValidationUtil__sget_instance 0 0
 StringValidationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StringValidationUtil__clinit() ))
-    (( StringValidationUtil__sv_instance = v ))
+    (( StringValidationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StringValidationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ StringValidationUtil__clinit() {
     fi
     (( StringValidationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( StringValidationUtil__sv_instance = StringValidationUtil__new_0() ))
+    (( StringValidationUtil__sv_instance = jr_p0(StringValidationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M StringValidationUtil__clinit 0 0
@@ -95,12 +95,14 @@ StringValidationUtil__m_containsSpaces_1__pS() {
 functions -M StringValidationUtil__m_containsSpaces_1__pS 2 2
 StringValidationUtil__m_isNumber_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_numberOfDecimalPoints=0 l_index=0 jfirst_N66553=0 l_digit=0
+    local -i l_value=0 l_numberOfDecimalPoints=0 l_index=0 jfirst_N66553=0 jrl_N66553=0 l_digit=0
     (( l_value = p_value ))
     (( l_numberOfDecimalPoints = 0 ))
     (( l_index = 0 ))
     (( jfirst_N66553 = 1 ))
+    (( jrl_N66553 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66553) ))
         if (( (!jfirst_N66553) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -113,17 +115,18 @@ StringValidationUtil__m_isNumber_1__pS() {
             break
         fi
         if (( (jt(jb((jt(jnot(jm_isNumberFromChar_1__hC__xchar(this, l_digit))) && jt(jb((l_digit != 46)))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N66553) )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_digit == 46))) )); then
             (( l_numberOfDecimalPoints = ji((l_numberOfDecimalPoints + 1)) ))
             if (( jt(jb((l_numberOfDecimalPoints > 1))) )); then
-                (( 0 )); return
+                (( jr_rret(0, jrl_N66553) )); return
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N66553) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

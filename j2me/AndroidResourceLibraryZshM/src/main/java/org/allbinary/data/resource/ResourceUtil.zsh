@@ -26,7 +26,7 @@ functions -M ResourceUtil__sget_instance 0 0
 ResourceUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ResourceUtil__clinit() ))
-    (( ResourceUtil__sv_instance = v ))
+    (( ResourceUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ResourceUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ResourceUtil__clinit() {
     fi
     (( ResourceUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ResourceUtil__sv_instance = ResourceUtil__new_0() ))
+    (( ResourceUtil__sv_instance = jr_p0(ResourceUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ResourceUtil__clinit 0 0
@@ -172,7 +172,7 @@ ResourceUtil__m_addResource_2__pSO__xString_Integer() {
 functions -M ResourceUtil__m_addResource_2__pSO__xString_Integer 3 3
 ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N74145=0 l_integer=0
+    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N74145=0 jrl_N74145=0 l_integer=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     (( l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this)) ))
@@ -181,7 +181,9 @@ ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
     fi
     (( l_index = jr_alen(l_objectArray) ))
     (( jfirst_N74145 = 1 ))
+    (( jrl_N74145 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74145) ))
         (( jfirst_N74145 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -193,7 +195,7 @@ ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
         if (( (jt(jb((l_resource != jr_aget(l_objectArray, l_index)))) && (jexc == 0)) )); then
             if (( jt(jb((l_value != l_integer))) )); then
                 if (( (jt(jb((jm_intValue_0(l_value) == jm_intValue_0(l_integer)))) && (jexc == 0)) )); then
-                    (( 1 )); return
+                    (( jr_rret(1, jrl_N74145) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
@@ -202,6 +204,7 @@ ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74145) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M ConstrainedMotionRectanglesResultsCacheSingleton__sget_cacheInterfa
 ConstrainedMotionRectanglesResultsCacheSingleton__sset_cacheInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ConstrainedMotionRectanglesResultsCacheSingleton__clinit() ))
-    (( ConstrainedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v ))
+    (( ConstrainedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ConstrainedMotionRectanglesResultsCacheSingleton__sset_cacheInterface 1 1
@@ -37,7 +37,7 @@ ConstrainedMotionRectanglesResultsCacheSingleton__clinit() {
     fi
     (( ConstrainedMotionRectanglesResultsCacheSingleton__sinit = 1 ))
     (( Object__clinit() ))
-    (( ConstrainedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0 ))
+    (( ConstrainedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = jr_p0(0) ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return

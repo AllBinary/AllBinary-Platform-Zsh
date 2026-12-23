@@ -12,7 +12,7 @@ functions -M OpenGLStrings__sget_instance 0 0
 OpenGLStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLStrings__clinit() ))
-    (( OpenGLStrings__sv_instance = v ))
+    (( OpenGLStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLStrings__sset_instance 1 1
@@ -22,7 +22,7 @@ OpenGLStrings__clinit() {
     fi
     (( OpenGLStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLStrings__sv_instance = OpenGLStrings__new_0() ))
+    (( OpenGLStrings__sv_instance = jr_p0(OpenGLStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLStrings__clinit 0 0

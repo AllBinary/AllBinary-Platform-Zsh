@@ -49,7 +49,7 @@ functions -M PaymentData__sget_ADDNEW 0 0
 PaymentData__sset_ADDNEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_ADDNEW = v ))
+    (( PaymentData__sv_ADDNEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_ADDNEW 1 1
@@ -62,7 +62,7 @@ functions -M PaymentData__sget_VIEW 0 0
 PaymentData__sset_VIEW() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_VIEW = v ))
+    (( PaymentData__sv_VIEW = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_VIEW 1 1
@@ -75,7 +75,7 @@ functions -M PaymentData__sget_SELECT 0 0
 PaymentData__sset_SELECT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_SELECT = v ))
+    (( PaymentData__sv_SELECT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_SELECT 1 1
@@ -88,7 +88,7 @@ functions -M PaymentData__sget_CHANGE 0 0
 PaymentData__sset_CHANGE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_CHANGE = v ))
+    (( PaymentData__sv_CHANGE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_CHANGE 1 1
@@ -101,7 +101,7 @@ functions -M PaymentData__sget_PAYMENT 0 0
 PaymentData__sset_PAYMENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_PAYMENT = v ))
+    (( PaymentData__sv_PAYMENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_PAYMENT 1 1
@@ -114,7 +114,7 @@ functions -M PaymentData__sget_METHOD 0 0
 PaymentData__sset_METHOD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_METHOD = v ))
+    (( PaymentData__sv_METHOD = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_METHOD 1 1
@@ -127,7 +127,7 @@ functions -M PaymentData__sget_ID 0 0
 PaymentData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_ID = v ))
+    (( PaymentData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_ID 1 1
@@ -140,7 +140,7 @@ functions -M PaymentData__sget_NUMBER 0 0
 PaymentData__sset_NUMBER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_NUMBER = v ))
+    (( PaymentData__sv_NUMBER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_NUMBER 1 1
@@ -153,7 +153,7 @@ functions -M PaymentData__sget_NAME 0 0
 PaymentData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_NAME = v ))
+    (( PaymentData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_NAME 1 1
@@ -166,7 +166,7 @@ functions -M PaymentData__sget_TYPE 0 0
 PaymentData__sset_TYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_TYPE = v ))
+    (( PaymentData__sv_TYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_TYPE 1 1
@@ -179,7 +179,7 @@ functions -M PaymentData__sget_EXPIRATION 0 0
 PaymentData__sset_EXPIRATION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_EXPIRATION = v ))
+    (( PaymentData__sv_EXPIRATION = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_EXPIRATION 1 1
@@ -192,7 +192,7 @@ functions -M PaymentData__sget_TENDERTYPE 0 0
 PaymentData__sset_TENDERTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_TENDERTYPE = v ))
+    (( PaymentData__sv_TENDERTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_TENDERTYPE 1 1
@@ -205,7 +205,7 @@ functions -M PaymentData__sget_TRANSACTIONTYPE 0 0
 PaymentData__sset_TRANSACTIONTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_TRANSACTIONTYPE = v ))
+    (( PaymentData__sv_TRANSACTIONTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_TRANSACTIONTYPE 1 1
@@ -218,7 +218,7 @@ functions -M PaymentData__sget_ABA 0 0
 PaymentData__sset_ABA() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_ABA = v ))
+    (( PaymentData__sv_ABA = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_ABA 1 1
@@ -231,7 +231,7 @@ functions -M PaymentData__sget_ACCOUNT 0 0
 PaymentData__sset_ACCOUNT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_ACCOUNT = v ))
+    (( PaymentData__sv_ACCOUNT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_ACCOUNT 1 1
@@ -244,7 +244,7 @@ functions -M PaymentData__sget_ACCOUNTTYPE 0 0
 PaymentData__sset_ACCOUNTTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_ACCOUNTTYPE = v ))
+    (( PaymentData__sv_ACCOUNTTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_ACCOUNTTYPE 1 1
@@ -257,7 +257,7 @@ functions -M PaymentData__sget_AUTHORIZATIONCODE 0 0
 PaymentData__sset_AUTHORIZATIONCODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_AUTHORIZATIONCODE = v ))
+    (( PaymentData__sv_AUTHORIZATIONCODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_AUTHORIZATIONCODE 1 1
@@ -270,7 +270,7 @@ functions -M PaymentData__sget_CHECKNUMBER 0 0
 PaymentData__sset_CHECKNUMBER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_CHECKNUMBER = v ))
+    (( PaymentData__sv_CHECKNUMBER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_CHECKNUMBER 1 1
@@ -283,7 +283,7 @@ functions -M PaymentData__sget_CHECKTYPE 0 0
 PaymentData__sset_CHECKTYPE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_CHECKTYPE = v ))
+    (( PaymentData__sv_CHECKTYPE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_CHECKTYPE 1 1
@@ -296,7 +296,7 @@ functions -M PaymentData__sget_DRIVERSLICENSE 0 0
 PaymentData__sset_DRIVERSLICENSE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_DRIVERSLICENSE = v ))
+    (( PaymentData__sv_DRIVERSLICENSE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_DRIVERSLICENSE 1 1
@@ -309,7 +309,7 @@ functions -M PaymentData__sget_MAGNETICINKCHECKREADER 0 0
 PaymentData__sset_MAGNETICINKCHECKREADER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentData__clinit() ))
-    (( PaymentData__sv_MAGNETICINKCHECKREADER = v ))
+    (( PaymentData__sv_MAGNETICINKCHECKREADER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentData__sset_MAGNETICINKCHECKREADER 1 1
@@ -321,27 +321,27 @@ PaymentData__clinit() {
     (( Object__clinit() ))
     (( PaymentData__sv_MIN = 4 ))
     (( PaymentData__sv_MAX = 19 ))
-    (( PaymentData__sv_ADDNEW = jr_str(jr_lit(jls_0e1faa16842d8126)) ))
-    (( PaymentData__sv_VIEW = jr_str(jr_lit(jls_6e1b280a97cce05c)) ))
-    (( PaymentData__sv_SELECT = jr_str(jr_lit(jls_a965e463ea13cdf0)) ))
-    (( PaymentData__sv_CHANGE = jr_str(jr_lit(jls_ab52ce0a11f9ccb4)) ))
-    (( PaymentData__sv_PAYMENT = jr_str(jr_lit(jls_61b8f91fe4a718b9)) ))
-    (( PaymentData__sv_METHOD = jr_str(jr_lit(jls_12c6b6198505af20)) ))
-    (( PaymentData__sv_ID = jr_str(jr_lit(jls_5b4733d6ae36367c)) ))
-    (( PaymentData__sv_NUMBER = jr_str(jr_lit(jls_e6b3f01807e9c33e)) ))
-    (( PaymentData__sv_NAME = jr_str(jr_lit(jls_f07c486b1c430064)) ))
-    (( PaymentData__sv_TYPE = jr_str(jr_lit(jls_1eb528f66b8d9aa6)) ))
-    (( PaymentData__sv_EXPIRATION = jr_str(jr_lit(jls_2f1c61c00ed905cf)) ))
-    (( PaymentData__sv_TENDERTYPE = jr_str(jr_lit(jls_a4b5f90b430e9560)) ))
-    (( PaymentData__sv_TRANSACTIONTYPE = jr_str(jr_lit(jls_a2f31a84c641554d)) ))
-    (( PaymentData__sv_ABA = jr_str(jr_lit(jls_95e6b4d87d887b91)) ))
-    (( PaymentData__sv_ACCOUNT = jr_str(jr_lit(jls_5992a24d3212468c)) ))
-    (( PaymentData__sv_ACCOUNTTYPE = jr_str(jr_lit(jls_940a2163b96a7fee)) ))
-    (( PaymentData__sv_AUTHORIZATIONCODE = jr_str(jr_lit(jls_fd9e7c63d5a6c343)) ))
-    (( PaymentData__sv_CHECKNUMBER = jr_str(jr_lit(jls_4f9c542f77dfdfc4)) ))
-    (( PaymentData__sv_CHECKTYPE = jr_str(jr_lit(jls_6954561bb89866e4)) ))
-    (( PaymentData__sv_DRIVERSLICENSE = jr_str(jr_lit(jls_a8e6d0243b1bca58)) ))
-    (( PaymentData__sv_MAGNETICINKCHECKREADER = jr_str(jr_lit(jls_8f135a5f58ef2bb4)) ))
+    (( PaymentData__sv_ADDNEW = jr_p0(jr_str(jr_lit(jls_0e1faa16842d8126))) ))
+    (( PaymentData__sv_VIEW = jr_p0(jr_str(jr_lit(jls_6e1b280a97cce05c))) ))
+    (( PaymentData__sv_SELECT = jr_p0(jr_str(jr_lit(jls_a965e463ea13cdf0))) ))
+    (( PaymentData__sv_CHANGE = jr_p0(jr_str(jr_lit(jls_ab52ce0a11f9ccb4))) ))
+    (( PaymentData__sv_PAYMENT = jr_p0(jr_str(jr_lit(jls_61b8f91fe4a718b9))) ))
+    (( PaymentData__sv_METHOD = jr_p0(jr_str(jr_lit(jls_12c6b6198505af20))) ))
+    (( PaymentData__sv_ID = jr_p0(jr_str(jr_lit(jls_5b4733d6ae36367c))) ))
+    (( PaymentData__sv_NUMBER = jr_p0(jr_str(jr_lit(jls_e6b3f01807e9c33e))) ))
+    (( PaymentData__sv_NAME = jr_p0(jr_str(jr_lit(jls_f07c486b1c430064))) ))
+    (( PaymentData__sv_TYPE = jr_p0(jr_str(jr_lit(jls_1eb528f66b8d9aa6))) ))
+    (( PaymentData__sv_EXPIRATION = jr_p0(jr_str(jr_lit(jls_2f1c61c00ed905cf))) ))
+    (( PaymentData__sv_TENDERTYPE = jr_p0(jr_str(jr_lit(jls_a4b5f90b430e9560))) ))
+    (( PaymentData__sv_TRANSACTIONTYPE = jr_p0(jr_str(jr_lit(jls_a2f31a84c641554d))) ))
+    (( PaymentData__sv_ABA = jr_p0(jr_str(jr_lit(jls_95e6b4d87d887b91))) ))
+    (( PaymentData__sv_ACCOUNT = jr_p0(jr_str(jr_lit(jls_5992a24d3212468c))) ))
+    (( PaymentData__sv_ACCOUNTTYPE = jr_p0(jr_str(jr_lit(jls_940a2163b96a7fee))) ))
+    (( PaymentData__sv_AUTHORIZATIONCODE = jr_p0(jr_str(jr_lit(jls_fd9e7c63d5a6c343))) ))
+    (( PaymentData__sv_CHECKNUMBER = jr_p0(jr_str(jr_lit(jls_4f9c542f77dfdfc4))) ))
+    (( PaymentData__sv_CHECKTYPE = jr_p0(jr_str(jr_lit(jls_6954561bb89866e4))) ))
+    (( PaymentData__sv_DRIVERSLICENSE = jr_p0(jr_str(jr_lit(jls_a8e6d0243b1bca58))) ))
+    (( PaymentData__sv_MAGNETICINKCHECKREADER = jr_p0(jr_str(jr_lit(jls_8f135a5f58ef2bb4))) ))
     (( 0 )); return
 }
 functions -M PaymentData__clinit 0 0

@@ -684,7 +684,7 @@ StreetAddress__m_toHashMap_0() {
 functions -M StreetAddress__m_toHashMap_0 1 1
 StreetAddress__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_stringUtil=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N80563=0 l_name=0 l_value=0
+    local -i l_document=0 l_stringUtil=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N80563=0 jrl_N80563=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -712,7 +712,9 @@ StreetAddress__m_toXmlNode_1__pO__xDocument() {
     fi
     (( l_i = 0 ))
     (( jfirst_N80563 = 1 ))
+    (( jrl_N80563 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80563) ))
         if (( (!jfirst_N80563) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -733,6 +735,7 @@ StreetAddress__m_toXmlNode_1__pO__xDocument() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80563) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

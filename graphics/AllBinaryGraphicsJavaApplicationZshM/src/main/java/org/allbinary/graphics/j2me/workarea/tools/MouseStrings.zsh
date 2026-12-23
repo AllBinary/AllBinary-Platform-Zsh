@@ -26,7 +26,7 @@ functions -M MouseStrings__sget_instance 0 0
 MouseStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MouseStrings__clinit() ))
-    (( MouseStrings__sv_instance = v ))
+    (( MouseStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MouseStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ MouseStrings__clinit() {
     fi
     (( MouseStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( MouseStrings__sv_instance = MouseStrings__new_0() ))
+    (( MouseStrings__sv_instance = jr_p0(MouseStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M MouseStrings__clinit 0 0

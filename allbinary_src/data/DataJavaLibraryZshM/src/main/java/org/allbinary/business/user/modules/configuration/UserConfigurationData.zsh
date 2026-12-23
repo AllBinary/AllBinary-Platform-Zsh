@@ -25,7 +25,7 @@ functions -M UserConfigurationData__sget_NAME 0 0
 UserConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserConfigurationData__clinit() ))
-    (( UserConfigurationData__sv_NAME = v ))
+    (( UserConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserConfigurationData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M UserConfigurationData__sget_UNCRYPTED_EXTENSION 0 0
 UserConfigurationData__sset_UNCRYPTED_EXTENSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserConfigurationData__clinit() ))
-    (( UserConfigurationData__sv_UNCRYPTED_EXTENSION = v ))
+    (( UserConfigurationData__sv_UNCRYPTED_EXTENSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserConfigurationData__sset_UNCRYPTED_EXTENSION 1 1
@@ -51,7 +51,7 @@ functions -M UserConfigurationData__sget_ENCRYPTED_EXTENSION 0 0
 UserConfigurationData__sset_ENCRYPTED_EXTENSION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserConfigurationData__clinit() ))
-    (( UserConfigurationData__sv_ENCRYPTED_EXTENSION = v ))
+    (( UserConfigurationData__sv_ENCRYPTED_EXTENSION = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserConfigurationData__sset_ENCRYPTED_EXTENSION 1 1
@@ -61,9 +61,9 @@ UserConfigurationData__clinit() {
     fi
     (( UserConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserConfigurationData__sv_NAME = jr_str(jr_lit(jls_b50193c356b42886)) ))
-    (( UserConfigurationData__sv_UNCRYPTED_EXTENSION = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()) ))
-    (( UserConfigurationData__sv_ENCRYPTED_EXTENSION = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()) ))
+    (( UserConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_b50193c356b42886))) ))
+    (( UserConfigurationData__sv_UNCRYPTED_EXTENSION = jr_p0(jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())) ))
+    (( UserConfigurationData__sv_ENCRYPTED_EXTENSION = jr_p0(jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M UserConfigurationData__clinit 0 0

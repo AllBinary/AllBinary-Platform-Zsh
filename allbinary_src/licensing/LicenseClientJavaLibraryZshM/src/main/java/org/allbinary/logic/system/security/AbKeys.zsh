@@ -26,7 +26,7 @@ functions -M AbKeys__sget_instance 0 0
 AbKeys__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbKeys__clinit() ))
-    (( AbKeys__sv_instance = v ))
+    (( AbKeys__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbKeys__sset_instance 1 1
@@ -36,7 +36,7 @@ AbKeys__clinit() {
     fi
     (( AbKeys__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbKeys__sv_instance = AbKeys__new_0() ))
+    (( AbKeys__sv_instance = jr_p0(AbKeys__new_0()) ))
     (( 0 )); return
 }
 functions -M AbKeys__clinit 0 0

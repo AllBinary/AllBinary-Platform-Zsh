@@ -26,7 +26,7 @@ functions -M GeographicMapCellPositionFactory__sget_hashtable 0 0
 GeographicMapCellPositionFactory__sset_hashtable() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPositionFactory__clinit() ))
-    (( GeographicMapCellPositionFactory__sv_hashtable = v ))
+    (( GeographicMapCellPositionFactory__sv_hashtable = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellPositionFactory__sset_hashtable 1 1
@@ -36,7 +36,7 @@ GeographicMapCellPositionFactory__clinit() {
     fi
     (( GeographicMapCellPositionFactory__sinit = 1 ))
     (( GeographicMapCellPositionBaseFactory__clinit() ))
-    (( GeographicMapCellPositionFactory__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
+    (( GeographicMapCellPositionFactory__sv_hashtable = jr_p0(jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellPositionFactory__clinit 0 0

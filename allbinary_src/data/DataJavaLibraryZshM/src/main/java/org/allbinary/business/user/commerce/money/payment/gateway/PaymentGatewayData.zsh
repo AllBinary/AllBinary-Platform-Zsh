@@ -38,7 +38,7 @@ functions -M PaymentGatewayData__sget_ID 0 0
 PaymentGatewayData__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_ID = v ))
+    (( PaymentGatewayData__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_ID 1 1
@@ -51,7 +51,7 @@ functions -M PaymentGatewayData__sget_NAME 0 0
 PaymentGatewayData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_NAME = v ))
+    (( PaymentGatewayData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_NAME 1 1
@@ -64,7 +64,7 @@ functions -M PaymentGatewayData__sget_VALUE 0 0
 PaymentGatewayData__sset_VALUE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_VALUE = v ))
+    (( PaymentGatewayData__sv_VALUE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_VALUE 1 1
@@ -77,7 +77,7 @@ functions -M PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFAC
 PaymentGatewayData__sset_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = v ))
+    (( PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE 1 1
@@ -90,7 +90,7 @@ functions -M PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE 
 PaymentGatewayData__sset_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = v ))
+    (( PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE 1 1
@@ -103,7 +103,7 @@ functions -M PaymentGatewayData__sget_MODE 0 0
 PaymentGatewayData__sset_MODE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_MODE = v ))
+    (( PaymentGatewayData__sv_MODE = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_MODE 1 1
@@ -116,7 +116,7 @@ functions -M PaymentGatewayData__sget_SERVERPROTOCOL 0 0
 PaymentGatewayData__sset_SERVERPROTOCOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SERVERPROTOCOL = v ))
+    (( PaymentGatewayData__sv_SERVERPROTOCOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SERVERPROTOCOL 1 1
@@ -129,7 +129,7 @@ functions -M PaymentGatewayData__sget_SERVER 0 0
 PaymentGatewayData__sset_SERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SERVER = v ))
+    (( PaymentGatewayData__sv_SERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SERVER 1 1
@@ -142,7 +142,7 @@ functions -M PaymentGatewayData__sget_SERVERPORT 0 0
 PaymentGatewayData__sset_SERVERPORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SERVERPORT = v ))
+    (( PaymentGatewayData__sv_SERVERPORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SERVERPORT 1 1
@@ -155,7 +155,7 @@ functions -M PaymentGatewayData__sget_SERVERPATH 0 0
 PaymentGatewayData__sset_SERVERPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SERVERPATH = v ))
+    (( PaymentGatewayData__sv_SERVERPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SERVERPATH 1 1
@@ -168,7 +168,7 @@ functions -M PaymentGatewayData__sget_TESTPROTOCOL 0 0
 PaymentGatewayData__sset_TESTPROTOCOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_TESTPROTOCOL = v ))
+    (( PaymentGatewayData__sv_TESTPROTOCOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_TESTPROTOCOL 1 1
@@ -181,7 +181,7 @@ functions -M PaymentGatewayData__sget_TESTSERVER 0 0
 PaymentGatewayData__sset_TESTSERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_TESTSERVER = v ))
+    (( PaymentGatewayData__sv_TESTSERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_TESTSERVER 1 1
@@ -194,7 +194,7 @@ functions -M PaymentGatewayData__sget_TESTPORT 0 0
 PaymentGatewayData__sset_TESTPORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_TESTPORT = v ))
+    (( PaymentGatewayData__sv_TESTPORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_TESTPORT 1 1
@@ -207,7 +207,7 @@ functions -M PaymentGatewayData__sget_TESTPATH 0 0
 PaymentGatewayData__sset_TESTPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_TESTPATH = v ))
+    (( PaymentGatewayData__sv_TESTPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_TESTPATH 1 1
@@ -220,7 +220,7 @@ functions -M PaymentGatewayData__sget_TIMEOUT 0 0
 PaymentGatewayData__sset_TIMEOUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_TIMEOUT = v ))
+    (( PaymentGatewayData__sv_TIMEOUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_TIMEOUT 1 1
@@ -233,7 +233,7 @@ functions -M PaymentGatewayData__sget_PROXYPROTOCOL 0 0
 PaymentGatewayData__sset_PROXYPROTOCOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYPROTOCOL = v ))
+    (( PaymentGatewayData__sv_PROXYPROTOCOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYPROTOCOL 1 1
@@ -246,7 +246,7 @@ functions -M PaymentGatewayData__sget_PROXYSERVER 0 0
 PaymentGatewayData__sset_PROXYSERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYSERVER = v ))
+    (( PaymentGatewayData__sv_PROXYSERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYSERVER 1 1
@@ -259,7 +259,7 @@ functions -M PaymentGatewayData__sget_PROXYPATH 0 0
 PaymentGatewayData__sset_PROXYPATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYPATH = v ))
+    (( PaymentGatewayData__sv_PROXYPATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYPATH 1 1
@@ -272,7 +272,7 @@ functions -M PaymentGatewayData__sget_PROXYUSERNAME 0 0
 PaymentGatewayData__sset_PROXYUSERNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYUSERNAME = v ))
+    (( PaymentGatewayData__sv_PROXYUSERNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYUSERNAME 1 1
@@ -285,7 +285,7 @@ functions -M PaymentGatewayData__sget_PROXYPASSWORD 0 0
 PaymentGatewayData__sset_PROXYPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYPASSWORD = v ))
+    (( PaymentGatewayData__sv_PROXYPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYPASSWORD 1 1
@@ -298,7 +298,7 @@ functions -M PaymentGatewayData__sget_PROXYPORT 0 0
 PaymentGatewayData__sset_PROXYPORT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYPORT = v ))
+    (( PaymentGatewayData__sv_PROXYPORT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYPORT 1 1
@@ -311,7 +311,7 @@ functions -M PaymentGatewayData__sget_PROXYTIMEOUT 0 0
 PaymentGatewayData__sset_PROXYTIMEOUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_PROXYTIMEOUT = v ))
+    (( PaymentGatewayData__sv_PROXYTIMEOUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_PROXYTIMEOUT 1 1
@@ -324,7 +324,7 @@ functions -M PaymentGatewayData__sget_SPECIAL1 0 0
 PaymentGatewayData__sset_SPECIAL1() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL1 = v ))
+    (( PaymentGatewayData__sv_SPECIAL1 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL1 1 1
@@ -337,7 +337,7 @@ functions -M PaymentGatewayData__sget_SPECIAL2 0 0
 PaymentGatewayData__sset_SPECIAL2() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL2 = v ))
+    (( PaymentGatewayData__sv_SPECIAL2 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL2 1 1
@@ -350,7 +350,7 @@ functions -M PaymentGatewayData__sget_SPECIAL3 0 0
 PaymentGatewayData__sset_SPECIAL3() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL3 = v ))
+    (( PaymentGatewayData__sv_SPECIAL3 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL3 1 1
@@ -363,7 +363,7 @@ functions -M PaymentGatewayData__sget_SPECIAL4 0 0
 PaymentGatewayData__sset_SPECIAL4() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL4 = v ))
+    (( PaymentGatewayData__sv_SPECIAL4 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL4 1 1
@@ -376,7 +376,7 @@ functions -M PaymentGatewayData__sget_SPECIAL5 0 0
 PaymentGatewayData__sset_SPECIAL5() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL5 = v ))
+    (( PaymentGatewayData__sv_SPECIAL5 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL5 1 1
@@ -389,7 +389,7 @@ functions -M PaymentGatewayData__sget_SPECIAL6 0 0
 PaymentGatewayData__sset_SPECIAL6() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL6 = v ))
+    (( PaymentGatewayData__sv_SPECIAL6 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL6 1 1
@@ -402,7 +402,7 @@ functions -M PaymentGatewayData__sget_SPECIAL7 0 0
 PaymentGatewayData__sset_SPECIAL7() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL7 = v ))
+    (( PaymentGatewayData__sv_SPECIAL7 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL7 1 1
@@ -415,7 +415,7 @@ functions -M PaymentGatewayData__sget_SPECIAL8 0 0
 PaymentGatewayData__sset_SPECIAL8() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL8 = v ))
+    (( PaymentGatewayData__sv_SPECIAL8 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL8 1 1
@@ -428,7 +428,7 @@ functions -M PaymentGatewayData__sget_SPECIAL9 0 0
 PaymentGatewayData__sset_SPECIAL9() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_SPECIAL9 = v ))
+    (( PaymentGatewayData__sv_SPECIAL9 = jr_p0(v) ))
     (( v )); return
 }
 functions -M PaymentGatewayData__sset_SPECIAL9 1 1
@@ -439,37 +439,37 @@ PaymentGatewayData__clinit() {
     (( PaymentGatewayData__sinit = 1 ))
     (( Object__clinit() ))
     (( PaymentGatewayData__sv_CRYPTNUM = 5 ))
-    (( PaymentGatewayData__sv_ID = PaymentGatewayData__new_1(jr_str(jr_lit(jls_19699b243161a691))) ))
-    (( PaymentGatewayData__sv_NAME = PaymentGatewayData__new_1(jr_str(jr_lit(jls_7be59d5db0e8f1e2))) ))
-    (( PaymentGatewayData__sv_VALUE = PaymentGatewayData__new_1(jr_str(jr_lit(jls_c0c6d19fdcdade8d))) ))
-    (( PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = PaymentGatewayData__new_1(jr_str(jr_lit(jls_1c9e4d166362324f))) ))
-    (( PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = PaymentGatewayData__new_1(jr_str(jr_lit(jls_bd3d17d0ede636aa))) ))
-    (( PaymentGatewayData__sv_MODE = PaymentGatewayData__new_1(jr_str(jr_lit(jls_53c000a39f57cbe7))) ))
-    (( PaymentGatewayData__sv_SERVERPROTOCOL = PaymentGatewayData__new_1(jr_str(jr_lit(jls_db1894623c09e2df))) ))
-    (( PaymentGatewayData__sv_SERVER = PaymentGatewayData__new_1(jr_str(jr_lit(jls_c9727d05617003f0))) ))
-    (( PaymentGatewayData__sv_SERVERPORT = PaymentGatewayData__new_1(jr_str(jr_lit(jls_42900f9f4ca03f63))) ))
-    (( PaymentGatewayData__sv_SERVERPATH = PaymentGatewayData__new_1(jr_str(jr_lit(jls_7dffb1831017e3c8))) ))
-    (( PaymentGatewayData__sv_TESTPROTOCOL = PaymentGatewayData__new_1(jr_str(jr_lit(jls_b4a529ac4e418f3f))) ))
-    (( PaymentGatewayData__sv_TESTSERVER = PaymentGatewayData__new_1(jr_str(jr_lit(jls_74cd386acdfaeb37))) ))
-    (( PaymentGatewayData__sv_TESTPORT = PaymentGatewayData__new_1(jr_str(jr_lit(jls_b55bf6ebb0568687))) ))
-    (( PaymentGatewayData__sv_TESTPATH = PaymentGatewayData__new_1(jr_str(jr_lit(jls_55bcde0a1849c395))) ))
-    (( PaymentGatewayData__sv_TIMEOUT = PaymentGatewayData__new_1(jr_str(jr_lit(jls_37ccdbf3b178b3b4))) ))
-    (( PaymentGatewayData__sv_PROXYPROTOCOL = PaymentGatewayData__new_1(jr_str(jr_lit(jls_73922fcb1759237d))) ))
-    (( PaymentGatewayData__sv_PROXYSERVER = PaymentGatewayData__new_1(jr_str(jr_lit(jls_9faa2c9038f92bb2))) ))
-    (( PaymentGatewayData__sv_PROXYPATH = PaymentGatewayData__new_1(jr_str(jr_lit(jls_616840563d4e0a3a))) ))
-    (( PaymentGatewayData__sv_PROXYUSERNAME = PaymentGatewayData__new_1(jr_str(jr_lit(jls_2e0f56de14a4a82a))) ))
-    (( PaymentGatewayData__sv_PROXYPASSWORD = PaymentGatewayData__new_1(jr_str(jr_lit(jls_037e86cb2579b267))) ))
-    (( PaymentGatewayData__sv_PROXYPORT = PaymentGatewayData__new_1(jr_str(jr_lit(jls_e132a00e8de80d55))) ))
-    (( PaymentGatewayData__sv_PROXYTIMEOUT = PaymentGatewayData__new_1(jr_str(jr_lit(jls_3c773ec58e64c73c))) ))
-    (( PaymentGatewayData__sv_SPECIAL1 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_979fd94c24887a34))) ))
-    (( PaymentGatewayData__sv_SPECIAL2 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_acd5a48e2c524fa3))) ))
-    (( PaymentGatewayData__sv_SPECIAL3 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_7146df4a6f1faf17))) ))
-    (( PaymentGatewayData__sv_SPECIAL4 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_2a3900b544f5723a))) ))
-    (( PaymentGatewayData__sv_SPECIAL5 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_62c030a4452115f3))) ))
-    (( PaymentGatewayData__sv_SPECIAL6 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_eeee50912142a031))) ))
-    (( PaymentGatewayData__sv_SPECIAL7 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_2d3094851e06371e))) ))
-    (( PaymentGatewayData__sv_SPECIAL8 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_925314f43413824d))) ))
-    (( PaymentGatewayData__sv_SPECIAL9 = PaymentGatewayData__new_1(jr_str(jr_lit(jls_982e301d2e6def8c))) ))
+    (( PaymentGatewayData__sv_ID = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_19699b243161a691)))) ))
+    (( PaymentGatewayData__sv_NAME = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_7be59d5db0e8f1e2)))) ))
+    (( PaymentGatewayData__sv_VALUE = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_c0c6d19fdcdade8d)))) ))
+    (( PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_1c9e4d166362324f)))) ))
+    (( PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_bd3d17d0ede636aa)))) ))
+    (( PaymentGatewayData__sv_MODE = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_53c000a39f57cbe7)))) ))
+    (( PaymentGatewayData__sv_SERVERPROTOCOL = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_db1894623c09e2df)))) ))
+    (( PaymentGatewayData__sv_SERVER = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_c9727d05617003f0)))) ))
+    (( PaymentGatewayData__sv_SERVERPORT = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_42900f9f4ca03f63)))) ))
+    (( PaymentGatewayData__sv_SERVERPATH = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_7dffb1831017e3c8)))) ))
+    (( PaymentGatewayData__sv_TESTPROTOCOL = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_b4a529ac4e418f3f)))) ))
+    (( PaymentGatewayData__sv_TESTSERVER = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_74cd386acdfaeb37)))) ))
+    (( PaymentGatewayData__sv_TESTPORT = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_b55bf6ebb0568687)))) ))
+    (( PaymentGatewayData__sv_TESTPATH = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_55bcde0a1849c395)))) ))
+    (( PaymentGatewayData__sv_TIMEOUT = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_37ccdbf3b178b3b4)))) ))
+    (( PaymentGatewayData__sv_PROXYPROTOCOL = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_73922fcb1759237d)))) ))
+    (( PaymentGatewayData__sv_PROXYSERVER = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_9faa2c9038f92bb2)))) ))
+    (( PaymentGatewayData__sv_PROXYPATH = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_616840563d4e0a3a)))) ))
+    (( PaymentGatewayData__sv_PROXYUSERNAME = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_2e0f56de14a4a82a)))) ))
+    (( PaymentGatewayData__sv_PROXYPASSWORD = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_037e86cb2579b267)))) ))
+    (( PaymentGatewayData__sv_PROXYPORT = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_e132a00e8de80d55)))) ))
+    (( PaymentGatewayData__sv_PROXYTIMEOUT = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_3c773ec58e64c73c)))) ))
+    (( PaymentGatewayData__sv_SPECIAL1 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_979fd94c24887a34)))) ))
+    (( PaymentGatewayData__sv_SPECIAL2 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_acd5a48e2c524fa3)))) ))
+    (( PaymentGatewayData__sv_SPECIAL3 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_7146df4a6f1faf17)))) ))
+    (( PaymentGatewayData__sv_SPECIAL4 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_2a3900b544f5723a)))) ))
+    (( PaymentGatewayData__sv_SPECIAL5 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_62c030a4452115f3)))) ))
+    (( PaymentGatewayData__sv_SPECIAL6 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_eeee50912142a031)))) ))
+    (( PaymentGatewayData__sv_SPECIAL7 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_2d3094851e06371e)))) ))
+    (( PaymentGatewayData__sv_SPECIAL8 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_925314f43413824d)))) ))
+    (( PaymentGatewayData__sv_SPECIAL9 = jr_p0(PaymentGatewayData__new_1(jr_str(jr_lit(jls_982e301d2e6def8c)))) ))
     (( 0 )); return
 }
 functions -M PaymentGatewayData__clinit 0 0

@@ -339,7 +339,7 @@ BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_
 functions -M BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 5 5
 BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${2/#$jMIN/$jMINX} p_layerManager=${3/#$jMIN/$jMINX} p_layerInterface=${4/#$jMIN/$jMINX} p_itemIndex=${5/#$jMIN/$jMINX}
-    local -i l_rtsPlayerLayerInterface=0 l_layerManager=0 l_layerInterface=0 l_itemIndex=0 l_geographicMapCellPositionArea=0 l_occupyList=0 l_geographicMapCellType=0 l_index=0 jfirst_N94136=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_raceTrackGeographicMapCellTypeFactory=0 l_cost=0 l_capital=0 l_stringBuffer=0
+    local -i l_rtsPlayerLayerInterface=0 l_layerManager=0 l_layerInterface=0 l_itemIndex=0 l_geographicMapCellPositionArea=0 l_occupyList=0 l_geographicMapCellType=0 l_index=0 jfirst_N94136=0 jrl_N94136=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 lk_geographicMapCellType=0 l_raceTrackGeographicMapCellTypeFactory=0 l_cost=0 l_capital=0 l_stringBuffer=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_layerManager = p_layerManager ))
     (( l_layerInterface = p_layerInterface ))
@@ -364,7 +364,9 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
     (( l_geographicMapCellType = 0 ))
     (( l_index = ji((jm_size_0(l_occupyList) - 1)) ))
     (( jfirst_N94136 = 1 ))
+    (( jrl_N94136 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N94136) ))
         if (( (!jfirst_N94136) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -377,7 +379,8 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI__xint(l_occupyList, l_index)) ))
+        (( l_geographicMapCellType = jr_lkeep(jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI__xint(l_occupyList, l_index)), jrl_N94136, jrl_N94136, l_geographicMapCellType, lk_geographicMapCellType) ))
+        (( lk_geographicMapCellType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -398,11 +401,12 @@ BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinar
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( jr_rret(0, jrl_N94136) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N94136) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

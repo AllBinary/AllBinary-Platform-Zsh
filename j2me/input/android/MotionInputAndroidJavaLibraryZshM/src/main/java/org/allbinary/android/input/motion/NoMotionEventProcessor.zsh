@@ -25,7 +25,7 @@ functions -M NoMotionEventProcessor__sget_SINGLETON 0 0
 NoMotionEventProcessor__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoMotionEventProcessor__clinit() ))
-    (( NoMotionEventProcessor__sv_SINGLETON = v ))
+    (( NoMotionEventProcessor__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoMotionEventProcessor__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoMotionEventProcessor__clinit() {
     fi
     (( NoMotionEventProcessor__sinit = 1 ))
     (( MotionEventProcessor__clinit() ))
-    (( NoMotionEventProcessor__sv_SINGLETON = MotionEventProcessor__new_0() ))
+    (( NoMotionEventProcessor__sv_SINGLETON = jr_p0(MotionEventProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M NoMotionEventProcessor__clinit 0 0

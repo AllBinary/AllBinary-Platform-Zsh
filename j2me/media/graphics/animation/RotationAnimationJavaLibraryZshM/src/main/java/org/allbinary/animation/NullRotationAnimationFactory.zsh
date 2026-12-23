@@ -26,7 +26,7 @@ functions -M NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY 
 NullRotationAnimationFactory__sset_NULL_ROTATION_ANIMATION_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRotationAnimationFactory__clinit() ))
-    (( NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = v ))
+    (( NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRotationAnimationFactory__sset_NULL_ROTATION_ANIMATION_FACTORY 1 1
@@ -36,7 +36,7 @@ NullRotationAnimationFactory__clinit() {
     fi
     (( NullRotationAnimationFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = NullRotationAnimationFactory__new_0() ))
+    (( NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = jr_p0(NullRotationAnimationFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M NullRotationAnimationFactory__clinit 0 0

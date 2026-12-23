@@ -25,7 +25,7 @@ functions -M DecalAnimationInterfaceFactory__sget_instance 0 0
 DecalAnimationInterfaceFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DecalAnimationInterfaceFactory__clinit() ))
-    (( DecalAnimationInterfaceFactory__sv_instance = v ))
+    (( DecalAnimationInterfaceFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DecalAnimationInterfaceFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ DecalAnimationInterfaceFactory__clinit() {
     fi
     (( DecalAnimationInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DecalAnimationInterfaceFactory__sv_instance = DecalAnimationInterfaceFactory__new_0() ))
+    (( DecalAnimationInterfaceFactory__sv_instance = jr_p0(DecalAnimationInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DecalAnimationInterfaceFactory__clinit 0 0

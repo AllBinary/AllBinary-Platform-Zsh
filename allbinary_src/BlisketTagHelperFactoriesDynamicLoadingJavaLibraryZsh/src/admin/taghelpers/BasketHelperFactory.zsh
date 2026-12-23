@@ -25,7 +25,7 @@ functions -M BasketHelperFactory__sget_CLASSNAME 0 0
 BasketHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketHelperFactory__clinit() ))
-    (( BasketHelperFactory__sv_CLASSNAME = v ))
+    (( BasketHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M BasketHelperFactory__sget_FACTORYNAME 0 0
 BasketHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasketHelperFactory__clinit() ))
-    (( BasketHelperFactory__sv_FACTORYNAME = v ))
+    (( BasketHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasketHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ BasketHelperFactory__clinit() {
     fi
     (( BasketHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasketHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_03a55b65d31c0f39)) ))
-    (( BasketHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_7b906d897ba62a04)) ))
+    (( BasketHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_03a55b65d31c0f39))) ))
+    (( BasketHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_7b906d897ba62a04))) ))
     (( 0 )); return
 }
 functions -M BasketHelperFactory__clinit 0 0

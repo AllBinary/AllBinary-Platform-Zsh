@@ -25,7 +25,7 @@ functions -M TouchButtonTurnRightResource__sget_instance 0 0
 TouchButtonTurnRightResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonTurnRightResource__clinit() ))
-    (( TouchButtonTurnRightResource__sv_instance = v ))
+    (( TouchButtonTurnRightResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonTurnRightResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonTurnRightResource__clinit() {
     fi
     (( TouchButtonTurnRightResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonTurnRightResource__sv_instance = TouchButtonTurnRightResource__new_0() ))
+    (( TouchButtonTurnRightResource__sv_instance = jr_p0(TouchButtonTurnRightResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonTurnRightResource__clinit 0 0

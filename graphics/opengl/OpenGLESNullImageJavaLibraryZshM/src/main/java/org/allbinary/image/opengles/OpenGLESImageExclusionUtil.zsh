@@ -26,7 +26,7 @@ functions -M OpenGLESImageExclusionUtil__sget_instance 0 0
 OpenGLESImageExclusionUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLESImageExclusionUtil__clinit() ))
-    (( OpenGLESImageExclusionUtil__sv_instance = v ))
+    (( OpenGLESImageExclusionUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLESImageExclusionUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLESImageExclusionUtil__clinit() {
     fi
     (( OpenGLESImageExclusionUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLESImageExclusionUtil__sv_instance = OpenGLESImageExclusionUtil__new_0() ))
+    (( OpenGLESImageExclusionUtil__sv_instance = jr_p0(OpenGLESImageExclusionUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLESImageExclusionUtil__clinit 0 0

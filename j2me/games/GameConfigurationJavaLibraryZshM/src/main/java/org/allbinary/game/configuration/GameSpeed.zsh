@@ -25,7 +25,7 @@ functions -M GameSpeed__sget_instance 0 0
 GameSpeed__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSpeed__clinit() ))
-    (( GameSpeed__sv_instance = v ))
+    (( GameSpeed__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSpeed__sset_instance 1 1
@@ -35,7 +35,7 @@ GameSpeed__clinit() {
     fi
     (( GameSpeed__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameSpeed__sv_instance = GameSpeed__new_0() ))
+    (( GameSpeed__sv_instance = jr_p0(GameSpeed__new_0()) ))
     (( 0 )); return
 }
 functions -M GameSpeed__clinit 0 0

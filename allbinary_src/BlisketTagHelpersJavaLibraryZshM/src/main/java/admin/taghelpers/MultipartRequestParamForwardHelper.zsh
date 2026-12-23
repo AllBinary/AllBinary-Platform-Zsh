@@ -125,7 +125,7 @@ MultipartRequestParamForwardHelper__m_forward_0() {
 functions -M MultipartRequestParamForwardHelper__m_forward_0 1 1
 MultipartRequestParamForwardHelper__m_getParams_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonSeps=0 l_AMP=0 l_QUESTION=0 l_EQUALS=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71304=0 l_key=0 l_value=0
+    local -i l_commonSeps=0 l_AMP=0 l_QUESTION=0 l_EQUALS=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71304=0 jrl_N71304=0 l_key=0 l_value=0
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -156,7 +156,9 @@ MultipartRequestParamForwardHelper__m_getParams_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71304 = 1 ))
+    (( jrl_N71304 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71304) ))
         if (( (!jfirst_N71304) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -196,6 +198,7 @@ MultipartRequestParamForwardHelper__m_getParams_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71304) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

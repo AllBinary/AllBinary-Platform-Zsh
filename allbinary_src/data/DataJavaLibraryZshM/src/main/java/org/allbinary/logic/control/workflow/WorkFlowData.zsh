@@ -26,7 +26,7 @@ functions -M WorkFlowData__sget_instance 0 0
 WorkFlowData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkFlowData__clinit() ))
-    (( WorkFlowData__sv_instance = v ))
+    (( WorkFlowData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkFlowData__sset_instance 1 1
@@ -36,7 +36,7 @@ WorkFlowData__clinit() {
     fi
     (( WorkFlowData__sinit = 1 ))
     (( Object__clinit() ))
-    (( WorkFlowData__sv_instance = WorkFlowData__new_0() ))
+    (( WorkFlowData__sv_instance = jr_p0(WorkFlowData__new_0()) ))
     (( 0 )); return
 }
 functions -M WorkFlowData__clinit 0 0

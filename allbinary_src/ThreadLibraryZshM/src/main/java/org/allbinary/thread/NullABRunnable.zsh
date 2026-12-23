@@ -25,7 +25,7 @@ functions -M NullABRunnable__sget_instance 0 0
 NullABRunnable__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullABRunnable__clinit() ))
-    (( NullABRunnable__sv_instance = v ))
+    (( NullABRunnable__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullABRunnable__sset_instance 1 1
@@ -35,7 +35,7 @@ NullABRunnable__clinit() {
     fi
     (( NullABRunnable__sinit = 1 ))
     (( ABRunnable__clinit() ))
-    (( NullABRunnable__sv_instance = NullABRunnable__new_0() ))
+    (( NullABRunnable__sv_instance = jr_p0(NullABRunnable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullABRunnable__clinit 0 0

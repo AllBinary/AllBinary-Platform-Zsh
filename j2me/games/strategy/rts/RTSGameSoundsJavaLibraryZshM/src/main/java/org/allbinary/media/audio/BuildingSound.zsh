@@ -24,7 +24,7 @@ functions -M BuildingSound__sget_soundInterface 0 0
 BuildingSound__sset_soundInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BuildingSound__clinit() ))
-    (( BuildingSound__sv_soundInterface = v ))
+    (( BuildingSound__sv_soundInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M BuildingSound__sset_soundInterface 1 1
@@ -34,7 +34,7 @@ BuildingSound__clinit() {
     fi
     (( BuildingSound__sinit = 1 ))
     (( CompositeSound__clinit() ))
-    (( BuildingSound__sv_soundInterface = BuildingSound__new_0() ))
+    (( BuildingSound__sv_soundInterface = jr_p0(BuildingSound__new_0()) ))
     (( 0 )); return
 }
 functions -M BuildingSound__clinit 0 0

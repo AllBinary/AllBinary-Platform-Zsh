@@ -25,7 +25,7 @@ functions -M PreLogUtil__sget_LABEL 0 0
 PreLogUtil__sset_LABEL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PreLogUtil__clinit() ))
-    (( PreLogUtil__sv_LABEL = v ))
+    (( PreLogUtil__sv_LABEL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PreLogUtil__sset_LABEL 1 1
@@ -35,7 +35,7 @@ PreLogUtil__clinit() {
     fi
     (( PreLogUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PreLogUtil__sv_LABEL = jr_str(jr_lit(jls_a03ae6c1b80af8c7)) ))
+    (( PreLogUtil__sv_LABEL = jr_p0(jr_str(jr_lit(jls_a03ae6c1b80af8c7))) ))
     (( 0 )); return
 }
 functions -M PreLogUtil__clinit 0 0

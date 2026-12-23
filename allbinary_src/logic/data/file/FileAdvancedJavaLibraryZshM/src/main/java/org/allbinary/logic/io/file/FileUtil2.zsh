@@ -26,7 +26,7 @@ functions -M FileUtil2__sget_instance 0 0
 FileUtil2__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FileUtil2__clinit() ))
-    (( FileUtil2__sv_instance = v ))
+    (( FileUtil2__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FileUtil2__sset_instance 1 1
@@ -36,7 +36,7 @@ FileUtil2__clinit() {
     fi
     (( FileUtil2__sinit = 1 ))
     (( Object__clinit() ))
-    (( FileUtil2__sv_instance = FileUtil2__new_0() ))
+    (( FileUtil2__sv_instance = jr_p0(FileUtil2__new_0()) ))
     (( 0 )); return
 }
 functions -M FileUtil2__clinit 0 0

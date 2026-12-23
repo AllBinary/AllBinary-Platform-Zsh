@@ -92,7 +92,7 @@ TerrainPatrolAI__m_update_0() {
 functions -M TerrainPatrolAI__m_update_0 1 1
 TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N71727=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N71727=0 jrl_N71727=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
     (( l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -103,7 +103,9 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71727 = 1 ))
+    (( jrl_N71727 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71727) ))
         if (( (!jfirst_N71727) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -137,6 +139,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N71727) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -39,6 +39,12 @@ BillingAddressHelper__initFields() {
     (( 0 )); return
 }
 functions -M BillingAddressHelper__initFields 1 1
+BillingAddressHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BillingAddressHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M BillingAddressHelper__odrop 1 1
 BillingAddressHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -53,7 +59,7 @@ BillingAddressHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BillingAddressHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( BillingAddressHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -266,7 +272,7 @@ BillingAddressHelper__m_insert_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_34fb20195914bbfa)) ))
-        (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this)) ))
+        (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))), BillingAddressHelper__uget_streetAddress(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -306,7 +312,7 @@ BillingAddressHelper__m_update_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_6a764785cd00c2b4)) ))
-        (( jm_update_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this)) ))
+        (( jm_update_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))), BillingAddressHelper__uget_streetAddress(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -343,29 +349,29 @@ BillingAddressHelper__m_update_0() {
 functions -M BillingAddressHelper__m_update_0 1 1
 BillingAddressHelper__m_setToShippingAddress_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_shippingAddressesEntityFactory=0 l_streetAddress=0 jret_N95604=0 l_e=0 l_error=0
+    local -i l_shippingAddressesEntityFactory=0 l_streetAddress=0 jret_N95610=0 l_e=0 l_error=0
     while true; do
         (( l_shippingAddressesEntityFactory = ShippingAddressesEntityFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_streetAddress = jm_getDefault_0(jm_getInstance_1__hS__xString(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))) ))
+        (( l_streetAddress = jm_getDefault_0(jm_getInstance_1__hS__xString(l_shippingAddressesEntityFactory, jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_streetAddress != 0))) )); then
-            (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), l_streetAddress) ))
+            (( jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS__xString(l_shippingAddressesEntityFactory, jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))), l_streetAddress) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
             (( jr_str(jr_lit(jls_e007ffc7b98ad804)) )); return
         fi
-        (( jret_N95604 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
+        (( jret_N95610 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N95604 )); return
+        (( jret_N95610 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -393,7 +399,7 @@ BillingAddressHelper__m_delete_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_34cecacfbd22b563)) ))
-        (( jm_remove_1__hO__xInteger(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), Integer__new_1(Integer__s_parseInt_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this))))) ))
+        (( jm_remove_1__hO__xInteger(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))), Integer__new_1(Integer__s_parseInt_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -433,7 +439,7 @@ BillingAddressHelper__m_set_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_ce233d5be8ec1141)) ))
-        (( jm_setDefault_1__hS__xString(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), jm_getId_0(BillingAddressHelper__uget_streetAddress(this))) ))
+        (( jm_setDefault_1__hS__xString(jm_getInstance_1__hS__xString(BillingAddressesEntityFactory__s_getInstance_0(), jr_opop(jr_opush(BillingAddressHelper__uget_weblisketSession(this)) + jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this)))), jm_getId_0(BillingAddressHelper__uget_streetAddress(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

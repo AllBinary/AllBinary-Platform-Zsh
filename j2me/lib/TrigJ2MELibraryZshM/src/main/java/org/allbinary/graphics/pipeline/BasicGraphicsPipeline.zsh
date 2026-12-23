@@ -75,7 +75,7 @@ BasicGraphicsPipeline__m_createMatrix_0() {
 functions -M BasicGraphicsPipeline__m_createMatrix_0 1 1
 BasicGraphicsPipeline__m_translate_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_newBasicArrayList=0 l_size=0 l_pointFactory=0 l_secondPoint=0 l_index=0 jfirst_N67220=0
+    local -i l_x=0 l_y=0 l_newBasicArrayList=0 l_size=0 l_pointFactory=0 l_secondPoint=0 l_index=0 jfirst_N67220=0 jrl_N67220=0 lk_secondPoint=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_newBasicArrayList = BasicArrayListD__new_0() ))
@@ -93,7 +93,9 @@ BasicGraphicsPipeline__m_translate_2__pII() {
     (( l_secondPoint = 0 ))
     (( l_index = 0 ))
     (( jfirst_N67220 = 1 ))
+    (( jrl_N67220 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67220) ))
         if (( (!jfirst_N67220) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -101,7 +103,8 @@ BasicGraphicsPipeline__m_translate_2__pII() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index) ))
+        (( l_secondPoint = jr_lkeep(jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index), jrl_N67220, jrl_N67220, l_secondPoint, lk_secondPoint) ))
+        (( lk_secondPoint = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -119,6 +122,7 @@ BasicGraphicsPipeline__m_translate_2__pII() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67220) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +143,7 @@ BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle() {
 functions -M BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle 2 2
 BasicGraphicsPipeline__m_rotate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
-    local -i l_angle=0 l_newBasicArrayList=0 l_secondPoint=0 l_y=0 l_secondX=0 l_secondY=0 l_point=0 l_pointFactory=0 l_size=0 l_sin=0 l_cos=0 l_index=0 jfirst_N68189=0
+    local -i l_angle=0 l_newBasicArrayList=0 l_secondPoint=0 l_y=0 l_secondX=0 l_secondY=0 l_point=0 l_pointFactory=0 l_size=0 l_sin=0 l_cos=0 l_index=0 jfirst_N68189=0 jrl_N68189=0 lk_secondPoint=0 lk_point=0
     (( l_angle = p_angle ))
     (( l_newBasicArrayList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -162,7 +166,9 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
     (( l_cos = 0 ))
     (( l_index = 0 ))
     (( jfirst_N68189 = 1 ))
+    (( jrl_N68189 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68189) ))
         if (( (!jfirst_N68189) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -170,7 +176,8 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index) ))
+        (( l_secondPoint = jr_lkeep(jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index), jrl_N68189, jrl_N68189, l_secondPoint, lk_secondPoint) ))
+        (( lk_secondPoint = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -195,7 +202,8 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_point = jm_createXY_2__hII__xint_int(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000)) ))
+            (( l_point = jr_lkeep(jm_createXY_2__hII__xint_int(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000)), jrl_N68189, jrl_N68189, l_point, lk_point) ))
+            (( lk_point = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -212,6 +220,7 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N68189) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -221,7 +230,7 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
 functions -M BasicGraphicsPipeline__m_rotate_1__pI 2 2
 BasicGraphicsPipeline__m_mirror_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
-    local -i l_width=0 l_pointFactory=0 l_halfWidth=0 l_newBasicArrayList=0 l_secondPoint=0 l_newX=0 l_point=0 l_size=0 l_index=0 jfirst_N69370=0
+    local -i l_width=0 l_pointFactory=0 l_halfWidth=0 l_newBasicArrayList=0 l_secondPoint=0 l_newX=0 l_point=0 l_size=0 l_index=0 jfirst_N69370=0 jrl_N69370=0 lk_secondPoint=0 lk_point=0
     (( l_width = p_width ))
     (( l_pointFactory = PointFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -241,7 +250,9 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69370 = 1 ))
+    (( jrl_N69370 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69370) ))
         if (( (!jfirst_N69370) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -249,7 +260,8 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index) ))
+        (( l_secondPoint = jr_lkeep(jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index), jrl_N69370, jrl_N69370, l_secondPoint, lk_secondPoint) ))
+        (( lk_secondPoint = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -268,7 +280,8 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
                     break
                 fi
             fi
-            (( l_point = jm_createXY_2__hII__xint_int(l_pointFactory, l_newX, jm_getY_0(l_secondPoint)) ))
+            (( l_point = jr_lkeep(jm_createXY_2__hII__xint_int(l_pointFactory, l_newX, jm_getY_0(l_secondPoint)), jrl_N69370, jrl_N69370, l_point, lk_point) ))
+            (( lk_point = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,6 +298,7 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N69370) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

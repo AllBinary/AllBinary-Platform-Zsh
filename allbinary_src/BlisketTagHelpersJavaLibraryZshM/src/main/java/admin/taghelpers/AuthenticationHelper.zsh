@@ -35,6 +35,12 @@ AuthenticationHelper__initFields() {
     (( 0 )); return
 }
 functions -M AuthenticationHelper__initFields 1 1
+AuthenticationHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AuthenticationHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M AuthenticationHelper__odrop 1 1
 AuthenticationHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
@@ -66,7 +72,7 @@ AuthenticationHelper__init_b_2() {
         (( 0 )); return
     fi
     (( AuthenticationHelper__initFields(this) ))
-    (( AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest)) ))
+    (( AuthenticationHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,23 +105,23 @@ AuthenticationHelper__new_b_2() {
 functions -M AuthenticationHelper__new_b_2 2 2
 AuthenticationHelper__m_getFormData_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AuthenticationHelper__uset_authenticated(this, jm_getAuthentication_0(AuthenticationHelper__uget_weblisketSession(this))) ))
+    (( AuthenticationHelper__uset_authenticated(this, jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getAuthentication_0(AuthenticationHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AuthenticationHelper__uset_sessionUserName(this, jm_getUserName_0(AuthenticationHelper__uget_weblisketSession(this))) ))
+    (( AuthenticationHelper__uset_sessionUserName(this, jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getUserName_0(AuthenticationHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AuthenticationHelper__uset_role(this, jm_getRole_0(AuthenticationHelper__uget_weblisketSession(this))) ))
+    (( AuthenticationHelper__uset_role(this, jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getRole_0(AuthenticationHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AuthenticationHelper__uset_attemptsInteger(this, jm_getAttempts_0(AuthenticationHelper__uget_weblisketSession(this))) ))
+    (( AuthenticationHelper__uset_attemptsInteger(this, jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getAttempts_0(AuthenticationHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AuthenticationHelper__uset_timeout(this, jm_getTimeout_0(AuthenticationHelper__uget_weblisketSession(this))) ))
+    (( AuthenticationHelper__uset_timeout(this, jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getTimeout_0(AuthenticationHelper__uget_weblisketSession(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,17 +130,17 @@ AuthenticationHelper__m_getFormData_0() {
 functions -M AuthenticationHelper__m_getFormData_0 1 1
 AuthenticationHelper__m_invalidateSession_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N73529=0 l_e=0
+    local -i jret_N73537=0 l_e=0
     while true; do
-        (( jm_clear_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_clear_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73529 = Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE()) ))
+        (( jret_N73537 = Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73529 )); return
+        (( jret_N73537 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -160,7 +166,7 @@ AuthenticationHelper__m_isSessionOld_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeCreated=0 l_sessionTimout=0 l_calendar=0 l_timeFirst=0 l_stringBuffer=0
     if (( jt(jb((AuthenticationHelper__uget_role(this) != 0))) )); then
-        (( l_timeCreated = jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( l_timeCreated = jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -233,11 +239,11 @@ AuthenticationHelper__m_isRarelyUsedSession_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeCreated=0 l_lastAccess=0 l_inactivityAllowed=0 l_calendar=0 l_timeFirst=0 l_stringBuffer=0
     if (( jt(jb((AuthenticationHelper__uget_role(this) != 0))) )); then
-        (( l_timeCreated = jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( l_timeCreated = jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_lastAccess = jm_getLastAccessedTime_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( l_lastAccess = jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getLastAccessedTime_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -305,7 +311,7 @@ AuthenticationHelper__m_isRarelyUsedSession_0() {
 functions -M AuthenticationHelper__m_isRarelyUsedSession_0 1 1
 AuthenticationHelper__m_validRole_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N75651=0 l_e=0 l_error=0
+    local -i l_stringBuffer=0 jret_N75662=0 l_e=0 l_error=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -315,11 +321,11 @@ AuthenticationHelper__m_validRole_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75651 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N75662 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75651 )); return
+        (( jret_N75662 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -344,9 +350,9 @@ AuthenticationHelper__m_validRole_0() {
 functions -M AuthenticationHelper__m_validRole_0 1 1
 AuthenticationHelper__m_invalidRole_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N76097=0 l_e=0 l_error=0
+    local -i l_stringBuffer=0 jret_N76109=0 l_e=0 l_error=0
     while true; do
-        (( jm_setAuthenticated_1__hZ__xboolean(AuthenticationHelper__uget_weblisketSession(this), 0) ))
+        (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_setAuthenticated_1__hZ__xboolean(AuthenticationHelper__uget_weblisketSession(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -362,11 +368,11 @@ AuthenticationHelper__m_invalidRole_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76097 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N76109 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76097 )); return
+        (( jret_N76109 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -403,7 +409,7 @@ AuthenticationHelper__m_isAuthenticated_0() {
 functions -M AuthenticationHelper__m_isAuthenticated_0 1 1
 AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_roles=${2/#$jMIN/$jMINX}
-    local -i l_roles=0 l_basicUserRole=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N76902=0 l_mustBeOfRole=0 l_userEntityInterface=0 l_userInterface=0 l_e=0
+    local -i l_roles=0 l_basicUserRole=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N76914=0 jrl_N76914=0 l_mustBeOfRole=0 l_userEntityInterface=0 l_userInterface=0 l_e=0
     (( l_roles = p_roles ))
     while true; do
         if (( jt(jb((AuthenticationHelper__uget_role(this) != 0))) )); then
@@ -422,12 +428,14 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList() {
                         break
                     fi
                     (( l_index = 0 ))
-                    (( jfirst_N76902 = 1 ))
+                    (( jfirst_N76914 = 1 ))
+                    (( jrl_N76914 = jr_rdepth() ))
                     while true; do
-                        if (( (!jfirst_N76902) )); then
+                        (( jr_rnext(jrl_N76914) ))
+                        if (( (!jfirst_N76914) )); then
                             (( l_index = ji((l_index + 1)) ))
                         fi
-                        (( jfirst_N76902 = 0 ))
+                        (( jfirst_N76914 = 0 ))
                         if (( (!jt(jb((l_index < l_size)))) )); then
                             break
                         fi
@@ -446,18 +454,19 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList() {
                                     break
                                 fi
                                 if (( (jt(jnot(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface)))) && (jexc == 0)) )); then
-                                    (( Boolean__sget_FALSE() )); return
+                                    (( jr_rret(Boolean__sget_FALSE(), jrl_N76914) )); return
                                 elif (( (jexc != 0) )); then
                                     break
                                 fi
                             elif (( (jexc != 0) )); then
                                 break
                             fi
-                            (( Boolean__sget_TRUE() )); return
+                            (( jr_rret(Boolean__sget_TRUE(), jrl_N76914) )); return
                         elif (( (jexc != 0) )); then
                             break
                         fi
                     done
+                    (( jr_rpopTo(jrl_N76914) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -501,14 +510,14 @@ functions -M AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicA
 AuthenticationHelper__m_nextAttempt_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jt(jb((AuthenticationHelper__uget_attemptsInteger(this) != 0))) && jt(jb((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) > 0)))))) && (jexc == 0)) )); then
-        (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1)))) ))
+        (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1)) ))
+        (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -546,7 +555,7 @@ AuthenticationHelper__m_processIfNewLogin_2__pSS() {
                     break
                 fi
                 if (( (jt(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface))) && (jexc == 0)) )); then
-                    (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0)) ))
+                    (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -604,7 +613,7 @@ AuthenticationHelper__m_processInvalidation_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_setTimeout_1__hS__xString(AuthenticationHelper__uget_weblisketSession(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0())) ))
+        (( jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_setTimeout_1__hS__xString(AuthenticationHelper__uget_weblisketSession(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -632,13 +641,13 @@ AuthenticationHelper__m_processInvalidation_0() {
 functions -M AuthenticationHelper__m_processInvalidation_0 1 1
 AuthenticationHelper__m_outputSessionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_calendar=0 l_timeCreated=0 l_stringBuffer=0 l_lastAccess=0 jret_N80553=0 l_e=0
+    local -i l_calendar=0 l_timeCreated=0 l_stringBuffer=0 l_lastAccess=0 jret_N80571=0 l_e=0
     while true; do
         (( l_calendar = Calendar__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_timeCreated = jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( l_timeCreated = jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getCreationTime_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -646,7 +655,7 @@ AuthenticationHelper__m_outputSessionInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_lastAccess = jm_getLastAccessedTime_0(AuthenticationHelper__uget_weblisketSession(this)) ))
+        (( l_lastAccess = jr_opop(jr_opush(AuthenticationHelper__uget_weblisketSession(this)) + jm_getLastAccessedTime_0(AuthenticationHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -725,11 +734,11 @@ AuthenticationHelper__m_outputSessionInfo_0() {
                 break
             fi
         fi
-        (( jret_N80553 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N80571 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N80553 )); return
+        (( jret_N80571 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

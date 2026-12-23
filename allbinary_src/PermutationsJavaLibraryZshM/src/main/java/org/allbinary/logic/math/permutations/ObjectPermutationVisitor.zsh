@@ -79,7 +79,7 @@ ObjectPermutationVisitor__m_print_1__pA__xAnyA() {
 functions -M ObjectPermutationVisitor__m_print_1__pA__xAnyA 2 2
 ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_stringBuilder=0 l_tsUtil=0 l_size=0 l_i=0 jfirst_N67640=0
+    local -i l_data=0 l_stringBuilder=0 l_tsUtil=0 l_size=0 l_i=0 jfirst_N67640=0 jrl_N67640=0
     (( l_data = p_data ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_tsUtil = TsUtil__s_getInstance_0() ))
@@ -92,7 +92,9 @@ ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67640 = 1 ))
+    (( jrl_N67640 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67640) ))
         if (( (!jfirst_N67640) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -109,6 +111,7 @@ ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67640) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

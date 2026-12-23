@@ -26,7 +26,7 @@ functions -M BasicHighScoresGameInfoFactory__sget_SINGLETON 0 0
 BasicHighScoresGameInfoFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicHighScoresGameInfoFactory__clinit() ))
-    (( BasicHighScoresGameInfoFactory__sv_SINGLETON = v ))
+    (( BasicHighScoresGameInfoFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicHighScoresGameInfoFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ BasicHighScoresGameInfoFactory__clinit() {
     fi
     (( BasicHighScoresGameInfoFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicHighScoresGameInfoFactory__sv_SINGLETON = BasicHighScoresGameInfoFactory__new_0() ))
+    (( BasicHighScoresGameInfoFactory__sv_SINGLETON = jr_p0(BasicHighScoresGameInfoFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicHighScoresGameInfoFactory__clinit 0 0

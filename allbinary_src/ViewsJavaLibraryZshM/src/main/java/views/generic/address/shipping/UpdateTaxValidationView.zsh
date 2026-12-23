@@ -56,7 +56,7 @@ UpdateTaxValidationView__new_1() {
 functions -M UpdateTaxValidationView__new_1 1 1
 UpdateTaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N75289=0 l_aStreetAddress=0
+    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N75289=0 jrl_N75289=0 l_aStreetAddress=0
     (( UpdateTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -88,7 +88,9 @@ UpdateTaxValidationView__m_isValid_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75289 = 1 ))
+    (( jrl_N75289 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75289) ))
         if (( (!jfirst_N75289) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -106,6 +108,7 @@ UpdateTaxValidationView__m_isValid_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75289) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

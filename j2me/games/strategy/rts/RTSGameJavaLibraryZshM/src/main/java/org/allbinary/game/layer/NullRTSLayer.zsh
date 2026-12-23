@@ -25,7 +25,7 @@ functions -M NullRTSLayer__sget_NULL_RTS_LAYER 0 0
 NullRTSLayer__sset_NULL_RTS_LAYER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRTSLayer__clinit() ))
-    (( NullRTSLayer__sv_NULL_RTS_LAYER = v ))
+    (( NullRTSLayer__sv_NULL_RTS_LAYER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRTSLayer__sset_NULL_RTS_LAYER 1 1
@@ -35,7 +35,7 @@ NullRTSLayer__clinit() {
     fi
     (( NullRTSLayer__sinit = 1 ))
     (( NullPathFindingLayer__clinit() ))
-    (( NullRTSLayer__sv_NULL_RTS_LAYER = NullRTSLayer__new_0() ))
+    (( NullRTSLayer__sv_NULL_RTS_LAYER = jr_p0(NullRTSLayer__new_0()) ))
     (( 0 )); return
 }
 functions -M NullRTSLayer__clinit 0 0

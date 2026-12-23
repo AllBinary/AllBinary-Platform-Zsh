@@ -26,7 +26,7 @@ functions -M CommonLabels__sget_instance 0 0
 CommonLabels__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommonLabels__clinit() ))
-    (( CommonLabels__sv_instance = v ))
+    (( CommonLabels__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommonLabels__sset_instance 1 1
@@ -36,7 +36,7 @@ CommonLabels__clinit() {
     fi
     (( CommonLabels__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommonLabels__sv_instance = CommonLabels__new_0() ))
+    (( CommonLabels__sv_instance = jr_p0(CommonLabels__new_0()) ))
     (( 0 )); return
 }
 functions -M CommonLabels__clinit 0 0

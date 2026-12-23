@@ -25,7 +25,7 @@ functions -M ItemIndexDx__sget_instance 0 0
 ItemIndexDx__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ItemIndexDx__clinit() ))
-    (( ItemIndexDx__sv_instance = v ))
+    (( ItemIndexDx__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ItemIndexDx__sset_instance 1 1
@@ -35,7 +35,7 @@ ItemIndexDx__clinit() {
     fi
     (( ItemIndexDx__sinit = 1 ))
     (( Object__clinit() ))
-    (( ItemIndexDx__sv_instance = ItemIndexDx__new_0() ))
+    (( ItemIndexDx__sv_instance = jr_p0(ItemIndexDx__new_0()) ))
     (( 0 )); return
 }
 functions -M ItemIndexDx__clinit 0 0

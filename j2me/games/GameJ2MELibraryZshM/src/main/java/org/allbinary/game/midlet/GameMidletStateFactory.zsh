@@ -12,7 +12,7 @@ functions -M GameMidletStateFactory__sget_INSTANCE 0 0
 GameMidletStateFactory__sset_INSTANCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameMidletStateFactory__clinit() ))
-    (( GameMidletStateFactory__sv_INSTANCE = v ))
+    (( GameMidletStateFactory__sv_INSTANCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameMidletStateFactory__sset_INSTANCE 1 1
@@ -22,7 +22,7 @@ GameMidletStateFactory__clinit() {
     fi
     (( GameMidletStateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameMidletStateFactory__sv_INSTANCE = GameMidletStateFactory__new_0() ))
+    (( GameMidletStateFactory__sv_INSTANCE = jr_p0(GameMidletStateFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GameMidletStateFactory__clinit 0 0

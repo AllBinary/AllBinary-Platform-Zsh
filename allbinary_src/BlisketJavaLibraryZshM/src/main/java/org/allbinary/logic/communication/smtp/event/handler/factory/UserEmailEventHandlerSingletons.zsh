@@ -26,7 +26,7 @@ functions -M UserEmailEventHandlerSingletons__sget_instance 0 0
 UserEmailEventHandlerSingletons__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventHandlerSingletons__clinit() ))
-    (( UserEmailEventHandlerSingletons__sv_instance = v ))
+    (( UserEmailEventHandlerSingletons__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventHandlerSingletons__sset_instance 1 1
@@ -36,7 +36,7 @@ UserEmailEventHandlerSingletons__clinit() {
     fi
     (( UserEmailEventHandlerSingletons__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserEmailEventHandlerSingletons__sv_instance = UserEmailEventHandlerSingletons__new_0() ))
+    (( UserEmailEventHandlerSingletons__sv_instance = jr_p0(UserEmailEventHandlerSingletons__new_0()) ))
     (( 0 )); return
 }
 functions -M UserEmailEventHandlerSingletons__clinit 0 0

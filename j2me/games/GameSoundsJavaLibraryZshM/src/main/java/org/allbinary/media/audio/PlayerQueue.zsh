@@ -26,7 +26,7 @@ functions -M PlayerQueue__sget_TOTAL 0 0
 PlayerQueue__sset_TOTAL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PlayerQueue__clinit() ))
-    (( PlayerQueue__sv_TOTAL = v ))
+    (( PlayerQueue__sv_TOTAL = jr_p0(v) ))
     (( v )); return
 }
 functions -M PlayerQueue__sset_TOTAL 1 1
@@ -36,7 +36,7 @@ PlayerQueue__clinit() {
     fi
     (( PlayerQueue__sinit = 1 ))
     (( Object__clinit() ))
-    (( PlayerQueue__sv_TOTAL = jr_str(jr_lit(jls_25492d84f28266ff)) ))
+    (( PlayerQueue__sv_TOTAL = jr_p0(jr_str(jr_lit(jls_25492d84f28266ff))) ))
     (( 0 )); return
 }
 functions -M PlayerQueue__clinit 0 0
@@ -53,6 +53,12 @@ PlayerQueue__initFields() {
     (( 0 )); return
 }
 functions -M PlayerQueue__initFields 1 1
+PlayerQueue__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PlayerQueue__oset_list(this, 0) ))
+    (( 0 )); return
+}
+functions -M PlayerQueue__odrop 1 1
 PlayerQueue__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_max=${2/#$jMIN/$jMINX}
     local -i l_max=0
@@ -83,8 +89,8 @@ PlayerQueue__m_add_1__pO__xSound() {
     local -i l_sound=0 l_e=0
     (( l_sound = p_sound ))
     while true; do
-        if (( (jt(jnot(jm_contains_1__hO__xAny(PlayerQueue__uget_list(this), l_sound))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xAny(PlayerQueue__uget_list(this), l_sound) ))
+        if (( (jt(jnot(jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_contains_1__hO__xAny(PlayerQueue__uget_list(this), l_sound)))) && (jexc == 0)) )); then
+            (( jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_add_1__hO__xAny(PlayerQueue__uget_list(this), l_sound)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -109,15 +115,15 @@ PlayerQueue__m_add_1__pO__xSound() {
 functions -M PlayerQueue__m_add_1__pO__xSound 2 2
 PlayerQueue__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_sound=0 l_played=0 l_e=0 l_resource=0
+    local -i l_sound=0 l_played=0 jrl_N68336=0 l_e=0 l_resource=0
     (( l_sound = NoSound__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     while true; do
         (( l_played = 0 ))
-        if (( (jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > 0))) && (jexc == 0)) )); then
-            (( l_sound = jr_keep(jm_removeAt_1__hI__xint(PlayerQueue__uget_list(this), 0), l_sound) ))
+        if (( (jt(jb((jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_size_0(PlayerQueue__uget_list(this))) > 0))) && (jexc == 0)) )); then
+            (( l_sound = jr_keep(jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_removeAt_1__hI__xint(PlayerQueue__uget_list(this), 0)), l_sound) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -127,12 +133,15 @@ PlayerQueue__m_process_0() {
                     break
                 fi
             fi
-            while (( (jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)))) && (jexc == 0)) )); do
-                (( jm_removeAt_1__hI__xint(PlayerQueue__uget_list(this), 0) ))
+            (( jrl_N68336 = jr_rdepth() ))
+            while (( (jt(jb((jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_size_0(PlayerQueue__uget_list(this))) > PlayerQueue__uget_max(this)))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N68336) ))
+                (( jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_removeAt_1__hI__xint(PlayerQueue__uget_list(this), 0)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N68336) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -170,7 +179,7 @@ PlayerQueue__m_process_0() {
 functions -M PlayerQueue__m_process_0 1 1
 PlayerQueue__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(PlayerQueue__uget_list(this)) ))
+    (( jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_clear_0(PlayerQueue__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,7 +188,7 @@ PlayerQueue__m_clear_0() {
 functions -M PlayerQueue__m_clear_0 1 1
 PlayerQueue__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), PlayerQueue__sget_TOTAL()), jm_size_0(PlayerQueue__uget_list(this)))) )); return
+    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), PlayerQueue__sget_TOTAL()), jr_opop(jr_opush(PlayerQueue__uget_list(this)) + jm_size_0(PlayerQueue__uget_list(this))))) )); return
     (( 0 )); return
 }
 functions -M PlayerQueue__m_toString_0 1 1

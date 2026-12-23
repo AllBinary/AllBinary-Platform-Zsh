@@ -26,7 +26,7 @@ functions -M ShaderManager__sget_instance 0 0
 ShaderManager__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShaderManager__clinit() ))
-    (( ShaderManager__sv_instance = v ))
+    (( ShaderManager__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShaderManager__sset_instance 1 1
@@ -36,7 +36,7 @@ ShaderManager__clinit() {
     fi
     (( ShaderManager__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1))) ))
+    (( ShaderManager__sv_instance = jr_p0(ShaderManager__new_2(((-1)), ((-1)))) ))
     (( 0 )); return
 }
 functions -M ShaderManager__clinit 0 0

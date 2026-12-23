@@ -25,7 +25,7 @@ functions -M AuthorizeNetSimData__sget_X_FP_HASH 0 0
 AuthorizeNetSimData__sset_X_FP_HASH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FP_HASH = v ))
+    (( AuthorizeNetSimData__sv_X_FP_HASH = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_FP_HASH 1 1
@@ -38,7 +38,7 @@ functions -M AuthorizeNetSimData__sget_X_FP_SEQUENCE 0 0
 AuthorizeNetSimData__sset_X_FP_SEQUENCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FP_SEQUENCE = v ))
+    (( AuthorizeNetSimData__sv_X_FP_SEQUENCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_FP_SEQUENCE 1 1
@@ -51,7 +51,7 @@ functions -M AuthorizeNetSimData__sget_X_FP_TIMESTAMP 0 0
 AuthorizeNetSimData__sset_X_FP_TIMESTAMP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FP_TIMESTAMP = v ))
+    (( AuthorizeNetSimData__sv_X_FP_TIMESTAMP = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_FP_TIMESTAMP 1 1
@@ -64,7 +64,7 @@ functions -M AuthorizeNetSimData__sget_X_SHOW_FORM 0 0
 AuthorizeNetSimData__sset_X_SHOW_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_SHOW_FORM = v ))
+    (( AuthorizeNetSimData__sv_X_SHOW_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_SHOW_FORM 1 1
@@ -77,7 +77,7 @@ functions -M AuthorizeNetSimData__sget_X_HEADER_HTML_PAYMENT_FORM 0 0
 AuthorizeNetSimData__sset_X_HEADER_HTML_PAYMENT_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM = v ))
+    (( AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_HEADER_HTML_PAYMENT_FORM 1 1
@@ -90,7 +90,7 @@ functions -M AuthorizeNetSimData__sget_X_FOOTER_HTML_PAYMENT_FORM 0 0
 AuthorizeNetSimData__sset_X_FOOTER_HTML_PAYMENT_FORM() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM = v ))
+    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_FOOTER_HTML_PAYMENT_FORM 1 1
@@ -103,7 +103,7 @@ functions -M AuthorizeNetSimData__sget_X_HEADER_HTML_RECEIPT 0 0
 AuthorizeNetSimData__sset_X_HEADER_HTML_RECEIPT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT = v ))
+    (( AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_HEADER_HTML_RECEIPT 1 1
@@ -116,7 +116,7 @@ functions -M AuthorizeNetSimData__sget_X_FOOTER_HTML_RECEIPT 0 0
 AuthorizeNetSimData__sset_X_FOOTER_HTML_RECEIPT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT = v ))
+    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_FOOTER_HTML_RECEIPT 1 1
@@ -129,7 +129,7 @@ functions -M AuthorizeNetSimData__sget_X_RECEIPT_LINK_TEXT 0 0
 AuthorizeNetSimData__sset_X_RECEIPT_LINK_TEXT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT = v ))
+    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_RECEIPT_LINK_TEXT 1 1
@@ -142,7 +142,7 @@ functions -M AuthorizeNetSimData__sget_X_RECEIPT_LINK_URL 0 0
 AuthorizeNetSimData__sset_X_RECEIPT_LINK_URL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL = v ))
+    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_RECEIPT_LINK_URL 1 1
@@ -155,7 +155,7 @@ functions -M AuthorizeNetSimData__sget_X_LOGO_URL 0 0
 AuthorizeNetSimData__sset_X_LOGO_URL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_LOGO_URL = v ))
+    (( AuthorizeNetSimData__sv_X_LOGO_URL = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_LOGO_URL 1 1
@@ -168,7 +168,7 @@ functions -M AuthorizeNetSimData__sget_X_BACKGROUND_URL 0 0
 AuthorizeNetSimData__sset_X_BACKGROUND_URL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_BACKGROUND_URL = v ))
+    (( AuthorizeNetSimData__sv_X_BACKGROUND_URL = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_BACKGROUND_URL 1 1
@@ -181,7 +181,7 @@ functions -M AuthorizeNetSimData__sget_X_COLOR_BACKGROUND 0 0
 AuthorizeNetSimData__sset_X_COLOR_BACKGROUND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_COLOR_BACKGROUND = v ))
+    (( AuthorizeNetSimData__sv_X_COLOR_BACKGROUND = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_COLOR_BACKGROUND 1 1
@@ -194,7 +194,7 @@ functions -M AuthorizeNetSimData__sget_X_COLOR_LINK 0 0
 AuthorizeNetSimData__sset_X_COLOR_LINK() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_COLOR_LINK = v ))
+    (( AuthorizeNetSimData__sv_X_COLOR_LINK = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_COLOR_LINK 1 1
@@ -207,7 +207,7 @@ functions -M AuthorizeNetSimData__sget_X_COLOR_TEXT 0 0
 AuthorizeNetSimData__sset_X_COLOR_TEXT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_COLOR_TEXT = v ))
+    (( AuthorizeNetSimData__sv_X_COLOR_TEXT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_COLOR_TEXT 1 1
@@ -220,7 +220,7 @@ functions -M AuthorizeNetSimData__sget_X_RELAY_URL 0 0
 AuthorizeNetSimData__sset_X_RELAY_URL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AuthorizeNetSimData__clinit() ))
-    (( AuthorizeNetSimData__sv_X_RELAY_URL = v ))
+    (( AuthorizeNetSimData__sv_X_RELAY_URL = jr_p0(v) ))
     (( v )); return
 }
 functions -M AuthorizeNetSimData__sset_X_RELAY_URL 1 1
@@ -230,22 +230,22 @@ AuthorizeNetSimData__clinit() {
     fi
     (( AuthorizeNetSimData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AuthorizeNetSimData__sv_X_FP_HASH = jr_str(jr_lit(jls_391068cd5f87834c)) ))
-    (( AuthorizeNetSimData__sv_X_FP_SEQUENCE = jr_str(jr_lit(jls_438a206a5ce77ddd)) ))
-    (( AuthorizeNetSimData__sv_X_FP_TIMESTAMP = jr_str(jr_lit(jls_76e352b8ab93d54c)) ))
-    (( AuthorizeNetSimData__sv_X_SHOW_FORM = jr_str(jr_lit(jls_524c4864586b8cc0)) ))
-    (( AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM = jr_str(jr_lit(jls_f9eba166393c367e)) ))
-    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM = jr_str(jr_lit(jls_a14e8e3a12f6ac8f)) ))
-    (( AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT = jr_str(jr_lit(jls_5102e6201d950b10)) ))
-    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT = jr_str(jr_lit(jls_82e4fd1d44e63569)) ))
-    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT = jr_str(jr_lit(jls_8828dfcc199de67f)) ))
-    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL = jr_str(jr_lit(jls_e8686a3d4f32b7c0)) ))
-    (( AuthorizeNetSimData__sv_X_LOGO_URL = jr_str(jr_lit(jls_3fc4427b2957f3f8)) ))
-    (( AuthorizeNetSimData__sv_X_BACKGROUND_URL = jr_str(jr_lit(jls_48723fdcb9a380e4)) ))
-    (( AuthorizeNetSimData__sv_X_COLOR_BACKGROUND = jr_str(jr_lit(jls_13100d5974f1d280)) ))
-    (( AuthorizeNetSimData__sv_X_COLOR_LINK = jr_str(jr_lit(jls_1326bb011bc37c07)) ))
-    (( AuthorizeNetSimData__sv_X_COLOR_TEXT = jr_str(jr_lit(jls_6cc591e40f5b2120)) ))
-    (( AuthorizeNetSimData__sv_X_RELAY_URL = jr_str(jr_lit(jls_818d7f2846ea6196)) ))
+    (( AuthorizeNetSimData__sv_X_FP_HASH = jr_p0(jr_str(jr_lit(jls_391068cd5f87834c))) ))
+    (( AuthorizeNetSimData__sv_X_FP_SEQUENCE = jr_p0(jr_str(jr_lit(jls_438a206a5ce77ddd))) ))
+    (( AuthorizeNetSimData__sv_X_FP_TIMESTAMP = jr_p0(jr_str(jr_lit(jls_76e352b8ab93d54c))) ))
+    (( AuthorizeNetSimData__sv_X_SHOW_FORM = jr_p0(jr_str(jr_lit(jls_524c4864586b8cc0))) ))
+    (( AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM = jr_p0(jr_str(jr_lit(jls_f9eba166393c367e))) ))
+    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM = jr_p0(jr_str(jr_lit(jls_a14e8e3a12f6ac8f))) ))
+    (( AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT = jr_p0(jr_str(jr_lit(jls_5102e6201d950b10))) ))
+    (( AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT = jr_p0(jr_str(jr_lit(jls_82e4fd1d44e63569))) ))
+    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT = jr_p0(jr_str(jr_lit(jls_8828dfcc199de67f))) ))
+    (( AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL = jr_p0(jr_str(jr_lit(jls_e8686a3d4f32b7c0))) ))
+    (( AuthorizeNetSimData__sv_X_LOGO_URL = jr_p0(jr_str(jr_lit(jls_3fc4427b2957f3f8))) ))
+    (( AuthorizeNetSimData__sv_X_BACKGROUND_URL = jr_p0(jr_str(jr_lit(jls_48723fdcb9a380e4))) ))
+    (( AuthorizeNetSimData__sv_X_COLOR_BACKGROUND = jr_p0(jr_str(jr_lit(jls_13100d5974f1d280))) ))
+    (( AuthorizeNetSimData__sv_X_COLOR_LINK = jr_p0(jr_str(jr_lit(jls_1326bb011bc37c07))) ))
+    (( AuthorizeNetSimData__sv_X_COLOR_TEXT = jr_p0(jr_str(jr_lit(jls_6cc591e40f5b2120))) ))
+    (( AuthorizeNetSimData__sv_X_RELAY_URL = jr_p0(jr_str(jr_lit(jls_818d7f2846ea6196))) ))
     (( 0 )); return
 }
 functions -M AuthorizeNetSimData__clinit 0 0

@@ -26,7 +26,7 @@ functions -M PathCacheFactory__sget_pathFactory 0 0
 PathCacheFactory__sset_pathFactory() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PathCacheFactory__clinit() ))
-    (( PathCacheFactory__sv_pathFactory = v ))
+    (( PathCacheFactory__sv_pathFactory = jr_p0(v) ))
     (( v )); return
 }
 functions -M PathCacheFactory__sset_pathFactory 1 1
@@ -36,7 +36,7 @@ PathCacheFactory__clinit() {
     fi
     (( PathCacheFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PathCacheFactory__sv_pathFactory = PathCacheFactory__new_0() ))
+    (( PathCacheFactory__sv_pathFactory = jr_p0(PathCacheFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PathCacheFactory__clinit 0 0

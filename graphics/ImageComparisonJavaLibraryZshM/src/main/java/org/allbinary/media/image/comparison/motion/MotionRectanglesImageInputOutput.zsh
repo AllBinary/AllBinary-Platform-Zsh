@@ -116,7 +116,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
 functions -M MotionRectanglesImageInputOutput__m_save_1__pO__xLong 2 2
 MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_frame=0 l_commonStrings=0 l_filePathStringBuffer=0 l_filePathStringBuffer1=0 l_filePathStringBuffer2=0 l_filePathStringBuffer3=0 l_bufferedImageCacheables=0 l_imageComparisonInfo=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N73214=0 l_bufferedImageGraphicsArray=0 jfirst_N73708=0 l_rectangelList=0 l_size=0 l_index2=0 jfirst_N73992=0 l_motionRectangle=0 l_rectangle=0 jfirst_N74126=0 l_imagePersistanceUtil=0
+    local -i l_motionRectangles=0 l_frame=0 l_commonStrings=0 l_filePathStringBuffer=0 l_filePathStringBuffer1=0 l_filePathStringBuffer2=0 l_filePathStringBuffer3=0 l_bufferedImageCacheables=0 l_imageComparisonInfo=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N73214=0 jrl_N73214=0 l_bufferedImageGraphicsArray=0 jfirst_N73708=0 jrl_N73708=0 l_rectangelList=0 l_size=0 l_index2=0 jfirst_N73992=0 jrl_N73992=0 l_motionRectangle=0 l_rectangle=0 jfirst_N74126=0 jrl_N74126=0 l_imagePersistanceUtil=0
     (( l_motionRectangles = p_motionRectangles ))
     (( l_frame = p_frame ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -221,7 +221,9 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73214 = 1 ))
+    (( jrl_N73214 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73214) ))
         if (( (!jfirst_N73214) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -234,6 +236,7 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73214) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -254,7 +257,9 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73708 = 1 ))
+    (( jrl_N73708 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73708) ))
         if (( (!jfirst_N73708) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -267,6 +272,7 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73708) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -280,7 +286,9 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     fi
     (( l_index2 = 0 ))
     (( jfirst_N73992 = 1 ))
+    (( jrl_N73992 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73992) ))
         if (( (!jfirst_N73992) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
@@ -298,7 +306,9 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
         fi
         (( l_index = 0 ))
         (( jfirst_N74126 = 1 ))
+        (( jrl_N74126 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N74126) ))
             if (( (!jfirst_N74126) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -315,10 +325,12 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N74126) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73992) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M ChangedGameFeatureListener__sget_gameFeatureListener 0 0
 ChangedGameFeatureListener__sset_gameFeatureListener() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ChangedGameFeatureListener__clinit() ))
-    (( ChangedGameFeatureListener__sv_gameFeatureListener = v ))
+    (( ChangedGameFeatureListener__sv_gameFeatureListener = jr_p0(v) ))
     (( v )); return
 }
 functions -M ChangedGameFeatureListener__sset_gameFeatureListener 1 1
@@ -35,7 +35,7 @@ ChangedGameFeatureListener__clinit() {
     fi
     (( ChangedGameFeatureListener__sinit = 1 ))
     (( BaseChangedGameFeatureListener__clinit() ))
-    (( ChangedGameFeatureListener__sv_gameFeatureListener = ChangedGameFeatureListener__new_0() ))
+    (( ChangedGameFeatureListener__sv_gameFeatureListener = jr_p0(ChangedGameFeatureListener__new_0()) ))
     (( 0 )); return
 }
 functions -M ChangedGameFeatureListener__clinit 0 0

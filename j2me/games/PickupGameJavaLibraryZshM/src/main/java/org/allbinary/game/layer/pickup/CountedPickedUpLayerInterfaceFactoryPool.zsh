@@ -26,7 +26,7 @@ functions -M CountedPickedUpLayerInterfaceFactoryPool__sget_SINGLETON 0 0
 CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CountedPickedUpLayerInterfaceFactoryPool__clinit() ))
-    (( CountedPickedUpLayerInterfaceFactoryPool__sv_SINGLETON = v ))
+    (( CountedPickedUpLayerInterfaceFactoryPool__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ CountedPickedUpLayerInterfaceFactoryPool__clinit() {
     fi
     (( CountedPickedUpLayerInterfaceFactoryPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( CountedPickedUpLayerInterfaceFactoryPool__sv_SINGLETON = CountedPickedUpLayerInterfaceFactoryPool__new_0() ))
+    (( CountedPickedUpLayerInterfaceFactoryPool__sv_SINGLETON = jr_p0(CountedPickedUpLayerInterfaceFactoryPool__new_0()) ))
     (( 0 )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactoryPool__clinit 0 0

@@ -97,7 +97,7 @@ AbeHttpRequestInfo__new_1() {
 functions -M AbeHttpRequestInfo__new_1 1 1
 AbeHttpRequestInfo__init_b_1() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
-    local -i l_httpServletRequest=0 l_stringUtil=0 l_enumuration=0 l_key=0 l_value=0
+    local -i l_httpServletRequest=0 l_stringUtil=0 l_enumuration=0 jrl_N69262=0 l_key=0 l_value=0
     (( l_httpServletRequest = p_httpServletRequest ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -116,7 +116,9 @@ AbeHttpRequestInfo__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N69262 = jr_rdepth() ))
     while (( (jt(jm_hasMoreElements_0(l_enumuration)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N69262) ))
         (( l_key = jm_nextElement_0(l_enumuration) ))
         if (( (jexc != 0) )); then
             break
@@ -131,6 +133,7 @@ AbeHttpRequestInfo__init_b_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69262) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

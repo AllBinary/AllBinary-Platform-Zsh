@@ -26,7 +26,7 @@ functions -M InitEmulatorFactory__sget_instance 0 0
 InitEmulatorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InitEmulatorFactory__clinit() ))
-    (( InitEmulatorFactory__sv_instance = v ))
+    (( InitEmulatorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InitEmulatorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ InitEmulatorFactory__clinit() {
     fi
     (( InitEmulatorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InitEmulatorFactory__sv_instance = InitEmulatorFactory__new_0() ))
+    (( InitEmulatorFactory__sv_instance = jr_p0(InitEmulatorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InitEmulatorFactory__clinit 0 0

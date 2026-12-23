@@ -26,7 +26,7 @@ functions -M GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE 0 0
 GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicPathFinderBase__clinit() ))
-    (( GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v ))
+    (( GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE 1 1
@@ -36,7 +36,7 @@ GeographicPathFinderBase__clinit() {
     fi
     (( GeographicPathFinderBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = GeographicPathFinderBase__new_0() ))
+    (( GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jr_p0(GeographicPathFinderBase__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicPathFinderBase__clinit 0 0

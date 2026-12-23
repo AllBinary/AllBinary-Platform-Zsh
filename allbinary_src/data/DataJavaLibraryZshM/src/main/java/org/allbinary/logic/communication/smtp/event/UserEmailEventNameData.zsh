@@ -26,7 +26,7 @@ functions -M UserEmailEventNameData__sget_userNameEvenNameHashMap 0 0
 UserEmailEventNameData__sset_userNameEvenNameHashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_userNameEvenNameHashMap = v ))
+    (( UserEmailEventNameData__sv_userNameEvenNameHashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_userNameEvenNameHashMap 1 1
@@ -52,7 +52,7 @@ functions -M UserEmailEventNameData__sget_INSTALLER 0 0
 UserEmailEventNameData__sset_INSTALLER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_INSTALLER = v ))
+    (( UserEmailEventNameData__sv_INSTALLER = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_INSTALLER 1 1
@@ -65,7 +65,7 @@ functions -M UserEmailEventNameData__sget_EXCEPTION 0 0
 UserEmailEventNameData__sset_EXCEPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_EXCEPTION = v ))
+    (( UserEmailEventNameData__sv_EXCEPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_EXCEPTION 1 1
@@ -78,7 +78,7 @@ functions -M UserEmailEventNameData__sget_LOGGEDEXCEPTION 0 0
 UserEmailEventNameData__sset_LOGGEDEXCEPTION() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_LOGGEDEXCEPTION = v ))
+    (( UserEmailEventNameData__sv_LOGGEDEXCEPTION = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_LOGGEDEXCEPTION 1 1
@@ -91,7 +91,7 @@ functions -M UserEmailEventNameData__sget_ERROR 0 0
 UserEmailEventNameData__sset_ERROR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ERROR = v ))
+    (( UserEmailEventNameData__sv_ERROR = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ERROR 1 1
@@ -104,7 +104,7 @@ functions -M UserEmailEventNameData__sget_OUTOFMEMORY 0 0
 UserEmailEventNameData__sset_OUTOFMEMORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_OUTOFMEMORY = v ))
+    (( UserEmailEventNameData__sv_OUTOFMEMORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_OUTOFMEMORY 1 1
@@ -117,7 +117,7 @@ functions -M UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES 0 0
 UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = v ))
+    (( UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES 1 1
@@ -130,7 +130,7 @@ functions -M UserEmailEventNameData__sget_STOREERROROCCURRED 0 0
 UserEmailEventNameData__sset_STOREERROROCCURRED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STOREERROROCCURRED = v ))
+    (( UserEmailEventNameData__sv_STOREERROROCCURRED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STOREERROROCCURRED 1 1
@@ -143,7 +143,7 @@ functions -M UserEmailEventNameData__sget_STOREOUTOFMEMORY 0 0
 UserEmailEventNameData__sset_STOREOUTOFMEMORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STOREOUTOFMEMORY = v ))
+    (( UserEmailEventNameData__sv_STOREOUTOFMEMORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STOREOUTOFMEMORY 1 1
@@ -156,7 +156,7 @@ functions -M UserEmailEventNameData__sget_STORECREATED 0 0
 UserEmailEventNameData__sset_STORECREATED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STORECREATED = v ))
+    (( UserEmailEventNameData__sv_STORECREATED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STORECREATED 1 1
@@ -169,7 +169,7 @@ functions -M UserEmailEventNameData__sget_STOREOPENED 0 0
 UserEmailEventNameData__sset_STOREOPENED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STOREOPENED = v ))
+    (( UserEmailEventNameData__sv_STOREOPENED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STOREOPENED 1 1
@@ -182,7 +182,7 @@ functions -M UserEmailEventNameData__sget_STORECLOSED 0 0
 UserEmailEventNameData__sset_STORECLOSED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STORECLOSED = v ))
+    (( UserEmailEventNameData__sv_STORECLOSED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STORECLOSED 1 1
@@ -195,7 +195,7 @@ functions -M UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES 0 0
 UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = v ))
+    (( UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES 1 1
@@ -208,7 +208,7 @@ functions -M UserEmailEventNameData__sget_PRODUCTISOUT 0 0
 UserEmailEventNameData__sset_PRODUCTISOUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_PRODUCTISOUT = v ))
+    (( UserEmailEventNameData__sv_PRODUCTISOUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_PRODUCTISOUT 1 1
@@ -221,7 +221,7 @@ functions -M UserEmailEventNameData__sget_PRODUCTISAVAILABLE 0 0
 UserEmailEventNameData__sset_PRODUCTISAVAILABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_PRODUCTISAVAILABLE = v ))
+    (( UserEmailEventNameData__sv_PRODUCTISAVAILABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_PRODUCTISAVAILABLE 1 1
@@ -234,7 +234,7 @@ functions -M UserEmailEventNameData__sget_PRODUCTISOLD 0 0
 UserEmailEventNameData__sset_PRODUCTISOLD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_PRODUCTISOLD = v ))
+    (( UserEmailEventNameData__sv_PRODUCTISOLD = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_PRODUCTISOLD 1 1
@@ -247,7 +247,7 @@ functions -M UserEmailEventNameData__sget_PRODUCTISONSALE 0 0
 UserEmailEventNameData__sset_PRODUCTISONSALE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_PRODUCTISONSALE = v ))
+    (( UserEmailEventNameData__sv_PRODUCTISONSALE = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_PRODUCTISONSALE 1 1
@@ -260,7 +260,7 @@ functions -M UserEmailEventNameData__sget_PRODUCTSALEISOVER 0 0
 UserEmailEventNameData__sset_PRODUCTSALEISOVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_PRODUCTSALEISOVER = v ))
+    (( UserEmailEventNameData__sv_PRODUCTSALEISOVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_PRODUCTSALEISOVER 1 1
@@ -273,7 +273,7 @@ functions -M UserEmailEventNameData__sget_ORDERPREPROCESSING 0 0
 UserEmailEventNameData__sset_ORDERPREPROCESSING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ORDERPREPROCESSING = v ))
+    (( UserEmailEventNameData__sv_ORDERPREPROCESSING = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ORDERPREPROCESSING 1 1
@@ -286,7 +286,7 @@ functions -M UserEmailEventNameData__sget_ORDERPROCESSING 0 0
 UserEmailEventNameData__sset_ORDERPROCESSING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ORDERPROCESSING = v ))
+    (( UserEmailEventNameData__sv_ORDERPROCESSING = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ORDERPROCESSING 1 1
@@ -299,7 +299,7 @@ functions -M UserEmailEventNameData__sget_ORDERCANCELLED 0 0
 UserEmailEventNameData__sset_ORDERCANCELLED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ORDERCANCELLED = v ))
+    (( UserEmailEventNameData__sv_ORDERCANCELLED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ORDERCANCELLED 1 1
@@ -312,7 +312,7 @@ functions -M UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED 0 0
 UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = v ))
+    (( UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED 1 1
@@ -325,7 +325,7 @@ functions -M UserEmailEventNameData__sget_ORDERSHIPPED 0 0
 UserEmailEventNameData__sset_ORDERSHIPPED() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_ORDERSHIPPED = v ))
+    (( UserEmailEventNameData__sv_ORDERSHIPPED = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_ORDERSHIPPED 1 1
@@ -338,7 +338,7 @@ functions -M UserEmailEventNameData__sget_QUOTEREQUEST 0 0
 UserEmailEventNameData__sset_QUOTEREQUEST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_QUOTEREQUEST = v ))
+    (( UserEmailEventNameData__sv_QUOTEREQUEST = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_QUOTEREQUEST 1 1
@@ -351,7 +351,7 @@ functions -M UserEmailEventNameData__sget_NEWPASSWORD 0 0
 UserEmailEventNameData__sset_NEWPASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserEmailEventNameData__clinit() ))
-    (( UserEmailEventNameData__sv_NEWPASSWORD = v ))
+    (( UserEmailEventNameData__sv_NEWPASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserEmailEventNameData__sset_NEWPASSWORD 1 1
@@ -361,32 +361,32 @@ UserEmailEventNameData__clinit() {
     fi
     (( UserEmailEventNameData__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserEmailEventNameData__sv_userNameEvenNameHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+    (( UserEmailEventNameData__sv_userNameEvenNameHashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
     (( UserEmailEventNameData__sv_nextId = 0 ))
-    (( UserEmailEventNameData__sv_INSTALLER = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_c51979f6ab20d5ec))) ))
-    (( UserEmailEventNameData__sv_EXCEPTION = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_82eed2f6a2917b28))) ))
-    (( UserEmailEventNameData__sv_LOGGEDEXCEPTION = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_030c86ed2cfb83bd))) ))
-    (( UserEmailEventNameData__sv_ERROR = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af57223e36cdc7bf))) ))
-    (( UserEmailEventNameData__sv_OUTOFMEMORY = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_572734cc607270b6))) ))
-    (( UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_daa71a1240f73bdf))) ))
-    (( UserEmailEventNameData__sv_STOREERROROCCURRED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_9878da4147dea2a9))) ))
-    (( UserEmailEventNameData__sv_STOREOUTOFMEMORY = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_03258b235008c3f2))) ))
-    (( UserEmailEventNameData__sv_STORECREATED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6653455585580410))) ))
-    (( UserEmailEventNameData__sv_STOREOPENED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_e2cd5087cdaba769))) ))
-    (( UserEmailEventNameData__sv_STORECLOSED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_d1c69418c450b6c4))) ))
-    (( UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_783e8fdbb3567564))) ))
-    (( UserEmailEventNameData__sv_PRODUCTISOUT = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_07e00f0eedad2e22))) ))
-    (( UserEmailEventNameData__sv_PRODUCTISAVAILABLE = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_5ef1f69e5466bf96))) ))
-    (( UserEmailEventNameData__sv_PRODUCTISOLD = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6c66dcba9070a77a))) ))
-    (( UserEmailEventNameData__sv_PRODUCTISONSALE = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_bc943fd4c27cbb79))) ))
-    (( UserEmailEventNameData__sv_PRODUCTSALEISOVER = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af765c73341e69c2))) ))
-    (( UserEmailEventNameData__sv_ORDERPREPROCESSING = UserEmailEventNameData__new_1(OrderHistoryData__sget_PREPROCESSING()) ))
-    (( UserEmailEventNameData__sv_ORDERPROCESSING = UserEmailEventNameData__new_1(OrderHistoryData__sget_PROCESSING()) ))
-    (( UserEmailEventNameData__sv_ORDERCANCELLED = UserEmailEventNameData__new_1(OrderHistoryData__sget_CANCELLED()) ))
-    (( UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = UserEmailEventNameData__new_1(OrderHistoryData__sget_PARTIALLYSHIPPED()) ))
-    (( UserEmailEventNameData__sv_ORDERSHIPPED = UserEmailEventNameData__new_1(OrderHistoryData__sget_SHIPPED()) ))
-    (( UserEmailEventNameData__sv_QUOTEREQUEST = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_2aaa24adea3c6a8a))) ))
-    (( UserEmailEventNameData__sv_NEWPASSWORD = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_0b83139d85dc5a6c))) ))
+    (( UserEmailEventNameData__sv_INSTALLER = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_c51979f6ab20d5ec)))) ))
+    (( UserEmailEventNameData__sv_EXCEPTION = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_82eed2f6a2917b28)))) ))
+    (( UserEmailEventNameData__sv_LOGGEDEXCEPTION = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_030c86ed2cfb83bd)))) ))
+    (( UserEmailEventNameData__sv_ERROR = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af57223e36cdc7bf)))) ))
+    (( UserEmailEventNameData__sv_OUTOFMEMORY = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_572734cc607270b6)))) ))
+    (( UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_daa71a1240f73bdf)))) ))
+    (( UserEmailEventNameData__sv_STOREERROROCCURRED = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_9878da4147dea2a9)))) ))
+    (( UserEmailEventNameData__sv_STOREOUTOFMEMORY = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_03258b235008c3f2)))) ))
+    (( UserEmailEventNameData__sv_STORECREATED = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6653455585580410)))) ))
+    (( UserEmailEventNameData__sv_STOREOPENED = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_e2cd5087cdaba769)))) ))
+    (( UserEmailEventNameData__sv_STORECLOSED = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_d1c69418c450b6c4)))) ))
+    (( UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_783e8fdbb3567564)))) ))
+    (( UserEmailEventNameData__sv_PRODUCTISOUT = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_07e00f0eedad2e22)))) ))
+    (( UserEmailEventNameData__sv_PRODUCTISAVAILABLE = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_5ef1f69e5466bf96)))) ))
+    (( UserEmailEventNameData__sv_PRODUCTISOLD = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6c66dcba9070a77a)))) ))
+    (( UserEmailEventNameData__sv_PRODUCTISONSALE = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_bc943fd4c27cbb79)))) ))
+    (( UserEmailEventNameData__sv_PRODUCTSALEISOVER = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af765c73341e69c2)))) ))
+    (( UserEmailEventNameData__sv_ORDERPREPROCESSING = jr_p0(UserEmailEventNameData__new_1(OrderHistoryData__sget_PREPROCESSING())) ))
+    (( UserEmailEventNameData__sv_ORDERPROCESSING = jr_p0(UserEmailEventNameData__new_1(OrderHistoryData__sget_PROCESSING())) ))
+    (( UserEmailEventNameData__sv_ORDERCANCELLED = jr_p0(UserEmailEventNameData__new_1(OrderHistoryData__sget_CANCELLED())) ))
+    (( UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = jr_p0(UserEmailEventNameData__new_1(OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
+    (( UserEmailEventNameData__sv_ORDERSHIPPED = jr_p0(UserEmailEventNameData__new_1(OrderHistoryData__sget_SHIPPED())) ))
+    (( UserEmailEventNameData__sv_QUOTEREQUEST = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_2aaa24adea3c6a8a)))) ))
+    (( UserEmailEventNameData__sv_NEWPASSWORD = jr_p0(UserEmailEventNameData__new_1(jr_str(jr_lit(jls_0b83139d85dc5a6c)))) ))
     (( 0 )); return
 }
 functions -M UserEmailEventNameData__clinit 0 0

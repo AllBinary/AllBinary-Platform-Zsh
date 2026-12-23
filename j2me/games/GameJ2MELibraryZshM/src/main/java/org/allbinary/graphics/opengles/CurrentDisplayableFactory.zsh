@@ -26,7 +26,7 @@ functions -M CurrentDisplayableFactory__sget_instance 0 0
 CurrentDisplayableFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CurrentDisplayableFactory__clinit() ))
-    (( CurrentDisplayableFactory__sv_instance = v ))
+    (( CurrentDisplayableFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CurrentDisplayableFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ CurrentDisplayableFactory__clinit() {
     fi
     (( CurrentDisplayableFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( CurrentDisplayableFactory__sv_instance = CurrentDisplayableFactory__new_0() ))
+    (( CurrentDisplayableFactory__sv_instance = jr_p0(CurrentDisplayableFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M CurrentDisplayableFactory__clinit 0 0

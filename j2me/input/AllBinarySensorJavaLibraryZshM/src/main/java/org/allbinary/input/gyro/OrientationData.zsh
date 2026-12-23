@@ -26,7 +26,7 @@ functions -M OrientationData__sget_SINGLETON 0 0
 OrientationData__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrientationData__clinit() ))
-    (( OrientationData__sv_SINGLETON = v ))
+    (( OrientationData__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrientationData__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ OrientationData__clinit() {
     fi
     (( OrientationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrientationData__sv_SINGLETON = OrientationData__new_0() ))
+    (( OrientationData__sv_SINGLETON = jr_p0(OrientationData__new_0()) ))
     (( 0 )); return
 }
 functions -M OrientationData__clinit 0 0

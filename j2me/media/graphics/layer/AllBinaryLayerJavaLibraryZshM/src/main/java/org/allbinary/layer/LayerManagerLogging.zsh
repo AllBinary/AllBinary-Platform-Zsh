@@ -26,7 +26,7 @@ functions -M LayerManagerLogging__sget_instance 0 0
 LayerManagerLogging__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerManagerLogging__clinit() ))
-    (( LayerManagerLogging__sv_instance = v ))
+    (( LayerManagerLogging__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerManagerLogging__sset_instance 1 1
@@ -49,7 +49,7 @@ LayerManagerLogging__clinit() {
     fi
     (( LayerManagerLogging__sinit = 1 ))
     (( LayerManagerLoggingBase__clinit() ))
-    (( LayerManagerLogging__sv_instance = LayerManagerLogging__new_0() ))
+    (( LayerManagerLogging__sv_instance = jr_p0(LayerManagerLogging__new_0()) ))
     (( LayerManagerLogging__sv_removeFailed = 0 ))
     (( 0 )); return
 }
@@ -224,7 +224,7 @@ LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolea
 functions -M LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4 4
 LayerManagerLogging__m_log_1__pO__xLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_commonSeps=0 l_allBinaryLayer=0 l_index=0 jfirst_N73491=0
+    local -i l_layerManager=0 l_size=0 l_commonSeps=0 l_allBinaryLayer=0 l_index=0 jfirst_N73491=0 jrl_N73491=0 lk_allBinaryLayer=0
     (( l_layerManager = p_layerManager ))
     (( jm_delete_2__hII__xint_int(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this))) ))
     if (( (jexc != 0) )); then
@@ -249,7 +249,9 @@ LayerManagerLogging__m_log_1__pO__xLayerManager() {
     (( l_allBinaryLayer = 0 ))
     (( l_index = 0 ))
     (( jfirst_N73491 = 1 ))
+    (( jrl_N73491 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73491) ))
         if (( (!jfirst_N73491) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -257,7 +259,8 @@ LayerManagerLogging__m_log_1__pO__xLayerManager() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_allBinaryLayer = (jm_getLayerAt_1__hI__xint(l_layerManager, l_index)) ))
+        (( l_allBinaryLayer = jr_lkeep((jm_getLayerAt_1__hI__xint(l_layerManager, l_index)), jrl_N73491, jrl_N73491, l_allBinaryLayer, lk_allBinaryLayer) ))
+        (( lk_allBinaryLayer = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -266,6 +269,7 @@ LayerManagerLogging__m_log_1__pO__xLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73491) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

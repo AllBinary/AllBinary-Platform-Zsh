@@ -25,7 +25,7 @@ functions -M TempInputRobotNames__sget_LOW_NAME 0 0
 TempInputRobotNames__sset_LOW_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TempInputRobotNames__clinit() ))
-    (( TempInputRobotNames__sv_LOW_NAME = v ))
+    (( TempInputRobotNames__sv_LOW_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TempInputRobotNames__sset_LOW_NAME 1 1
@@ -38,7 +38,7 @@ functions -M TempInputRobotNames__sget_SYS_NAME 0 0
 TempInputRobotNames__sset_SYS_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TempInputRobotNames__clinit() ))
-    (( TempInputRobotNames__sv_SYS_NAME = v ))
+    (( TempInputRobotNames__sv_SYS_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TempInputRobotNames__sset_SYS_NAME 1 1
@@ -51,7 +51,7 @@ functions -M TempInputRobotNames__sget_DX_NAME 0 0
 TempInputRobotNames__sset_DX_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TempInputRobotNames__clinit() ))
-    (( TempInputRobotNames__sv_DX_NAME = v ))
+    (( TempInputRobotNames__sv_DX_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TempInputRobotNames__sset_DX_NAME 1 1
@@ -61,9 +61,9 @@ TempInputRobotNames__clinit() {
     fi
     (( TempInputRobotNames__sinit = 1 ))
     (( Object__clinit() ))
-    (( TempInputRobotNames__sv_LOW_NAME = jr_str(jr_lit(jls_3d0979f1b942dfa0)) ))
-    (( TempInputRobotNames__sv_SYS_NAME = jr_str(jr_lit(jls_fb3fc766ae3f89f2)) ))
-    (( TempInputRobotNames__sv_DX_NAME = jr_str(jr_lit(jls_5dacd3db68402318)) ))
+    (( TempInputRobotNames__sv_LOW_NAME = jr_p0(jr_str(jr_lit(jls_3d0979f1b942dfa0))) ))
+    (( TempInputRobotNames__sv_SYS_NAME = jr_p0(jr_str(jr_lit(jls_fb3fc766ae3f89f2))) ))
+    (( TempInputRobotNames__sv_DX_NAME = jr_p0(jr_str(jr_lit(jls_5dacd3db68402318))) ))
     (( 0 )); return
 }
 functions -M TempInputRobotNames__clinit 0 0

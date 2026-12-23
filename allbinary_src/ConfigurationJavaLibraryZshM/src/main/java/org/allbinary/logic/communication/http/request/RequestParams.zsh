@@ -152,7 +152,7 @@ RequestParams__m_getMap_0() {
 functions -M RequestParams__m_getMap_0 1 1
 RequestParams__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_stringBuffer=0 l_keys=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N71840=0 l_key=0 l_values=0 l_e=0
+    local -i l_document=0 l_node=0 l_stringBuffer=0 l_keys=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N71840=0 jrl_N71840=0 l_key=0 l_values=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, RequestData__sget_REQUEST()) ))
@@ -177,7 +177,9 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_i = 0 ))
         (( jfirst_N71840 = 1 ))
+        (( jrl_N71840 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71840) ))
             if (( (!jfirst_N71840) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -222,6 +224,7 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71840) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -245,7 +248,7 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
 functions -M RequestParams__m_toXmlNode_1__pO__xDocument 2 2
 RequestParams__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_stringBuffer=0 l_i=0 jfirst_N72967=0 l_key=0 l_values=0
+    local -i l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_stringBuffer=0 l_i=0 jfirst_N72967=0 jrl_N72967=0 l_key=0 l_values=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -268,7 +271,9 @@ RequestParams__m_toHashMap_0() {
     fi
     (( l_i = 0 ))
     (( jfirst_N72967 = 1 ))
+    (( jrl_N72967 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72967) ))
         if (( (!jfirst_N72967) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -289,6 +294,7 @@ RequestParams__m_toHashMap_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72967) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

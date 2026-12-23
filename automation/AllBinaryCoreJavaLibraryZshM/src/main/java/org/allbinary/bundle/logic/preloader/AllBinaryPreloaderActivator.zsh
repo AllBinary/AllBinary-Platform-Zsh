@@ -26,7 +26,7 @@ functions -M AllBinaryPreloaderActivator__sget_context 0 0
 AllBinaryPreloaderActivator__sset_context() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryPreloaderActivator__clinit() ))
-    (( AllBinaryPreloaderActivator__sv_context = v ))
+    (( AllBinaryPreloaderActivator__sv_context = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryPreloaderActivator__sset_context 1 1
@@ -39,7 +39,7 @@ functions -M AllBinaryPreloaderActivator__sget_CRYPT_REGISTRY_NAME 0 0
 AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryPreloaderActivator__clinit() ))
-    (( AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = v ))
+    (( AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME 1 1
@@ -49,7 +49,7 @@ AllBinaryPreloaderActivator__clinit() {
     fi
     (( AllBinaryPreloaderActivator__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_str(jr_lit(jls_d35bb8ca1897195c)) ))
+    (( AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_p0(jr_str(jr_lit(jls_d35bb8ca1897195c))) ))
     (( 0 )); return
 }
 functions -M AllBinaryPreloaderActivator__clinit 0 0

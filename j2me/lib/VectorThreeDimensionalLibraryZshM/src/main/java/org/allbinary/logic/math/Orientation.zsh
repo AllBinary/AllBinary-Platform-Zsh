@@ -26,7 +26,7 @@ functions -M Orientation__sget_NONE 0 0
 Orientation__sset_NONE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Orientation__clinit() ))
-    (( Orientation__sv_NONE = v ))
+    (( Orientation__sv_NONE = jr_p0(v) ))
     (( v )); return
 }
 functions -M Orientation__sset_NONE 1 1
@@ -39,7 +39,7 @@ functions -M Orientation__sget_SINGLETON 0 0
 Orientation__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Orientation__clinit() ))
-    (( Orientation__sv_SINGLETON = v ))
+    (( Orientation__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M Orientation__sset_SINGLETON 1 1
@@ -49,8 +49,8 @@ Orientation__clinit() {
     fi
     (( Orientation__sinit = 1 ))
     (( Object__clinit() ))
-    (( Orientation__sv_NONE = Orientation__new_3(0, 0, 0) ))
-    (( Orientation__sv_SINGLETON = Orientation__new_3(0, 0, 0) ))
+    (( Orientation__sv_NONE = jr_p0(Orientation__new_3(0, 0, 0)) ))
+    (( Orientation__sv_SINGLETON = jr_p0(Orientation__new_3(0, 0, 0)) ))
     (( 0 )); return
 }
 functions -M Orientation__clinit 0 0

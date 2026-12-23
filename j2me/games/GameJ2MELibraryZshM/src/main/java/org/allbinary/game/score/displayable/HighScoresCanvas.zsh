@@ -26,7 +26,7 @@ functions -M HighScoresCanvas__sget_NAME 0 0
 HighScoresCanvas__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HighScoresCanvas__clinit() ))
-    (( HighScoresCanvas__sv_NAME = v ))
+    (( HighScoresCanvas__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M HighScoresCanvas__sset_NAME 1 1
@@ -36,7 +36,7 @@ HighScoresCanvas__clinit() {
     fi
     (( HighScoresCanvas__sinit = 1 ))
     (( GameCommandCanvas__clinit() ))
-    (( HighScoresCanvas__sv_NAME = jr_str(jr_lit(jls_340f15511f157eae)) ))
+    (( HighScoresCanvas__sv_NAME = jr_p0(jr_str(jr_lit(jls_340f15511f157eae))) ))
     (( 0 )); return
 }
 functions -M HighScoresCanvas__clinit 0 0

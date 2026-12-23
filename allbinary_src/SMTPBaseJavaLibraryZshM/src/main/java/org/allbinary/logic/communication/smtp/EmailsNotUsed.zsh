@@ -66,7 +66,7 @@ EmailsNotUsed__new_0() {
 functions -M EmailsNotUsed__new_0 0 0
 EmailsNotUsed__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72140=0 l_email=0 l_emailNode=0 l_e=0 l_error=0
+    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72140=0 jrl_N72140=0 l_email=0 l_emailNode=0 l_e=0 l_error=0
     (( l_document = p_document ))
     while true; do
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -87,7 +87,9 @@ EmailsNotUsed__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72140 = 1 ))
+        (( jrl_N72140 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72140) ))
             if (( (!jfirst_N72140) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -110,6 +112,7 @@ EmailsNotUsed__m_toXmlNode_1__pO__xDocument() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N72140) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -79,7 +79,7 @@ IntPermutationVisitor__m_print_1__pA__xintA() {
 functions -M IntPermutationVisitor__m_print_1__pA__xintA 2 2
 IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_stringBuilder=0 l_commonSeps=0 l_size=0 l_i=0 jfirst_N67485=0
+    local -i l_data=0 l_stringBuilder=0 l_commonSeps=0 l_size=0 l_i=0 jfirst_N67485=0 jrl_N67485=0
     (( l_data = p_data ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
@@ -92,7 +92,9 @@ IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67485 = 1 ))
+    (( jrl_N67485 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67485) ))
         if (( (!jfirst_N67485) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -109,6 +111,7 @@ IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67485) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

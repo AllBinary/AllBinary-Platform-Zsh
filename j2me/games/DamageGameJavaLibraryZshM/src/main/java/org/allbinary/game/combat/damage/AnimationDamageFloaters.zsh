@@ -37,7 +37,7 @@ AnimationDamageFloaters__initFields() {
 functions -M AnimationDamageFloaters__initFields 1 1
 AnimationDamageFloaters__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_animationInterfaceArray=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
-    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71451=0
+    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71451=0 jrl_N71451=0
     (( l_layerInterface = p_layerInterface ))
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( l_dx = p_dx ))
@@ -50,7 +50,9 @@ AnimationDamageFloaters__init_4() {
     (( AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)) ))
     (( jfirst_N71451 = 1 ))
+    (( jrl_N71451 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71451) ))
         if (( (!jfirst_N71451) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -63,6 +65,7 @@ AnimationDamageFloaters__init_4() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71451) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +112,7 @@ AnimationDamageFloaters__m_add_1__pI() {
 functions -M AnimationDamageFloaters__m_add_1__pI 2 2
 AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72312=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
+    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72312=0 jrl_N72312=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
     (( l_graphics = p_graphics ))
     while true; do
         (( l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this)) ))
@@ -126,7 +129,9 @@ AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
         fi
         (( l_index = 0 ))
         (( jfirst_N72312 = 1 ))
+        (( jrl_N72312 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72312) ))
             if (( (!jfirst_N72312) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -155,6 +160,7 @@ AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72312) ))
         if (( (jexc != 0) )); then
             break
         fi

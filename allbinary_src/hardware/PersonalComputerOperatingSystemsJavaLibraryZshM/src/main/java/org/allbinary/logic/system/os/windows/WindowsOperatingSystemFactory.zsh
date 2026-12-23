@@ -26,7 +26,7 @@ functions -M WindowsOperatingSystemFactory__sget_instance 0 0
 WindowsOperatingSystemFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WindowsOperatingSystemFactory__clinit() ))
-    (( WindowsOperatingSystemFactory__sv_instance = v ))
+    (( WindowsOperatingSystemFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WindowsOperatingSystemFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ WindowsOperatingSystemFactory__clinit() {
     fi
     (( WindowsOperatingSystemFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( WindowsOperatingSystemFactory__sv_instance = WindowsOperatingSystemFactory__new_0() ))
+    (( WindowsOperatingSystemFactory__sv_instance = jr_p0(WindowsOperatingSystemFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M WindowsOperatingSystemFactory__clinit 0 0

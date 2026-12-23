@@ -26,7 +26,7 @@ functions -M LayerInterfaceFactory__sget_SINGLETON 0 0
 LayerInterfaceFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerInterfaceFactory__clinit() ))
-    (( LayerInterfaceFactory__sv_SINGLETON = v ))
+    (( LayerInterfaceFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerInterfaceFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ LayerInterfaceFactory__clinit() {
     fi
     (( LayerInterfaceFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LayerInterfaceFactory__sv_SINGLETON = LayerInterfaceFactory__new_0() ))
+    (( LayerInterfaceFactory__sv_SINGLETON = jr_p0(LayerInterfaceFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LayerInterfaceFactory__clinit 0 0

@@ -35,6 +35,13 @@ ShippingHelper__initFields() {
     (( 0 )); return
 }
 functions -M ShippingHelper__initFields 1 1
+ShippingHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ShippingHelper__oset_weblisketSession(this, 0) ))
+    (( ShippingHelper__oset_propertiesHashMap(this, 0) ))
+    (( 0 )); return
+}
+functions -M ShippingHelper__odrop 1 1
 ShippingHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_storeName=0
@@ -60,7 +67,7 @@ ShippingHelper__init_2() {
             (( 0 )); return
         fi
     fi
-    (( ShippingHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( ShippingHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +104,7 @@ ShippingHelper__m_setShippingType_0() {
     local -i l_success=0 l_order=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_e742f69903a326b8)) ))
-        (( l_order = jm_getOrder_0(ShippingHelper__uget_weblisketSession(this)) ))
+        (( l_order = jr_opop(jr_opush(ShippingHelper__uget_weblisketSession(this)) + jm_getOrder_0(ShippingHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

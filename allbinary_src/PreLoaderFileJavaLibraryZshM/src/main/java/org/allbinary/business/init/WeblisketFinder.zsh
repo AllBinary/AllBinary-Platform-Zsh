@@ -26,7 +26,7 @@ functions -M WeblisketFinder__sget_instance 0 0
 WeblisketFinder__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketFinder__clinit() ))
-    (( WeblisketFinder__sv_instance = v ))
+    (( WeblisketFinder__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketFinder__sset_instance 1 1
@@ -39,7 +39,7 @@ functions -M WeblisketFinder__sget_KEY 0 0
 WeblisketFinder__sset_KEY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeblisketFinder__clinit() ))
-    (( WeblisketFinder__sv_KEY = v ))
+    (( WeblisketFinder__sv_KEY = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeblisketFinder__sset_KEY 1 1
@@ -49,8 +49,8 @@ WeblisketFinder__clinit() {
     fi
     (( WeblisketFinder__sinit = 1 ))
     (( Object__clinit() ))
-    (( WeblisketFinder__sv_instance = WeblisketFinder__new_0() ))
-    (( WeblisketFinder__sv_KEY = jr_str(jr_lit(jls_246112c0d04a25ef)) ))
+    (( WeblisketFinder__sv_instance = jr_p0(WeblisketFinder__new_0()) ))
+    (( WeblisketFinder__sv_KEY = jr_p0(jr_str(jr_lit(jls_246112c0d04a25ef))) ))
     (( 0 )); return
 }
 functions -M WeblisketFinder__clinit 0 0

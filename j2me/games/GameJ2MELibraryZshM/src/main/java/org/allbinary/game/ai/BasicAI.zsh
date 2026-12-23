@@ -26,7 +26,7 @@ functions -M BasicAI__sget_AI_VISITOR 0 0
 BasicAI__sset_AI_VISITOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicAI__clinit() ))
-    (( BasicAI__sv_AI_VISITOR = v ))
+    (( BasicAI__sv_AI_VISITOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicAI__sset_AI_VISITOR 1 1
@@ -39,7 +39,7 @@ functions -M BasicAI__sget_ID 0 0
 BasicAI__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicAI__clinit() ))
-    (( BasicAI__sv_ID = v ))
+    (( BasicAI__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicAI__sset_ID 1 1
@@ -49,8 +49,8 @@ BasicAI__clinit() {
     fi
     (( BasicAI__sinit = 1 ))
     (( ArtificialIntelligence__clinit() ))
-    (( BasicAI__sv_AI_VISITOR = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
-    (( BasicAI__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
+    (( BasicAI__sv_AI_VISITOR = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2)) ))
+    (( BasicAI__sv_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1)) ))
     (( 0 )); return
 }
 functions -M BasicAI__clinit 0 0

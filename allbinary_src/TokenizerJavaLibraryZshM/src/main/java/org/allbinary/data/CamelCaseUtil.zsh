@@ -26,7 +26,7 @@ functions -M CamelCaseUtil__sget_instance 0 0
 CamelCaseUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CamelCaseUtil__clinit() ))
-    (( CamelCaseUtil__sv_instance = v ))
+    (( CamelCaseUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CamelCaseUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ CamelCaseUtil__clinit() {
     fi
     (( CamelCaseUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( CamelCaseUtil__sv_instance = CamelCaseUtil__new_0() ))
+    (( CamelCaseUtil__sv_instance = jr_p0(CamelCaseUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M CamelCaseUtil__clinit 0 0
@@ -77,7 +77,7 @@ CamelCaseUtil__s_getInstance_0() {
 functions -M CamelCaseUtil__s_getInstance_0 0 0
 CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N69323=0
+    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N69323=0 jrl_N69323=0 lk_word=0
     (( l_string = p_string ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
@@ -107,7 +107,9 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
     (( l_word = 0 ))
     (( l_i = 0 ))
     (( jfirst_N69323 = 1 ))
+    (( jrl_N69323 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69323) ))
         if (( (!jfirst_N69323) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -115,11 +117,13 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_word = jm_get_1__hI__xint(l_list, l_i) ))
+        (( l_word = jr_lkeep(jm_get_1__hI__xint(l_list, l_i), jrl_N69323, jrl_N69323, l_word, lk_word) ))
+        (( lk_word = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_word = (jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS__xString(jm_appendchar_1__hC__xchar(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))) ))
+        (( l_word = jr_lkeep((jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS__xString(jm_appendchar_1__hC__xchar(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))), jrl_N69323, jrl_N69323, l_word, lk_word) ))
+        (( lk_word = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -128,6 +132,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69323) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

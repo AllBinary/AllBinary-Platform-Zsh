@@ -25,7 +25,7 @@ functions -M NoScoreable__sget_SINGLETON 0 0
 NoScoreable__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoScoreable__clinit() ))
-    (( NoScoreable__sv_SINGLETON = v ))
+    (( NoScoreable__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoScoreable__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NoScoreable__clinit() {
     fi
     (( NoScoreable__sinit = 1 ))
     (( Scoreable__clinit() ))
-    (( NoScoreable__sv_SINGLETON = NoScoreable__new_0() ))
+    (( NoScoreable__sv_SINGLETON = jr_p0(NoScoreable__new_0()) ))
     (( 0 )); return
 }
 functions -M NoScoreable__clinit 0 0

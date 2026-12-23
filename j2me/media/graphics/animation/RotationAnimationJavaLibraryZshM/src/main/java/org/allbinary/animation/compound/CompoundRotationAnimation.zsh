@@ -293,11 +293,13 @@ CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimatio
 functions -M CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2 2
 CompoundRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N71947=0
+    local -i l_gl=0 l_index=0 jfirst_N71947=0 jrl_N71947=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N71947 = 1 ))
+    (( jrl_N71947 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71947) ))
         (( jfirst_N71947 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -307,6 +309,7 @@ CompoundRotationAnimation__m_set_1__pO__xGL() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71947) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

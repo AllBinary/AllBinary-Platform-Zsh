@@ -26,7 +26,7 @@ functions -M AboutPaintableFactory__sget_instance 0 0
 AboutPaintableFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AboutPaintableFactory__clinit() ))
-    (( AboutPaintableFactory__sv_instance = v ))
+    (( AboutPaintableFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AboutPaintableFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AboutPaintableFactory__clinit() {
     fi
     (( AboutPaintableFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0() ))
+    (( AboutPaintableFactory__sv_instance = jr_p0(AboutPaintableFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AboutPaintableFactory__clinit 0 0

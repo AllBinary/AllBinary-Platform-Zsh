@@ -26,7 +26,7 @@ functions -M SpriteFactory__sget_instance 0 0
 SpriteFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpriteFactory__clinit() ))
-    (( SpriteFactory__sv_instance = v ))
+    (( SpriteFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpriteFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SpriteFactory__clinit() {
     fi
     (( SpriteFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SpriteFactory__sv_instance = SpriteFactory__new_0() ))
+    (( SpriteFactory__sv_instance = jr_p0(SpriteFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SpriteFactory__clinit 0 0

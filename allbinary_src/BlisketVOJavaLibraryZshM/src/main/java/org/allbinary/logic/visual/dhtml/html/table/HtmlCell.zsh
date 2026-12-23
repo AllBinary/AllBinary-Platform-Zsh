@@ -112,7 +112,7 @@ HtmlCell__m_addText_1__pS() {
 functions -M HtmlCell__m_addText_1__pS 2 2
 HtmlCell__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N67421=0 l_key=0 l_value=0
+    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N67421=0 jrl_N67421=0 l_key=0 l_value=0 lk_result=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -134,7 +134,9 @@ HtmlCell__m_toString_0() {
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
     (( l_i = 0 ))
     (( jfirst_N67421 = 1 ))
+    (( jrl_N67421 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67421) ))
         if (( (!jfirst_N67421) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -151,14 +153,19 @@ HtmlCell__m_toString_0() {
             break
         fi
         if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
-            (( l_result = jr_concat(l_result, l_key) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
-            (( l_result = jr_concat(l_result, l_value) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_key), jrl_N67421, jrl_N67421, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))), jrl_N67421, jrl_N67421, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_value), jrl_N67421, jrl_N67421, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))), jrl_N67421, jrl_N67421, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67421) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

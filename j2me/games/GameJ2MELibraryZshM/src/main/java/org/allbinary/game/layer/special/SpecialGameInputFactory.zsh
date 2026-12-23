@@ -25,7 +25,7 @@ functions -M SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT 0 0
 SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SpecialGameInputFactory__clinit() ))
-    (( SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = v ))
+    (( SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = jr_p0(v) ))
     (( v )); return
 }
 functions -M SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT 1 1
@@ -35,7 +35,7 @@ SpecialGameInputFactory__clinit() {
     fi
     (( SpecialGameInputFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = SpecialGameInput__new_0() ))
+    (( SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = jr_p0(SpecialGameInput__new_0()) ))
     (( 0 )); return
 }
 functions -M SpecialGameInputFactory__clinit 0 0

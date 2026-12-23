@@ -25,7 +25,7 @@ functions -M RequestData__sget_REQUEST 0 0
 RequestData__sset_REQUEST() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RequestData__clinit() ))
-    (( RequestData__sv_REQUEST = v ))
+    (( RequestData__sv_REQUEST = jr_p0(v) ))
     (( v )); return
 }
 functions -M RequestData__sset_REQUEST 1 1
@@ -38,7 +38,7 @@ functions -M RequestData__sget_PARAMETER 0 0
 RequestData__sset_PARAMETER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RequestData__clinit() ))
-    (( RequestData__sv_PARAMETER = v ))
+    (( RequestData__sv_PARAMETER = jr_p0(v) ))
     (( v )); return
 }
 functions -M RequestData__sset_PARAMETER 1 1
@@ -51,7 +51,7 @@ functions -M RequestData__sget_VIEWS 0 0
 RequestData__sset_VIEWS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RequestData__clinit() ))
-    (( RequestData__sv_VIEWS = v ))
+    (( RequestData__sv_VIEWS = jr_p0(v) ))
     (( v )); return
 }
 functions -M RequestData__sset_VIEWS 1 1
@@ -64,7 +64,7 @@ functions -M RequestData__sget_VISITORS 0 0
 RequestData__sset_VISITORS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RequestData__clinit() ))
-    (( RequestData__sv_VISITORS = v ))
+    (( RequestData__sv_VISITORS = jr_p0(v) ))
     (( v )); return
 }
 functions -M RequestData__sset_VISITORS 1 1
@@ -74,10 +74,10 @@ RequestData__clinit() {
     fi
     (( RequestData__sinit = 1 ))
     (( Object__clinit() ))
-    (( RequestData__sv_REQUEST = jr_str(jr_lit(jls_e788ee0670ad293e)) ))
-    (( RequestData__sv_PARAMETER = jr_str(jr_lit(jls_6f36dacaddbd30eb)) ))
-    (( RequestData__sv_VIEWS = jr_str(jr_lit(jls_ab77a7de3a1b5d7c)) ))
-    (( RequestData__sv_VISITORS = jr_str(jr_lit(jls_9ac9ac80d054023d)) ))
+    (( RequestData__sv_REQUEST = jr_p0(jr_str(jr_lit(jls_e788ee0670ad293e))) ))
+    (( RequestData__sv_PARAMETER = jr_p0(jr_str(jr_lit(jls_6f36dacaddbd30eb))) ))
+    (( RequestData__sv_VIEWS = jr_p0(jr_str(jr_lit(jls_ab77a7de3a1b5d7c))) ))
+    (( RequestData__sv_VISITORS = jr_p0(jr_str(jr_lit(jls_9ac9ac80d054023d))) ))
     (( 0 )); return
 }
 functions -M RequestData__clinit 0 0

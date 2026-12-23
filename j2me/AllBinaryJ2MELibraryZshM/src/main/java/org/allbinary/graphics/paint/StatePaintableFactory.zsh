@@ -25,7 +25,7 @@ functions -M StatePaintableFactory__sget_instance 0 0
 StatePaintableFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StatePaintableFactory__clinit() ))
-    (( StatePaintableFactory__sv_instance = v ))
+    (( StatePaintableFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StatePaintableFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ StatePaintableFactory__clinit() {
     fi
     (( StatePaintableFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StatePaintableFactory__sv_instance = StatePaintable__new_0() ))
+    (( StatePaintableFactory__sv_instance = jr_p0(StatePaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M StatePaintableFactory__clinit 0 0

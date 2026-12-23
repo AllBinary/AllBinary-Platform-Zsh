@@ -26,7 +26,7 @@ functions -M DropLayerFactory__sget_DROP_LAYER_FACTORY 0 0
 DropLayerFactory__sset_DROP_LAYER_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DropLayerFactory__clinit() ))
-    (( DropLayerFactory__sv_DROP_LAYER_FACTORY = v ))
+    (( DropLayerFactory__sv_DROP_LAYER_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M DropLayerFactory__sset_DROP_LAYER_FACTORY 1 1
@@ -36,7 +36,7 @@ DropLayerFactory__clinit() {
     fi
     (( DropLayerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( DropLayerFactory__sv_DROP_LAYER_FACTORY = DropLayerFactory__new_0() ))
+    (( DropLayerFactory__sv_DROP_LAYER_FACTORY = jr_p0(DropLayerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M DropLayerFactory__clinit 0 0

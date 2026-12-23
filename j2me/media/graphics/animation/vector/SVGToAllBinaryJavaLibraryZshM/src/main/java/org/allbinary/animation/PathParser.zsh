@@ -38,7 +38,7 @@ PathParser__new_0() {
 functions -M PathParser__new_0 0 0
 PathParser__s_tokenize_1__pS() {
     local -i p_d=${1/#$jMIN/$jMINX}
-    local -i l_d=0 l_tokens=0 l_sb=0 l_i=0 jfirst_N67780=0 l_c=0 l_res=0
+    local -i l_d=0 l_tokens=0 l_sb=0 l_i=0 jfirst_N67780=0 jrl_N67780=0 l_c=0 l_res=0
     (( PathParser__clinit() ))
     (( l_d = p_d ))
     (( l_tokens = BasicArrayListD__new_0() ))
@@ -51,7 +51,9 @@ PathParser__s_tokenize_1__pS() {
     fi
     (( l_i = 0 ))
     (( jfirst_N67780 = 1 ))
+    (( jrl_N67780 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67780) ))
         if (( (!jfirst_N67780) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -100,6 +102,7 @@ PathParser__s_tokenize_1__pS() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67780) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +128,7 @@ PathParser__s_tokenize_1__pS() {
 functions -M PathParser__s_tokenize_1__pS 1 1
 PathParser__s_parsePath_4__pSAAI() {
     local -i p_d=${1/#$jMIN/$jMINX} p_outX=${2/#$jMIN/$jMINX} p_outY=${3/#$jMIN/$jMINX} p_maxPoints=${4/#$jMIN/$jMINX}
-    local -i l_d=0 l_outX=0 l_outY=0 l_maxPoints=0 l_tokens=0 l_count=0 l_fixedPoint=0 l_curX=0 l_curY=0 l_startX=0 l_startY=0 l_idx=0 l_tok=0 l_cmd=0 l_x=0 l_y=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0
+    local -i l_d=0 l_outX=0 l_outY=0 l_maxPoints=0 l_tokens=0 l_count=0 l_fixedPoint=0 l_curX=0 l_curY=0 l_startX=0 l_startY=0 l_idx=0 jrl_N69331=0 l_tok=0 l_cmd=0 l_x=0 l_y=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 jrl_N72486=0
     (( PathParser__clinit() ))
     (( l_d = p_d ))
     (( l_outX = p_outX ))
@@ -148,7 +151,9 @@ PathParser__s_parsePath_4__pSAAI() {
     (( l_startX = 0 ))
     (( l_startY = 0 ))
     (( l_idx = 0 ))
+    (( jrl_N69331 = jr_rdepth() ))
     while (( (jt(jb((l_idx < jr_alen(l_tokens)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N69331) ))
         (( l_tok = jr_aget(l_tokens, ((l_idx = ((((l_idx + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_idx - 1)) ))
         if (( (jexc != 0) )); then
             break
@@ -289,7 +294,9 @@ PathParser__s_parsePath_4__pSAAI() {
                 break
             fi
         fi
+        (( jrl_N72486 = jr_rdepth() ))
         while (( (jt(jb((jt(jb((l_idx < jr_alen(l_tokens)))) && jt(jnot(PathParser__s_isCommand_1__hS__xString(jr_aget(l_tokens, l_idx))))))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N72486) ))
             if (( jt(jb((jt(jb((jt(jb((jt(jb((l_cmd == 77))) || jt(jb((l_cmd == 109)))))) || jt(jb((l_cmd == 76)))))) || jt(jb((l_cmd == 108)))))) )); then
                 (( l_x = jm_toFixed_1__hD__xdouble(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, ((l_idx = ((((l_idx + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_idx - 1)))) ))
                 if (( (jexc != 0) )); then
@@ -340,10 +347,12 @@ PathParser__s_parsePath_4__pSAAI() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N72486) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69331) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

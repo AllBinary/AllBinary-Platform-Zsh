@@ -26,7 +26,7 @@ functions -M PCKeyFactory__sget_SINGLETON 0 0
 PCKeyFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PCKeyFactory__clinit() ))
-    (( PCKeyFactory__sv_SINGLETON = v ))
+    (( PCKeyFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M PCKeyFactory__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ PCKeyFactory__clinit() {
     fi
     (( PCKeyFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( PCKeyFactory__sv_SINGLETON = PCKeyFactory__new_0() ))
+    (( PCKeyFactory__sv_SINGLETON = jr_p0(PCKeyFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M PCKeyFactory__clinit 0 0

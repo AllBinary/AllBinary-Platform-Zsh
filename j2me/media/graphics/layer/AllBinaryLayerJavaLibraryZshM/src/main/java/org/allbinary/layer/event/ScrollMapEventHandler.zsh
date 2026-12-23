@@ -25,7 +25,7 @@ functions -M ScrollMapEventHandler__sget_SINGLETON 0 0
 ScrollMapEventHandler__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ScrollMapEventHandler__clinit() ))
-    (( ScrollMapEventHandler__sv_SINGLETON = v ))
+    (( ScrollMapEventHandler__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M ScrollMapEventHandler__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ ScrollMapEventHandler__clinit() {
     fi
     (( ScrollMapEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( ScrollMapEventHandler__sv_SINGLETON = ScrollMapEventHandler__new_0() ))
+    (( ScrollMapEventHandler__sv_SINGLETON = jr_p0(ScrollMapEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M ScrollMapEventHandler__clinit 0 0

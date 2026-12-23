@@ -25,7 +25,7 @@ functions -M WithNormalAttributePointerOpenGLProcessor__sget_instance 0 0
 WithNormalAttributePointerOpenGLProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WithNormalAttributePointerOpenGLProcessor__clinit() ))
-    (( WithNormalAttributePointerOpenGLProcessor__sv_instance = v ))
+    (( WithNormalAttributePointerOpenGLProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WithNormalAttributePointerOpenGLProcessor__sset_instance 1 1
@@ -35,7 +35,7 @@ WithNormalAttributePointerOpenGLProcessor__clinit() {
     fi
     (( WithNormalAttributePointerOpenGLProcessor__sinit = 1 ))
     (( ObjectThreedOpenGLProcessor__clinit() ))
-    (( WithNormalAttributePointerOpenGLProcessor__sv_instance = WithNormalAttributePointerOpenGLProcessor__new_0() ))
+    (( WithNormalAttributePointerOpenGLProcessor__sv_instance = jr_p0(WithNormalAttributePointerOpenGLProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M WithNormalAttributePointerOpenGLProcessor__clinit 0 0

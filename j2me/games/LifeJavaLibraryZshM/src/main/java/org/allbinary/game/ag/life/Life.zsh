@@ -26,7 +26,7 @@ functions -M Life__sget_NO_LIFE 0 0
 Life__sset_NO_LIFE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Life__clinit() ))
-    (( Life__sv_NO_LIFE = v ))
+    (( Life__sv_NO_LIFE = jr_p0(v) ))
     (( v )); return
 }
 functions -M Life__sset_NO_LIFE 1 1
@@ -36,7 +36,7 @@ Life__clinit() {
     fi
     (( Life__sinit = 1 ))
     (( Object__clinit() ))
-    (( Life__sv_NO_LIFE = Life__s_createLife_0() ))
+    (( Life__sv_NO_LIFE = jr_p0(Life__s_createLife_0()) ))
     (( 0 )); return
 }
 functions -M Life__clinit 0 0

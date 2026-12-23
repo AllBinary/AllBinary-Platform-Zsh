@@ -26,7 +26,7 @@ functions -M SmallIntegerSingletonFactory__sget_instance 0 0
 SmallIntegerSingletonFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( SmallIntegerSingletonFactory__clinit() ))
-    (( SmallIntegerSingletonFactory__sv_instance = v ))
+    (( SmallIntegerSingletonFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M SmallIntegerSingletonFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ SmallIntegerSingletonFactory__clinit() {
     fi
     (( SmallIntegerSingletonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( SmallIntegerSingletonFactory__sv_instance = SmallIntegerSingletonFactory__new_0() ))
+    (( SmallIntegerSingletonFactory__sv_instance = jr_p0(SmallIntegerSingletonFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M SmallIntegerSingletonFactory__clinit 0 0
@@ -73,6 +73,13 @@ SmallIntegerSingletonFactory__initFields() {
     (( 0 )); return
 }
 functions -M SmallIntegerSingletonFactory__initFields 1 1
+SmallIntegerSingletonFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SmallIntegerSingletonFactory__oset_INTEGER_ARRAY(this, 0) ))
+    (( SmallIntegerSingletonFactory__oset_STRING_ARRAY(this, 0) ))
+    (( 0 )); return
+}
+functions -M SmallIntegerSingletonFactory__odrop 1 1
 SmallIntegerSingletonFactory__s_getInstance_0() {
     (( SmallIntegerSingletonFactory__clinit() ))
     (( SmallIntegerSingletonFactory__sget_instance() )); return
@@ -155,16 +162,18 @@ SmallIntegerSingletonFactory__m_getMinAllowed_0() {
 functions -M SmallIntegerSingletonFactory__m_getMinAllowed_0 1 1
 SmallIntegerSingletonFactory__m_initWithRange_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX} p_negativeValue=${3/#$jMIN/$jMINX}
-    local -i l_value=0 l_negativeValue=0 l_index=0 jfirst_N68640=0 jfirst_N68841=0
+    local -i l_value=0 l_negativeValue=0 l_index=0 jfirst_N68641=0 jrl_N68641=0 jfirst_N68842=0 jrl_N68842=0
     (( l_value = p_value ))
     (( l_negativeValue = p_negativeValue ))
     (( l_index = ji((l_value - 1)) ))
-    (( jfirst_N68640 = 1 ))
+    (( jfirst_N68641 = 1 ))
+    (( jrl_N68641 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N68640) )); then
+        (( jr_rnext(jrl_N68641) ))
+        if (( (!jfirst_N68641) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68640 = 0 ))
+        (( jfirst_N68641 = 0 ))
         if (( (!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))))) )); then
             break
         fi
@@ -173,16 +182,19 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68641) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_negativeValue - 1)) ))
-    (( jfirst_N68841 = 1 ))
+    (( jfirst_N68842 = 1 ))
+    (( jrl_N68842 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N68841) )); then
+        (( jr_rnext(jrl_N68842) ))
+        if (( (!jfirst_N68842) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68841 = 0 ))
+        (( jfirst_N68842 = 0 ))
         if (( (!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))) )); then
             break
         fi
@@ -191,6 +203,7 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68842) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -206,15 +219,17 @@ SmallIntegerSingletonFactory__m_initWithRange_2__pII() {
 functions -M SmallIntegerSingletonFactory__m_initWithRange_2__pII 3 3
 SmallIntegerSingletonFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69364=0 jfirst_N69570=0
+    local -i l_index=0 jfirst_N69365=0 jrl_N69365=0 jfirst_N69571=0 jrl_N69571=0
     if (( jt(jb((jt(jb((SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))))) )); then
         (( l_index = ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1)) ))
-        (( jfirst_N69364 = 1 ))
+        (( jfirst_N69365 = 1 ))
+        (( jrl_N69365 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N69364) )); then
+            (( jr_rnext(jrl_N69365) ))
+            if (( (!jfirst_N69365) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N69364 = 0 ))
+            (( jfirst_N69365 = 0 ))
             if (( (!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))))) )); then
                 break
             fi
@@ -223,16 +238,19 @@ SmallIntegerSingletonFactory__m_init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69365) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1)) ))
-        (( jfirst_N69570 = 1 ))
+        (( jfirst_N69571 = 1 ))
+        (( jrl_N69571 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N69570) )); then
+            (( jr_rnext(jrl_N69571) ))
+            if (( (!jfirst_N69571) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N69570 = 0 ))
+            (( jfirst_N69571 = 0 ))
             if (( (!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))) )); then
                 break
             fi
@@ -241,6 +259,7 @@ SmallIntegerSingletonFactory__m_init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69571) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

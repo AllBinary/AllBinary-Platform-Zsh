@@ -26,7 +26,7 @@ functions -M FlagGameResources__sget_ICON 0 0
 FlagGameResources__sset_ICON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FlagGameResources__clinit() ))
-    (( FlagGameResources__sv_ICON = v ))
+    (( FlagGameResources__sv_ICON = jr_p0(v) ))
     (( v )); return
 }
 functions -M FlagGameResources__sset_ICON 1 1
@@ -39,7 +39,7 @@ functions -M FlagGameResources__sget_BUILD 0 0
 FlagGameResources__sset_BUILD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FlagGameResources__clinit() ))
-    (( FlagGameResources__sv_BUILD = v ))
+    (( FlagGameResources__sv_BUILD = jr_p0(v) ))
     (( v )); return
 }
 functions -M FlagGameResources__sset_BUILD 1 1
@@ -52,7 +52,7 @@ functions -M FlagGameResources__sget_DESTROY 0 0
 FlagGameResources__sset_DESTROY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FlagGameResources__clinit() ))
-    (( FlagGameResources__sv_DESTROY = v ))
+    (( FlagGameResources__sv_DESTROY = jr_p0(v) ))
     (( v )); return
 }
 functions -M FlagGameResources__sset_DESTROY 1 1
@@ -65,7 +65,7 @@ functions -M FlagGameResources__sget_ICON_BUILD 0 0
 FlagGameResources__sset_ICON_BUILD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FlagGameResources__clinit() ))
-    (( FlagGameResources__sv_ICON_BUILD = v ))
+    (( FlagGameResources__sv_ICON_BUILD = jr_p0(v) ))
     (( v )); return
 }
 functions -M FlagGameResources__sset_ICON_BUILD 1 1
@@ -75,10 +75,10 @@ FlagGameResources__clinit() {
     fi
     (( FlagGameResources__sinit = 1 ))
     (( BasicGameResources__clinit() ))
-    (( FlagGameResources__sv_ICON = jr_str(jr_lit(jls_5a136bd33e774863)) ))
-    (( FlagGameResources__sv_BUILD = jr_str(jr_lit(jls_1fbbd7cc5533a549)) ))
-    (( FlagGameResources__sv_DESTROY = jr_str(jr_lit(jls_876be9b8a6191be5)) ))
-    (( FlagGameResources__sv_ICON_BUILD = jr_concat(jr_str(jr_lit(jls_5a136bd33e774863)), FlagGameResources__sget_BUILD()) ))
+    (( FlagGameResources__sv_ICON = jr_p0(jr_str(jr_lit(jls_5a136bd33e774863))) ))
+    (( FlagGameResources__sv_BUILD = jr_p0(jr_str(jr_lit(jls_1fbbd7cc5533a549))) ))
+    (( FlagGameResources__sv_DESTROY = jr_p0(jr_str(jr_lit(jls_876be9b8a6191be5))) ))
+    (( FlagGameResources__sv_ICON_BUILD = jr_p0(jr_concat(jr_str(jr_lit(jls_5a136bd33e774863)), FlagGameResources__sget_BUILD())) ))
     (( 0 )); return
 }
 functions -M FlagGameResources__clinit 0 0

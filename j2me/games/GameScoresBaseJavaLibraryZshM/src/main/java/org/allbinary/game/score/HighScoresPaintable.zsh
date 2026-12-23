@@ -105,7 +105,7 @@ HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 HighScoresPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_width=0 l_height=0 l_heading=0 l_topScoresWidth=0 l_charHeight=0 l_columnTwoHeading=0 l_columnTwoHeadingWidth=0 l_index=0 l_largestSecondColumnWidth=0 l_list=0 l_size=0 l_vectorIndex=0 l_highScore=0 l_nextScoreWidth=0
+    local -i l_graphics=0 l_width=0 l_height=0 l_heading=0 l_topScoresWidth=0 l_charHeight=0 l_columnTwoHeading=0 l_columnTwoHeadingWidth=0 l_index=0 l_largestSecondColumnWidth=0 l_list=0 l_size=0 l_vectorIndex=0 l_highScore=0 jrl_N72089=0 lk_highScore=0 l_nextScoreWidth=0 jrl_N72481=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -164,8 +164,11 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
     fi
     (( l_vectorIndex = 0 ))
     (( l_highScore = 0 ))
+    (( jrl_N72089 = jr_rdepth() ))
     while (( jt(jb((jt(jb((l_vectorIndex < l_size))) && jt(jb((ji((l_charHeight * l_index)) < ji((l_height - (ji((l_charHeight * 2))))))))))) )); do
-        (( l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex) ))
+        (( jr_rnext(jrl_N72089) ))
+        (( l_highScore = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_vectorIndex), jrl_N72089, jrl_N72089, l_highScore, lk_highScore) ))
+        (( lk_highScore = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -178,12 +181,16 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
         fi
         (( l_vectorIndex = ji((l_vectorIndex + 1)) ))
     done
+    (( jr_rpopTo(jrl_N72089) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_vectorIndex = 0 ))
+    (( jrl_N72481 = jr_rdepth() ))
     while (( jt(jb((jt(jb((l_vectorIndex < l_size))) && jt(jb((ji((l_charHeight * l_index)) < ji((l_height - (ji((l_charHeight * 2))))))))))) )); do
-        (( l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex) ))
+        (( jr_rnext(jrl_N72481) ))
+        (( l_highScore = jr_lkeep(jr_aget(jgetf_objectArray(l_list), l_vectorIndex), jrl_N72481, jrl_N72481, l_highScore, lk_highScore) ))
+        (( lk_highScore = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -198,6 +205,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
         (( l_index = ji((l_index + 1)) ))
         (( l_vectorIndex = ji((l_vectorIndex + 1)) ))
     done
+    (( jr_rpopTo(jrl_N72481) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

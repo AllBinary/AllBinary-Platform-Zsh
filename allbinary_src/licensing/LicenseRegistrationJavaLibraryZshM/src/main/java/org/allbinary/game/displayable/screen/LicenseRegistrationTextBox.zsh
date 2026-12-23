@@ -26,7 +26,7 @@ functions -M LicenseRegistrationTextBox__sget_DISPLAY_COMMAND 0 0
 LicenseRegistrationTextBox__sset_DISPLAY_COMMAND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseRegistrationTextBox__clinit() ))
-    (( LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = v ))
+    (( LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseRegistrationTextBox__sset_DISPLAY_COMMAND 1 1
@@ -39,7 +39,7 @@ functions -M LicenseRegistrationTextBox__sget_SUBMIT_COMMAND 0 0
 LicenseRegistrationTextBox__sset_SUBMIT_COMMAND() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseRegistrationTextBox__clinit() ))
-    (( LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = v ))
+    (( LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseRegistrationTextBox__sset_SUBMIT_COMMAND 1 1
@@ -49,8 +49,8 @@ LicenseRegistrationTextBox__clinit() {
     fi
     (( LicenseRegistrationTextBox__sinit = 1 ))
     (( CustomTextBox__clinit() ))
-    (( LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = Command__new_4(jr_str(jr_lit(jls_6c8740704447d26c)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3) ))
-    (( LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = Command__new_4(jr_str(jr_lit(jls_f3b1e21a5ceeeb83)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3) ))
+    (( LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jr_p0(Command__new_4(jr_str(jr_lit(jls_6c8740704447d26c)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3)) ))
+    (( LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jr_p0(Command__new_4(jr_str(jr_lit(jls_f3b1e21a5ceeeb83)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3)) ))
     (( 0 )); return
 }
 functions -M LicenseRegistrationTextBox__clinit 0 0

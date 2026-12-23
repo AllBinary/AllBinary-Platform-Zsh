@@ -26,7 +26,7 @@ functions -M WeakCrypt__sget_keys 0 0
 WeakCrypt__sset_keys() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WeakCrypt__clinit() ))
-    (( WeakCrypt__sv_keys = v ))
+    (( WeakCrypt__sv_keys = jr_p0(v) ))
     (( v )); return
 }
 functions -M WeakCrypt__sset_keys 1 1
@@ -49,7 +49,7 @@ WeakCrypt__clinit() {
     fi
     (( WeakCrypt__sinit = 1 ))
     (( Object__clinit() ))
-    (( WeakCrypt__sv_keys = jr_arrayOfN(23, jr_str(jr_lit(jls_884ae974e6fc5453)), jr_str(jr_lit(jls_cb0c4b6a6ebfe6ae)), jr_str(jr_lit(jls_621707af5f020854)), jr_str(jr_lit(jls_bbb7118df9a5aa5a)), jr_str(jr_lit(jls_ddcc4f43456723e3)), jr_str(jr_lit(jls_9637d9abb47884c1)), jr_str(jr_lit(jls_b8c14b5ffe7242ac)), jr_str(jr_lit(jls_26c7e06e3a76216d)), jr_str(jr_lit(jls_2614a16605da1481)), jr_str(jr_lit(jls_9009171414d87977)), jr_str(jr_lit(jls_3205918cbdced88f)), jr_str(jr_lit(jls_2bc446a6a5122b3c)), jr_str(jr_lit(jls_280b62886ee23bde)), jr_str(jr_lit(jls_78fbe3948ab4eccf)), jr_str(jr_lit(jls_32960ead9f04ccc4)), jr_str(jr_lit(jls_3d8863feaa4af3af)), jr_str(jr_lit(jls_856bf5180c42b7f2)), jr_str(jr_lit(jls_4b77195b2a2cded3)), jr_str(jr_lit(jls_f91c0e50fa67b6e1)), jr_str(jr_lit(jls_7a8e3d9e477c80cb)), jr_str(jr_lit(jls_c3126ae14ffc8e65)), jr_str(jr_lit(jls_4c557b4c15667373)), jr_str(jr_lit(jls_4f86110412619edf))) ))
+    (( WeakCrypt__sv_keys = jr_p0(jr_arrayOfN(23, jr_str(jr_lit(jls_884ae974e6fc5453)), jr_str(jr_lit(jls_cb0c4b6a6ebfe6ae)), jr_str(jr_lit(jls_621707af5f020854)), jr_str(jr_lit(jls_bbb7118df9a5aa5a)), jr_str(jr_lit(jls_ddcc4f43456723e3)), jr_str(jr_lit(jls_9637d9abb47884c1)), jr_str(jr_lit(jls_b8c14b5ffe7242ac)), jr_str(jr_lit(jls_26c7e06e3a76216d)), jr_str(jr_lit(jls_2614a16605da1481)), jr_str(jr_lit(jls_9009171414d87977)), jr_str(jr_lit(jls_3205918cbdced88f)), jr_str(jr_lit(jls_2bc446a6a5122b3c)), jr_str(jr_lit(jls_280b62886ee23bde)), jr_str(jr_lit(jls_78fbe3948ab4eccf)), jr_str(jr_lit(jls_32960ead9f04ccc4)), jr_str(jr_lit(jls_3d8863feaa4af3af)), jr_str(jr_lit(jls_856bf5180c42b7f2)), jr_str(jr_lit(jls_4b77195b2a2cded3)), jr_str(jr_lit(jls_f91c0e50fa67b6e1)), jr_str(jr_lit(jls_7a8e3d9e477c80cb)), jr_str(jr_lit(jls_c3126ae14ffc8e65)), jr_str(jr_lit(jls_4c557b4c15667373)), jr_str(jr_lit(jls_4f86110412619edf)))) ))
     (( WeakCrypt__sv_KEYMAX = jr_alen(WeakCrypt__sget_keys()) ))
     (( 0 )); return
 }

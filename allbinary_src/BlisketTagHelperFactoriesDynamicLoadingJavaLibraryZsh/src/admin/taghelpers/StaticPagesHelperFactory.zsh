@@ -25,7 +25,7 @@ functions -M StaticPagesHelperFactory__sget_CLASSNAME 0 0
 StaticPagesHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticPagesHelperFactory__clinit() ))
-    (( StaticPagesHelperFactory__sv_CLASSNAME = v ))
+    (( StaticPagesHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticPagesHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M StaticPagesHelperFactory__sget_FACTORYNAME 0 0
 StaticPagesHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticPagesHelperFactory__clinit() ))
-    (( StaticPagesHelperFactory__sv_FACTORYNAME = v ))
+    (( StaticPagesHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticPagesHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ StaticPagesHelperFactory__clinit() {
     fi
     (( StaticPagesHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( StaticPagesHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_c7709dfd6872b441)) ))
-    (( StaticPagesHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_46b172297cbf5ff8)) ))
+    (( StaticPagesHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_c7709dfd6872b441))) ))
+    (( StaticPagesHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_46b172297cbf5ff8))) ))
     (( 0 )); return
 }
 functions -M StaticPagesHelperFactory__clinit 0 0

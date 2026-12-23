@@ -26,7 +26,7 @@ functions -M PrimaryWaypointHelper__sget_instance 0 0
 PrimaryWaypointHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PrimaryWaypointHelper__clinit() ))
-    (( PrimaryWaypointHelper__sv_instance = v ))
+    (( PrimaryWaypointHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PrimaryWaypointHelper__sset_instance 1 1
@@ -36,7 +36,7 @@ PrimaryWaypointHelper__clinit() {
     fi
     (( PrimaryWaypointHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( PrimaryWaypointHelper__sv_instance = PrimaryWaypointHelper__new_0() ))
+    (( PrimaryWaypointHelper__sv_instance = jr_p0(PrimaryWaypointHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M PrimaryWaypointHelper__clinit 0 0

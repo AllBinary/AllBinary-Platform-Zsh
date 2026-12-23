@@ -26,7 +26,7 @@ functions -M StringUtil__sget_instance 0 0
 StringUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StringUtil__clinit() ))
-    (( StringUtil__sv_instance = v ))
+    (( StringUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StringUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ StringUtil__clinit() {
     fi
     (( StringUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( StringUtil__sv_instance = StringUtil__new_0() ))
+    (( StringUtil__sv_instance = jr_p0(StringUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M StringUtil__clinit 0 0
@@ -112,7 +112,7 @@ StringUtil__m_getArrayInstance_0() {
 functions -M StringUtil__m_getArrayInstance_0 1 1
 StringUtil__m_count_2__pSC() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_aChar=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_aChar=0 l_count=0 l_size=0 l_index=0 jfirst_N66936=0
+    local -i l_string=0 l_aChar=0 l_count=0 l_size=0 l_index=0 jfirst_N66936=0 jrl_N66936=0
     (( l_string = p_string ))
     (( l_aChar = p_aChar ))
     (( l_count = 0 ))
@@ -122,7 +122,9 @@ StringUtil__m_count_2__pSC() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66936 = 1 ))
+    (( jrl_N66936 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66936) ))
         if (( (!jfirst_N66936) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -136,6 +138,7 @@ StringUtil__m_count_2__pSC() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66936) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

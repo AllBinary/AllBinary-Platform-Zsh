@@ -25,7 +25,7 @@ functions -M ShaderManagerFactory__sget_instance 0 0
 ShaderManagerFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShaderManagerFactory__clinit() ))
-    (( ShaderManagerFactory__sv_instance = v ))
+    (( ShaderManagerFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShaderManagerFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ ShaderManagerFactory__clinit() {
     fi
     (( ShaderManagerFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ShaderManagerFactory__sv_instance = ShaderManagerFactory__new_0() ))
+    (( ShaderManagerFactory__sv_instance = jr_p0(ShaderManagerFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M ShaderManagerFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M WebCommandProcessor__sget_instance 0 0
 WebCommandProcessor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WebCommandProcessor__clinit() ))
-    (( WebCommandProcessor__sv_instance = v ))
+    (( WebCommandProcessor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M WebCommandProcessor__sset_instance 1 1
@@ -36,7 +36,7 @@ WebCommandProcessor__clinit() {
     fi
     (( WebCommandProcessor__sinit = 1 ))
     (( Object__clinit() ))
-    (( WebCommandProcessor__sv_instance = WebCommandProcessor__new_0() ))
+    (( WebCommandProcessor__sv_instance = jr_p0(WebCommandProcessor__new_0()) ))
     (( 0 )); return
 }
 functions -M WebCommandProcessor__clinit 0 0

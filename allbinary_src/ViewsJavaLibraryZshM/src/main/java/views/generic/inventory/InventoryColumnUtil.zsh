@@ -26,7 +26,7 @@ functions -M InventoryColumnUtil__sget_instance 0 0
 InventoryColumnUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InventoryColumnUtil__clinit() ))
-    (( InventoryColumnUtil__sv_instance = v ))
+    (( InventoryColumnUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InventoryColumnUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ InventoryColumnUtil__clinit() {
     fi
     (( InventoryColumnUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( InventoryColumnUtil__sv_instance = InventoryColumnUtil__new_0() ))
+    (( InventoryColumnUtil__sv_instance = jr_p0(InventoryColumnUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M InventoryColumnUtil__clinit 0 0
@@ -81,7 +81,7 @@ InventoryColumnUtil__s_getInstance_0() {
 functions -M InventoryColumnUtil__s_getInstance_0 0 0
 InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryEntity=${2/#$jMIN/$jMINX} p_category=${3/#$jMIN/$jMINX} p_column=${4/#$jMIN/$jMINX}
-    local -i l_inventoryEntity=0 l_category=0 l_column=0 l_keywords=0 l_vectorOfHashMaps=0 l_size=0 l_index=0 jfirst_N71758=0 l_hashMap=0 l_categoryName=0
+    local -i l_inventoryEntity=0 l_category=0 l_column=0 l_keywords=0 l_vectorOfHashMaps=0 l_size=0 l_index=0 jfirst_N71758=0 jrl_N71758=0 l_hashMap=0 l_categoryName=0
     (( l_inventoryEntity = p_inventoryEntity ))
     (( l_category = p_category ))
     (( l_column = p_column ))
@@ -103,7 +103,9 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_Strin
     fi
     (( l_index = 0 ))
     (( jfirst_N71758 = 1 ))
+    (( jrl_N71758 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71758) ))
         if (( (!jfirst_N71758) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -128,6 +130,7 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_Strin
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71758) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

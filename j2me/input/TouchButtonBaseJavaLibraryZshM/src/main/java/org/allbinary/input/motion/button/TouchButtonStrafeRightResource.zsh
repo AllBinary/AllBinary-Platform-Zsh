@@ -25,7 +25,7 @@ functions -M TouchButtonStrafeRightResource__sget_instance 0 0
 TouchButtonStrafeRightResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonStrafeRightResource__clinit() ))
-    (( TouchButtonStrafeRightResource__sv_instance = v ))
+    (( TouchButtonStrafeRightResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonStrafeRightResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonStrafeRightResource__clinit() {
     fi
     (( TouchButtonStrafeRightResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonStrafeRightResource__sv_instance = TouchButtonStrafeRightResource__new_0() ))
+    (( TouchButtonStrafeRightResource__sv_instance = jr_p0(TouchButtonStrafeRightResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonStrafeRightResource__clinit 0 0

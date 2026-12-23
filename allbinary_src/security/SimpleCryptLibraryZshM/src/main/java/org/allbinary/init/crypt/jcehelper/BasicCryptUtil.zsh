@@ -26,7 +26,7 @@ functions -M BasicCryptUtil__sget_instance 0 0
 BasicCryptUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicCryptUtil__clinit() ))
-    (( BasicCryptUtil__sv_instance = v ))
+    (( BasicCryptUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicCryptUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicCryptUtil__clinit() {
     fi
     (( BasicCryptUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicCryptUtil__sv_instance = BasicCryptUtil__new_0() ))
+    (( BasicCryptUtil__sv_instance = jr_p0(BasicCryptUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicCryptUtil__clinit 0 0
@@ -85,7 +85,7 @@ BasicCryptUtil__s_getInstance_0() {
 functions -M BasicCryptUtil__s_getInstance_0 0 0
 BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_cryptInterface=${3/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_cryptInterface=0 l_buffer=0 l_ch=0 l_decrypted=0 l_decryptedString=0 l_index=0
+    local -i l_inputStream=0 l_cryptInterface=0 l_buffer=0 l_ch=0 jrl_N68882=0 l_decrypted=0 l_decryptedString=0 l_index=0
     (( l_inputStream = p_inputStream ))
     (( l_cryptInterface = p_cryptInterface ))
     (( l_buffer = ByteArrayOutputStream__new_0() ))
@@ -93,7 +93,9 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() 
         (( 0 )); return
     fi
     (( l_ch = 0 ))
+    (( jrl_N68882 = jr_rdepth() ))
     while (( jt(1) )); do
+        (( jr_rnext(jrl_N68882) ))
         (( l_ch = jm_read_0(l_inputStream) ))
         if (( (jexc != 0) )); then
             break
@@ -106,6 +108,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() 
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68882) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

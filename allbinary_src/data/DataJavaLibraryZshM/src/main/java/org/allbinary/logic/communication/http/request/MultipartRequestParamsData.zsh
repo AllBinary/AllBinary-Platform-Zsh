@@ -25,7 +25,7 @@ functions -M MultipartRequestParamsData__sget_HASHMAP 0 0
 MultipartRequestParamsData__sset_HASHMAP() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MultipartRequestParamsData__clinit() ))
-    (( MultipartRequestParamsData__sv_HASHMAP = v ))
+    (( MultipartRequestParamsData__sv_HASHMAP = jr_p0(v) ))
     (( v )); return
 }
 functions -M MultipartRequestParamsData__sset_HASHMAP 1 1
@@ -35,7 +35,7 @@ MultipartRequestParamsData__clinit() {
     fi
     (( MultipartRequestParamsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( MultipartRequestParamsData__sv_HASHMAP = jr_str(jr_lit(jls_1fb8359ef07e8a76)) ))
+    (( MultipartRequestParamsData__sv_HASHMAP = jr_p0(jr_str(jr_lit(jls_1fb8359ef07e8a76))) ))
     (( 0 )); return
 }
 functions -M MultipartRequestParamsData__clinit 0 0

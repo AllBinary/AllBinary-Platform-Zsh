@@ -25,7 +25,7 @@ functions -M OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY 0 0
 OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLImageFactory__clinit() ))
-    (( OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = v ))
+    (( OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY 1 1
@@ -35,7 +35,7 @@ OpenGLImageFactory__clinit() {
     fi
     (( OpenGLImageFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = OpenGLImageFactory__new_0() ))
+    (( OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = jr_p0(OpenGLImageFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLImageFactory__clinit 0 0

@@ -25,7 +25,7 @@ functions -M MidletIcon__sget_RESOURCE 0 0
 MidletIcon__sset_RESOURCE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MidletIcon__clinit() ))
-    (( MidletIcon__sv_RESOURCE = v ))
+    (( MidletIcon__sv_RESOURCE = jr_p0(v) ))
     (( v )); return
 }
 functions -M MidletIcon__sset_RESOURCE 1 1
@@ -35,7 +35,7 @@ MidletIcon__clinit() {
     fi
     (( MidletIcon__sinit = 1 ))
     (( Object__clinit() ))
-    (( MidletIcon__sv_RESOURCE = jr_str(jr_lit(jls_d263ffc21d10a2b9)) ))
+    (( MidletIcon__sv_RESOURCE = jr_p0(jr_str(jr_lit(jls_d263ffc21d10a2b9))) ))
     (( 0 )); return
 }
 functions -M MidletIcon__clinit 0 0

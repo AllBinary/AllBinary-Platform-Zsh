@@ -26,7 +26,7 @@ functions -M CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL 0 0
 CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CircularIndexUtil__clinit() ))
-    (( CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = v ))
+    (( CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jr_p0(v) ))
     (( v )); return
 }
 functions -M CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL 1 1
@@ -36,7 +36,7 @@ CircularIndexUtil__clinit() {
     fi
     (( CircularIndexUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = CircularIndexUtil__new_2(0, 0) ))
+    (( CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jr_p0(CircularIndexUtil__new_2(0, 0)) ))
     (( 0 )); return
 }
 functions -M CircularIndexUtil__clinit 0 0

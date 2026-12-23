@@ -60,7 +60,7 @@ CompoundAnimationInterfaceFactory__new_2() {
 functions -M CompoundAnimationInterfaceFactory__new_2 2 2
 CompoundAnimationInterfaceFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
-    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67193=0
+    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67193=0 jrl_N67193=0
     (( l_instanceId = p_instanceId ))
     (( l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)) ))
     if (( (jexc != 0) )); then
@@ -72,7 +72,9 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67193 = 1 ))
+    (( jrl_N67193 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67193) ))
         if (( (!jfirst_N67193) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -85,6 +87,7 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67193) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +119,7 @@ CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceA
 functions -M CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 1 1
 CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
-    local -i l_scaleProperties=0 l_size=0 l_index=0 jfirst_N67786=0
+    local -i l_scaleProperties=0 l_size=0 l_index=0 jfirst_N67786=0 jrl_N67786=0
     (( l_scaleProperties = p_scaleProperties ))
     (( l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)) ))
     if (( (jexc != 0) )); then
@@ -124,7 +127,9 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67786 = 1 ))
+    (( jrl_N67786 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67786) ))
         if (( (!jfirst_N67786) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -137,6 +142,7 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67786) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -11,7 +11,7 @@ functions -M PolygonRasterizer__sget_instance 0 0
 PolygonRasterizer__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PolygonRasterizer__clinit() ))
-    (( PolygonRasterizer__sv_instance = v ))
+    (( PolygonRasterizer__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PolygonRasterizer__sset_instance 1 1
@@ -21,7 +21,7 @@ PolygonRasterizer__clinit() {
     fi
     (( PolygonRasterizer__sinit = 1 ))
     (( Object__clinit() ))
-    (( PolygonRasterizer__sv_instance = PolygonRasterizer__new_0() ))
+    (( PolygonRasterizer__sv_instance = jr_p0(PolygonRasterizer__new_0()) ))
     (( 0 )); return
 }
 functions -M PolygonRasterizer__clinit 0 0
@@ -58,7 +58,7 @@ PolygonRasterizer__s_getInstance_0() {
 functions -M PolygonRasterizer__s_getInstance_0 0 0
 PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_svgPath=${2/#$jMIN/$jMINX} p_pathX=${3/#$jMIN/$jMINX} p_pathY=${4/#$jMIN/$jMINX} p_pixelBuffer=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX}
-    local -i l_svgPath=0 l_pathX=0 l_pathY=0 l_pixelBuffer=0 l_width=0 l_height=0 l_pointCount=0 l_i=0 jfirst_N66176=0
+    local -i l_svgPath=0 l_pathX=0 l_pathY=0 l_pixelBuffer=0 l_width=0 l_height=0 l_pointCount=0 l_i=0 jfirst_N66176=0 jrl_N66176=0
     (( l_svgPath = p_svgPath ))
     (( l_pathX = p_pathX ))
     (( l_pathY = p_pathY ))
@@ -71,7 +71,9 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int()
     fi
     (( l_i = 0 ))
     (( jfirst_N66176 = 1 ))
+    (( jrl_N66176 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66176) ))
         if (( (!jfirst_N66176) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -84,6 +86,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int()
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66176) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +100,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int()
 functions -M PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int 7 7
 PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_polyX=${2/#$jMIN/$jMINX} p_polyY=${3/#$jMIN/$jMINX} p_numPoints=${4/#$jMIN/$jMINX} p_buffer=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_colorRGB=${8/#$jMIN/$jMINX}
-    local -i l_polyX=0 l_polyY=0 l_numPoints=0 l_buffer=0 l_width=0 l_height=0 l_colorRGB=0 l_fixedPoint=0 l_x=0 l_y=0 l_minY=0 l_maxY=0 l_i=0 jfirst_N66861=0 l_scanlineX=0 l_scanY=0 jfirst_N67505=0 l_intersectCount=0 jfirst_N67544=0 l_next=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_interX=0 jfirst_N68288=0 l_j=0 jfirst_N68296=0 l_temp=0 jfirst_N68729=0 l_startX=0 l_endX=0 l_rowOffset=0 l_pixelX=0 jfirst_N69080=0
+    local -i l_polyX=0 l_polyY=0 l_numPoints=0 l_buffer=0 l_width=0 l_height=0 l_colorRGB=0 l_fixedPoint=0 l_x=0 l_y=0 l_minY=0 l_maxY=0 l_i=0 jfirst_N66861=0 jrl_N66861=0 l_scanlineX=0 l_scanY=0 jfirst_N67505=0 jrl_N67505=0 l_intersectCount=0 jfirst_N67544=0 jrl_N67544=0 l_next=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_interX=0 jfirst_N68288=0 jrl_N68288=0 l_j=0 jfirst_N68296=0 jrl_N68296=0 l_temp=0 jfirst_N68729=0 jrl_N68729=0 l_startX=0 l_endX=0 l_rowOffset=0 l_pixelX=0 jfirst_N69080=0 jrl_N69080=0
     (( l_polyX = p_polyX ))
     (( l_polyY = p_polyY ))
     (( l_numPoints = p_numPoints ))
@@ -124,7 +127,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
     (( l_maxY = 0 ))
     (( l_i = 0 ))
     (( jfirst_N66861 = 1 ))
+    (( jrl_N66861 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66861) ))
         if (( (!jfirst_N66861) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -157,6 +162,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66861) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +178,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
     fi
     (( l_scanY = l_minY ))
     (( jfirst_N67505 = 1 ))
+    (( jrl_N67505 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67505) ))
         if (( (!jfirst_N67505) )); then
             (( l_scanY = ji((l_scanY + 1)) ))
         fi
@@ -183,7 +191,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
         (( l_intersectCount = 0 ))
         (( l_i = 0 ))
         (( jfirst_N67544 = 1 ))
+        (( jrl_N67544 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67544) ))
             if (( (!jfirst_N67544) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -218,12 +228,15 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N67544) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_i = 0 ))
         (( jfirst_N68288 = 1 ))
+        (( jrl_N68288 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68288) ))
             if (( (!jfirst_N68288) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -233,7 +246,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
             fi
             (( l_j = ji((l_i + 1)) ))
             (( jfirst_N68296 = 1 ))
+            (( jrl_N68296 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N68296) ))
                 if (( (!jfirst_N68296) )); then
                     (( l_j = ji((l_j + 1)) ))
                 fi
@@ -258,16 +273,20 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N68296) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68288) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_i = 0 ))
         (( jfirst_N68729 = 1 ))
+        (( jrl_N68729 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68729) ))
             if (( (!jfirst_N68729) )); then
                 (( l_i = ji((l_i + 2)) ))
             fi
@@ -295,7 +314,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
             (( l_rowOffset = ji((l_scanY * l_width)) ))
             (( l_pixelX = l_startX ))
             (( jfirst_N69080 = 1 ))
+            (( jrl_N69080 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N69080) ))
                 if (( (!jfirst_N69080) )); then
                     (( l_pixelX = ji((l_pixelX + 1)) ))
                 fi
@@ -308,14 +329,17 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N69080) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68729) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67505) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

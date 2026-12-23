@@ -26,7 +26,7 @@ functions -M CommonButtons__sget_instance 0 0
 CommonButtons__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CommonButtons__clinit() ))
-    (( CommonButtons__sv_instance = v ))
+    (( CommonButtons__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M CommonButtons__sset_instance 1 1
@@ -36,7 +36,7 @@ CommonButtons__clinit() {
     fi
     (( CommonButtons__sinit = 1 ))
     (( Object__clinit() ))
-    (( CommonButtons__sv_instance = CommonButtons__new_0() ))
+    (( CommonButtons__sv_instance = jr_p0(CommonButtons__new_0()) ))
     (( 0 )); return
 }
 functions -M CommonButtons__clinit 0 0
@@ -53,7 +53,7 @@ CommonButtons__s_getInstance_0() {
 functions -M CommonButtons__s_getInstance_0 0 0
 CommonButtons__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_displayInfo=0 l_commonButtonSize=0 l_totalColumns=0 l_totalRows=0 l_max=0
+    local -i l_displayInfo=0 l_commonButtonSize=0 jrl_N67953=0 l_totalColumns=0 l_totalRows=0 l_max=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -64,7 +64,9 @@ CommonButtons__init_0() {
         (( 0 )); return
     fi
     (( l_commonButtonSize = 128 ))
+    (( jrl_N67953 = jr_rdepth() ))
     while (( jt(jb((l_commonButtonSize > 64))) )); do
+        (( jr_rnext(jrl_N67953) ))
         (( l_totalColumns = jidiv(jm_getLastWidth_0(l_displayInfo), l_commonButtonSize) ))
         if (( (jexc != 0) )); then
             break
@@ -82,6 +84,7 @@ CommonButtons__init_0() {
         fi
         (( l_commonButtonSize = jishr(l_commonButtonSize, 1) ))
     done
+    (( jr_rpopTo(jrl_N67953) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

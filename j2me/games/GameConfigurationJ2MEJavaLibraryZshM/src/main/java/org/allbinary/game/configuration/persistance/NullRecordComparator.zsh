@@ -25,7 +25,7 @@ functions -M NullRecordComparator__sget_NULL_RECORD_COMPARATOR 0 0
 NullRecordComparator__sset_NULL_RECORD_COMPARATOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullRecordComparator__clinit() ))
-    (( NullRecordComparator__sv_NULL_RECORD_COMPARATOR = v ))
+    (( NullRecordComparator__sv_NULL_RECORD_COMPARATOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullRecordComparator__sset_NULL_RECORD_COMPARATOR 1 1
@@ -35,7 +35,7 @@ NullRecordComparator__clinit() {
     fi
     (( NullRecordComparator__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullRecordComparator__sv_NULL_RECORD_COMPARATOR = NullRecordComparator__new_0() ))
+    (( NullRecordComparator__sv_NULL_RECORD_COMPARATOR = jr_p0(NullRecordComparator__new_0()) ))
     (( 0 )); return
 }
 functions -M NullRecordComparator__clinit 0 0

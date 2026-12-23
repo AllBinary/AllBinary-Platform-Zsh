@@ -25,7 +25,7 @@ functions -M NullIntermissionEnableListener__sget_SINGLETON 0 0
 NullIntermissionEnableListener__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullIntermissionEnableListener__clinit() ))
-    (( NullIntermissionEnableListener__sv_SINGLETON = v ))
+    (( NullIntermissionEnableListener__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullIntermissionEnableListener__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NullIntermissionEnableListener__clinit() {
     fi
     (( NullIntermissionEnableListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullIntermissionEnableListener__sv_SINGLETON = NullIntermissionEnableListener__new_0() ))
+    (( NullIntermissionEnableListener__sv_SINGLETON = jr_p0(NullIntermissionEnableListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NullIntermissionEnableListener__clinit 0 0

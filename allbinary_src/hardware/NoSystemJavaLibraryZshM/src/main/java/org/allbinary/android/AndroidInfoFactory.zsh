@@ -26,7 +26,7 @@ functions -M AndroidInfoFactory__sget_instance 0 0
 AndroidInfoFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidInfoFactory__clinit() ))
-    (( AndroidInfoFactory__sv_instance = v ))
+    (( AndroidInfoFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidInfoFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AndroidInfoFactory__clinit() {
     fi
     (( AndroidInfoFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0() ))
+    (( AndroidInfoFactory__sv_instance = jr_p0(AndroidInfoFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AndroidInfoFactory__clinit 0 0

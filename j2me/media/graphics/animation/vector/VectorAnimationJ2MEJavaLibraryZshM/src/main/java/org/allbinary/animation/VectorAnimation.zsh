@@ -41,7 +41,7 @@ VectorAnimation__initFields() {
 functions -M VectorAnimation__initFields 1 1
 VectorAnimation__s_createVectorAnimation_3__pAOO() {
     local -i p_currentPoints2=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX} p_animationBehavior=${3/#$jMIN/$jMINX}
-    local -i l_currentPoints2=0 l_basicColor=0 l_animationBehavior=0 l_currentPoints=0 l_size=0 l_index=0 jfirst_N69169=0
+    local -i l_currentPoints2=0 l_basicColor=0 l_animationBehavior=0 l_currentPoints=0 l_size=0 l_index=0 jfirst_N69169=0 jrl_N69169=0
     (( VectorAnimation__clinit() ))
     (( l_currentPoints2 = p_currentPoints2 ))
     (( l_basicColor = p_basicColor ))
@@ -56,7 +56,9 @@ VectorAnimation__s_createVectorAnimation_3__pAOO() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69169 = 1 ))
+    (( jrl_N69169 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69169) ))
         if (( (!jfirst_N69169) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -73,6 +75,7 @@ VectorAnimation__s_createVectorAnimation_3__pAOO() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69169) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,7 +250,7 @@ VectorAnimation__m_previousFrame_0() {
 functions -M VectorAnimation__m_previousFrame_0 1 1
 VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 l_e=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 jrl_N71653=0 lk_nextPoint=0 lk_point=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -265,12 +268,16 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
             break
         fi
         (( l_index = ji((l_size - 2)) ))
+        (( jrl_N71653 = jr_rdepth() ))
         while (( jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0))) )); do
-            (( l_nextPoint = jr_keep(jr_aget(l_currentPointsFrame, l_index), l_nextPoint) ))
+            (( jr_rnext(jrl_N71653) ))
+            (( l_nextPoint = jr_lkeep(jr_keep(jr_aget(l_currentPointsFrame, l_index), l_nextPoint), jrl_N71653, jrl_N71653, l_nextPoint, lk_nextPoint) ))
+            (( lk_nextPoint = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_point = jr_keep(jr_aget(l_currentPointsFrame, ji((l_index + 1))), l_point) ))
+            (( l_point = jr_lkeep(jr_keep(jr_aget(l_currentPointsFrame, ji((l_index + 1))), l_point), jrl_N71653, jrl_N71653, l_point, lk_point) ))
+            (( lk_point = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -291,6 +298,7 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
                 (( l_index = ji((l_index - 1)) ))
             fi
         done
+        (( jr_rpopTo(jrl_N71653) ))
         if (( (jexc != 0) )); then
             break
         fi

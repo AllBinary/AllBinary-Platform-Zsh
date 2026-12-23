@@ -29,7 +29,7 @@ functions -M RemoteInfo__sget_REMOTE_INFO 0 0
 RemoteInfo__sset_REMOTE_INFO() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RemoteInfo__clinit() ))
-    (( RemoteInfo__sv_REMOTE_INFO = v ))
+    (( RemoteInfo__sv_REMOTE_INFO = jr_p0(v) ))
     (( v )); return
 }
 functions -M RemoteInfo__sset_REMOTE_INFO 1 1
@@ -40,7 +40,7 @@ RemoteInfo__clinit() {
     (( RemoteInfo__sinit = 1 ))
     (( Object__clinit() ))
     (( RemoteInfo__sv_NEW_PLAYER_ID = 0 ))
-    (( RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID()) ))
+    (( RemoteInfo__sv_REMOTE_INFO = jr_p0(RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID())) ))
     (( 0 )); return
 }
 functions -M RemoteInfo__clinit 0 0

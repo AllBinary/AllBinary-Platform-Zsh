@@ -26,7 +26,7 @@ functions -M ShippingMethodsFactory__sget_SHIPPINGMETHODSFILEPATHSTRING 0 0
 ShippingMethodsFactory__sset_SHIPPINGMETHODSFILEPATHSTRING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodsFactory__clinit() ))
-    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILEPATHSTRING = v ))
+    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILEPATHSTRING = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodsFactory__sset_SHIPPINGMETHODSFILEPATHSTRING 1 1
@@ -39,7 +39,7 @@ functions -M ShippingMethodsFactory__sget_SHIPPINGMETHODSFILENAME 0 0
 ShippingMethodsFactory__sset_SHIPPINGMETHODSFILENAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ShippingMethodsFactory__clinit() ))
-    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = v ))
+    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ShippingMethodsFactory__sset_SHIPPINGMETHODSFILENAME 1 1
@@ -82,7 +82,7 @@ ShippingMethodsFactory__clinit() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str(jr_lit(jls_347357d92da7d921)) ))
+    (( ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_p0(jr_str(jr_lit(jls_347357d92da7d921))) ))
     (( 0 )); return
 }
 functions -M ShippingMethodsFactory__clinit 0 0
@@ -93,7 +93,7 @@ ShippingMethodsFactory__initFields() {
 functions -M ShippingMethodsFactory__initFields 1 1
 ShippingMethodsFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N74043=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
+    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N74043=0 jrl_N74043=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
@@ -151,7 +151,9 @@ ShippingMethodsFactory__init_2() {
     fi
     (( l_index = 0 ))
     (( jfirst_N74043 = 1 ))
+    (( jrl_N74043 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74043) ))
         if (( (!jfirst_N74043) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -201,6 +203,7 @@ ShippingMethodsFactory__init_2() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74043) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

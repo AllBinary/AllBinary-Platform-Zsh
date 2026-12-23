@@ -25,7 +25,7 @@ functions -M TimeIntervalActionScriptConditionData__sget_NAME 0 0
 TimeIntervalActionScriptConditionData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeIntervalActionScriptConditionData__clinit() ))
-    (( TimeIntervalActionScriptConditionData__sv_NAME = v ))
+    (( TimeIntervalActionScriptConditionData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeIntervalActionScriptConditionData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M TimeIntervalActionScriptConditionData__sget_TIME 0 0
 TimeIntervalActionScriptConditionData__sset_TIME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TimeIntervalActionScriptConditionData__clinit() ))
-    (( TimeIntervalActionScriptConditionData__sv_TIME = v ))
+    (( TimeIntervalActionScriptConditionData__sv_TIME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TimeIntervalActionScriptConditionData__sset_TIME 1 1
@@ -48,8 +48,8 @@ TimeIntervalActionScriptConditionData__clinit() {
     fi
     (( TimeIntervalActionScriptConditionData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TimeIntervalActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_18daa33e126ed4a5)) ))
-    (( TimeIntervalActionScriptConditionData__sv_TIME = jr_str(jr_lit(jls_7c573a46e6367c55)) ))
+    (( TimeIntervalActionScriptConditionData__sv_NAME = jr_p0(jr_str(jr_lit(jls_18daa33e126ed4a5))) ))
+    (( TimeIntervalActionScriptConditionData__sv_TIME = jr_p0(jr_str(jr_lit(jls_7c573a46e6367c55))) ))
     (( 0 )); return
 }
 functions -M TimeIntervalActionScriptConditionData__clinit 0 0

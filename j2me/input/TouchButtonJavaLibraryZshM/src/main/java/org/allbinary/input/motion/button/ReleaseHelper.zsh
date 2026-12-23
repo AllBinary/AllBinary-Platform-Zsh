@@ -58,14 +58,16 @@ ReleaseHelper__new_1() {
 functions -M ReleaseHelper__new_1 1 1
 ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX}
-    local -i l_touchButtonInput=0 l_deviceId=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67219=0
+    local -i l_touchButtonInput=0 l_deviceId=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67219=0 jrl_N67219=0 lk_nextTouchButtonInput=0 lk_gameKeyEvent=0
     (( l_touchButtonInput = p_touchButtonInput ))
     (( l_deviceId = p_deviceId ))
     (( l_nextTouchButtonInput = 0 ))
     (( l_gameKeyEvent = 0 ))
     (( l_index = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this))) - 1)) ))
     (( jfirst_N67219 = 1 ))
+    (( jrl_N67219 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67219) ))
         if (( (!jfirst_N67219) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -73,11 +75,13 @@ ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_nextTouchButtonInput = jm_get_1__hI__xint(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index) ))
+        (( l_nextTouchButtonInput = jr_lkeep(jm_get_1__hI__xint(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index), jrl_N67219, jrl_N67219, l_nextTouchButtonInput, lk_nextTouchButtonInput) ))
+        (( lk_nextTouchButtonInput = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_gameKeyEvent = jm_getGameKeyEvent_0(l_nextTouchButtonInput) ))
+        (( l_gameKeyEvent = jr_lkeep(jm_getGameKeyEvent_0(l_nextTouchButtonInput), jrl_N67219, jrl_N67219, l_gameKeyEvent, lk_gameKeyEvent) ))
+        (( lk_gameKeyEvent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,6 +98,7 @@ ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67219) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

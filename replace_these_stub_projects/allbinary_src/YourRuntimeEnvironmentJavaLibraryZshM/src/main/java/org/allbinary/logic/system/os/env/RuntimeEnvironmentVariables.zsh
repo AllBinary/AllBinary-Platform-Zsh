@@ -66,7 +66,7 @@ RuntimeEnvironmentVariables__m_getVariable_1__pS() {
 functions -M RuntimeEnvironmentVariables__m_getVariable_1__pS 2 2
 RuntimeEnvironmentVariables__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_process=0 l_environmentVariables=0 l_operatingSystemInterface=0 l_osName=0 l_linuxCommand=0 l_windowsCommand=0 l_solarisCommand=0 l_operatingSystems=0 l_processInputStreamReader=0 l_bufferedReader=0 l_keyValuePair=0 l_index=0 l_key=0 l_value=0 l_e=0
+    local -i l_process=0 l_environmentVariables=0 l_operatingSystemInterface=0 l_osName=0 l_linuxCommand=0 l_windowsCommand=0 l_solarisCommand=0 l_operatingSystems=0 l_processInputStreamReader=0 l_bufferedReader=0 l_keyValuePair=0 jrl_N72071=0 l_index=0 l_key=0 l_value=0 l_e=0
     while true; do
         (( l_process = 0 ))
         (( l_environmentVariables = UtilProperties__new_0() ))
@@ -124,7 +124,9 @@ RuntimeEnvironmentVariables__m_get_0() {
             break
         fi
         (( l_keyValuePair = 0 ))
-        while (( (jt(jb((((l_keyValuePair = jr_keep(jm_readLine_0(l_bufferedReader), l_keyValuePair))) != 0))) && (jexc == 0)) )); do
+        (( jrl_N72071 = jr_rdepth() ))
+        while (( (jt(jb((((l_keyValuePair = jr_keepAt(jr_keep(jm_readLine_0(l_bufferedReader), l_keyValuePair), jrl_N72071))) != 0))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N72071) ))
             (( l_index = String__m_indexOfChar_1(l_keyValuePair, 61) ))
             if (( (jexc != 0) )); then
                 break
@@ -142,6 +144,7 @@ RuntimeEnvironmentVariables__m_get_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72071) ))
         if (( (jexc != 0) )); then
             break
         fi

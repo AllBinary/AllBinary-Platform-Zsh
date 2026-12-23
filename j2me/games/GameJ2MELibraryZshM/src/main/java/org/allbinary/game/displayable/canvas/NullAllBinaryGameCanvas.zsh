@@ -25,7 +25,7 @@ functions -M NullAllBinaryGameCanvas__sget_NULL_ALLBINARY_GAME_CANVAS 0 0
 NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullAllBinaryGameCanvas__clinit() ))
-    (( NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = v ))
+    (( NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS 1 1
@@ -35,7 +35,7 @@ NullAllBinaryGameCanvas__clinit() {
     fi
     (( NullAllBinaryGameCanvas__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = NullAllBinaryGameCanvas__new_0() ))
+    (( NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = jr_p0(NullAllBinaryGameCanvas__new_0()) ))
     (( 0 )); return
 }
 functions -M NullAllBinaryGameCanvas__clinit 0 0

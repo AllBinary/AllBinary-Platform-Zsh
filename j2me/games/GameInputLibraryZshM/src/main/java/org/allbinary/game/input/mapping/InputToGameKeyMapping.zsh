@@ -26,7 +26,7 @@ functions -M InputToGameKeyMapping__sget_instance 0 0
 InputToGameKeyMapping__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputToGameKeyMapping__clinit() ))
-    (( InputToGameKeyMapping__sv_instance = v ))
+    (( InputToGameKeyMapping__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputToGameKeyMapping__sset_instance 1 1
@@ -36,7 +36,7 @@ InputToGameKeyMapping__clinit() {
     fi
     (( InputToGameKeyMapping__sinit = 1 ))
     (( InputMapping__clinit() ))
-    (( InputToGameKeyMapping__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( InputToGameKeyMapping__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M InputToGameKeyMapping__clinit 0 0
@@ -61,6 +61,12 @@ InputToGameKeyMapping__initFields() {
     (( 0 )); return
 }
 functions -M InputToGameKeyMapping__initFields 1 1
+InputToGameKeyMapping__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InputToGameKeyMapping__oset_platformToGameKeyMapping(this, 0) ))
+    (( 0 )); return
+}
+functions -M InputToGameKeyMapping__odrop 1 1
 InputToGameKeyMapping__s_getNullInstance_0() {
     (( InputToGameKeyMapping__clinit() ))
     if (( (jt(jb((InputToGameKeyMapping__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -106,14 +112,16 @@ InputToGameKeyMapping__new_0() {
 functions -M InputToGameKeyMapping__new_0 0 0
 InputToGameKeyMapping__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N75673=0
+    local -i l_index=0 jfirst_N75674=0 jrl_N75674=0
     (( l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1)) ))
-    (( jfirst_N75673 = 1 ))
+    (( jfirst_N75674 = 1 ))
+    (( jrl_N75674 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N75673) )); then
+        (( jr_rnext(jrl_N75674) ))
+        if (( (!jfirst_N75674) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75673 = 0 ))
+        (( jfirst_N75674 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -122,6 +130,7 @@ InputToGameKeyMapping__m_clear_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75674) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,15 +152,17 @@ InputToGameKeyMapping__m_removeAll_0() {
 functions -M InputToGameKeyMapping__m_removeAll_0 1 1
 InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
-    local -i l_inputToGameKeyMapping=0 l_index=0 jfirst_N75955=0 l_input=0
+    local -i l_inputToGameKeyMapping=0 l_index=0 jfirst_N75956=0 jrl_N75956=0 l_input=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
     (( l_index = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1)) ))
-    (( jfirst_N75955 = 1 ))
+    (( jfirst_N75956 = 1 ))
+    (( jrl_N75956 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N75955) )); then
+        (( jr_rnext(jrl_N75956) ))
+        if (( (!jfirst_N75956) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75955 = 0 ))
+        (( jfirst_N75956 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -168,6 +179,7 @@ InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75956) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,16 +188,18 @@ InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping() {
 functions -M InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping 2 2
 InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_input=0 l_list=0 l_index=0 jfirst_N76327=0 l_mappedToInput=0
+    local -i l_input=0 l_list=0 l_index=0 jfirst_N76328=0 jrl_N76328=0 l_mappedToInput=0
     (( l_input = p_input ))
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N76327 = 1 ))
+    (( jfirst_N76328 = 1 ))
+    (( jrl_N76328 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N76327) )); then
+        (( jr_rnext(jrl_N76328) ))
+        if (( (!jfirst_N76328) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N76327 = 0 ))
+        (( jfirst_N76328 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -198,6 +212,7 @@ InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N76328) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -268,7 +283,7 @@ InputToGameKeyMapping__m_getMaxMappable_0() {
 functions -M InputToGameKeyMapping__m_getMaxMappable_0 1 1
 InputToGameKeyMapping__m_getReverseInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_list=0 l_inputFactory=0 l_index=0 jfirst_N77623=0 l_input=0
+    local -i l_id=0 l_list=0 l_inputFactory=0 l_index=0 jfirst_N77624=0 jrl_N77624=0 l_input=0
     (( l_id = p_id ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -279,12 +294,14 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77623 = 1 ))
+    (( jfirst_N77624 = 1 ))
+    (( jrl_N77624 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N77623) )); then
+        (( jr_rnext(jrl_N77624) ))
+        if (( (!jfirst_N77624) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77623 = 0 ))
+        (( jfirst_N77624 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))))) || (jexc != 0)) )); then
             break
         fi
@@ -303,6 +320,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77624) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -346,14 +364,16 @@ InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey() {
 functions -M InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey 3 3
 InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
-    local -i l_canvas=0 l_nextKey=0 l_smallestKey=0 l_index=0 jfirst_N78712=0
+    local -i l_canvas=0 l_nextKey=0 l_smallestKey=0 l_index=0 jfirst_N78713=0 jrl_N78713=0
     (( l_canvas = p_canvas ))
     (( l_nextKey = 0 ))
     (( l_smallestKey = 0 ))
     (( l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this)) ))
-    (( jfirst_N78712 = 1 ))
+    (( jfirst_N78713 = 1 ))
+    (( jrl_N78713 = jr_rdepth() ))
     while true; do
-        (( jfirst_N78712 = 0 ))
+        (( jr_rnext(jrl_N78713) ))
+        (( jfirst_N78713 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -365,6 +385,7 @@ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas() {
             (( l_smallestKey = l_nextKey ))
         fi
     done
+    (( jr_rpopTo(jrl_N78713) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -374,7 +395,7 @@ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas() {
 functions -M InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas 2 2
 InputToGameKeyMapping__m_init_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
-    local -i l_canvas=0 l_negativePlatformToGameKeyMapping=0 l_smallestKey=0 l_index=0 jfirst_N79337=0 jfirst_N79523=0 l_t=0
+    local -i l_canvas=0 l_negativePlatformToGameKeyMapping=0 l_smallestKey=0 l_index=0 jfirst_N79338=0 jrl_N79338=0 jfirst_N79524=0 jrl_N79524=0 l_t=0
     (( l_canvas = p_canvas ))
     while true; do
         (( l_negativePlatformToGameKeyMapping = jr_newArray(0) ))
@@ -395,9 +416,11 @@ InputToGameKeyMapping__m_init_1__pO__xCanvas() {
                 break
             fi
             (( l_index = jr_alen(l_negativePlatformToGameKeyMapping) ))
-            (( jfirst_N79337 = 1 ))
+            (( jfirst_N79338 = 1 ))
+            (( jrl_N79338 = jr_rdepth() ))
             while true; do
-                (( jfirst_N79337 = 0 ))
+                (( jr_rnext(jrl_N79338) ))
+                (( jfirst_N79338 = 0 ))
                 if (( ((!jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0)))) || (jexc != 0)) )); then
                     break
                 fi
@@ -406,15 +429,18 @@ InputToGameKeyMapping__m_init_1__pO__xCanvas() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N79338) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping) ))
         fi
         (( l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this)) ))
-        (( jfirst_N79523 = 1 ))
+        (( jfirst_N79524 = 1 ))
+        (( jrl_N79524 = jr_rdepth() ))
         while true; do
-            (( jfirst_N79523 = 0 ))
+            (( jr_rnext(jrl_N79524) ))
+            (( jfirst_N79524 = 0 ))
             if (( ((!jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
@@ -423,6 +449,7 @@ InputToGameKeyMapping__m_init_1__pO__xCanvas() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N79524) ))
         if (( (jexc != 0) )); then
             break
         fi

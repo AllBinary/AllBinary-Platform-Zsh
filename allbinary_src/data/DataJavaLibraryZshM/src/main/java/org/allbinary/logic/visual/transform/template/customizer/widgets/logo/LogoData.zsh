@@ -26,7 +26,7 @@ functions -M LogoData__sget_instance 0 0
 LogoData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogoData__clinit() ))
-    (( LogoData__sv_instance = v ))
+    (( LogoData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogoData__sset_instance 1 1
@@ -36,7 +36,7 @@ LogoData__clinit() {
     fi
     (( LogoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogoData__sv_instance = LogoData__new_0() ))
+    (( LogoData__sv_instance = jr_p0(LogoData__new_0()) ))
     (( 0 )); return
 }
 functions -M LogoData__clinit 0 0

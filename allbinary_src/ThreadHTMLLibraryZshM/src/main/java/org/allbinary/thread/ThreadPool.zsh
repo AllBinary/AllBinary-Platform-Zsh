@@ -72,6 +72,12 @@ ThreadPool__initFields() {
     (( 0 )); return
 }
 functions -M ThreadPool__initFields 1 1
+ThreadPool__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ThreadPool__oset_taskQueue(this, 0) ))
+    (( 0 )); return
+}
+functions -M ThreadPool__odrop 1 1
 ThreadPool__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_poolName=${2/#$jMIN/$jMINX} p_numThreads=${3/#$jMIN/$jMINX} p_priority=${4/#$jMIN/$jMINX}
     local -i l_poolName=0 l_numThreads=0 l_priority=0
@@ -153,7 +159,7 @@ ThreadPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
         (( ThreadPool__uset_isAlive(this, 1) ))
-        (( ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0()) ))
+        (( ThreadPool__oset_taskQueue(this, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,7 +169,7 @@ ThreadPool__m_init_0() {
 functions -M ThreadPool__m_init_0 1 1
 ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
-    local -i l_task=0 l_size=0 l_runnable=0 l_lowerPriorityRunnable=0 l_index=0 jfirst_N69441=0
+    local -i l_task=0 l_size=0 l_runnable=0 l_lowerPriorityRunnable=0 l_index=0 jfirst_N69444=0 jrl_N69444=0 lk_runnable=0 lk_lowerPriorityRunnable=0
     (( l_task = p_task ))
     if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
         (( jm_init_0(this) ))
@@ -172,7 +178,7 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
         fi
     fi
     if (( jt(jb((l_task != 0))) )); then
-        (( l_size = jm_size_0(ThreadPool__uget_taskQueue(this)) ))
+        (( l_size = jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_size_0(ThreadPool__uget_taskQueue(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -182,42 +188,47 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N69441 = 1 ))
+        (( jfirst_N69444 = 1 ))
+        (( jrl_N69444 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N69441) )); then
+            (( jr_rnext(jrl_N69444) ))
+            if (( (!jfirst_N69444) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N69441 = 0 ))
+            (( jfirst_N69444 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_runnable = jm_get_1__hI__xint(ThreadPool__uget_taskQueue(this), l_index) ))
+            (( l_runnable = jr_lkeep(jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_get_1__hI__xint(ThreadPool__uget_taskQueue(this), l_index)), jrl_N69444, jrl_N69444, l_runnable, lk_runnable) ))
+            (( lk_runnable = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)))) && (jexc == 0)) )); then
-                (( l_lowerPriorityRunnable = l_runnable ))
+                (( l_lowerPriorityRunnable = jr_lkeep(l_runnable, jrl_N69444, jrl_N69444, l_lowerPriorityRunnable, lk_lowerPriorityRunnable) ))
+                (( lk_lowerPriorityRunnable = jr_lktag ))
                 break
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69444) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task) ))
+            (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( l_index = jm_indexOf_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable) ))
+            (( l_index = jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_indexOf_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_addAt_2__hIO__xint_Any(ThreadPool__uget_taskQueue(this), l_index, l_task) ))
+            (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_addAt_2__hIO__xint_Any(ThreadPool__uget_taskQueue(this), l_index, l_task)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -237,7 +248,7 @@ ThreadPool__m_runTask_1__pO__xRunnable() {
         fi
     fi
     if (( jt(jb((l_task != 0))) )); then
-        (( jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task) ))
+        (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -247,18 +258,18 @@ ThreadPool__m_runTask_1__pO__xRunnable() {
 functions -M ThreadPool__m_runTask_1__pO__xRunnable 2 2
 ThreadPool__m_getTask_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isEmpty_0(ThreadPool__uget_taskQueue(this))) && (jexc == 0)) )); then
+    if (( (jt(jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_isEmpty_0(ThreadPool__uget_taskQueue(this)))) && (jexc == 0)) )); then
         (( ThreadPool__uget_NULL_RUNNABLE(this) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeAt_1__hI__xint(ThreadPool__uget_taskQueue(this), 0) )); return
+    (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_removeAt_1__hI__xint(ThreadPool__uget_taskQueue(this), 0)) )); return
     (( 0 )); return
 }
 functions -M ThreadPool__m_getTask_0 1 1
 ThreadPool__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_clear_0(ThreadPool__uget_taskQueue(this)) ))
+    (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_clear_0(ThreadPool__uget_taskQueue(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -269,7 +280,7 @@ ThreadPool__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(ThreadPool__uget_isAlive(this)) )); then
         (( ThreadPool__uset_isAlive(this, 0) ))
-        (( jm_clear_0(ThreadPool__uget_taskQueue(this)) ))
+        (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_clear_0(ThreadPool__uget_taskQueue(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -284,7 +295,7 @@ functions -M ThreadPool__m_close_0 1 1
 ThreadPool__m_join_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ThreadPool__uset_isAlive(this, 0) ))
-    (( jm_clear_0(ThreadPool__uget_taskQueue(this)) ))
+    (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_clear_0(ThreadPool__uget_taskQueue(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -300,7 +311,7 @@ ThreadPool__m_isBusy_0() {
     if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_size_0(ThreadPool__uget_taskQueue(this)) > 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_size_0(ThreadPool__uget_taskQueue(this))) > 0))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -321,7 +332,7 @@ ThreadPool__m_threadStopped_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((ThreadPool__uget_numThreads(this) == 1))) )); then
         (( ThreadPool__uset_isAlive(this, 0) ))
-        (( jm_clear_0(ThreadPool__uget_taskQueue(this)) ))
+        (( jr_opop(jr_opush(ThreadPool__uget_taskQueue(this)) + jm_clear_0(ThreadPool__uget_taskQueue(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

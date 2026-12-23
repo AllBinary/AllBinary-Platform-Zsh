@@ -25,7 +25,7 @@ functions -M EmailQueueFactory__sget_emailQueueInterface 0 0
 EmailQueueFactory__sset_emailQueueInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailQueueFactory__clinit() ))
-    (( EmailQueueFactory__sv_emailQueueInterface = v ))
+    (( EmailQueueFactory__sv_emailQueueInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailQueueFactory__sset_emailQueueInterface 1 1
@@ -35,7 +35,7 @@ EmailQueueFactory__clinit() {
     fi
     (( EmailQueueFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( EmailQueueFactory__sv_emailQueueInterface = BasicEmailQueue__s_getInstance_0() ))
+    (( EmailQueueFactory__sv_emailQueueInterface = jr_p0(BasicEmailQueue__s_getInstance_0()) ))
     (( 0 )); return
 }
 functions -M EmailQueueFactory__clinit 0 0

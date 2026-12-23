@@ -25,7 +25,7 @@ functions -M LinePathAnimation__sget_instance 0 0
 LinePathAnimation__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LinePathAnimation__clinit() ))
-    (( LinePathAnimation__sv_instance = v ))
+    (( LinePathAnimation__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LinePathAnimation__sset_instance 1 1
@@ -35,7 +35,7 @@ LinePathAnimation__clinit() {
     fi
     (( LinePathAnimation__sinit = 1 ))
     (( Object__clinit() ))
-    (( LinePathAnimation__sv_instance = LinePathAnimation__new_0() ))
+    (( LinePathAnimation__sv_instance = jr_p0(LinePathAnimation__new_0()) ))
     (( 0 )); return
 }
 functions -M LinePathAnimation__clinit 0 0

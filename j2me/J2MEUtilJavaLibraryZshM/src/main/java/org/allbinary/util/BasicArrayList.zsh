@@ -12,7 +12,7 @@ functions -M BasicArrayList__sget_SIZE 0 0
 BasicArrayList__sset_SIZE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicArrayList__clinit() ))
-    (( BasicArrayList__sv_SIZE = v ))
+    (( BasicArrayList__sv_SIZE = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicArrayList__sset_SIZE 1 1
@@ -22,7 +22,7 @@ BasicArrayList__clinit() {
     fi
     (( BasicArrayList__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicArrayList__sv_SIZE = jr_str(jr_lit(jls_9d3c6fecc084386a)) ))
+    (( BasicArrayList__sv_SIZE = jr_p0(jr_str(jr_lit(jls_9d3c6fecc084386a))) ))
     (( 0 )); return
 }
 functions -M BasicArrayList__clinit 0 0
@@ -178,12 +178,14 @@ BasicArrayList__m_removeAt_1__pI() {
 functions -M BasicArrayList__m_removeAt_1__pI 2 2
 BasicArrayList__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_index=0 jfirst_N69695=0 l_numMoved=0 jfirst_N69192=0
+    local -i l_anyType=0 l_index=0 jfirst_N69695=0 jrl_N69695=0 l_numMoved=0 jfirst_N69192=0 jrl_N69192=0
     (( l_anyType = p_anyType ))
     if (( jt(jb((l_anyType == 0))) )); then
         (( l_index = 0 ))
         (( jfirst_N69695 = 1 ))
+        (( jrl_N69695 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69695) ))
             if (( (!jfirst_N69695) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -203,18 +205,21 @@ BasicArrayList__m_remove_1__pO__xAny() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( 1 )); return
+                (( jr_rret(1, jrl_N69695) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69695) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( l_index = 0 ))
         (( jfirst_N69192 = 1 ))
+        (( jrl_N69192 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N69192) ))
             if (( (!jfirst_N69192) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -234,11 +239,12 @@ BasicArrayList__m_remove_1__pO__xAny() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( 1 )); return
+                (( jr_rret(1, jrl_N69192) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N69192) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -249,7 +255,7 @@ BasicArrayList__m_remove_1__pO__xAny() {
 functions -M BasicArrayList__m_remove_1__pO__xAny 2 2
 BasicArrayList__m_removeAll2_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_result=0 l_size=0 l_index=0 jfirst_N70280=0
+    local -i l_list=0 l_result=0 l_size=0 l_index=0 jfirst_N70280=0 jrl_N70280=0
     (( l_list = p_list ))
     (( l_result = 1 ))
     (( l_size = jm_size_0(l_list) ))
@@ -258,7 +264,9 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70280 = 1 ))
+    (( jrl_N70280 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70280) ))
         if (( (!jfirst_N70280) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -274,6 +282,7 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList() {
             (( l_result = 0 ))
         fi
     done
+    (( jr_rpopTo(jrl_N70280) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -283,7 +292,7 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList() {
 functions -M BasicArrayList__m_removeAll2_1__pO__xBasicArrayList 2 2
 BasicArrayList__m_addAll2_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_listSize=0 l_index=0 jfirst_N70650=0
+    local -i l_list=0 l_listSize=0 l_index=0 jfirst_N70650=0 jrl_N70650=0
     (( l_list = p_list ))
     (( jm_ensureCapacity_1__hI__xint(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))) ))
     if (( (jexc != 0) )); then
@@ -295,7 +304,9 @@ BasicArrayList__m_addAll2_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70650 = 1 ))
+    (( jrl_N70650 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70650) ))
         if (( (!jfirst_N70650) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -308,6 +319,7 @@ BasicArrayList__m_addAll2_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70650) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -387,12 +399,14 @@ BasicArrayList__m_trimToSize_0() {
 functions -M BasicArrayList__m_trimToSize_0 1 1
 BasicArrayList__m_indexOf_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_i=0 jfirst_N72200=0 jfirst_N72020=0
+    local -i l_anyType=0 l_i=0 jfirst_N72200=0 jrl_N72200=0 jfirst_N72020=0 jrl_N72020=0
     (( l_anyType = p_anyType ))
     if (( jt(jb((l_anyType == 0))) )); then
         (( l_i = 0 ))
         (( jfirst_N72200 = 1 ))
+        (( jrl_N72200 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72200) ))
             if (( (!jfirst_N72200) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -401,18 +415,21 @@ BasicArrayList__m_indexOf_1__pO__xAny() {
                 break
             fi
             if (( (jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) && (jexc == 0)) )); then
-                (( l_i )); return
+                (( jr_rret(l_i, jrl_N72200) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72200) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( l_i = 0 ))
         (( jfirst_N72020 = 1 ))
+        (( jrl_N72020 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72020) ))
             if (( (!jfirst_N72020) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -421,11 +438,12 @@ BasicArrayList__m_indexOf_1__pO__xAny() {
                 break
             fi
             if (( (jt(jm_equals_1__hO__xObject(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) && (jexc == 0)) )); then
-                (( l_i )); return
+                (( jr_rret(l_i, jrl_N72020) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72020) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -436,12 +454,14 @@ BasicArrayList__m_indexOf_1__pO__xAny() {
 functions -M BasicArrayList__m_indexOf_1__pO__xAny 2 2
 BasicArrayList__m_lastIndexOf_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_i=0 jfirst_N72668=0 jfirst_N72475=0
+    local -i l_anyType=0 l_i=0 jfirst_N72668=0 jrl_N72668=0 jfirst_N72475=0 jrl_N72475=0
     (( l_anyType = p_anyType ))
     if (( jt(jb((l_anyType == 0))) )); then
         (( l_i = ji((BasicArrayList__uget_currentIndex(this) - 1)) ))
         (( jfirst_N72668 = 1 ))
+        (( jrl_N72668 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72668) ))
             if (( (!jfirst_N72668) )); then
                 (( l_i = ji((l_i - 1)) ))
             fi
@@ -450,18 +470,21 @@ BasicArrayList__m_lastIndexOf_1__pO__xAny() {
                 break
             fi
             if (( (jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) && (jexc == 0)) )); then
-                (( l_i )); return
+                (( jr_rret(l_i, jrl_N72668) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72668) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( l_i = ji((BasicArrayList__uget_currentIndex(this) - 1)) ))
         (( jfirst_N72475 = 1 ))
+        (( jrl_N72475 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N72475) ))
             if (( (!jfirst_N72475) )); then
                 (( l_i = ji((l_i - 1)) ))
             fi
@@ -470,11 +493,12 @@ BasicArrayList__m_lastIndexOf_1__pO__xAny() {
                 break
             fi
             if (( (jt(jm_equals_1__hO__xObject(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) && (jexc == 0)) )); then
-                (( l_i )); return
+                (( jr_rret(l_i, jrl_N72475) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N72475) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -562,10 +586,12 @@ BasicArrayList__m_set_2__pIO__xint_Any() {
 functions -M BasicArrayList__m_set_2__pIO__xint_Any 3 3
 BasicArrayList__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_i=0 jfirst_N73882=0
+    local -i l_i=0 jfirst_N73882=0 jrl_N73882=0
     (( l_i = 0 ))
     (( jfirst_N73882 = 1 ))
+    (( jrl_N73882 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73882) ))
         if (( (!jfirst_N73882) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -578,6 +604,7 @@ BasicArrayList__m_clear_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73882) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -638,7 +665,7 @@ BasicArrayList__m_toArrayType_1__pA__xAnyA() {
 functions -M BasicArrayList__m_toArrayType_1__pA__xAnyA 2 2
 BasicArrayList__m_clone_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_list=0 l_anyType=0 l_index=0 jfirst_N74979=0
+    local -i l_size=0 l_list=0 l_anyType=0 l_index=0 jfirst_N74979=0 jrl_N74979=0 lk_anyType=0
     (( l_size = jm_size_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -650,7 +677,9 @@ BasicArrayList__m_clone_0() {
     (( l_anyType = 0 ))
     (( l_index = 0 ))
     (( jfirst_N74979 = 1 ))
+    (( jrl_N74979 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N74979) ))
         if (( (!jfirst_N74979) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -658,7 +687,8 @@ BasicArrayList__m_clone_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index) ))
+        (( l_anyType = jr_lkeep(jr_aget(BasicArrayList__uget_objectArray(this), l_index), jrl_N74979, jrl_N74979, l_anyType, lk_anyType) ))
+        (( lk_anyType = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -667,6 +697,7 @@ BasicArrayList__m_clone_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74979) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -676,7 +707,7 @@ BasicArrayList__m_clone_0() {
 functions -M BasicArrayList__m_clone_0 1 1
 BasicArrayList__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_COMMA_SEP=0 l_stringBuffer=0 l_index=0 jfirst_N75327=0
+    local -i l_COMMA_SEP=0 l_stringBuffer=0 l_index=0 jfirst_N75327=0 jrl_N75327=0
     (( l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -687,7 +718,9 @@ BasicArrayList__m_toString_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75327 = 1 ))
+    (( jrl_N75327 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75327) ))
         if (( (!jfirst_N75327) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -704,6 +737,7 @@ BasicArrayList__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75327) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

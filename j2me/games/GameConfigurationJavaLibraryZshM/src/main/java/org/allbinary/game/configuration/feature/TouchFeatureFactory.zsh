@@ -26,7 +26,7 @@ functions -M TouchFeatureFactory__sget_instance 0 0
 TouchFeatureFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchFeatureFactory__clinit() ))
-    (( TouchFeatureFactory__sv_instance = v ))
+    (( TouchFeatureFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchFeatureFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ TouchFeatureFactory__clinit() {
     fi
     (( TouchFeatureFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TouchFeatureFactory__sv_instance = TouchFeatureFactory__new_0() ))
+    (( TouchFeatureFactory__sv_instance = jr_p0(TouchFeatureFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchFeatureFactory__clinit 0 0

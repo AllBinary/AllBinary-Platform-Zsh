@@ -25,7 +25,7 @@ functions -M NullShaderComposite__sget_instance 0 0
 NullShaderComposite__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullShaderComposite__clinit() ))
-    (( NullShaderComposite__sv_instance = v ))
+    (( NullShaderComposite__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullShaderComposite__sset_instance 1 1
@@ -35,7 +35,7 @@ NullShaderComposite__clinit() {
     fi
     (( NullShaderComposite__sinit = 1 ))
     (( ShaderComposite__clinit() ))
-    (( NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOfN(2, Shader__new_0(), Shader__new_0()), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0()) ))
+    (( NullShaderComposite__sv_instance = jr_p0(NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOfN(2, Shader__new_0(), Shader__new_0()), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M NullShaderComposite__clinit 0 0

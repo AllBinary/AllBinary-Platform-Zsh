@@ -47,6 +47,12 @@ HtmlRow__initFields() {
     (( 0 )); return
 }
 functions -M HtmlRow__initFields 1 1
+HtmlRow__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( HtmlRow__oset_htmlCellsVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M HtmlRow__odrop 1 1
 HtmlRow__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_before=${2/#$jMIN/$jMINX} p_after=${3/#$jMIN/$jMINX}
     local -i l_before=0 l_after=0
@@ -65,7 +71,7 @@ HtmlRow__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlRow__uset_htmlCellsVector(this, BasicArrayListD__new_0()) ))
+    (( HtmlRow__oset_htmlCellsVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +94,7 @@ HtmlRow__m_addCell_1__pO__xHtmlCell() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlCell=${2/#$jMIN/$jMINX}
     local -i l_htmlCell=0
     (( l_htmlCell = p_htmlCell ))
-    (( jm_add_1__hO__xAny(HtmlRow__uget_htmlCellsVector(this), l_htmlCell) ))
+    (( jr_opop(jr_opush(HtmlRow__uget_htmlCellsVector(this)) + jm_add_1__hO__xAny(HtmlRow__uget_htmlCellsVector(this), l_htmlCell)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +110,7 @@ HtmlRow__m_getNumberOfColumns_0() {
 functions -M HtmlRow__m_getNumberOfColumns_0 1 1
 HtmlRow__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_cellSize=0 l_i=0 jfirst_N68635=0 l_key=0 l_value=0 jfirst_N69116=0
+    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_cellSize=0 l_i=0 jfirst_N68639=0 jrl_N68639=0 l_key=0 l_value=0 lk_result=0 jfirst_N69120=0 jrl_N69120=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -121,7 +127,7 @@ HtmlRow__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_cellSize = jm_size_0(HtmlRow__uget_htmlCellsVector(this)) ))
+    (( l_cellSize = jr_opop(jr_opush(HtmlRow__uget_htmlCellsVector(this)) + jm_size_0(HtmlRow__uget_htmlCellsVector(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,12 +135,14 @@ HtmlRow__m_toString_0() {
     (( l_result = jr_concat(l_result, HtmlRow__uget_START(this)) ))
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
     (( l_i = 0 ))
-    (( jfirst_N68635 = 1 ))
+    (( jfirst_N68639 = 1 ))
+    (( jrl_N68639 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N68635) )); then
+        (( jr_rnext(jrl_N68639) ))
+        if (( (!jfirst_N68639) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68635 = 0 ))
+        (( jfirst_N68639 = 0 ))
         if (( (!jt(jb((l_i < l_attributeSize)))) )); then
             break
         fi
@@ -147,34 +155,44 @@ HtmlRow__m_toString_0() {
             break
         fi
         if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
-            (( l_result = jr_concat(l_result, l_key) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
-            (( l_result = jr_concat(l_result, l_value) ))
-            (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_key), jrl_N68639, jrl_N68639, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))), jrl_N68639, jrl_N68639, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, l_value), jrl_N68639, jrl_N68639, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
+            (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))), jrl_N68639, jrl_N68639, l_result, lk_result) ))
+            (( lk_result = jr_lktag ))
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N68639) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_result = jr_concat(l_result, HtmlRow__uget_END(this)) ))
     (( l_i = 0 ))
-    (( jfirst_N69116 = 1 ))
+    (( jfirst_N69120 = 1 ))
+    (( jrl_N69120 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N69116) )); then
+        (( jr_rnext(jrl_N69120) ))
+        if (( (!jfirst_N69120) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N69116 = 0 ))
+        (( jfirst_N69120 = 0 ))
         if (( (!jt(jb((l_i < l_cellSize)))) )); then
             break
         fi
-        (( l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI__xint(HtmlRow__uget_htmlCellsVector(this), l_i))) ))
+        (( l_result = jr_lkeep(jr_concat(l_result, jm_toString_0(jr_opop(jr_opush(HtmlRow__uget_htmlCellsVector(this)) + jm_get_1__hI__xint(HtmlRow__uget_htmlCellsVector(this), l_i)))), jrl_N69120, jrl_N69120, l_result, lk_result) ))
+        (( lk_result = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
+        (( l_result = jr_lkeep(jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))), jrl_N69120, jrl_N69120, l_result, lk_result) ))
+        (( lk_result = jr_lktag ))
     done
+    (( jr_rpopTo(jrl_N69120) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

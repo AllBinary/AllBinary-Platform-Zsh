@@ -26,7 +26,7 @@ functions -M OrthogonalLightingOpenGLProcessorFactory__sget_instance 0 0
 OrthogonalLightingOpenGLProcessorFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OrthogonalLightingOpenGLProcessorFactory__clinit() ))
-    (( OrthogonalLightingOpenGLProcessorFactory__sv_instance = v ))
+    (( OrthogonalLightingOpenGLProcessorFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OrthogonalLightingOpenGLProcessorFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ OrthogonalLightingOpenGLProcessorFactory__clinit() {
     fi
     (( OrthogonalLightingOpenGLProcessorFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OrthogonalLightingOpenGLProcessorFactory__sv_instance = OrthogonalLightingOpenGLProcessorFactory__new_0() ))
+    (( OrthogonalLightingOpenGLProcessorFactory__sv_instance = jr_p0(OrthogonalLightingOpenGLProcessorFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OrthogonalLightingOpenGLProcessorFactory__clinit 0 0

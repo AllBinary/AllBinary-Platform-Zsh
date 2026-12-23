@@ -67,7 +67,7 @@ FlockingAI__new_3() {
 functions -M FlockingAI__new_3 3 3
 FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80972=0 l_distance=0
+    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80972=0 jrl_N80972=0 lk_allBinaryLayer=0 l_distance=0 lk_farAllbinaryLayer=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_maxDistance = 0 ))
     (( l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() ))
@@ -87,7 +87,9 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     (( l_ownerLayerInterface = 0 ))
     (( l_index = 0 ))
     (( jfirst_N80972 = 1 ))
+    (( jrl_N80972 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N80972) ))
         if (( (!jfirst_N80972) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -95,7 +97,8 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_allBinaryLayer = jm_get_1__hI__xint(l_list, l_index) ))
+        (( l_allBinaryLayer = jr_lkeep(jm_get_1__hI__xint(l_list, l_index), jrl_N80972, jrl_N80972, l_allBinaryLayer, lk_allBinaryLayer) ))
+        (( lk_allBinaryLayer = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,7 +109,8 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             fi
             if (( jt(jb((l_distance > l_maxDistance))) )); then
                 (( l_maxDistance = l_distance ))
-                (( l_farAllbinaryLayer = l_allBinaryLayer ))
+                (( l_farAllbinaryLayer = jr_lkeep(l_allBinaryLayer, jrl_N80972, jrl_N80972, l_farAllbinaryLayer, lk_farAllbinaryLayer) ))
+                (( lk_farAllbinaryLayer = jr_lktag ))
                 if (( jt(jb((l_distance > FlockingAI__uget_allowedDistance(this)))) )); then
                     break
                 fi
@@ -115,6 +119,7 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N80972) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

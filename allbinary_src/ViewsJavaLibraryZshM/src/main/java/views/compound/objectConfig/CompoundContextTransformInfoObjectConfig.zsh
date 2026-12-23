@@ -123,7 +123,7 @@ CompoundContextTransformInfoObjectConfig__new_4() {
 functions -M CompoundContextTransformInfoObjectConfig__new_4 4 4
 CompoundContextTransformInfoObjectConfig__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_httpTransformInfoInterface=0 l_templateNameOverride=0 l_stringBuffer=0 l_rootComponentInterface=0 l_viewVector=0 l_rootView=0 l_startXMLHeader=0 l_endXMLHeader=0 l_size=0 l_index=0 jfirst_N75293=0 l_objectConfigTransformInfoDomNode=0 l_templateKey=0 l_componentInterface=0 l_replacementViewString=0 l_templateValue=0 l_replace=0
+    local -i l_storeName=0 l_httpTransformInfoInterface=0 l_templateNameOverride=0 l_stringBuffer=0 l_rootComponentInterface=0 l_viewVector=0 l_rootView=0 l_startXMLHeader=0 l_endXMLHeader=0 l_size=0 l_index=0 jfirst_N75293=0 jrl_N75293=0 l_objectConfigTransformInfoDomNode=0 l_templateKey=0 l_componentInterface=0 l_replacementViewString=0 l_templateValue=0 l_replace=0 lk_rootView=0
     (( l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -184,7 +184,9 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75293 = 1 ))
+    (( jrl_N75293 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75293) ))
         if (( (!jfirst_N75293) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -264,11 +266,13 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_rootView = jm_all_1__hS__xString(l_replace, l_rootView) ))
+        (( l_rootView = jr_lkeep(jm_all_1__hS__xString(l_replace, l_rootView), jrl_N75293, jrl_N75293, l_rootView, lk_rootView) ))
+        (( lk_rootView = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75293) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -26,7 +26,7 @@ functions -M PersistanceStrings__sget_instance 0 0
 PersistanceStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PersistanceStrings__clinit() ))
-    (( PersistanceStrings__sv_instance = v ))
+    (( PersistanceStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M PersistanceStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ PersistanceStrings__clinit() {
     fi
     (( PersistanceStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( PersistanceStrings__sv_instance = PersistanceStrings__new_0() ))
+    (( PersistanceStrings__sv_instance = jr_p0(PersistanceStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M PersistanceStrings__clinit 0 0

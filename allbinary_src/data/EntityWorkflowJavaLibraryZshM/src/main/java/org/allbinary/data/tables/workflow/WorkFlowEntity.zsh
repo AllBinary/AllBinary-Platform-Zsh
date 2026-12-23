@@ -231,7 +231,7 @@ WorkFlowEntity__m_get_2__pSS() {
 functions -M WorkFlowEntity__m_get_2__pSS 3 3
 WorkFlowEntity__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_workFlowsVector=0 l_keysAndValues=0 l_hashMapVector=0 l_size=0 l_i=0 jfirst_N76227=0 l_workFlowHashMap=0 l_e=0
+    local -i l_storeName=0 l_workFlowsVector=0 l_keysAndValues=0 l_hashMapVector=0 l_size=0 l_i=0 jfirst_N76227=0 jrl_N76227=0 l_workFlowHashMap=0 l_e=0
     (( l_storeName = p_storeName ))
     while true; do
         (( l_workFlowsVector = BasicArrayListD__new_0() ))
@@ -256,7 +256,9 @@ WorkFlowEntity__m_get_1__pS() {
         fi
         (( l_i = 0 ))
         (( jfirst_N76227 = 1 ))
+        (( jrl_N76227 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N76227) ))
             if (( (!jfirst_N76227) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -275,6 +277,7 @@ WorkFlowEntity__m_get_1__pS() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N76227) ))
         if (( (jexc != 0) )); then
             break
         fi

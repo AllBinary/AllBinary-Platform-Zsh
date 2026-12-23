@@ -26,7 +26,7 @@ functions -M RendererStateFactory__sget_instance 0 0
 RendererStateFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RendererStateFactory__clinit() ))
-    (( RendererStateFactory__sv_instance = v ))
+    (( RendererStateFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RendererStateFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ RendererStateFactory__clinit() {
     fi
     (( RendererStateFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RendererStateFactory__sv_instance = RendererStateFactory__new_0() ))
+    (( RendererStateFactory__sv_instance = jr_p0(RendererStateFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M RendererStateFactory__clinit 0 0

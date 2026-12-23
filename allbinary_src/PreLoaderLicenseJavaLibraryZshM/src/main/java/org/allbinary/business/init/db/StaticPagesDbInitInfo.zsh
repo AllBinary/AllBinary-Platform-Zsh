@@ -25,7 +25,7 @@ functions -M StaticPagesDbInitInfo__sget_INITFILE 0 0
 StaticPagesDbInitInfo__sset_INITFILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticPagesDbInitInfo__clinit() ))
-    (( StaticPagesDbInitInfo__sv_INITFILE = v ))
+    (( StaticPagesDbInitInfo__sv_INITFILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticPagesDbInitInfo__sset_INITFILE 1 1
@@ -35,7 +35,7 @@ StaticPagesDbInitInfo__clinit() {
     fi
     (( StaticPagesDbInitInfo__sinit = 1 ))
     (( DbInitInfo__clinit() ))
-    (( StaticPagesDbInitInfo__sv_INITFILE = jr_str(jr_lit(jls_3440b7b868893b8a)) ))
+    (( StaticPagesDbInitInfo__sv_INITFILE = jr_p0(jr_str(jr_lit(jls_3440b7b868893b8a))) ))
     (( 0 )); return
 }
 functions -M StaticPagesDbInitInfo__clinit 0 0

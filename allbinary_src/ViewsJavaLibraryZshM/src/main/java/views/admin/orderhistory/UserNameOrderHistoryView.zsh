@@ -139,7 +139,7 @@ UserNameOrderHistoryView__m_view_0() {
 functions -M UserNameOrderHistoryView__m_view_0 1 1
 UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N78490=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
+    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N78490=0 jrl_N78490=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS()) ))
@@ -160,7 +160,9 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
         fi
         (( l_index = 0 ))
         (( jfirst_N78490 = 1 ))
+        (( jrl_N78490 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N78490) ))
             if (( (!jfirst_N78490) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -185,6 +187,7 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78490) ))
         if (( (jexc != 0) )); then
             break
         fi

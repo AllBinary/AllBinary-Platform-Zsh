@@ -26,7 +26,7 @@ functions -M TextNotificationUtil__sget_instance 0 0
 TextNotificationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TextNotificationUtil__clinit() ))
-    (( TextNotificationUtil__sv_instance = v ))
+    (( TextNotificationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TextNotificationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ TextNotificationUtil__clinit() {
     fi
     (( TextNotificationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( TextNotificationUtil__sv_instance = TextNotificationUtil__new_0() ))
+    (( TextNotificationUtil__sv_instance = jr_p0(TextNotificationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M TextNotificationUtil__clinit 0 0

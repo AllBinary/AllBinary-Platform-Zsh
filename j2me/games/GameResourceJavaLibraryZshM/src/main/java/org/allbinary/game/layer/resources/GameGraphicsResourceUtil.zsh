@@ -26,7 +26,7 @@ functions -M GameGraphicsResourceUtil__sget_instance 0 0
 GameGraphicsResourceUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameGraphicsResourceUtil__clinit() ))
-    (( GameGraphicsResourceUtil__sv_instance = v ))
+    (( GameGraphicsResourceUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameGraphicsResourceUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ GameGraphicsResourceUtil__clinit() {
     fi
     (( GameGraphicsResourceUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameGraphicsResourceUtil__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameGraphicsResourceUtil__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameGraphicsResourceUtil__clinit 0 0

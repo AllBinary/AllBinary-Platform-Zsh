@@ -25,7 +25,7 @@ functions -M NullHighScoresSingletonFactory__sget_SINGLETON 0 0
 NullHighScoresSingletonFactory__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullHighScoresSingletonFactory__clinit() ))
-    (( NullHighScoresSingletonFactory__sv_SINGLETON = v ))
+    (( NullHighScoresSingletonFactory__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullHighScoresSingletonFactory__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ NullHighScoresSingletonFactory__clinit() {
     fi
     (( NullHighScoresSingletonFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_55042d5df77fbedd)), jgetf_PERIODS(CommonStrings__s_getInstance_0())) ))
+    (( NullHighScoresSingletonFactory__sv_SINGLETON = jr_p0(HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_55042d5df77fbedd)), jgetf_PERIODS(CommonStrings__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M NullHighScoresSingletonFactory__clinit 0 0

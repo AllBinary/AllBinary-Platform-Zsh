@@ -26,7 +26,7 @@ functions -M GameSkill__sget_hashMap 0 0
 GameSkill__sset_hashMap() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameSkill__clinit() ))
-    (( GameSkill__sv_hashMap = v ))
+    (( GameSkill__sv_hashMap = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameSkill__sset_hashMap 1 1
@@ -36,7 +36,7 @@ GameSkill__clinit() {
     fi
     (( GameSkill__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameSkill__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+    (( GameSkill__sv_hashMap = jr_p0(jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameSkill__clinit 0 0

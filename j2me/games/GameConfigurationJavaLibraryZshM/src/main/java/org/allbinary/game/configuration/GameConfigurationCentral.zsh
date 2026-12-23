@@ -26,7 +26,7 @@ functions -M GameConfigurationCentral__sget_SINGLETON 0 0
 GameConfigurationCentral__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GameConfigurationCentral__clinit() ))
-    (( GameConfigurationCentral__sv_SINGLETON = v ))
+    (( GameConfigurationCentral__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M GameConfigurationCentral__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ GameConfigurationCentral__clinit() {
     fi
     (( GameConfigurationCentral__sinit = 1 ))
     (( Object__clinit() ))
-    (( GameConfigurationCentral__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( GameConfigurationCentral__sv_SINGLETON = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M GameConfigurationCentral__clinit 0 0

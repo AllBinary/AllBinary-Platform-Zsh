@@ -26,7 +26,7 @@ functions -M WaypointBase__sget_NULL_WAYPOINT_BASE 0 0
 WaypointBase__sset_NULL_WAYPOINT_BASE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WaypointBase__clinit() ))
-    (( WaypointBase__sv_NULL_WAYPOINT_BASE = v ))
+    (( WaypointBase__sv_NULL_WAYPOINT_BASE = jr_p0(v) ))
     (( v )); return
 }
 functions -M WaypointBase__sset_NULL_WAYPOINT_BASE 1 1
@@ -36,7 +36,7 @@ WaypointBase__clinit() {
     fi
     (( WaypointBase__sinit = 1 ))
     (( Object__clinit() ))
-    (( WaypointBase__sv_NULL_WAYPOINT_BASE = WaypointBase__new_1(NoSound__s_getInstance_0()) ))
+    (( WaypointBase__sv_NULL_WAYPOINT_BASE = jr_p0(WaypointBase__new_1(NoSound__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M WaypointBase__clinit 0 0

@@ -85,7 +85,7 @@ ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color() {
 functions -M ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color 4 4
 ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
-    local -i l_rectangle=0 l_isCollsionWithAvoidRectangles=0 l_avoidVector=0 l_size=0 l_index=0 jfirst_N69246=0 l_avoidRectangle=0
+    local -i l_rectangle=0 l_isCollsionWithAvoidRectangles=0 l_avoidVector=0 l_size=0 l_index=0 jfirst_N69246=0 jrl_N69246=0 l_avoidRectangle=0
     (( l_rectangle = p_rectangle ))
     (( l_isCollsionWithAvoidRectangles = 0 ))
     (( l_avoidVector = jm_getAvoidVector_0(this) ))
@@ -98,7 +98,9 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle()
     fi
     (( l_index = 0 ))
     (( jfirst_N69246 = 1 ))
+    (( jrl_N69246 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69246) ))
         if (( (!jfirst_N69246) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -116,6 +118,7 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle()
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69246) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +128,7 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle()
 functions -M ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle 2 2
 ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
-    local -i l_point=0 l_isCollsionWithAvoidRectangles=0 l_avoidVector=0 l_size=0 l_index=0 jfirst_N69689=0 l_avoidRectangle=0
+    local -i l_point=0 l_isCollsionWithAvoidRectangles=0 l_avoidVector=0 l_size=0 l_index=0 jfirst_N69689=0 jrl_N69689=0 l_avoidRectangle=0
     (( l_point = p_point ))
     (( l_isCollsionWithAvoidRectangles = 0 ))
     (( l_avoidVector = jm_getAvoidVector_0(this) ))
@@ -138,7 +141,9 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69689 = 1 ))
+    (( jrl_N69689 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69689) ))
         if (( (!jfirst_N69689) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -157,6 +162,7 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69689) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -219,7 +225,7 @@ ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage() {
 functions -M ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage 2 2
 ImageComparatorConstraints__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_avoidVector=0 l_size=0 l_index=0 jfirst_N70699=0 l_avoidRectangle=0
+    local -i l_avoidVector=0 l_size=0 l_index=0 jfirst_N70699=0 jrl_N70699=0 l_avoidRectangle=0
     (( l_avoidVector = jm_getAvoidVector_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -230,7 +236,9 @@ ImageComparatorConstraints__m_log_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70699 = 1 ))
+    (( jrl_N70699 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70699) ))
         if (( (!jfirst_N70699) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -247,6 +255,7 @@ ImageComparatorConstraints__m_log_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70699) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

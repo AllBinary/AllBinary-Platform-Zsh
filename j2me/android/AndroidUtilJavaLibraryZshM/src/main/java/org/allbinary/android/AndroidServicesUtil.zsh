@@ -26,7 +26,7 @@ functions -M AndroidServicesUtil__sget_instance 0 0
 AndroidServicesUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AndroidServicesUtil__clinit() ))
-    (( AndroidServicesUtil__sv_instance = v ))
+    (( AndroidServicesUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AndroidServicesUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AndroidServicesUtil__clinit() {
     fi
     (( AndroidServicesUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AndroidServicesUtil__sv_instance = AndroidServicesUtil__new_0() ))
+    (( AndroidServicesUtil__sv_instance = jr_p0(AndroidServicesUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AndroidServicesUtil__clinit 0 0
@@ -93,7 +93,7 @@ AndroidServicesUtil__s_getInstance_0() {
 functions -M AndroidServicesUtil__s_getInstance_0 0 0
 AndroidServicesUtil__m_isServiceRunning_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
-    local -i l_name=0 l_activityManager=0 l_runningServicesList=0 l_runningServiceInfo=0 l_serviceComponent=0 l_serviceName=0 l_size=0 l_index=0 jfirst_N77721=0
+    local -i l_name=0 l_activityManager=0 l_runningServicesList=0 l_runningServiceInfo=0 l_serviceComponent=0 l_serviceName=0 l_size=0 l_index=0 jfirst_N77721=0 jrl_N77721=0 lk_runningServiceInfo=0 lk_serviceComponent=0 lk_serviceName=0
     (( l_name = p_name ))
     (( l_activityManager = jm_getSystemService_1__hU(jm_getContext_0(AndroidServicesUtil__uget_resourceUtil(this)), Context__sget_ACTIVITY_SERVICE()) ))
     if (( (jexc != 0) )); then
@@ -112,7 +112,9 @@ AndroidServicesUtil__m_isServiceRunning_1__pS() {
     fi
     (( l_index = 0 ))
     (( jfirst_N77721 = 1 ))
+    (( jrl_N77721 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77721) ))
         if (( (!jfirst_N77721) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -120,24 +122,28 @@ AndroidServicesUtil__m_isServiceRunning_1__pS() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_runningServiceInfo = jm_get_1__hI(l_runningServicesList, l_index) ))
+        (( l_runningServiceInfo = jr_lkeep(jm_get_1__hI(l_runningServicesList, l_index), jrl_N77721, jrl_N77721, l_runningServiceInfo, lk_runningServiceInfo) ))
+        (( lk_runningServiceInfo = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_serviceComponent = jgetf_service(l_runningServiceInfo) ))
+        (( l_serviceComponent = jr_lkeep(jgetf_service(l_runningServiceInfo), jrl_N77721, jrl_N77721, l_serviceComponent, lk_serviceComponent) ))
+        (( lk_serviceComponent = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_serviceName = jm_toString_0(l_serviceComponent) ))
+        (( l_serviceName = jr_lkeep(jm_toString_0(l_serviceComponent), jrl_N77721, jrl_N77721, l_serviceName, lk_serviceName) ))
+        (( lk_serviceName = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_indexOf_1__hS(l_serviceName, l_name) >= 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N77721) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77721) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

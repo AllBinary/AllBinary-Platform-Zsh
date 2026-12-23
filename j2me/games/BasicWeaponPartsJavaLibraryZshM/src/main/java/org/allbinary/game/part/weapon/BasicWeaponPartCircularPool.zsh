@@ -26,7 +26,7 @@ functions -M BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_P
 BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicWeaponPartCircularPool__clinit() ))
-    (( BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = v ))
+    (( BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL 1 1
@@ -36,7 +36,7 @@ BasicWeaponPartCircularPool__clinit() {
     fi
     (( BasicWeaponPartCircularPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = BasicWeaponPartCircularPool__new_0() ))
+    (( BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jr_p0(BasicWeaponPartCircularPool__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicWeaponPartCircularPool__clinit 0 0

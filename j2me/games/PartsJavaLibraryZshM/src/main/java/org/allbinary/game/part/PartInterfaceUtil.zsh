@@ -25,7 +25,7 @@ functions -M PartInterfaceUtil__sget_SINGLETON 0 0
 PartInterfaceUtil__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PartInterfaceUtil__clinit() ))
-    (( PartInterfaceUtil__sv_SINGLETON = v ))
+    (( PartInterfaceUtil__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M PartInterfaceUtil__sset_SINGLETON 1 1
@@ -35,7 +35,7 @@ PartInterfaceUtil__clinit() {
     fi
     (( PartInterfaceUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( PartInterfaceUtil__sv_SINGLETON = jr_newArray(0) ))
+    (( PartInterfaceUtil__sv_SINGLETON = jr_p0(jr_newArray(0)) ))
     (( 0 )); return
 }
 functions -M PartInterfaceUtil__clinit 0 0

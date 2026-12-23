@@ -26,7 +26,7 @@ functions -M MyCommandsFactory__sget_instance 0 0
 MyCommandsFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MyCommandsFactory__clinit() ))
-    (( MyCommandsFactory__sv_instance = v ))
+    (( MyCommandsFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MyCommandsFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ MyCommandsFactory__clinit() {
     fi
     (( MyCommandsFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( MyCommandsFactory__sv_instance = MyCommandsFactory__new_0() ))
+    (( MyCommandsFactory__sv_instance = jr_p0(MyCommandsFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M MyCommandsFactory__clinit 0 0

@@ -355,7 +355,7 @@ AuthenticationRequestHelper__m_changePassword_0() {
 functions -M AuthenticationRequestHelper__m_changePassword_0 1 1
 AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_password=${3/#$jMIN/$jMINX} p_roles=${4/#$jMIN/$jMINX}
-    local -i l_userName=0 l_password=0 l_roles=0 l_userEntityInterface=0 l_userInterface=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N77171=0 l_nextRole=0 l_stringBuffer=0 l_e=0
+    local -i l_userName=0 l_password=0 l_roles=0 l_userEntityInterface=0 l_userInterface=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N77171=0 jrl_N77171=0 l_nextRole=0 l_stringBuffer=0 l_e=0
     (( l_userName = p_userName ))
     (( l_password = p_password ))
     (( l_roles = p_roles ))
@@ -391,7 +391,9 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayLis
         fi
         (( l_index = 0 ))
         (( jfirst_N77171 = 1 ))
+        (( jrl_N77171 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N77171) ))
             if (( (!jfirst_N77171) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -416,11 +418,12 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayLis
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( Boolean__sget_TRUE() )); return
+                (( jr_rret(Boolean__sget_TRUE(), jrl_N77171) )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77171) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -93,7 +93,7 @@ BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface() {
 functions -M BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface 2 2
 BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_size=0 l_index=0 jfirst_N69549=0 l_integer=0
+    local -i l_abeClientInformation=0 l_size=0 l_index=0 jfirst_N69549=0 jrl_N69549=0 l_integer=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_size = jm_size_0(BasicPersitance__uget_idList(this)) ))
     if (( (jexc != 0) )); then
@@ -101,7 +101,9 @@ BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface() {
     fi
     (( l_index = 0 ))
     (( jfirst_N69549 = 1 ))
+    (( jrl_N69549 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69549) ))
         if (( (!jfirst_N69549) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -118,6 +120,7 @@ BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69549) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

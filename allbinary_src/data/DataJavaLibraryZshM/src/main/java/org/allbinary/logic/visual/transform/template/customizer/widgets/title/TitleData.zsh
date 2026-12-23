@@ -26,7 +26,7 @@ functions -M TitleData__sget_instance 0 0
 TitleData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TitleData__clinit() ))
-    (( TitleData__sv_instance = v ))
+    (( TitleData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TitleData__sset_instance 1 1
@@ -36,7 +36,7 @@ TitleData__clinit() {
     fi
     (( TitleData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TitleData__sv_instance = TitleData__new_0() ))
+    (( TitleData__sv_instance = jr_p0(TitleData__new_0()) ))
     (( 0 )); return
 }
 functions -M TitleData__clinit 0 0

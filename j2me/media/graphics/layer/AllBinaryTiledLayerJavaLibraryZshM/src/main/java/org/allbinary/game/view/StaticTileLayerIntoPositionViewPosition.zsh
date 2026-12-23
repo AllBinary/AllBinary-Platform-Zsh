@@ -25,7 +25,7 @@ functions -M StaticTileLayerIntoPositionViewPosition__sget_tiledLayer 0 0
 StaticTileLayerIntoPositionViewPosition__sset_tiledLayer() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticTileLayerIntoPositionViewPosition__clinit() ))
-    (( StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = v ))
+    (( StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticTileLayerIntoPositionViewPosition__sset_tiledLayer 1 1
@@ -38,7 +38,7 @@ functions -M StaticTileLayerIntoPositionViewPosition__sget_layer 0 0
 StaticTileLayerIntoPositionViewPosition__sset_layer() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StaticTileLayerIntoPositionViewPosition__clinit() ))
-    (( StaticTileLayerIntoPositionViewPosition__sv_layer = v ))
+    (( StaticTileLayerIntoPositionViewPosition__sv_layer = jr_p0(v) ))
     (( v )); return
 }
 functions -M StaticTileLayerIntoPositionViewPosition__sset_layer 1 1
@@ -48,8 +48,8 @@ StaticTileLayerIntoPositionViewPosition__clinit() {
     fi
     (( StaticTileLayerIntoPositionViewPosition__sinit = 1 ))
     (( ViewPosition__clinit() ))
-    (( StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = NullLayer__s_getInstance_0() ))
-    (( StaticTileLayerIntoPositionViewPosition__sv_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() ))
+    (( StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = jr_p0(NullLayer__s_getInstance_0()) ))
+    (( StaticTileLayerIntoPositionViewPosition__sv_layer = jr_p0(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) ))
     (( 0 )); return
 }
 functions -M StaticTileLayerIntoPositionViewPosition__clinit 0 0

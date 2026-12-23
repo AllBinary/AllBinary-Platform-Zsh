@@ -62,11 +62,13 @@ HighScoreCommandsBaseFactory__new_1() {
 functions -M HighScoreCommandsBaseFactory__new_1 1 1
 HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69188=0
+    local -i l_command=0 l_index=0 jfirst_N69188=0 jrl_N69188=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
     (( jfirst_N69188 = 1 ))
+    (( jrl_N69188 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69188) ))
         if (( (!jfirst_N69188) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -75,11 +77,12 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
             break
         fi
         if (( (jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( jr_rret(1, jrl_N69188) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69188) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,11 +92,13 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
 functions -M HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand 2 2
 HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69429=0
+    local -i l_command=0 l_index=0 jfirst_N69429=0 jrl_N69429=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
     (( jfirst_N69429 = 1 ))
+    (( jrl_N69429 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69429) ))
         if (( (!jfirst_N69429) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -102,11 +107,12 @@ HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand() {
             break
         fi
         if (( (jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) && (jexc == 0)) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N69429) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69429) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

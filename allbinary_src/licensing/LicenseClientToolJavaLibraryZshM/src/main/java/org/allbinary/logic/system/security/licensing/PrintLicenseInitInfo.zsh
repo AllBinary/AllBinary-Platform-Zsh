@@ -25,7 +25,7 @@ functions -M PrintLicenseInitInfo__sget_PATH 0 0
 PrintLicenseInitInfo__sset_PATH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( PrintLicenseInitInfo__clinit() ))
-    (( PrintLicenseInitInfo__sv_PATH = v ))
+    (( PrintLicenseInitInfo__sv_PATH = jr_p0(v) ))
     (( v )); return
 }
 functions -M PrintLicenseInitInfo__sset_PATH 1 1
@@ -35,7 +35,7 @@ PrintLicenseInitInfo__clinit() {
     fi
     (( PrintLicenseInitInfo__sinit = 1 ))
     (( Object__clinit() ))
-    (( PrintLicenseInitInfo__sv_PATH = jr_str(jr_lit(jls_448cecc07ca08f6e)) ))
+    (( PrintLicenseInitInfo__sv_PATH = jr_p0(jr_str(jr_lit(jls_448cecc07ca08f6e))) ))
     (( 0 )); return
 }
 functions -M PrintLicenseInitInfo__clinit 0 0
@@ -95,7 +95,7 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0() {
 functions -M PrintLicenseInitInfo__m_getLicenseInitInfo_0 1 1
 PrintLicenseInitInfo__m_printInitInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68694=0 l_e=0
+    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68694=0 jrl_N68694=0 l_e=0
     while true; do
         (( l_licenseInitInfo = jm_getLicenseInitInfo_0(this) ))
         if (( (jexc != 0) )); then
@@ -115,7 +115,9 @@ PrintLicenseInitInfo__m_printInitInfo_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N68694 = 1 ))
+        (( jrl_N68694 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68694) ))
             if (( (!jfirst_N68694) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -128,6 +130,7 @@ PrintLicenseInitInfo__m_printInitInfo_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N68694) ))
         if (( (jexc != 0) )); then
             break
         fi

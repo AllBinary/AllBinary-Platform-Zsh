@@ -26,7 +26,7 @@ functions -M LogConfigTypeFactory__sget_instance 0 0
 LogConfigTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LogConfigTypeFactory__clinit() ))
-    (( LogConfigTypeFactory__sv_instance = v ))
+    (( LogConfigTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LogConfigTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LogConfigTypeFactory__clinit() {
     fi
     (( LogConfigTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LogConfigTypeFactory__sv_instance = LogConfigTypeFactory__new_0() ))
+    (( LogConfigTypeFactory__sv_instance = jr_p0(LogConfigTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LogConfigTypeFactory__clinit 0 0

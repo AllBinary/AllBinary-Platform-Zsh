@@ -26,7 +26,7 @@ functions -M AbFile__sget_NULL_FILE 0 0
 AbFile__sset_NULL_FILE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbFile__clinit() ))
-    (( AbFile__sv_NULL_FILE = v ))
+    (( AbFile__sv_NULL_FILE = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbFile__sset_NULL_FILE 1 1
@@ -36,7 +36,7 @@ AbFile__clinit() {
     fi
     (( AbFile__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS__xString(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    (( AbFile__sv_NULL_FILE = jr_p0(AbFile__s_createAbFileFromRawPath_1__hS__xString(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M AbFile__clinit 0 0

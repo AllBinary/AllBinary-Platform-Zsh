@@ -31,6 +31,12 @@ PathFindingNodeCostInfoFactory__initFields() {
     (( 0 )); return
 }
 functions -M PathFindingNodeCostInfoFactory__initFields 1 1
+PathFindingNodeCostInfoFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PathFindingNodeCostInfoFactory__oset_pathFindingNodeCostInfoAdjacencyList(this, 0) ))
+    (( 0 )); return
+}
+functions -M PathFindingNodeCostInfoFactory__odrop 1 1
 PathFindingNodeCostInfoFactory__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_max=${2/#$jMIN/$jMINX}
     local -i l_max=0
@@ -40,7 +46,7 @@ PathFindingNodeCostInfoFactory__init_1() {
         (( 0 )); return
     fi
     (( PathFindingNodeCostInfoFactory__initFields(this) ))
-    (( PathFindingNodeCostInfoFactory__uset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2(l_max, l_max)) ))
+    (( PathFindingNodeCostInfoFactory__oset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2(l_max, l_max)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

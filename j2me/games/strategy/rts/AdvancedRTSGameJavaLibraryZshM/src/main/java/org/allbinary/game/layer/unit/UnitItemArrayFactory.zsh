@@ -26,7 +26,7 @@ functions -M UnitItemArrayFactory__sget_ITEMS 0 0
 UnitItemArrayFactory__sset_ITEMS() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UnitItemArrayFactory__clinit() ))
-    (( UnitItemArrayFactory__sv_ITEMS = v ))
+    (( UnitItemArrayFactory__sv_ITEMS = jr_p0(v) ))
     (( v )); return
 }
 functions -M UnitItemArrayFactory__sset_ITEMS 1 1
@@ -36,7 +36,7 @@ UnitItemArrayFactory__clinit() {
     fi
     (( UnitItemArrayFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( UnitItemArrayFactory__sv_ITEMS = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0()) ))
+    (( UnitItemArrayFactory__sv_ITEMS = jr_p0(jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M UnitItemArrayFactory__clinit 0 0
@@ -137,11 +137,13 @@ UnitItemArrayFactory__m_getResources_0() {
 functions -M UnitItemArrayFactory__m_getResources_0 1 1
 UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources() {
     local -i this=${1/#$jMIN/$jMINX} p_basicGameResources=${2/#$jMIN/$jMINX}
-    local -i l_basicGameResources=0 l_index=0 jfirst_N79069=0
+    local -i l_basicGameResources=0 l_index=0 jfirst_N79069=0 jrl_N79069=0
     (( l_basicGameResources = p_basicGameResources ))
     (( l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)) ))
     (( jfirst_N79069 = 1 ))
+    (( jrl_N79069 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79069) ))
         if (( (!jfirst_N79069) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -150,11 +152,12 @@ UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources() {
             break
         fi
         if (( (jt(jb((jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources))) && (jexc == 0)) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N79069) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79069) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

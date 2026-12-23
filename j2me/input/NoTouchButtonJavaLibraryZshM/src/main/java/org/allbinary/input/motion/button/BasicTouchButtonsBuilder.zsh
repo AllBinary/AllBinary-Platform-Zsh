@@ -26,7 +26,7 @@ functions -M BasicTouchButtonsBuilder__sget_SINGLETON 0 0
 BasicTouchButtonsBuilder__sset_SINGLETON() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicTouchButtonsBuilder__clinit() ))
-    (( BasicTouchButtonsBuilder__sv_SINGLETON = v ))
+    (( BasicTouchButtonsBuilder__sv_SINGLETON = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicTouchButtonsBuilder__sset_SINGLETON 1 1
@@ -36,7 +36,7 @@ BasicTouchButtonsBuilder__clinit() {
     fi
     (( BasicTouchButtonsBuilder__sinit = 1 ))
     (( BaseTouchInput__clinit() ))
-    (( BasicTouchButtonsBuilder__sv_SINGLETON = BasicTouchButtonsBuilder__new_0() ))
+    (( BasicTouchButtonsBuilder__sv_SINGLETON = jr_p0(BasicTouchButtonsBuilder__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicTouchButtonsBuilder__clinit 0 0

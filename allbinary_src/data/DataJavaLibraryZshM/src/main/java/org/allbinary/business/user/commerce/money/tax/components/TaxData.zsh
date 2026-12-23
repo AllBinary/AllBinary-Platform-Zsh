@@ -25,7 +25,7 @@ functions -M TaxData__sget_NAME 0 0
 TaxData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TaxData__clinit() ))
-    (( TaxData__sv_NAME = v ))
+    (( TaxData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TaxData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M TaxData__sget_RATE 0 0
 TaxData__sset_RATE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TaxData__clinit() ))
-    (( TaxData__sv_RATE = v ))
+    (( TaxData__sv_RATE = jr_p0(v) ))
     (( v )); return
 }
 functions -M TaxData__sset_RATE 1 1
@@ -48,8 +48,8 @@ TaxData__clinit() {
     fi
     (( TaxData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TaxData__sv_NAME = jr_str(jr_lit(jls_1bc24591cecb9666)) ))
-    (( TaxData__sv_RATE = jr_str(jr_lit(jls_873f9b43ca274821)) ))
+    (( TaxData__sv_NAME = jr_p0(jr_str(jr_lit(jls_1bc24591cecb9666))) ))
+    (( TaxData__sv_RATE = jr_p0(jr_str(jr_lit(jls_873f9b43ca274821))) ))
     (( 0 )); return
 }
 functions -M TaxData__clinit 0 0

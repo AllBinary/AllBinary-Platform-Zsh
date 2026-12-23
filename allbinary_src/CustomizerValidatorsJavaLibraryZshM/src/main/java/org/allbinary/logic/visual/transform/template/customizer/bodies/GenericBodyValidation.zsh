@@ -62,7 +62,7 @@ GenericBodyValidation__new_0() {
 functions -M GenericBodyValidation__new_0 0 0
 GenericBodyValidation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N71274=0 l_aBodyNode=0 l_aBodyValueNode=0
+    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N71274=0 jrl_N71274=0 l_aBodyNode=0 l_aBodyValueNode=0
     (( l_document = p_document ))
     (( Validation__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -75,7 +75,9 @@ GenericBodyValidation__init_1() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71274 = 1 ))
+    (( jrl_N71274 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71274) ))
         if (( (!jfirst_N71274) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -96,6 +98,7 @@ GenericBodyValidation__init_1() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71274) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

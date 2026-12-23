@@ -26,7 +26,7 @@ functions -M Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterface
 Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Points30kPickedUpLayerInterfaceFactory__clinit() ))
-    (( Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v ))
+    (( Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface 1 1
@@ -36,7 +36,7 @@ Points30kPickedUpLayerInterfaceFactory__clinit() {
     fi
     (( Points30kPickedUpLayerInterfaceFactory__sinit = 1 ))
     (( PickedUpLayerInterfaceFactory__clinit() ))
-    (( Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY() ))
+    (( Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()) ))
     (( 0 )); return
 }
 functions -M Points30kPickedUpLayerInterfaceFactory__clinit 0 0
@@ -49,6 +49,12 @@ Points30kPickedUpLayerInterfaceFactory__initFields() {
     (( 0 )); return
 }
 functions -M Points30kPickedUpLayerInterfaceFactory__initFields 1 1
+Points30kPickedUpLayerInterfaceFactory__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Points30kPickedUpLayerInterfaceFactory__oset_pool(this, 0) ))
+    (( 0 )); return
+}
+functions -M Points30kPickedUpLayerInterfaceFactory__odrop 1 1
 Points30kPickedUpLayerInterfaceFactory__s_init_0() {
     (( Points30kPickedUpLayerInterfaceFactory__clinit() ))
     (( Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points30kPickedUpLayerInterfaceFactory__new_0()) ))
@@ -95,7 +101,7 @@ Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
-    (( jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface) ))
+    (( jr_opop(jr_opush(Points30kPickedUpLayerInterfaceFactory__uget_pool(this)) + jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

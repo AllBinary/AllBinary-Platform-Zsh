@@ -37,7 +37,7 @@ KeyPressesAI__initFields() {
 functions -M KeyPressesAI__initFields 1 1
 KeyPressesAI__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71232=0
+    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71232=0 jrl_N71232=0
     (( l_hashtable = p_hashtable ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( l_gameInput = p_gameInput ))
@@ -60,7 +60,9 @@ KeyPressesAI__init_3() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71232 = 1 ))
+    (( jrl_N71232 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71232) ))
         if (( (!jfirst_N71232) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -73,6 +75,7 @@ KeyPressesAI__init_3() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71232) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,12 +96,14 @@ KeyPressesAI__new_3() {
 functions -M KeyPressesAI__new_3 3 3
 KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71558=0
+    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71558=0 jrl_N71558=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( jt(KeyPressesAI__uget_on(this)) )); then
         (( l_index = 0 ))
         (( jfirst_N71558 = 1 ))
+        (( jrl_N71558 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71558) ))
             if (( (!jfirst_N71558) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -111,6 +116,7 @@ KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71558) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

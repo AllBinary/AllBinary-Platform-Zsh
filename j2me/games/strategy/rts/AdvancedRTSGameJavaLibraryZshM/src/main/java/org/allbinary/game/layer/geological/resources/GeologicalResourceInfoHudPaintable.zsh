@@ -26,7 +26,7 @@ functions -M GeologicalResourceInfoHudPaintable__sget_RESOURCES 0 0
 GeologicalResourceInfoHudPaintable__sset_RESOURCES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeologicalResourceInfoHudPaintable__clinit() ))
-    (( GeologicalResourceInfoHudPaintable__sv_RESOURCES = v ))
+    (( GeologicalResourceInfoHudPaintable__sv_RESOURCES = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeologicalResourceInfoHudPaintable__sset_RESOURCES 1 1
@@ -36,7 +36,7 @@ GeologicalResourceInfoHudPaintable__clinit() {
     fi
     (( GeologicalResourceInfoHudPaintable__sinit = 1 ))
     (( WaypointInfoHudPaintable__clinit() ))
-    (( GeologicalResourceInfoHudPaintable__sv_RESOURCES = jr_str(jr_lit(jls_0784bbf9afa4d3d5)) ))
+    (( GeologicalResourceInfoHudPaintable__sv_RESOURCES = jr_p0(jr_str(jr_lit(jls_0784bbf9afa4d3d5))) ))
     (( 0 )); return
 }
 functions -M GeologicalResourceInfoHudPaintable__clinit 0 0
@@ -95,7 +95,7 @@ GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_list=0 l_total=0 l_index=0 jfirst_N77216=0 l_geographicMapCellPosition=0
+    local -i l_rtsLayer=0 l_list=0 l_total=0 l_index=0 jfirst_N77216=0 jrl_N77216=0 l_geographicMapCellPosition=0
     (( WaypointInfoHudPaintable__m_updateSelectionInfo_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -108,7 +108,9 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
     (( l_total = 0 ))
     (( l_index = jm_size_0(l_list) ))
     (( jfirst_N77216 = 1 ))
+    (( jrl_N77216 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N77216) ))
         (( jfirst_N77216 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -122,6 +124,7 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77216) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

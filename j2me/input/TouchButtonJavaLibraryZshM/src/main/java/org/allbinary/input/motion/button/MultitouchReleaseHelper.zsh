@@ -56,7 +56,7 @@ MultitouchReleaseHelper__new_1() {
 functions -M MultitouchReleaseHelper__new_1 1 1
 MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX}
-    local -i l_touchButtonInput=0 l_deviceId=0 l_cancelTouchButtonInput=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67307=0
+    local -i l_touchButtonInput=0 l_deviceId=0 l_cancelTouchButtonInput=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67307=0 jrl_N67307=0 lk_nextTouchButtonInput=0 lk_gameKeyEvent=0
     (( l_touchButtonInput = p_touchButtonInput ))
     (( l_deviceId = p_deviceId ))
     (( l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput) ))
@@ -67,7 +67,9 @@ MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
     (( l_gameKeyEvent = 0 ))
     (( l_index = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1)) ))
     (( jfirst_N67307 = 1 ))
+    (( jrl_N67307 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67307) ))
         if (( (!jfirst_N67307) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
@@ -75,12 +77,14 @@ MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_nextTouchButtonInput = jm_get_1__hI__xint(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index) ))
+        (( l_nextTouchButtonInput = jr_lkeep(jm_get_1__hI__xint(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index), jrl_N67307, jrl_N67307, l_nextTouchButtonInput, lk_nextTouchButtonInput) ))
+        (( lk_nextTouchButtonInput = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_cancelTouchButtonInput == l_nextTouchButtonInput))) )); then
-            (( l_gameKeyEvent = jm_getGameKeyEvent_0(l_nextTouchButtonInput) ))
+            (( l_gameKeyEvent = jr_lkeep(jm_getGameKeyEvent_0(l_nextTouchButtonInput), jrl_N67307, jrl_N67307, l_gameKeyEvent, lk_gameKeyEvent) ))
+            (( lk_gameKeyEvent = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -98,6 +102,7 @@ MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N67307) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

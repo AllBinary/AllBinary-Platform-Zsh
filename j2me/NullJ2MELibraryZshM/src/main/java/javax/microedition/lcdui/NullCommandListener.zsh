@@ -11,7 +11,7 @@ functions -M NullCommandListener__sget_NULL_COMMAND_LISTENER 0 0
 NullCommandListener__sset_NULL_COMMAND_LISTENER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullCommandListener__clinit() ))
-    (( NullCommandListener__sv_NULL_COMMAND_LISTENER = v ))
+    (( NullCommandListener__sv_NULL_COMMAND_LISTENER = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullCommandListener__sset_NULL_COMMAND_LISTENER 1 1
@@ -21,7 +21,7 @@ NullCommandListener__clinit() {
     fi
     (( NullCommandListener__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullCommandListener__sv_NULL_COMMAND_LISTENER = NullCommandListener__new_0() ))
+    (( NullCommandListener__sv_NULL_COMMAND_LISTENER = jr_p0(NullCommandListener__new_0()) ))
     (( 0 )); return
 }
 functions -M NullCommandListener__clinit 0 0

@@ -26,7 +26,7 @@ functions -M TransformInfosData__sget_instance 0 0
 TransformInfosData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformInfosData__clinit() ))
-    (( TransformInfosData__sv_instance = v ))
+    (( TransformInfosData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformInfosData__sset_instance 1 1
@@ -36,7 +36,7 @@ TransformInfosData__clinit() {
     fi
     (( TransformInfosData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformInfosData__sv_instance = TransformInfosData__new_0() ))
+    (( TransformInfosData__sv_instance = jr_p0(TransformInfosData__new_0()) ))
     (( 0 )); return
 }
 functions -M TransformInfosData__clinit 0 0

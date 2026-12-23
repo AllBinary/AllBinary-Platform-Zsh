@@ -26,7 +26,7 @@ functions -M FeatureResourceInitializationUtil__sget_instance 0 0
 FeatureResourceInitializationUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( FeatureResourceInitializationUtil__clinit() ))
-    (( FeatureResourceInitializationUtil__sv_instance = v ))
+    (( FeatureResourceInitializationUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M FeatureResourceInitializationUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ FeatureResourceInitializationUtil__clinit() {
     fi
     (( FeatureResourceInitializationUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( FeatureResourceInitializationUtil__sv_instance = FeatureResourceInitializationUtil__new_0() ))
+    (( FeatureResourceInitializationUtil__sv_instance = jr_p0(FeatureResourceInitializationUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M FeatureResourceInitializationUtil__clinit 0 0

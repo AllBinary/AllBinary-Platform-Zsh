@@ -25,7 +25,7 @@ functions -M KeySpecFactory__sget_DES 0 0
 KeySpecFactory__sset_DES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeySpecFactory__clinit() ))
-    (( KeySpecFactory__sv_DES = v ))
+    (( KeySpecFactory__sv_DES = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeySpecFactory__sset_DES 1 1
@@ -38,7 +38,7 @@ functions -M KeySpecFactory__sget_DESEDE 0 0
 KeySpecFactory__sset_DESEDE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( KeySpecFactory__clinit() ))
-    (( KeySpecFactory__sv_DESEDE = v ))
+    (( KeySpecFactory__sv_DESEDE = jr_p0(v) ))
     (( v )); return
 }
 functions -M KeySpecFactory__sset_DESEDE 1 1
@@ -48,8 +48,8 @@ KeySpecFactory__clinit() {
     fi
     (( KeySpecFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( KeySpecFactory__sv_DES = jr_str(jr_lit(jls_2f9e13de0f0a3d20)) ))
-    (( KeySpecFactory__sv_DESEDE = jr_str(jr_lit(jls_01d092d8f8398f60)) ))
+    (( KeySpecFactory__sv_DES = jr_p0(jr_str(jr_lit(jls_2f9e13de0f0a3d20))) ))
+    (( KeySpecFactory__sv_DESEDE = jr_p0(jr_str(jr_lit(jls_01d092d8f8398f60))) ))
     (( 0 )); return
 }
 functions -M KeySpecFactory__clinit 0 0

@@ -51,6 +51,13 @@ AboutPaintable__initFields() {
     (( 0 )); return
 }
 functions -M AboutPaintable__initFields 1 1
+AboutPaintable__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AboutPaintable__oset_infoBeginWidth(this, 0) ))
+    (( AboutPaintable__oset_developersBeginWidth(this, 0) ))
+    (( 0 )); return
+}
+functions -M AboutPaintable__odrop 1 1
 AboutPaintable__s_getInstance_2__pAA() {
     local -i p_info=${1/#$jMIN/$jMINX} p_developers=${2/#$jMIN/$jMINX}
     local -i l_info=0 l_developers=0
@@ -72,12 +79,12 @@ AboutPaintable__init_2() {
     fi
     (( AboutPaintable__initFields(this) ))
     (( AboutPaintable__uset_info(this, l_info) ))
-    (( AboutPaintable__uset_infoBeginWidth(this, jr_newArray(jr_alen(AboutPaintable__uget_info(this)))) ))
+    (( AboutPaintable__oset_infoBeginWidth(this, jr_newArray(jr_alen(AboutPaintable__uget_info(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( AboutPaintable__uset_developers(this, l_developers) ))
-    (( AboutPaintable__uset_developersBeginWidth(this, jr_newArray(jr_alen(AboutPaintable__uget_developers(this)))) ))
+    (( AboutPaintable__oset_developersBeginWidth(this, jr_newArray(jr_alen(AboutPaintable__uget_developers(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +105,7 @@ AboutPaintable__new_2() {
 functions -M AboutPaintable__new_2 2 2
 AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_infoSize=0 l_index=0 jfirst_N70496=0 l_size=0 jfirst_N70757=0
+    local -i l_graphics=0 l_font=0 l_infoSize=0 l_index=0 jfirst_N70499=0 jrl_N70499=0 l_size=0 jfirst_N70760=0 jrl_N70760=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -117,12 +124,14 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70496 = 1 ))
+    (( jfirst_N70499 = 1 ))
+    (( jrl_N70499 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70496) )); then
+        (( jr_rnext(jrl_N70499) ))
+        if (( (!jfirst_N70499) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70496 = 0 ))
+        (( jfirst_N70499 = 0 ))
         if (( (!jt(jb((l_index < l_infoSize)))) )); then
             break
         fi
@@ -131,6 +140,7 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70499) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,12 +149,14 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70757 = 1 ))
+    (( jfirst_N70760 = 1 ))
+    (( jrl_N70760 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N70757) )); then
+        (( jr_rnext(jrl_N70760) ))
+        if (( (!jfirst_N70760) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70757 = 0 ))
+        (( jfirst_N70760 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -153,6 +165,7 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70760) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,7 +184,7 @@ AboutPaintable__m_getPaintableArrayInstance_0() {
 functions -M AboutPaintable__m_getPaintableArrayInstance_0 1 1
 AboutPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_halfWidth=0 l_infoSize=0 l_index=0 jfirst_N71397=0 l_size=0 jfirst_N71715=0
+    local -i l_graphics=0 l_halfWidth=0 l_infoSize=0 l_index=0 jfirst_N71400=0 jrl_N71400=0 l_size=0 jfirst_N71718=0 jrl_N71718=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -190,12 +203,14 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71397 = 1 ))
+    (( jfirst_N71400 = 1 ))
+    (( jrl_N71400 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71397) )); then
+        (( jr_rnext(jrl_N71400) ))
+        if (( (!jfirst_N71400) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71397 = 0 ))
+        (( jfirst_N71400 = 0 ))
         if (( (!jt(jb((l_index < l_infoSize)))) )); then
             break
         fi
@@ -204,6 +219,7 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71400) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,12 +228,14 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71715 = 1 ))
+    (( jfirst_N71718 = 1 ))
+    (( jrl_N71718 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N71715) )); then
+        (( jr_rnext(jrl_N71718) ))
+        if (( (!jfirst_N71718) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71715 = 0 ))
+        (( jfirst_N71718 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -226,6 +244,7 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71718) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

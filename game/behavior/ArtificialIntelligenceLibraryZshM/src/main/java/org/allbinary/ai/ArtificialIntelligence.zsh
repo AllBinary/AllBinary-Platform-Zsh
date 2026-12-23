@@ -37,7 +37,7 @@ functions -M ArtificialIntelligence__sget_instance 0 0
 ArtificialIntelligence__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ArtificialIntelligence__clinit() ))
-    (( ArtificialIntelligence__sv_instance = v ))
+    (( ArtificialIntelligence__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ArtificialIntelligence__sset_instance 1 1
@@ -48,7 +48,7 @@ ArtificialIntelligence__clinit() {
     (( ArtificialIntelligence__sinit = 1 ))
     (( Object__clinit() ))
     (( ArtificialIntelligence__sv_AI_ID = 2 ))
-    (( ArtificialIntelligence__sv_instance = ArtificialIntelligence__new_0() ))
+    (( ArtificialIntelligence__sv_instance = jr_p0(ArtificialIntelligence__new_0()) ))
     (( 0 )); return
 }
 functions -M ArtificialIntelligence__clinit 0 0

@@ -335,7 +335,7 @@ AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 AllBinaryJ2SEImageRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N78555=0 l_size=0 jfirst_N78759=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N78555=0 jrl_N78555=0 l_size=0 jfirst_N78759=0 jrl_N78759=0
     (( ImageBaseRotationAnimation__m_close_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -350,7 +350,9 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N78555 = 1 ))
+    (( jrl_N78555 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78555) ))
         if (( (!jfirst_N78555) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -363,6 +365,7 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78555) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -372,7 +375,9 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N78759 = 1 ))
+    (( jrl_N78759 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78759) ))
         if (( (!jfirst_N78759) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -385,6 +390,7 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78759) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -401,7 +407,7 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
 functions -M AllBinaryJ2SEImageRotationAnimation__m_close_0 1 1
 AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N79169=0 l_size=0 jfirst_N79373=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N79169=0 jrl_N79169=0 l_size=0 jfirst_N79373=0 jrl_N79373=0
     (( ImageBaseRotationAnimation__m_finalize_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -416,7 +422,9 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79169 = 1 ))
+    (( jrl_N79169 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79169) ))
         if (( (!jfirst_N79169) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -429,6 +437,7 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79169) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -438,7 +447,9 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79373 = 1 ))
+    (( jrl_N79373 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79373) ))
         if (( (!jfirst_N79373) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -451,6 +462,7 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79373) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

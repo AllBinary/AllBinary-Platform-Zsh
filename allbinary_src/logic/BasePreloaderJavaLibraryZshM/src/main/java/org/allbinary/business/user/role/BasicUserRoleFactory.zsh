@@ -26,7 +26,7 @@ functions -M BasicUserRoleFactory__sget_instance 0 0
 BasicUserRoleFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BasicUserRoleFactory__clinit() ))
-    (( BasicUserRoleFactory__sv_instance = v ))
+    (( BasicUserRoleFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BasicUserRoleFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ BasicUserRoleFactory__clinit() {
     fi
     (( BasicUserRoleFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicUserRoleFactory__sv_instance = BasicUserRoleFactory__new_0() ))
+    (( BasicUserRoleFactory__sv_instance = jr_p0(BasicUserRoleFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M BasicUserRoleFactory__clinit 0 0

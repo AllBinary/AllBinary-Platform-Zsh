@@ -26,7 +26,7 @@ functions -M StoreFrontsData__sget_instance 0 0
 StoreFrontsData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( StoreFrontsData__clinit() ))
-    (( StoreFrontsData__sv_instance = v ))
+    (( StoreFrontsData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M StoreFrontsData__sset_instance 1 1
@@ -36,7 +36,7 @@ StoreFrontsData__clinit() {
     fi
     (( StoreFrontsData__sinit = 1 ))
     (( Object__clinit() ))
-    (( StoreFrontsData__sv_instance = StoreFrontsData__new_0() ))
+    (( StoreFrontsData__sv_instance = jr_p0(StoreFrontsData__new_0()) ))
     (( 0 )); return
 }
 functions -M StoreFrontsData__clinit 0 0

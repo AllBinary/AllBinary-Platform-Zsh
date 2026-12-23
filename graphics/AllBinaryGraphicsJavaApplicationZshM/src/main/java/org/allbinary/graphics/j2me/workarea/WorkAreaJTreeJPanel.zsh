@@ -39,6 +39,12 @@ WorkAreaJTreeJPanel__initFields() {
     (( 0 )); return
 }
 functions -M WorkAreaJTreeJPanel__initFields 1 1
+WorkAreaJTreeJPanel__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( WorkAreaJTreeJPanel__oset_highlightedBasicArrayList(this, 0) ))
+    (( 0 )); return
+}
+functions -M WorkAreaJTreeJPanel__odrop 1 1
 WorkAreaJTreeJPanel__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_workAreaName=${2/#$jMIN/$jMINX}
     local -i l_workAreaName=0
@@ -64,7 +70,7 @@ WorkAreaJTreeJPanel__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( WorkAreaJTreeJPanel__uset_highlightedBasicArrayList(this, BasicArrayListD__new_0()) ))
+    (( WorkAreaJTreeJPanel__oset_highlightedBasicArrayList(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +123,7 @@ WorkAreaJTreeJPanel__m_updateTree_0() {
 functions -M WorkAreaJTreeJPanel__m_updateTree_0 1 1
 WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA() {
     local -i this=${1/#$jMIN/$jMINX} p_treePathArray=${2/#$jMIN/$jMINX}
-    local -i l_treePathArray=0 l_basicArrayList=0 l_index=0 jfirst_N73870=0
+    local -i l_treePathArray=0 l_basicArrayList=0 l_index=0 jfirst_N73872=0 jrl_N73872=0
     (( l_treePathArray = p_treePathArray ))
     (( l_basicArrayList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -125,12 +131,14 @@ WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA() {
     fi
     if (( jt(jb((l_treePathArray != 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N73870 = 1 ))
+        (( jfirst_N73872 = 1 ))
+        (( jrl_N73872 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N73870) )); then
+            (( jr_rnext(jrl_N73872) ))
+            if (( (!jfirst_N73872) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73870 = 0 ))
+            (( jfirst_N73872 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_treePathArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -139,6 +147,7 @@ WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73872) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,8 +179,8 @@ WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath() {
 functions -M WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath 2 2
 WorkAreaJTreeJPanel__m_deselectAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N74515=0 l_node=0
-    (( l_size = jm_size_0(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) ))
+    local -i l_size=0 l_index=0 jfirst_N74518=0 jrl_N74518=0 l_node=0
+    (( l_size = jr_opop(jr_opush(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) + jm_size_0(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,16 +189,18 @@ WorkAreaJTreeJPanel__m_deselectAll_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74515 = 1 ))
+    (( jfirst_N74518 = 1 ))
+    (( jrl_N74518 = jr_rdepth() ))
     while true; do
-        if (( (!jfirst_N74515) )); then
+        (( jr_rnext(jrl_N74518) ))
+        if (( (!jfirst_N74518) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74515 = 0 ))
+        (( jfirst_N74518 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_node = jm_get_1__hI__xint(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_index) ))
+        (( l_node = jr_opop(jr_opush(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) + jm_get_1__hI__xint(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -198,10 +209,11 @@ WorkAreaJTreeJPanel__m_deselectAll_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N74518) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_clear_0(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) ))
+    (( jr_opop(jr_opush(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) + jm_clear_0(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,7 +224,7 @@ WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
     local -i l_node=0
     (( l_node = p_node ))
-    (( jm_add_1__hO__xAny(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_node) ))
+    (( jr_opop(jr_opush(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this)) + jm_add_1__hO__xAny(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -520,7 +532,7 @@ WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent() {
 functions -M WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent 2 2
 WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
-    local -i l_evt=0 l_selectedTreePathArray=0 l_list=0 l_index=0 jfirst_N79022=0 l_defaultMutableTreeNode=0 jfirst_N79513=0 l_e=0
+    local -i l_evt=0 l_selectedTreePathArray=0 l_list=0 l_index=0 jfirst_N79028=0 jrl_N79028=0 l_defaultMutableTreeNode=0 jfirst_N79519=0 jrl_N79519=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
         (( l_selectedTreePathArray = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this)) ))
@@ -534,12 +546,14 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
         if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
             if (( (jt(jb(((((jm_getModifiers_0(l_evt) & jgetf_BUTTON3_MASK(l_evt)))) == jgetf_BUTTON3_MASK(l_evt)))) && (jexc == 0)) )); then
                 (( l_index = 0 ))
-                (( jfirst_N79022 = 1 ))
+                (( jfirst_N79028 = 1 ))
+                (( jrl_N79028 = jr_rdepth() ))
                 while true; do
-                    if (( (!jfirst_N79022) )); then
+                    (( jr_rnext(jrl_N79028) ))
+                    if (( (!jfirst_N79028) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N79022 = 0 ))
+                    (( jfirst_N79028 = 0 ))
                     if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                         break
                     fi
@@ -561,6 +575,7 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                         fi
                     fi
                 done
+                (( jr_rpopTo(jrl_N79028) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -573,12 +588,14 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                     break
                 fi
                 (( l_index = 0 ))
-                (( jfirst_N79513 = 1 ))
+                (( jfirst_N79519 = 1 ))
+                (( jrl_N79519 = jr_rdepth() ))
                 while true; do
-                    if (( (!jfirst_N79513) )); then
+                    (( jr_rnext(jrl_N79519) ))
+                    if (( (!jfirst_N79519) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N79513 = 0 ))
+                    (( jfirst_N79519 = 0 ))
                     if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                         break
                     fi
@@ -600,6 +617,7 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                         fi
                     fi
                 done
+                (( jr_rpopTo(jrl_N79519) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -666,7 +684,7 @@ WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent() {
 functions -M WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent 2 2
 WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
-    local -i l_evt=0 l_selectedTreePathArray=0 l_index=0 jfirst_N80455=0 l_treePath=0 l_e=0
+    local -i l_evt=0 l_selectedTreePathArray=0 l_index=0 jfirst_N80461=0 jrl_N80461=0 l_treePath=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
         (( l_selectedTreePathArray = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this)) ))
@@ -674,12 +692,14 @@ WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N80455 = 1 ))
+        (( jfirst_N80461 = 1 ))
+        (( jrl_N80461 = jr_rdepth() ))
         while true; do
-            if (( (!jfirst_N80455) )); then
+            (( jr_rnext(jrl_N80461) ))
+            if (( (!jfirst_N80461) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N80455 = 0 ))
+            (( jfirst_N80461 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -704,6 +724,7 @@ WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N80461) ))
         if (( (jexc != 0) )); then
             break
         fi

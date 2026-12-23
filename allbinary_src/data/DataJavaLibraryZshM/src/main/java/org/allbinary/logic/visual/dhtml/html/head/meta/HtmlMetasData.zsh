@@ -26,7 +26,7 @@ functions -M HtmlMetasData__sget_instance 0 0
 HtmlMetasData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( HtmlMetasData__clinit() ))
-    (( HtmlMetasData__sv_instance = v ))
+    (( HtmlMetasData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M HtmlMetasData__sset_instance 1 1
@@ -36,7 +36,7 @@ HtmlMetasData__clinit() {
     fi
     (( HtmlMetasData__sinit = 1 ))
     (( Object__clinit() ))
-    (( HtmlMetasData__sv_instance = HtmlMetasData__new_0() ))
+    (( HtmlMetasData__sv_instance = jr_p0(HtmlMetasData__new_0()) ))
     (( 0 )); return
 }
 functions -M HtmlMetasData__clinit 0 0

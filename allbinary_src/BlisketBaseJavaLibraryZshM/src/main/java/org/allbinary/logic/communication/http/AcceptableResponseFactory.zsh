@@ -26,7 +26,7 @@ functions -M AcceptableResponseFactory__sget_instance 0 0
 AcceptableResponseFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AcceptableResponseFactory__clinit() ))
-    (( AcceptableResponseFactory__sv_instance = v ))
+    (( AcceptableResponseFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AcceptableResponseFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ AcceptableResponseFactory__clinit() {
     fi
     (( AcceptableResponseFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( AcceptableResponseFactory__sv_instance = AcceptableResponseFactory__new_0() ))
+    (( AcceptableResponseFactory__sv_instance = jr_p0(AcceptableResponseFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AcceptableResponseFactory__clinit 0 0

@@ -26,7 +26,7 @@ functions -M RecordStoreHighScores__sget_hashTable 0 0
 RecordStoreHighScores__sset_hashTable() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RecordStoreHighScores__clinit() ))
-    (( RecordStoreHighScores__sv_hashTable = v ))
+    (( RecordStoreHighScores__sv_hashTable = jr_p0(v) ))
     (( v )); return
 }
 functions -M RecordStoreHighScores__sset_hashTable 1 1
@@ -36,7 +36,7 @@ RecordStoreHighScores__clinit() {
     fi
     (( RecordStoreHighScores__sinit = 1 ))
     (( HighScores__clinit() ))
-    (( RecordStoreHighScores__sv_hashTable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
+    (( RecordStoreHighScores__sv_hashTable = jr_p0(jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M RecordStoreHighScores__clinit 0 0
@@ -244,7 +244,7 @@ RecordStoreHighScores__m_addHighScore_1__pO__xHighScore() {
 functions -M RecordStoreHighScores__m_addHighScore_1__pO__xHighScore 2 2
 RecordStoreHighScores__m_removeLowestHighScore_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_recordStore=0 l_recordEnum=0 l_scoreComparator=0 l_bestHighScore=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_name=0 l_nextScore=0 l_nextCurrentHighScore=0 l_e=0 jsave_N75712=0
+    local -i l_recordStore=0 l_recordEnum=0 l_scoreComparator=0 l_bestHighScore=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 jrl_N76396=0 l_id=0 lk_recordAsBytes=0 lk_byteArrayInputStream=0 lk_inputStream=0 l_name=0 l_nextScore=0 l_nextCurrentHighScore=0 lk_bestHighScore=0 l_e=0 jsave_N75712=0
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
         (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1), l_recordStore) ))
@@ -263,21 +263,26 @@ RecordStoreHighScores__m_removeLowestHighScore_0() {
         (( l_recordAsBytes = 0 ))
         (( l_byteArrayInputStream = 0 ))
         (( l_inputStream = 0 ))
+        (( jrl_N76396 = jr_rdepth() ))
         while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N76396) ))
             (( l_id = jm_nextRecordId_0(l_recordEnum) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+            (( l_recordAsBytes = jr_lkeep(jr_keep(jm_getRecord_2__hOI__xAny_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes), jrl_N76396, jrl_N76396, l_recordAsBytes, lk_recordAsBytes) ))
+            (( lk_recordAsBytes = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_recordAsBytes != 0))) )); then
-                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
+                (( l_byteArrayInputStream = jr_lkeep(jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream), jrl_N76396, jrl_N76396, l_byteArrayInputStream, lk_byteArrayInputStream) ))
+                (( lk_byteArrayInputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
+                (( l_inputStream = jr_lkeep(jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream), jrl_N76396, jrl_N76396, l_inputStream, lk_inputStream) ))
+                (( lk_inputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -294,12 +299,14 @@ RecordStoreHighScores__m_removeLowestHighScore_0() {
                     break
                 fi
                 if (( (jt(jb((jm_compare_2__hAA__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) == RecordComparator__sget_FOLLOWS()))) && (jexc == 0)) )); then
-                    (( l_bestHighScore = l_nextCurrentHighScore ))
+                    (( l_bestHighScore = jr_lkeep(l_nextCurrentHighScore, jrl_N76396, jrl_N76396, l_bestHighScore, lk_bestHighScore) ))
+                    (( lk_bestHighScore = jr_lktag ))
                 elif (( (jexc != 0) )); then
                     break
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N76396) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -372,7 +379,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0() {
 functions -M RecordStoreHighScores__m_removeLowestHighScore_0 1 1
 RecordStoreHighScores__m_load_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_recordStore=0 l_recordEnum=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_name=0 l_score=0 l_newHighScore=0 l_list=0 l_size=0 l_lastIndex=0 l_index=0 jfirst_N78773=0 l_highScore=0 l_e=0 jsave_N77567=0
+    local -i l_recordStore=0 l_recordEnum=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 jrl_N78160=0 l_id=0 lk_recordAsBytes=0 lk_byteArrayInputStream=0 lk_inputStream=0 l_name=0 l_score=0 l_newHighScore=0 l_list=0 l_size=0 l_lastIndex=0 l_index=0 jfirst_N78773=0 jrl_N78773=0 l_highScore=0 l_e=0 jsave_N77567=0
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
         (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1), l_recordStore) ))
@@ -390,21 +397,26 @@ RecordStoreHighScores__m_load_0() {
         (( l_recordAsBytes = 0 ))
         (( l_byteArrayInputStream = 0 ))
         (( l_inputStream = 0 ))
+        (( jrl_N78160 = jr_rdepth() ))
         while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N78160) ))
             (( l_id = jm_nextRecordId_0(l_recordEnum) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+            (( l_recordAsBytes = jr_lkeep(jr_keep(jm_getRecord_2__hOI__xAny_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes), jrl_N78160, jrl_N78160, l_recordAsBytes, lk_recordAsBytes) ))
+            (( lk_recordAsBytes = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_recordAsBytes != 0))) )); then
-                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
+                (( l_byteArrayInputStream = jr_lkeep(jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream), jrl_N78160, jrl_N78160, l_byteArrayInputStream, lk_byteArrayInputStream) ))
+                (( lk_byteArrayInputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
+                (( l_inputStream = jr_lkeep(jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream), jrl_N78160, jrl_N78160, l_inputStream, lk_inputStream) ))
+                (( lk_inputStream = jr_lktag ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -432,7 +444,9 @@ RecordStoreHighScores__m_load_0() {
                     (( l_lastIndex = l_size ))
                     (( l_index = 0 ))
                     (( jfirst_N78773 = 1 ))
+                    (( jrl_N78773 = jr_rdepth() ))
                     while true; do
+                        (( jr_rnext(jrl_N78773) ))
                         if (( (!jfirst_N78773) )); then
                             (( l_index = ji((l_index + 1)) ))
                         fi
@@ -451,6 +465,7 @@ RecordStoreHighScores__m_load_0() {
                             break
                         fi
                     done
+                    (( jr_rpopTo(jrl_N78773) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -477,6 +492,7 @@ RecordStoreHighScores__m_load_0() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N78160) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -567,7 +583,7 @@ RecordStoreHighScores__m_isTooManyHighScores_0() {
 functions -M RecordStoreHighScores__m_isTooManyHighScores_0 1 1
 RecordStoreHighScores__m_isBestScore_1__pO__xHighScore() {
     local -i this=${1/#$jMIN/$jMINX} p_newHighScore=${2/#$jMIN/$jMINX}
-    local -i l_newHighScore=0 l_list=0 l_size=0 l_index=0 jfirst_N80241=0 l_highScore=0 l_e=0
+    local -i l_newHighScore=0 l_list=0 l_size=0 l_index=0 jfirst_N80241=0 jrl_N80241=0 l_highScore=0 l_e=0
     (( l_newHighScore = p_newHighScore ))
     while true; do
         if (( (jt(jnot(jm_isTooManyHighScores_0(this))) && (jexc == 0)) )); then
@@ -589,7 +605,9 @@ RecordStoreHighScores__m_isBestScore_1__pO__xHighScore() {
             fi
             (( l_index = 0 ))
             (( jfirst_N80241 = 1 ))
+            (( jrl_N80241 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N80241) ))
                 if (( (!jfirst_N80241) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
@@ -606,11 +624,12 @@ RecordStoreHighScores__m_isBestScore_1__pO__xHighScore() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( 1 )); return
+                    (( jr_rret(1, jrl_N80241) )); return
                 elif (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N80241) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -642,7 +661,7 @@ RecordStoreHighScores__m_isBestScore_1__pO__xHighScore() {
 functions -M RecordStoreHighScores__m_isBestScore_1__pO__xHighScore 2 2
 RecordStoreHighScores__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_list=0 l_size=0 l_index=0 jfirst_N81133=0 l_highScore=0
+    local -i l_stringBuffer=0 l_list=0 l_size=0 l_index=0 jfirst_N81133=0 jrl_N81133=0 l_highScore=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -661,7 +680,9 @@ RecordStoreHighScores__m_toString_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N81133 = 1 ))
+    (( jrl_N81133 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81133) ))
         if (( (!jfirst_N81133) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -682,6 +703,7 @@ RecordStoreHighScores__m_toString_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81133) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

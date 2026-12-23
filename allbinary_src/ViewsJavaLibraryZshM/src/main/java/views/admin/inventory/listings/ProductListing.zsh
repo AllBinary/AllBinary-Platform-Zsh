@@ -86,7 +86,7 @@ ProductListing__new_1() {
 functions -M ProductListing__new_1 1 1
 ProductListing__m_getHashSet_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFront=${2/#$jMIN/$jMINX}
-    local -i l_storeFront=0 l_inventoryColumnUtil=0 l_keywords=0 l_subStoreVector=0 l_size=0 l_index=0 jfirst_N79592=0 l_subStore=0 l_substoreKeywords=0 l_uniqueTokens=0 l_keywordHashSet=0
+    local -i l_storeFront=0 l_inventoryColumnUtil=0 l_keywords=0 l_subStoreVector=0 l_size=0 l_index=0 jfirst_N79592=0 jrl_N79592=0 l_subStore=0 l_substoreKeywords=0 l_uniqueTokens=0 l_keywordHashSet=0
     (( l_storeFront = p_storeFront ))
     (( l_inventoryColumnUtil = InventoryColumnUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -106,7 +106,9 @@ ProductListing__m_getHashSet_1__pO__xStoreFrontInterface() {
     fi
     (( l_index = 0 ))
     (( jfirst_N79592 = 1 ))
+    (( jrl_N79592 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N79592) ))
         if (( (!jfirst_N79592) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -127,6 +129,7 @@ ProductListing__m_getHashSet_1__pO__xStoreFrontInterface() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N79592) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -209,7 +212,7 @@ ProductListing__m_savePage_2__pSS() {
 functions -M ProductListing__m_savePage_2__pSS 3 3
 ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_keywordData=${2/#$jMIN/$jMINX} p_keywordFilenameHashMap=${3/#$jMIN/$jMINX} p_vector=${4/#$jMIN/$jMINX} p_staticPath=${5/#$jMIN/$jMINX}
-    local -i l_keywordData=0 l_keywordFilenameHashMap=0 l_vector=0 l_staticPath=0 l_stringBuffer=0 l_hashMap=0 l_pageName=0 l_searchParams=0 l_abeClientInformation=0 l_inventorySearchUtil=0 l_productListingPages=0 l_index=0 jfirst_N81602=0 l_indexStr=0 l_file=0
+    local -i l_keywordData=0 l_keywordFilenameHashMap=0 l_vector=0 l_staticPath=0 l_stringBuffer=0 l_hashMap=0 l_pageName=0 l_searchParams=0 l_abeClientInformation=0 l_inventorySearchUtil=0 l_productListingPages=0 l_index=0 jfirst_N81602=0 jrl_N81602=0 l_indexStr=0 l_file=0
     (( l_keywordData = p_keywordData ))
     (( l_keywordFilenameHashMap = p_keywordFilenameHashMap ))
     (( l_vector = p_vector ))
@@ -264,7 +267,9 @@ ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath() {
     fi
     (( l_index = 0 ))
     (( jfirst_N81602 = 1 ))
+    (( jrl_N81602 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N81602) ))
         if (( (!jfirst_N81602) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -340,6 +345,7 @@ ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N81602) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -348,7 +354,7 @@ ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath() {
 functions -M ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath 5 5
 ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFront=${2/#$jMIN/$jMINX} p_keywordFilenameHashMap=${3/#$jMIN/$jMINX}
-    local -i l_storeFront=0 l_keywordFilenameHashMap=0 l_keywordHashSet=0 l_keywordArray=0 l_size=0 l_index=0 jfirst_N82879=0 l_insertVector=0 l_keywordData=0 l_fileName=0
+    local -i l_storeFront=0 l_keywordFilenameHashMap=0 l_keywordHashSet=0 l_keywordArray=0 l_size=0 l_index=0 jfirst_N82879=0 jrl_N82879=0 l_insertVector=0 l_keywordData=0 l_fileName=0
     (( l_storeFront = p_storeFront ))
     (( l_keywordFilenameHashMap = p_keywordFilenameHashMap ))
     (( l_keywordHashSet = jm_keySet_0(l_keywordFilenameHashMap) ))
@@ -365,7 +371,9 @@ ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashM
     fi
     (( l_index = 0 ))
     (( jfirst_N82879 = 1 ))
+    (( jrl_N82879 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N82879) ))
         if (( (!jfirst_N82879) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -402,6 +410,7 @@ ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashM
             break
         fi
     done
+    (( jr_rpopTo(jrl_N82879) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -410,7 +419,7 @@ ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashM
 functions -M ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashMap 3 3
 ProductListing__m_generateAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFront=0 l_stringBuffer=0 l_staticPath=0 l_keywordHashSet=0 l_keywordArray=0 l_size=0 l_keywordFilenameHashMap=0 jret_N84391=0 l_inventorySearchUtil=0 l_vector=0 l_index=0 jfirst_N84547=0 l_keywordData=0 jret_N85115=0 l_e=0
+    local -i l_storeFront=0 l_stringBuffer=0 l_staticPath=0 l_keywordHashSet=0 l_keywordArray=0 l_size=0 l_keywordFilenameHashMap=0 jret_N84391=0 l_inventorySearchUtil=0 l_vector=0 l_index=0 jfirst_N84547=0 jrl_N84547=0 l_keywordData=0 jret_N85115=0 l_e=0
     while true; do
         (( l_storeFront = jm_getStoreFront_0(ProductListing__uget_searchRequest(this)) ))
         if (( (jexc != 0) )); then
@@ -497,7 +506,9 @@ ProductListing__m_generateAll_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N84547 = 1 ))
+        (( jrl_N84547 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N84547) ))
             if (( (!jfirst_N84547) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -518,6 +529,7 @@ ProductListing__m_generateAll_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N84547) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -572,7 +584,7 @@ ProductListing__m_generateAll_0() {
 functions -M ProductListing__m_generateAll_0 1 1
 ProductListing__m_generateAll_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_stringBuffer=0 l_storeFrontVector=0 l_size=0 l_index=0 jfirst_N85495=0 jret_N86005=0 l_e=0
+    local -i l_storeName=0 l_stringBuffer=0 l_storeFrontVector=0 l_size=0 l_index=0 jfirst_N85495=0 jrl_N85495=0 lk_storeName=0 jret_N86005=0 l_e=0
     (( l_storeName = p_storeName ))
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
@@ -606,7 +618,9 @@ ProductListing__m_generateAll_1__pS() {
                 fi
                 (( l_index = 0 ))
                 (( jfirst_N85495 = 1 ))
+                (( jrl_N85495 = jr_rdepth() ))
                 while true; do
+                    (( jr_rnext(jrl_N85495) ))
                     if (( (!jfirst_N85495) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
@@ -614,7 +628,8 @@ ProductListing__m_generateAll_1__pS() {
                     if (( (!jt(jb((l_index < l_size)))) )); then
                         break
                     fi
-                    (( l_storeName = jr_keep(jm_get_1__hI__xint(l_storeFrontVector, l_index), l_storeName) ))
+                    (( l_storeName = jr_lkeep(jr_keep(jm_get_1__hI__xint(l_storeFrontVector, l_index), l_storeName), jrl_N85495, jrl_N85495, l_storeName, lk_storeName) ))
+                    (( lk_storeName = jr_lktag ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -631,6 +646,7 @@ ProductListing__m_generateAll_1__pS() {
                         break
                     fi
                 done
+                (( jr_rpopTo(jrl_N85495) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

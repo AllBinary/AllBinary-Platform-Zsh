@@ -26,7 +26,7 @@ functions -M Layer__sget_ID 0 0
 Layer__sset_ID() {
     local -i v=${1/#$jMIN/$jMINX}
     (( Layer__clinit() ))
-    (( Layer__sv_ID = v ))
+    (( Layer__sv_ID = jr_p0(v) ))
     (( v )); return
 }
 functions -M Layer__sset_ID 1 1
@@ -36,7 +36,7 @@ Layer__clinit() {
     fi
     (( Layer__sinit = 1 ))
     (( Object__clinit() ))
-    (( Layer__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
+    (( Layer__sv_ID = jr_p0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     (( 0 )); return
 }
 functions -M Layer__clinit 0 0

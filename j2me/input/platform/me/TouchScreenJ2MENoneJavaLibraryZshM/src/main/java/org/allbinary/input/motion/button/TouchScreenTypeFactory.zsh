@@ -25,7 +25,7 @@ functions -M TouchScreenTypeFactory__sget_instance 0 0
 TouchScreenTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchScreenTypeFactory__clinit() ))
-    (( TouchScreenTypeFactory__sv_instance = v ))
+    (( TouchScreenTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchScreenTypeFactory__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchScreenTypeFactory__clinit() {
     fi
     (( TouchScreenTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( TouchScreenTypeFactory__sv_instance = TouchScreenTypeFactory__new_0() ))
+    (( TouchScreenTypeFactory__sv_instance = jr_p0(TouchScreenTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchScreenTypeFactory__clinit 0 0

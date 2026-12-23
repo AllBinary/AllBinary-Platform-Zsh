@@ -12,7 +12,7 @@ functions -M ArrayUtil__sget_instance 0 0
 ArrayUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ArrayUtil__clinit() ))
-    (( ArrayUtil__sv_instance = v ))
+    (( ArrayUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ArrayUtil__sset_instance 1 1
@@ -22,7 +22,7 @@ ArrayUtil__clinit() {
     fi
     (( ArrayUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ArrayUtil__sv_instance = ArrayUtil__new_0() ))
+    (( ArrayUtil__sv_instance = jr_p0(ArrayUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ArrayUtil__clinit 0 0
@@ -226,7 +226,7 @@ ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int() {
 functions -M ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int 3 3
 ArrayUtil__m_reverse_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX}
-    local -i l_intArray=0 l_length=0 l_temp=0 l_size=0 l_index=0 jfirst_N70339=0
+    local -i l_intArray=0 l_length=0 l_temp=0 l_size=0 l_index=0 jfirst_N70339=0 jrl_N70339=0
     (( l_intArray = p_intArray ))
     (( l_length = ji((jr_alen(l_intArray) - 1)) ))
     if (( (jexc != 0) )); then
@@ -236,7 +236,9 @@ ArrayUtil__m_reverse_1__pA__xintA() {
     (( l_size = jidiv(l_length, 2) ))
     (( l_index = 0 ))
     (( jfirst_N70339 = 1 ))
+    (( jrl_N70339 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70339) ))
         if (( (!jfirst_N70339) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -257,6 +259,7 @@ ArrayUtil__m_reverse_1__pA__xintA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70339) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -265,7 +268,7 @@ ArrayUtil__m_reverse_1__pA__xintA() {
 functions -M ArrayUtil__m_reverse_1__pA__xintA 2 2
 ArrayUtil__m_flip_3__pAII__xintA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_intArray=0 l_width=0 l_height=0 l_length=0 l_temp=0 l_index=0 l_rowIndex=0 l_y=0 jfirst_N70812=0 l_x=0 jfirst_N70820=0
+    local -i l_intArray=0 l_width=0 l_height=0 l_length=0 l_temp=0 l_index=0 l_rowIndex=0 l_y=0 jfirst_N70812=0 jrl_N70812=0 l_x=0 jfirst_N70820=0 jrl_N70820=0
     (( l_intArray = p_intArray ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -275,7 +278,9 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int() {
     (( l_rowIndex = 0 ))
     (( l_y = 0 ))
     (( jfirst_N70812 = 1 ))
+    (( jrl_N70812 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70812) ))
         if (( (!jfirst_N70812) )); then
             (( l_y = ji((l_y + 1)) ))
         fi
@@ -285,7 +290,9 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int() {
         fi
         (( l_x = 0 ))
         (( jfirst_N70820 = 1 ))
+        (( jrl_N70820 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70820) ))
             if (( (!jfirst_N70820) )); then
                 (( l_x = ji((l_x + 1)) ))
             fi
@@ -308,10 +315,12 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70820) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70812) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,7 +329,7 @@ ArrayUtil__m_flip_3__pAII__xintA_int_int() {
 functions -M ArrayUtil__m_flip_3__pAII__xintA_int_int 4 4
 ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_twoDimensionalIntArray=${2/#$jMIN/$jMINX}
-    local -i l_twoDimensionalIntArray=0 l_stringBuffer=0 l_commonSeps=0 l_endIndex=0 l_endIndex2=0 l_index=0 jfirst_N71665=0 l_index2=0 jfirst_N71721=0
+    local -i l_twoDimensionalIntArray=0 l_stringBuffer=0 l_commonSeps=0 l_endIndex=0 l_endIndex2=0 l_index=0 jfirst_N71665=0 jrl_N71665=0 l_index2=0 jfirst_N71721=0 jrl_N71721=0
     (( l_twoDimensionalIntArray = p_twoDimensionalIntArray ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -340,7 +349,9 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71665 = 1 ))
+    (( jrl_N71665 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71665) ))
         if (( (!jfirst_N71665) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -354,7 +365,9 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N71721 = 1 ))
+        (( jrl_N71721 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71721) ))
             if (( (!jfirst_N71721) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -371,6 +384,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71721) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -383,6 +397,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71665) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -392,7 +407,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
 functions -M ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA 2 2
 ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_objectArray=${2/#$jMIN/$jMINX}
-    local -i l_objectArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N72306=0
+    local -i l_objectArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N72306=0 jrl_N72306=0
     (( l_objectArray = p_objectArray ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -404,7 +419,9 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72306 = 1 ))
+    (( jrl_N72306 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72306) ))
         if (( (!jfirst_N72306) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -421,6 +438,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72306) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -430,7 +448,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
 functions -M ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA 2 2
 ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_byteArray=${2/#$jMIN/$jMINX}
-    local -i l_byteArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N72740=0
+    local -i l_byteArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N72740=0 jrl_N72740=0
     (( l_byteArray = p_byteArray ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -442,7 +460,9 @@ ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72740 = 1 ))
+    (( jrl_N72740 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72740) ))
         if (( (!jfirst_N72740) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -459,6 +479,7 @@ ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72740) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

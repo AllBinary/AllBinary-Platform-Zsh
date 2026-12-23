@@ -242,7 +242,7 @@ TransactionResult__m_getAllPossibleKeys_0() {
 functions -M TransactionResult__m_getAllPossibleKeys_0 1 1
 TransactionResult__m_getValues_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_keyVector=0 l_valueVector=0 l_size=0 l_i=0 jfirst_N73149=0 l_key=0 l_stringUtil=0
+    local -i l_keyVector=0 l_valueVector=0 l_size=0 l_i=0 jfirst_N73149=0 jrl_N73149=0 l_key=0 l_stringUtil=0
     (( l_keyVector = jm_getAllPossibleKeys_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -257,7 +257,9 @@ TransactionResult__m_getValues_0() {
     fi
     (( l_i = 0 ))
     (( jfirst_N73149 = 1 ))
+    (( jrl_N73149 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73149) ))
         if (( (!jfirst_N73149) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
@@ -287,6 +289,7 @@ TransactionResult__m_getValues_0() {
             fi
         fi
     done
+    (( jr_rpopTo(jrl_N73149) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

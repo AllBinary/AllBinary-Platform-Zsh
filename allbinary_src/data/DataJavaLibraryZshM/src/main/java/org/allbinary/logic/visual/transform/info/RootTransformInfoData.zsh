@@ -25,7 +25,7 @@ functions -M RootTransformInfoData__sget_NAME 0 0
 RootTransformInfoData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RootTransformInfoData__clinit() ))
-    (( RootTransformInfoData__sv_NAME = v ))
+    (( RootTransformInfoData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M RootTransformInfoData__sset_NAME 1 1
@@ -35,7 +35,7 @@ RootTransformInfoData__clinit() {
     fi
     (( RootTransformInfoData__sinit = 1 ))
     (( Object__clinit() ))
-    (( RootTransformInfoData__sv_NAME = jr_str(jr_lit(jls_522bd7832ef99cae)) ))
+    (( RootTransformInfoData__sv_NAME = jr_p0(jr_str(jr_lit(jls_522bd7832ef99cae))) ))
     (( 0 )); return
 }
 functions -M RootTransformInfoData__clinit 0 0

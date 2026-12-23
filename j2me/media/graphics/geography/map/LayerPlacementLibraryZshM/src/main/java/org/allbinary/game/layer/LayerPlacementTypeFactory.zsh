@@ -26,7 +26,7 @@ functions -M LayerPlacementTypeFactory__sget_instance 0 0
 LayerPlacementTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LayerPlacementTypeFactory__clinit() ))
-    (( LayerPlacementTypeFactory__sv_instance = v ))
+    (( LayerPlacementTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LayerPlacementTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LayerPlacementTypeFactory__clinit() {
     fi
     (( LayerPlacementTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LayerPlacementTypeFactory__sv_instance = LayerPlacementTypeFactory__new_0() ))
+    (( LayerPlacementTypeFactory__sv_instance = jr_p0(LayerPlacementTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LayerPlacementTypeFactory__clinit 0 0

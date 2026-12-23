@@ -26,7 +26,7 @@ functions -M InputRobotFactory__sget_inputRobotFactory 0 0
 InputRobotFactory__sset_inputRobotFactory() {
     local -i v=${1/#$jMIN/$jMINX}
     (( InputRobotFactory__clinit() ))
-    (( InputRobotFactory__sv_inputRobotFactory = v ))
+    (( InputRobotFactory__sv_inputRobotFactory = jr_p0(v) ))
     (( v )); return
 }
 functions -M InputRobotFactory__sset_inputRobotFactory 1 1
@@ -36,7 +36,7 @@ InputRobotFactory__clinit() {
     fi
     (( InputRobotFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputRobotFactory__sv_inputRobotFactory = InputRobotFactory__new_0() ))
+    (( InputRobotFactory__sv_inputRobotFactory = jr_p0(InputRobotFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M InputRobotFactory__clinit 0 0
@@ -65,7 +65,7 @@ InputRobotFactory__s_getInstance_0() {
 functions -M InputRobotFactory__s_getInstance_0 0 0
 InputRobotFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_graphenv=0 l_screens=0 l_inputRobotInterface=0 l_i=0 jfirst_N70520=0 l_e=0
+    local -i l_graphenv=0 l_screens=0 l_inputRobotInterface=0 l_i=0 jfirst_N70520=0 jrl_N70520=0 lk_inputRobotInterface=0 l_e=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -83,7 +83,9 @@ InputRobotFactory__init_0() {
         (( l_inputRobotInterface = 0 ))
         (( l_i = 0 ))
         (( jfirst_N70520 = 1 ))
+        (( jrl_N70520 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70520) ))
             if (( (!jfirst_N70520) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
@@ -91,7 +93,8 @@ InputRobotFactory__init_0() {
             if (( ((!jt(jb((l_i < jr_alen(l_screens))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_inputRobotInterface = jr_keep(InputRobot__new_1(jr_aget(l_screens, l_i)), l_inputRobotInterface) ))
+            (( l_inputRobotInterface = jr_lkeep(jr_keep(InputRobot__new_1(jr_aget(l_screens, l_i)), l_inputRobotInterface), jrl_N70520, jrl_N70520, l_inputRobotInterface, lk_inputRobotInterface) ))
+            (( lk_inputRobotInterface = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -104,6 +107,7 @@ InputRobotFactory__init_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70520) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -193,7 +197,7 @@ InputRobotFactory__m_add_1__pO__xInputRobotInterface() {
 functions -M InputRobotFactory__m_add_1__pO__xInputRobotInterface 2 2
 InputRobotFactory__m_loadLibraries_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N72022=0 l_inputRobotInterface=0
+    local -i l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N72022=0 jrl_N72022=0 l_inputRobotInterface=0
     (( l_set = jm_keySet_0(jm_get_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -212,7 +216,9 @@ InputRobotFactory__m_loadLibraries_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N72022 = 1 ))
+    (( jrl_N72022 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N72022) ))
         if (( (!jfirst_N72022) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -229,6 +235,7 @@ InputRobotFactory__m_loadLibraries_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72022) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -237,7 +244,7 @@ InputRobotFactory__m_loadLibraries_0() {
 functions -M InputRobotFactory__m_loadLibraries_0 1 1
 InputRobotFactory__s_loadLibraries_1__pO() {
     local -i p_collection=${1/#$jMIN/$jMINX}
-    local -i l_collection=0 l_logUtil=0 l_iterator=0
+    local -i l_collection=0 l_logUtil=0 l_iterator=0 jrl_N72439=0
     (( InputRobotFactory__clinit() ))
     (( l_collection = p_collection ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -252,12 +259,15 @@ InputRobotFactory__s_loadLibraries_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
+    (( jrl_N72439 = jr_rdepth() ))
     while (( (jt(jm_hasNext_0(l_iterator)) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N72439) ))
         (( InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator)) ))
         if (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N72439) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -291,7 +301,7 @@ InputRobotFactory__s_loadLibrary_1__pO() {
 functions -M InputRobotFactory__s_loadLibrary_1__pO 1 1
 InputRobotFactory__m_unloadLibraries_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_inputRobotInterface=0 l_inputRobotArray=0 l_size=0 l_index=0 jfirst_N73177=0 l_securedNativeLibraryInterface=0
+    local -i l_set=0 l_inputRobotInterface=0 l_inputRobotArray=0 l_size=0 l_index=0 jfirst_N73177=0 jrl_N73177=0 lk_inputRobotInterface=0 l_securedNativeLibraryInterface=0
     (( jm_putF_3__hSOS__xString_Any_String(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_0cea98bed9b1839c)), this, jr_str(jr_lit(jls_d00f5936ab556326))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -311,7 +321,9 @@ InputRobotFactory__m_unloadLibraries_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N73177 = 1 ))
+    (( jrl_N73177 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N73177) ))
         if (( (!jfirst_N73177) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -319,7 +331,8 @@ InputRobotFactory__m_unloadLibraries_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_inputRobotInterface = jm_get_1__hS__xString(this, jr_aget(l_inputRobotArray, l_index)) ))
+        (( l_inputRobotInterface = jr_lkeep(jm_get_1__hS__xString(this, jr_aget(l_inputRobotArray, l_index)), jrl_N73177, jrl_N73177, l_inputRobotInterface, lk_inputRobotInterface) ))
+        (( lk_inputRobotInterface = jr_lktag ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -337,6 +350,7 @@ InputRobotFactory__m_unloadLibraries_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N73177) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

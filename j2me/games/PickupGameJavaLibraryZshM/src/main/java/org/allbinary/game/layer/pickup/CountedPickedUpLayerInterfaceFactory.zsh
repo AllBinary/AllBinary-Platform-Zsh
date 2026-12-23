@@ -26,7 +26,7 @@ functions -M CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYE
 CountedPickedUpLayerInterfaceFactory__sset_NULL_COUNTED_PICKUP_LAYER_FACTORY() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CountedPickedUpLayerInterfaceFactory__clinit() ))
-    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = v ))
+    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = jr_p0(v) ))
     (( v )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactory__sset_NULL_COUNTED_PICKUP_LAYER_FACTORY 1 1
@@ -36,7 +36,7 @@ CountedPickedUpLayerInterfaceFactory__clinit() {
     fi
     (( CountedPickedUpLayerInterfaceFactory__sinit = 1 ))
     (( PickedUpLayerInterfaceFactory__clinit() ))
-    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = jr_p0(CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0))) ))
     (( 0 )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactory__clinit 0 0

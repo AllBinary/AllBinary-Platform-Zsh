@@ -25,7 +25,7 @@ functions -M EmailServerConfigurationData__sget_NAME 0 0
 EmailServerConfigurationData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailServerConfigurationData__clinit() ))
-    (( EmailServerConfigurationData__sv_NAME = v ))
+    (( EmailServerConfigurationData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailServerConfigurationData__sset_NAME 1 1
@@ -38,7 +38,7 @@ functions -M EmailServerConfigurationData__sget_SERVER 0 0
 EmailServerConfigurationData__sset_SERVER() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailServerConfigurationData__clinit() ))
-    (( EmailServerConfigurationData__sv_SERVER = v ))
+    (( EmailServerConfigurationData__sv_SERVER = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailServerConfigurationData__sset_SERVER 1 1
@@ -51,7 +51,7 @@ functions -M EmailServerConfigurationData__sget_ACCOUNT 0 0
 EmailServerConfigurationData__sset_ACCOUNT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailServerConfigurationData__clinit() ))
-    (( EmailServerConfigurationData__sv_ACCOUNT = v ))
+    (( EmailServerConfigurationData__sv_ACCOUNT = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailServerConfigurationData__sset_ACCOUNT 1 1
@@ -64,7 +64,7 @@ functions -M EmailServerConfigurationData__sget_PASSWORD 0 0
 EmailServerConfigurationData__sset_PASSWORD() {
     local -i v=${1/#$jMIN/$jMINX}
     (( EmailServerConfigurationData__clinit() ))
-    (( EmailServerConfigurationData__sv_PASSWORD = v ))
+    (( EmailServerConfigurationData__sv_PASSWORD = jr_p0(v) ))
     (( v )); return
 }
 functions -M EmailServerConfigurationData__sset_PASSWORD 1 1
@@ -74,10 +74,10 @@ EmailServerConfigurationData__clinit() {
     fi
     (( EmailServerConfigurationData__sinit = 1 ))
     (( Object__clinit() ))
-    (( EmailServerConfigurationData__sv_NAME = jr_str(jr_lit(jls_a6b123ee6008941b)) ))
-    (( EmailServerConfigurationData__sv_SERVER = jr_str(jr_lit(jls_b36c2d5acc96a8f0)) ))
-    (( EmailServerConfigurationData__sv_ACCOUNT = jr_str(jr_lit(jls_7c9f450cd0ef59f7)) ))
-    (( EmailServerConfigurationData__sv_PASSWORD = jr_str(jr_lit(jls_76c18e83488ae79a)) ))
+    (( EmailServerConfigurationData__sv_NAME = jr_p0(jr_str(jr_lit(jls_a6b123ee6008941b))) ))
+    (( EmailServerConfigurationData__sv_SERVER = jr_p0(jr_str(jr_lit(jls_b36c2d5acc96a8f0))) ))
+    (( EmailServerConfigurationData__sv_ACCOUNT = jr_p0(jr_str(jr_lit(jls_7c9f450cd0ef59f7))) ))
+    (( EmailServerConfigurationData__sv_PASSWORD = jr_p0(jr_str(jr_lit(jls_76c18e83488ae79a))) ))
     (( 0 )); return
 }
 functions -M EmailServerConfigurationData__clinit 0 0

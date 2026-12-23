@@ -26,7 +26,7 @@ functions -M GraphicItemFactory__sget_instance 0 0
 GraphicItemFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GraphicItemFactory__clinit() ))
-    (( GraphicItemFactory__sv_instance = v ))
+    (( GraphicItemFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GraphicItemFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GraphicItemFactory__clinit() {
     fi
     (( GraphicItemFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GraphicItemFactory__sv_instance = GraphicItemFactory__new_0() ))
+    (( GraphicItemFactory__sv_instance = jr_p0(GraphicItemFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GraphicItemFactory__clinit 0 0
@@ -101,7 +101,7 @@ GraphicItemFactory__m_getInstance_1__pS() {
 functions -M GraphicItemFactory__m_getInstance_1__pS 2 2
 GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicItemNodeList=${2/#$jMIN/$jMINX}
-    local -i l_graphicItemNodeList=0 l_numberOfItems=0 l_graphicItemHashMap=0 l_index=0 jfirst_N71361=0 l_graphicItem=0
+    local -i l_graphicItemNodeList=0 l_numberOfItems=0 l_graphicItemHashMap=0 l_index=0 jfirst_N71361=0 jrl_N71361=0 l_graphicItem=0
     (( l_graphicItemNodeList = p_graphicItemNodeList ))
     (( l_numberOfItems = jm_size_0(l_graphicItemNodeList) ))
     if (( (jexc != 0) )); then
@@ -118,7 +118,9 @@ GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList() {
     fi
     (( l_index = 0 ))
     (( jfirst_N71361 = 1 ))
+    (( jrl_N71361 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71361) ))
         if (( (!jfirst_N71361) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -135,6 +137,7 @@ GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71361) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -25,7 +25,7 @@ functions -M AbXslHelper__sget_instance 0 0
 AbXslHelper__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbXslHelper__clinit() ))
-    (( AbXslHelper__sv_instance = v ))
+    (( AbXslHelper__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbXslHelper__sset_instance 1 1
@@ -35,7 +35,7 @@ AbXslHelper__clinit() {
     fi
     (( AbXslHelper__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbXslHelper__sv_instance = AbXslHelper__new_0() ))
+    (( AbXslHelper__sv_instance = jr_p0(AbXslHelper__new_0()) ))
     (( 0 )); return
 }
 functions -M AbXslHelper__clinit 0 0

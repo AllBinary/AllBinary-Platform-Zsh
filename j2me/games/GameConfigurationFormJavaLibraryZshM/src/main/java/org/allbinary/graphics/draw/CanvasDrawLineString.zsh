@@ -26,7 +26,7 @@ functions -M CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING 0 0
 CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CanvasDrawLineString__clinit() ))
-    (( CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v ))
+    (( CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jr_p0(v) ))
     (( v )); return
 }
 functions -M CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING 1 1
@@ -36,7 +36,7 @@ CanvasDrawLineString__clinit() {
     fi
     (( CanvasDrawLineString__sinit = 1 ))
     (( Object__clinit() ))
-    (( CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = CanvasDrawLineString__new_2(0, 0) ))
+    (( CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jr_p0(CanvasDrawLineString__new_2(0, 0)) ))
     (( 0 )); return
 }
 functions -M CanvasDrawLineString__clinit 0 0

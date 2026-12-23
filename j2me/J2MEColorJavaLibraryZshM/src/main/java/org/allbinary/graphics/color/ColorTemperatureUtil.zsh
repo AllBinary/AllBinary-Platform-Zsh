@@ -26,7 +26,7 @@ functions -M ColorTemperatureUtil__sget_instance 0 0
 ColorTemperatureUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorTemperatureUtil__clinit() ))
-    (( ColorTemperatureUtil__sv_instance = v ))
+    (( ColorTemperatureUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorTemperatureUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ ColorTemperatureUtil__clinit() {
     fi
     (( ColorTemperatureUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorTemperatureUtil__sv_instance = ColorTemperatureUtil__new_0() ))
+    (( ColorTemperatureUtil__sv_instance = jr_p0(ColorTemperatureUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ColorTemperatureUtil__clinit 0 0

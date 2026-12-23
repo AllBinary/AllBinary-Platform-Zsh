@@ -25,7 +25,7 @@ functions -M TouchButtonDowngradeResource__sget_instance 0 0
 TouchButtonDowngradeResource__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TouchButtonDowngradeResource__clinit() ))
-    (( TouchButtonDowngradeResource__sv_instance = v ))
+    (( TouchButtonDowngradeResource__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M TouchButtonDowngradeResource__sset_instance 1 1
@@ -35,7 +35,7 @@ TouchButtonDowngradeResource__clinit() {
     fi
     (( TouchButtonDowngradeResource__sinit = 1 ))
     (( TouchButtonResource__clinit() ))
-    (( TouchButtonDowngradeResource__sv_instance = TouchButtonDowngradeResource__new_0() ))
+    (( TouchButtonDowngradeResource__sv_instance = jr_p0(TouchButtonDowngradeResource__new_0()) ))
     (( 0 )); return
 }
 functions -M TouchButtonDowngradeResource__clinit 0 0

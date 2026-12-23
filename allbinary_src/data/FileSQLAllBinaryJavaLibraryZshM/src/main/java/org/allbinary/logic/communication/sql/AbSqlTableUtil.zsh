@@ -26,7 +26,7 @@ functions -M AbSqlTableUtil__sget_instance 0 0
 AbSqlTableUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbSqlTableUtil__clinit() ))
-    (( AbSqlTableUtil__sv_instance = v ))
+    (( AbSqlTableUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbSqlTableUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ AbSqlTableUtil__clinit() {
     fi
     (( AbSqlTableUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbSqlTableUtil__sv_instance = AbSqlTableUtil__new_0() ))
+    (( AbSqlTableUtil__sv_instance = jr_p0(AbSqlTableUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M AbSqlTableUtil__clinit 0 0
@@ -348,7 +348,7 @@ AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String() {
 functions -M AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String 4 4
 AbSqlTableUtil__m_convertNewLines_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_stringBuffer=0 l_index=0 l_lastIndex=0 l_nextLine=0
+    local -i l_value=0 l_stringBuffer=0 l_index=0 l_lastIndex=0 jrl_N77422=0 l_nextLine=0
     (( l_value = p_value ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -356,7 +356,9 @@ AbSqlTableUtil__m_convertNewLines_1__pS() {
     fi
     (( l_index = 0 ))
     (( l_lastIndex = 0 ))
+    (( jrl_N77422 = jr_rdepth() ))
     while (( (jt(jb((l_index < jm_length_0(l_value)))) && (jexc == 0)) )); do
+        (( jr_rnext(jrl_N77422) ))
         (( l_index = String__m_indexOfChar_2(l_value, jr_aget(AbSqlTableUtil__uget_specialCharArray(this), 0), l_lastIndex) ))
         if (( (jexc != 0) )); then
             break
@@ -379,6 +381,7 @@ AbSqlTableUtil__m_convertNewLines_1__pS() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N77422) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -396,7 +399,7 @@ AbSqlTableUtil__m_convertNewLines_1__pS() {
 functions -M AbSqlTableUtil__m_convertNewLines_1__pS 2 2
 AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
     local -i this=${1/#$jMIN/$jMINX} p_abSqlTable=${2/#$jMIN/$jMINX}
-    local -i l_abSqlTable=0 l_tableName=0 l_count=0 l_sqlStatement=0 l_path=0 l_rset=0 l_rsmd=0 l_colNum=0 l_QUERY_START=0 l_stringBuffer=0 l_outputStream=0 l_i=0 jfirst_N79012=0 l_value=0 l_sqlStatementLine=0 l_e=0
+    local -i l_abSqlTable=0 l_tableName=0 l_count=0 l_sqlStatement=0 l_path=0 l_rset=0 l_rsmd=0 l_colNum=0 l_QUERY_START=0 l_stringBuffer=0 l_outputStream=0 jrl_N78912=0 l_i=0 jfirst_N79012=0 jrl_N79012=0 l_value=0 l_sqlStatementLine=0 l_e=0
     (( l_abSqlTable = p_abSqlTable ))
     (( l_tableName = jm_getTableName_0(l_abSqlTable) ))
     if (( (jexc != 0) )); then
@@ -448,7 +451,9 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N78912 = jr_rdepth() ))
         while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N78912) ))
             (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -459,7 +464,9 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
             fi
             (( l_i = 1 ))
             (( jfirst_N79012 = 1 ))
+            (( jrl_N79012 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N79012) ))
                 if (( (!jfirst_N79012) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
@@ -480,6 +487,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N79012) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -508,6 +516,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N78912) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -539,7 +548,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
 functions -M AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable 2 2
 AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
     local -i this=${1/#$jMIN/$jMINX} p_abSqlTable=${2/#$jMIN/$jMINX} p_portion=${3/#$jMIN/$jMINX}
-    local -i l_abSqlTable=0 l_portion=0 l_tableName=0 l_path=0 l_current=0 l_backupFile=0 l_bufferedLineReader=0 l_size=0 l_section=0 l_start=0 l_end=0 l_stringBuffer=0 l_line=0 jret_N81899=0 l_e=0
+    local -i l_abSqlTable=0 l_portion=0 l_tableName=0 l_path=0 l_current=0 l_backupFile=0 l_bufferedLineReader=0 l_size=0 l_section=0 l_start=0 l_end=0 l_stringBuffer=0 l_line=0 jrl_N81520=0 lk_line=0 jret_N81899=0 l_e=0
     (( l_abSqlTable = p_abSqlTable ))
     (( l_portion = p_portion ))
     (( l_tableName = jm_getTableName_0(l_abSqlTable) ))
@@ -634,8 +643,11 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N81520 = jr_rdepth() ))
         while (( (jt(jb((jt(jb((jm_getCurrent_0(l_bufferedLineReader) < l_end))) && jt(jm_ready_0(l_bufferedLineReader))))) && (jexc == 0)) )); do
-            (( l_line = jr_keep(jm_readLine_0(l_bufferedLineReader), l_line) ))
+            (( jr_rnext(jrl_N81520) ))
+            (( l_line = jr_lkeep(jr_keep(jm_readLine_0(l_bufferedLineReader), l_line), jrl_N81520, jrl_N81520, l_line, lk_line) ))
+            (( lk_line = jr_lktag ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -648,6 +660,7 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N81520) ))
         if (( (jexc != 0) )); then
             break
         fi

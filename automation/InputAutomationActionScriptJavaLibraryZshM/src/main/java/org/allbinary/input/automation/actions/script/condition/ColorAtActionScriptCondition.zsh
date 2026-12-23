@@ -26,7 +26,7 @@ functions -M ColorAtActionScriptCondition__sget_NAME 0 0
 ColorAtActionScriptCondition__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptCondition__clinit() ))
-    (( ColorAtActionScriptCondition__sv_NAME = v ))
+    (( ColorAtActionScriptCondition__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorAtActionScriptCondition__sset_NAME 1 1
@@ -36,7 +36,7 @@ ColorAtActionScriptCondition__clinit() {
     fi
     (( ColorAtActionScriptCondition__sinit = 1 ))
     (( BasicProfileActionScriptCondition__clinit() ))
-    (( ColorAtActionScriptCondition__sv_NAME = jr_str(jr_lit(jls_129ff50a18b6e5e6)) ))
+    (( ColorAtActionScriptCondition__sv_NAME = jr_p0(jr_str(jr_lit(jls_129ff50a18b6e5e6))) ))
     (( 0 )); return
 }
 functions -M ColorAtActionScriptCondition__clinit 0 0
@@ -55,7 +55,7 @@ ColorAtActionScriptCondition__initFields() {
 functions -M ColorAtActionScriptCondition__initFields 1 1
 ColorAtActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N73593=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N73593=0 jrl_N73593=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, ColorAtActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
@@ -77,7 +77,9 @@ ColorAtActionScriptCondition__init_1() {
         fi
         (( l_index = 0 ))
         (( jfirst_N73593 = 1 ))
+        (( jrl_N73593 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N73593) ))
             if (( (!jfirst_N73593) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -179,6 +181,7 @@ ColorAtActionScriptCondition__init_1() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N73593) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

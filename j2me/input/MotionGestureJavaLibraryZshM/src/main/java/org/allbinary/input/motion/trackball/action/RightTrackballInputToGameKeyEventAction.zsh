@@ -25,7 +25,7 @@ functions -M RightTrackballInputToGameKeyEventAction__sget_instance 0 0
 RightTrackballInputToGameKeyEventAction__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RightTrackballInputToGameKeyEventAction__clinit() ))
-    (( RightTrackballInputToGameKeyEventAction__sv_instance = v ))
+    (( RightTrackballInputToGameKeyEventAction__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RightTrackballInputToGameKeyEventAction__sset_instance 1 1
@@ -35,7 +35,7 @@ RightTrackballInputToGameKeyEventAction__clinit() {
     fi
     (( RightTrackballInputToGameKeyEventAction__sinit = 1 ))
     (( GameKeyCompleteMotionGestureInputEvent__clinit() ))
-    (( RightTrackballInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( RightTrackballInputToGameKeyEventAction__sv_instance = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M RightTrackballInputToGameKeyEventAction__clinit 0 0

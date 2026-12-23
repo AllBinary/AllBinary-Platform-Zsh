@@ -26,7 +26,7 @@ functions -M LicenseTypeFactory__sget_instance 0 0
 LicenseTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LicenseTypeFactory__clinit() ))
-    (( LicenseTypeFactory__sv_instance = v ))
+    (( LicenseTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LicenseTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ LicenseTypeFactory__clinit() {
     fi
     (( LicenseTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( LicenseTypeFactory__sv_instance = LicenseTypeFactory__new_0() ))
+    (( LicenseTypeFactory__sv_instance = jr_p0(LicenseTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M LicenseTypeFactory__clinit 0 0

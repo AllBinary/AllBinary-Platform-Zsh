@@ -26,7 +26,7 @@ functions -M GeographicMapCellTypeFactory__sget_instance 0 0
 GeographicMapCellTypeFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( GeographicMapCellTypeFactory__clinit() ))
-    (( GeographicMapCellTypeFactory__sv_instance = v ))
+    (( GeographicMapCellTypeFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M GeographicMapCellTypeFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ GeographicMapCellTypeFactory__clinit() {
     fi
     (( GeographicMapCellTypeFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( GeographicMapCellTypeFactory__sv_instance = GeographicMapCellTypeFactory__new_0() ))
+    (( GeographicMapCellTypeFactory__sv_instance = jr_p0(GeographicMapCellTypeFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M GeographicMapCellTypeFactory__clinit 0 0

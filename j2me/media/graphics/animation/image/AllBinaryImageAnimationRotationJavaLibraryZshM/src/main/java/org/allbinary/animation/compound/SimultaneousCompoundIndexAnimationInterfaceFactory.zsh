@@ -60,7 +60,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__new_2() {
 functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__new_2 2 2
 SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
-    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67777=0
+    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67777=0 jrl_N67777=0
     (( l_instanceId = p_instanceId ))
     (( l_size = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this)) ))
     if (( (jexc != 0) )); then
@@ -72,7 +72,9 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67777 = 1 ))
+    (( jrl_N67777 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67777) ))
         if (( (!jfirst_N67777) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -85,6 +87,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67777) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

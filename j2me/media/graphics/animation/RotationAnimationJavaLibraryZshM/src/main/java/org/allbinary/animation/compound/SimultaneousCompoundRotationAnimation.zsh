@@ -59,11 +59,13 @@ SimultaneousCompoundRotationAnimation__new_2() {
 functions -M SimultaneousCompoundRotationAnimation__new_2 2 2
 SimultaneousCompoundRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frameIndex=${2/#$jMIN/$jMINX}
-    local -i l_frameIndex=0 l_index=0 jfirst_N69100=0
+    local -i l_frameIndex=0 l_index=0 jfirst_N69100=0 jrl_N69100=0
     (( l_frameIndex = p_frameIndex ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N69100 = 1 ))
+    (( jrl_N69100 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69100) ))
         (( jfirst_N69100 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -73,6 +75,7 @@ SimultaneousCompoundRotationAnimation__m_setFrame_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69100) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,10 +102,12 @@ SimultaneousCompoundRotationAnimation__m_getSize_0() {
 functions -M SimultaneousCompoundRotationAnimation__m_getSize_0 1 1
 SimultaneousCompoundRotationAnimation__m_previousFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69553=0
+    local -i l_index=0 jfirst_N69553=0 jrl_N69553=0
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N69553 = 1 ))
+    (( jrl_N69553 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69553) ))
         (( jfirst_N69553 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -112,6 +117,7 @@ SimultaneousCompoundRotationAnimation__m_previousFrame_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69553) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,10 +126,12 @@ SimultaneousCompoundRotationAnimation__m_previousFrame_0() {
 functions -M SimultaneousCompoundRotationAnimation__m_previousFrame_0 1 1
 SimultaneousCompoundRotationAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69724=0
+    local -i l_index=0 jfirst_N69724=0 jrl_N69724=0
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N69724 = 1 ))
+    (( jrl_N69724 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69724) ))
         (( jfirst_N69724 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -133,6 +141,7 @@ SimultaneousCompoundRotationAnimation__m_nextFrame_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69724) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,10 +150,12 @@ SimultaneousCompoundRotationAnimation__m_nextFrame_0() {
 functions -M SimultaneousCompoundRotationAnimation__m_nextFrame_0 1 1
 SimultaneousCompoundRotationAnimation__m_previousRotation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69906=0
+    local -i l_index=0 jfirst_N69906=0 jrl_N69906=0
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N69906 = 1 ))
+    (( jrl_N69906 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69906) ))
         (( jfirst_N69906 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -154,6 +165,7 @@ SimultaneousCompoundRotationAnimation__m_previousRotation_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N69906) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -162,10 +174,12 @@ SimultaneousCompoundRotationAnimation__m_previousRotation_0() {
 functions -M SimultaneousCompoundRotationAnimation__m_previousRotation_0 1 1
 SimultaneousCompoundRotationAnimation__m_nextRotation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N70077=0
+    local -i l_index=0 jfirst_N70077=0 jrl_N70077=0
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N70077 = 1 ))
+    (( jrl_N70077 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70077) ))
         (( jfirst_N70077 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -175,6 +189,7 @@ SimultaneousCompoundRotationAnimation__m_nextRotation_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70077) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -196,13 +211,15 @@ SimultaneousCompoundRotationAnimation__m_getSequence_0() {
 functions -M SimultaneousCompoundRotationAnimation__m_getSequence_0 1 1
 SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N70372=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N70372=0 jrl_N70372=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N70372 = 1 ))
+    (( jrl_N70372 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70372) ))
         (( jfirst_N70372 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -212,6 +229,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70372) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -220,14 +238,16 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_index=0 jfirst_N70644=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_index=0 jfirst_N70644=0 jrl_N70644=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N70644 = 1 ))
+    (( jrl_N70644 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70644) ))
         (( jfirst_N70644 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -237,6 +257,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70644) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -245,11 +266,13 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_
 functions -M SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
-    local -i l_direction=0 l_index=0 jfirst_N70946=0
+    local -i l_direction=0 l_index=0 jfirst_N70946=0 jrl_N70946=0
     (( l_direction = p_direction ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N70946 = 1 ))
+    (( jrl_N70946 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70946) ))
         (( jfirst_N70946 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -259,6 +282,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection()
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70946) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -267,11 +291,13 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection()
 functions -M SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2 2
 SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
-    local -i l_angle=0 l_index=0 jfirst_N71158=0
+    local -i l_angle=0 l_index=0 jfirst_N71158=0 jrl_N71158=0
     (( l_angle = p_angle ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N71158 = 1 ))
+    (( jrl_N71158 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71158) ))
         (( jfirst_N71158 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -281,6 +307,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71158) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -300,11 +327,13 @@ SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
 functions -M SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2 2
 SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
-    local -i l_angle=0 l_index=0 jfirst_N71476=0
+    local -i l_angle=0 l_index=0 jfirst_N71476=0 jrl_N71476=0
     (( l_angle = p_angle ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N71476 = 1 ))
+    (( jrl_N71476 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71476) ))
         (( jfirst_N71476 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -314,6 +343,7 @@ SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71476) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -342,11 +372,13 @@ SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRota
 functions -M SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2 2
 SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N71921=0
+    local -i l_gl=0 l_index=0 jfirst_N71921=0 jrl_N71921=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
     (( jfirst_N71921 = 1 ))
+    (( jrl_N71921 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N71921) ))
         (( jfirst_N71921 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
@@ -356,6 +388,7 @@ SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N71921) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

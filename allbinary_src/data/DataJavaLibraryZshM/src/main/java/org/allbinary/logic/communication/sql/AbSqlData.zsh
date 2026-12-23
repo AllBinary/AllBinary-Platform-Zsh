@@ -25,7 +25,7 @@ functions -M AbSqlData__sget_ANYSINGLECHARACTERMATCH 0 0
 AbSqlData__sset_ANYSINGLECHARACTERMATCH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_ANYSINGLECHARACTERMATCH = v ))
+    (( AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbSqlData__sset_ANYSINGLECHARACTERMATCH 1 1
@@ -38,7 +38,7 @@ functions -M AbSqlData__sget_ANYMULTICHARACTERMATCH 0 0
 AbSqlData__sset_ANYMULTICHARACTERMATCH() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_ANYMULTICHARACTERMATCH = v ))
+    (( AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_p0(v) ))
     (( v )); return
 }
 functions -M AbSqlData__sset_ANYMULTICHARACTERMATCH 1 1
@@ -96,8 +96,8 @@ AbSqlData__clinit() {
     fi
     (( AbSqlData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_str(jr_lit(jls_adbeef139f086582)) ))
-    (( AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_str(jr_lit(jls_79849975473505fd)) ))
+    (( AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_p0(jr_str(jr_lit(jls_adbeef139f086582))) ))
+    (( AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_p0(jr_str(jr_lit(jls_79849975473505fd))) ))
     (( AbSqlData__sv_MAXNUM = 19 ))
     (( AbSqlData__sv_MINSTRING = 1 ))
     (( AbSqlData__sv_MAXSTRING = 255 ))

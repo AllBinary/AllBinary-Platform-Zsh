@@ -25,7 +25,7 @@ functions -M ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL
 ImageArrayRotationAnimationPool__sset_IMAGE_ROTATION_ANIMATION_POOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageArrayRotationAnimationPool__clinit() ))
-    (( ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = v ))
+    (( ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageArrayRotationAnimationPool__sset_IMAGE_ROTATION_ANIMATION_POOL 1 1
@@ -35,7 +35,7 @@ ImageArrayRotationAnimationPool__clinit() {
     fi
     (( ImageArrayRotationAnimationPool__sinit = 1 ))
     (( BasicArrayListResetablePool__clinit() ))
-    (( ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = ImageArrayRotationAnimationPool__new_1(ImageArrayRotationAnimationCacheableInterfaceFactory__new_0()) ))
+    (( ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = jr_p0(ImageArrayRotationAnimationPool__new_1(ImageArrayRotationAnimationCacheableInterfaceFactory__new_0())) ))
     (( 0 )); return
 }
 functions -M ImageArrayRotationAnimationPool__clinit 0 0

@@ -26,7 +26,7 @@ functions -M AdvertisementSearchData__sget_instance 0 0
 AdvertisementSearchData__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdvertisementSearchData__clinit() ))
-    (( AdvertisementSearchData__sv_instance = v ))
+    (( AdvertisementSearchData__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdvertisementSearchData__sset_instance 1 1
@@ -36,7 +36,7 @@ AdvertisementSearchData__clinit() {
     fi
     (( AdvertisementSearchData__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdvertisementSearchData__sv_instance = AdvertisementSearchData__new_0() ))
+    (( AdvertisementSearchData__sv_instance = jr_p0(AdvertisementSearchData__new_0()) ))
     (( 0 )); return
 }
 functions -M AdvertisementSearchData__clinit 0 0

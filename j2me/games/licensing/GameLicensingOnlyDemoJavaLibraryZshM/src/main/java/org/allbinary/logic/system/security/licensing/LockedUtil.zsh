@@ -25,7 +25,7 @@ functions -M LockedUtil__sget_instance 0 0
 LockedUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( LockedUtil__clinit() ))
-    (( LockedUtil__sv_instance = v ))
+    (( LockedUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M LockedUtil__sset_instance 1 1
@@ -35,7 +35,7 @@ LockedUtil__clinit() {
     fi
     (( LockedUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( LockedUtil__sv_instance = LockedUtil__new_0() ))
+    (( LockedUtil__sv_instance = jr_p0(LockedUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M LockedUtil__clinit 0 0

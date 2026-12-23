@@ -26,7 +26,7 @@ functions -M OSGIServiceUtil__sget_instance 0 0
 OSGIServiceUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OSGIServiceUtil__clinit() ))
-    (( OSGIServiceUtil__sv_instance = v ))
+    (( OSGIServiceUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OSGIServiceUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ OSGIServiceUtil__clinit() {
     fi
     (( OSGIServiceUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( OSGIServiceUtil__sv_instance = OSGIServiceUtil__new_0() ))
+    (( OSGIServiceUtil__sv_instance = jr_p0(OSGIServiceUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M OSGIServiceUtil__clinit 0 0
@@ -78,7 +78,7 @@ OSGIServiceUtil__new_0() {
 functions -M OSGIServiceUtil__new_0 0 0
 OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA() {
     local -i this=${1/#$jMIN/$jMINX} p_bundleContext=${2/#$jMIN/$jMINX} p_serviceReferences=${3/#$jMIN/$jMINX}
-    local -i l_bundleContext=0 l_serviceReferences=0 l_vector=0 l_size=0 l_index=0 jfirst_N68879=0 l_serviceReference=0 l_osgiServiceInterface=0
+    local -i l_bundleContext=0 l_serviceReferences=0 l_vector=0 l_size=0 l_index=0 jfirst_N68879=0 jrl_N68879=0 l_serviceReference=0 l_osgiServiceInterface=0
     (( l_bundleContext = p_bundleContext ))
     (( l_serviceReferences = p_serviceReferences ))
     (( l_vector = BasicArrayListD__new_0() ))
@@ -96,7 +96,9 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferen
         fi
         (( l_index = 0 ))
         (( jfirst_N68879 = 1 ))
+        (( jrl_N68879 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N68879) ))
             if (( (!jfirst_N68879) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -125,6 +127,7 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferen
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N68879) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

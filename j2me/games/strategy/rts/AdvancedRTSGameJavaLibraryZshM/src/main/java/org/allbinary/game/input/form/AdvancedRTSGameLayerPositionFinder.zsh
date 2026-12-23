@@ -25,7 +25,7 @@ functions -M AdvancedRTSGameLayerPositionFinder__sget_instance 0 0
 AdvancedRTSGameLayerPositionFinder__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AdvancedRTSGameLayerPositionFinder__clinit() ))
-    (( AdvancedRTSGameLayerPositionFinder__sv_instance = v ))
+    (( AdvancedRTSGameLayerPositionFinder__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M AdvancedRTSGameLayerPositionFinder__sset_instance 1 1
@@ -35,7 +35,7 @@ AdvancedRTSGameLayerPositionFinder__clinit() {
     fi
     (( AdvancedRTSGameLayerPositionFinder__sinit = 1 ))
     (( Object__clinit() ))
-    (( AdvancedRTSGameLayerPositionFinder__sv_instance = AdvancedRTSGameLayerPositionFinder__new_0() ))
+    (( AdvancedRTSGameLayerPositionFinder__sv_instance = jr_p0(AdvancedRTSGameLayerPositionFinder__new_0()) ))
     (( 0 )); return
 }
 functions -M AdvancedRTSGameLayerPositionFinder__clinit 0 0

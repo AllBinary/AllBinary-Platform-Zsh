@@ -26,7 +26,7 @@ functions -M ImageActionScriptOutput__sget_NAME 0 0
 ImageActionScriptOutput__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageActionScriptOutput__clinit() ))
-    (( ImageActionScriptOutput__sv_NAME = v ))
+    (( ImageActionScriptOutput__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageActionScriptOutput__sset_NAME 1 1
@@ -36,7 +36,7 @@ ImageActionScriptOutput__clinit() {
     fi
     (( ImageActionScriptOutput__sinit = 1 ))
     (( BasicProfileActionScriptOutput__clinit() ))
-    (( ImageActionScriptOutput__sv_NAME = jr_str(jr_lit(jls_f0fcb2e4e05a0910)) ))
+    (( ImageActionScriptOutput__sv_NAME = jr_p0(jr_str(jr_lit(jls_f0fcb2e4e05a0910))) ))
     (( 0 )); return
 }
 functions -M ImageActionScriptOutput__clinit 0 0
@@ -59,7 +59,7 @@ ImageActionScriptOutput__initFields() {
 functions -M ImageActionScriptOutput__initFields 1 1
 ImageActionScriptOutput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71840=0 l_childNode=0 l_booleanString=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71840=0 jrl_N71840=0 l_childNode=0 l_booleanString=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptOutput__init_2(this, ImageActionScriptOutput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
@@ -81,7 +81,9 @@ ImageActionScriptOutput__init_1() {
         fi
         (( l_index = 0 ))
         (( jfirst_N71840 = 1 ))
+        (( jrl_N71840 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71840) ))
             if (( (!jfirst_N71840) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -129,6 +131,7 @@ ImageActionScriptOutput__init_1() {
                 fi
             fi
         done
+        (( jr_rpopTo(jrl_N71840) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -12,7 +12,7 @@ functions -M BufferedImageUtil2__sget_instance 0 0
 BufferedImageUtil2__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( BufferedImageUtil2__clinit() ))
-    (( BufferedImageUtil2__sv_instance = v ))
+    (( BufferedImageUtil2__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M BufferedImageUtil2__sset_instance 1 1
@@ -22,7 +22,7 @@ BufferedImageUtil2__clinit() {
     fi
     (( BufferedImageUtil2__sinit = 1 ))
     (( Object__clinit() ))
-    (( BufferedImageUtil2__sv_instance = BufferedImageUtil2__new_0() ))
+    (( BufferedImageUtil2__sv_instance = jr_p0(BufferedImageUtil2__new_0()) ))
     (( 0 )); return
 }
 functions -M BufferedImageUtil2__clinit 0 0
@@ -63,7 +63,7 @@ BufferedImageUtil2__s_getInstance_0() {
 functions -M BufferedImageUtil2__s_getInstance_0 0 0
 BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_max=0 l_rows=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N68937=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_max=0 l_rows=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N68937=0 jrl_N68937=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = jr_alen(l_bufferedImageArray) ))
     if (( (jexc != 0) )); then
@@ -100,7 +100,9 @@ BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     (( l_rowIndex = 0 ))
     (( l_index = 0 ))
     (( jfirst_N68937 = 1 ))
+    (( jrl_N68937 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N68937) ))
         if (( (!jfirst_N68937) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -120,6 +122,7 @@ BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
         fi
         (( l_columnIndex = ji((l_columnIndex + 1)) ))
     done
+    (( jr_rpopTo(jrl_N68937) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

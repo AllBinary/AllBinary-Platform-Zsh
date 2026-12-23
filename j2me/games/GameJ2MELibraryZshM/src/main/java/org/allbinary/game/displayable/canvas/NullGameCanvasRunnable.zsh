@@ -26,7 +26,7 @@ functions -M NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE 0 0
 NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullGameCanvasRunnable__clinit() ))
-    (( NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = v ))
+    (( NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE 1 1
@@ -36,7 +36,7 @@ NullGameCanvasRunnable__clinit() {
     fi
     (( NullGameCanvasRunnable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = NullGameCanvasRunnable__new_0() ))
+    (( NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = jr_p0(NullGameCanvasRunnable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__clinit 0 0

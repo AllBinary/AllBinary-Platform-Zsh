@@ -26,7 +26,7 @@ functions -M MusicStrings__sget_instance 0 0
 MusicStrings__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MusicStrings__clinit() ))
-    (( MusicStrings__sv_instance = v ))
+    (( MusicStrings__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M MusicStrings__sset_instance 1 1
@@ -36,7 +36,7 @@ MusicStrings__clinit() {
     fi
     (( MusicStrings__sinit = 1 ))
     (( Object__clinit() ))
-    (( MusicStrings__sv_instance = MusicStrings__new_0() ))
+    (( MusicStrings__sv_instance = jr_p0(MusicStrings__new_0()) ))
     (( 0 )); return
 }
 functions -M MusicStrings__clinit 0 0

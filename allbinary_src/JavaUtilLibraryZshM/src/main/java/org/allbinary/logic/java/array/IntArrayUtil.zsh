@@ -53,7 +53,7 @@ IntArrayUtil__new_0() {
 functions -M IntArrayUtil__new_0 0 0
 IntArrayUtil__s_toString_1__pA__xintA() {
     local -i p_array=${1/#$jMIN/$jMINX}
-    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66104=0
+    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66104=0 jrl_N66104=0
     (( IntArrayUtil__clinit() ))
     (( l_array = p_array ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -62,7 +62,9 @@ IntArrayUtil__s_toString_1__pA__xintA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66104 = 1 ))
+    (( jrl_N66104 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66104) ))
         if (( (!jfirst_N66104) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -83,6 +85,7 @@ IntArrayUtil__s_toString_1__pA__xintA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66104) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +95,7 @@ IntArrayUtil__s_toString_1__pA__xintA() {
 functions -M IntArrayUtil__s_toString_1__pA__xintA 1 1
 IntArrayUtil__s_toString_1__pA__xintAA() {
     local -i p_array=${1/#$jMIN/$jMINX}
-    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66461=0 l_index2=0 jfirst_N66503=0
+    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66461=0 jrl_N66461=0 l_index2=0 jfirst_N66503=0 jrl_N66503=0
     (( IntArrayUtil__clinit() ))
     (( l_array = p_array ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -101,7 +104,9 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N66461 = 1 ))
+    (( jrl_N66461 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N66461) ))
         if (( (!jfirst_N66461) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -115,7 +120,9 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N66503 = 1 ))
+        (( jrl_N66503 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N66503) ))
             if (( (!jfirst_N66503) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -136,6 +143,7 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N66503) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,6 +160,7 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N66461) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +170,7 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
 functions -M IntArrayUtil__s_toString_1__pA__xintAA 1 1
 IntArrayUtil__s_toString_1__pA__xintAAA() {
     local -i p_array=${1/#$jMIN/$jMINX}
-    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N67145=0 l_index2=0 jfirst_N67187=0 l_index3=0 jfirst_N67229=0
+    local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N67145=0 jrl_N67145=0 l_index2=0 jfirst_N67187=0 jrl_N67187=0 l_index3=0 jfirst_N67229=0 jrl_N67229=0
     (( IntArrayUtil__clinit() ))
     (( l_array = p_array ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -170,7 +179,9 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
     fi
     (( l_index = 0 ))
     (( jfirst_N67145 = 1 ))
+    (( jrl_N67145 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67145) ))
         if (( (!jfirst_N67145) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -184,7 +195,9 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
         fi
         (( l_index2 = 0 ))
         (( jfirst_N67187 = 1 ))
+        (( jrl_N67187 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N67187) ))
             if (( (!jfirst_N67187) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
@@ -198,7 +211,9 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
             fi
             (( l_index3 = 0 ))
             (( jfirst_N67229 = 1 ))
+            (( jrl_N67229 = jr_rdepth() ))
             while true; do
+                (( jr_rnext(jrl_N67229) ))
                 if (( (!jfirst_N67229) )); then
                     (( l_index3 = ji((l_index3 + 1)) ))
                 fi
@@ -219,6 +234,7 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N67229) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -235,6 +251,7 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N67187) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -251,6 +268,7 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67145) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

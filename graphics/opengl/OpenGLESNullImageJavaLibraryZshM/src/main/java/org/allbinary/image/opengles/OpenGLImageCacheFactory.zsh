@@ -25,7 +25,7 @@ functions -M OpenGLImageCacheFactory__sget_IMAGE_CACHE 0 0
 OpenGLImageCacheFactory__sset_IMAGE_CACHE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLImageCacheFactory__clinit() ))
-    (( OpenGLImageCacheFactory__sv_IMAGE_CACHE = v ))
+    (( OpenGLImageCacheFactory__sv_IMAGE_CACHE = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLImageCacheFactory__sset_IMAGE_CACHE 1 1
@@ -35,7 +35,7 @@ OpenGLImageCacheFactory__clinit() {
     fi
     (( OpenGLImageCacheFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLImageCacheFactory__sv_IMAGE_CACHE = ImageCache__sget_NULL_IMAGE_CACHE() ))
+    (( OpenGLImageCacheFactory__sv_IMAGE_CACHE = jr_p0(ImageCache__sget_NULL_IMAGE_CACHE()) ))
     (( 0 )); return
 }
 functions -M OpenGLImageCacheFactory__clinit 0 0

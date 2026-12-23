@@ -25,7 +25,7 @@ functions -M MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL
 MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MineLayerCircularStaticPool__clinit() ))
-    (( MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v ))
+    (( MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL 1 1
@@ -35,7 +35,7 @@ MineLayerCircularStaticPool__clinit() {
     fi
     (( MineLayerCircularStaticPool__sinit = 1 ))
     (( Object__clinit() ))
-    (( MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = WeaponLayerCircularPool__new_0() ))
+    (( MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jr_p0(WeaponLayerCircularPool__new_0()) ))
     (( 0 )); return
 }
 functions -M MineLayerCircularStaticPool__clinit 0 0

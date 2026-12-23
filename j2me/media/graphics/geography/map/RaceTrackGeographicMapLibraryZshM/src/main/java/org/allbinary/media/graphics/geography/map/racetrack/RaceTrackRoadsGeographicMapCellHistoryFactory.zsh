@@ -25,7 +25,7 @@ functions -M RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCe
 RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() ))
-    (( RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = v ))
+    (( RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jr_p0(v) ))
     (( v )); return
 }
 functions -M RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory 1 1
@@ -35,7 +35,7 @@ RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() {
     fi
     (( RaceTrackRoadsGeographicMapCellHistoryFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = GeographicMapCellHistory__new_0() ))
+    (( RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jr_p0(GeographicMapCellHistory__new_0()) ))
     (( 0 )); return
 }
 functions -M RaceTrackRoadsGeographicMapCellHistoryFactory__clinit 0 0

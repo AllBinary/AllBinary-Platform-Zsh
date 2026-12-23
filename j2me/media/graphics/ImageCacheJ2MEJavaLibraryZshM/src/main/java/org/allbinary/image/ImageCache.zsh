@@ -26,7 +26,7 @@ functions -M ImageCache__sget_NULL_IMAGE_CACHE 0 0
 ImageCache__sset_NULL_IMAGE_CACHE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ImageCache__clinit() ))
-    (( ImageCache__sv_NULL_IMAGE_CACHE = v ))
+    (( ImageCache__sv_NULL_IMAGE_CACHE = jr_p0(v) ))
     (( v )); return
 }
 functions -M ImageCache__sset_NULL_IMAGE_CACHE 1 1
@@ -36,7 +36,7 @@ ImageCache__clinit() {
     fi
     (( ImageCache__sinit = 1 ))
     (( ImageCacheBase__clinit() ))
-    (( ImageCache__sv_NULL_IMAGE_CACHE = ImageCache__new_0() ))
+    (( ImageCache__sv_NULL_IMAGE_CACHE = jr_p0(ImageCache__new_0()) ))
     (( 0 )); return
 }
 functions -M ImageCache__clinit 0 0
@@ -83,7 +83,7 @@ ImageCache__m_addListener_1__pO__xAny() {
 functions -M ImageCache__m_addListener_1__pO__xAny 2 2
 ImageCache__m_getIndex_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
-    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N75620=0
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N75620=0 jrl_N75620=0
     (( l_key = p_key ))
     (( l_gdResources = GDResources__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -99,7 +99,9 @@ ImageCache__m_getIndex_1__pO__xAny() {
     fi
     (( l_index = 0 ))
     (( jfirst_N75620 = 1 ))
+    (( jrl_N75620 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N75620) ))
         if (( (!jfirst_N75620) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -108,11 +110,12 @@ ImageCache__m_getIndex_1__pO__xAny() {
             break
         fi
         if (( (jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) && (jexc == 0)) )); then
-            (( l_index )); return
+            (( jr_rret(l_index, jrl_N75620) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N75620) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

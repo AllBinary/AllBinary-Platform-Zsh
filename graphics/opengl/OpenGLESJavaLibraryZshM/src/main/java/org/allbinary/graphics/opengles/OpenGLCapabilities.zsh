@@ -26,7 +26,7 @@ functions -M OpenGLCapabilities__sget_instance 0 0
 OpenGLCapabilities__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLCapabilities__clinit() ))
-    (( OpenGLCapabilities__sv_instance = v ))
+    (( OpenGLCapabilities__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLCapabilities__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLCapabilities__clinit() {
     fi
     (( OpenGLCapabilities__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLCapabilities__sv_instance = OpenGLCapabilities__new_0() ))
+    (( OpenGLCapabilities__sv_instance = jr_p0(OpenGLCapabilities__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLCapabilities__clinit 0 0
@@ -575,7 +575,7 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI() {
 functions -M OpenGLCapabilities__m_isTextureSizeValid_1__pI 2 2
 OpenGLCapabilities__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonSeps=0 l_stringBuffer=0 l_tokenizer=0 l_list=0 l_size=0 l_index=0 jfirst_N82038=0 l_e=0 l_commonStrings=0
+    local -i l_commonSeps=0 l_stringBuffer=0 l_tokenizer=0 l_list=0 l_size=0 l_index=0 jfirst_N82038=0 jrl_N82038=0 l_e=0 l_commonStrings=0
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -675,7 +675,9 @@ OpenGLCapabilities__m_toString_0() {
         fi
         (( l_index = 0 ))
         (( jfirst_N82038 = 1 ))
+        (( jrl_N82038 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N82038) ))
             if (( (!jfirst_N82038) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -692,6 +694,7 @@ OpenGLCapabilities__m_toString_0() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N82038) ))
         if (( (jexc != 0) )); then
             break
         fi

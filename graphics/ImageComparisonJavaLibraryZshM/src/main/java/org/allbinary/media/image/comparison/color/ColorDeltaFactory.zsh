@@ -26,7 +26,7 @@ functions -M ColorDeltaFactory__sget_cacheInterface 0 0
 ColorDeltaFactory__sset_cacheInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ColorDeltaFactory__clinit() ))
-    (( ColorDeltaFactory__sv_cacheInterface = v ))
+    (( ColorDeltaFactory__sv_cacheInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M ColorDeltaFactory__sset_cacheInterface 1 1
@@ -37,7 +37,7 @@ ColorDeltaFactory__clinit() {
     fi
     (( ColorDeltaFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( ColorDeltaFactory__sv_cacheInterface = 0 ))
+    (( ColorDeltaFactory__sv_cacheInterface = jr_p0(0) ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return

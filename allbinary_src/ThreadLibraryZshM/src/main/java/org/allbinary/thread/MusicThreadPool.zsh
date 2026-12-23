@@ -25,7 +25,7 @@ functions -M MusicThreadPool__sget_THREAD_POOL 0 0
 MusicThreadPool__sset_THREAD_POOL() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MusicThreadPool__clinit() ))
-    (( MusicThreadPool__sv_THREAD_POOL = v ))
+    (( MusicThreadPool__sv_THREAD_POOL = jr_p0(v) ))
     (( v )); return
 }
 functions -M MusicThreadPool__sset_THREAD_POOL 1 1
@@ -35,7 +35,7 @@ MusicThreadPool__clinit() {
     fi
     (( MusicThreadPool__sinit = 1 ))
     (( ThreadPool__clinit() ))
-    (( MusicThreadPool__sv_THREAD_POOL = ThreadPool__new_3(jr_str(jr_lit(jls_38a5a31e9075bb41)), 2, ThreadPool__sget_NORMAL_PRIORITY()) ))
+    (( MusicThreadPool__sv_THREAD_POOL = jr_p0(ThreadPool__new_3(jr_str(jr_lit(jls_38a5a31e9075bb41)), 2, ThreadPool__sget_NORMAL_PRIORITY())) ))
     (( 0 )); return
 }
 functions -M MusicThreadPool__clinit 0 0

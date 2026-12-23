@@ -53,7 +53,7 @@ KeyboardInputAutomationProcessor__new_0() {
 functions -M KeyboardInputAutomationProcessor__new_0 0 0
 KeyboardInputAutomationProcessor__s_process_1__pO() {
     local -i p_keyActionScriptInputInterface=${1/#$jMIN/$jMINX}
-    local -i l_keyActionScriptInputInterface=0 l_logUtil=0 l_commonStrings=0 l_inputRobotInterface=0 l_integer=0 l_index=0 jfirst_N70789=0 jfirst_N71027=0 jfirst_N70241=0 l_timeHelper=0 l_toLong=0
+    local -i l_keyActionScriptInputInterface=0 l_logUtil=0 l_commonStrings=0 l_inputRobotInterface=0 l_integer=0 l_index=0 jfirst_N70789=0 jrl_N70789=0 jfirst_N71027=0 jrl_N71027=0 jfirst_N70241=0 jrl_N70241=0 l_timeHelper=0 l_toLong=0 jrl_N70562=0
     (( KeyboardInputAutomationProcessor__clinit() ))
     (( l_keyActionScriptInputInterface = p_keyActionScriptInputInterface ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -79,7 +79,9 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
     if (( (jt(jb((jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) == 0))) && (jexc == 0)) )); then
         (( l_index = 0 ))
         (( jfirst_N70789 = 1 ))
+        (( jrl_N70789 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70789) ))
             if (( (!jfirst_N70789) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -96,6 +98,7 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70789) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -105,7 +108,9 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
         fi
         (( l_index = ji((jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1)) ))
         (( jfirst_N71027 = 1 ))
+        (( jrl_N71027 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N71027) ))
             if (( (!jfirst_N71027) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
@@ -122,6 +127,7 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N71027) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -130,7 +136,9 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
     else
         (( l_index = 0 ))
         (( jfirst_N70241 = 1 ))
+        (( jrl_N70241 = jr_rdepth() ))
         while true; do
+            (( jr_rnext(jrl_N70241) ))
             if (( (!jfirst_N70241) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
@@ -163,17 +171,21 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 break
             fi
             (( l_toLong = 0 ))
+            (( jrl_N70562 = jr_rdepth() ))
             while (( (jt(jb((jt(jnot(jm_isTimeTNT_0(l_timeHelper))) || jt(jb((l_toLong > 6000)))))) && (jexc == 0)) )); do
+                (( jr_rnext(jrl_N70562) ))
                 (( l_toLong = ji((l_toLong + 1)) ))
                 (( Thread__s_sleep_1__hI(50) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             done
+            (( jr_rpopTo(jrl_N70562) ))
             if (( (jexc != 0) )); then
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N70241) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

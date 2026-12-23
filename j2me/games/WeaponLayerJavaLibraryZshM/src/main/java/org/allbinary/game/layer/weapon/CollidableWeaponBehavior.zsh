@@ -26,7 +26,7 @@ functions -M CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR 0 0
 CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR() {
     local -i v=${1/#$jMIN/$jMINX}
     (( CollidableWeaponBehavior__clinit() ))
-    (( CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = v ))
+    (( CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jr_p0(v) ))
     (( v )); return
 }
 functions -M CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR 1 1
@@ -36,7 +36,7 @@ CollidableWeaponBehavior__clinit() {
     fi
     (( CollidableWeaponBehavior__sinit = 1 ))
     (( CollidableDestroyableDamageableBehavior__clinit() ))
-    (( CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M CollidableWeaponBehavior__clinit 0 0

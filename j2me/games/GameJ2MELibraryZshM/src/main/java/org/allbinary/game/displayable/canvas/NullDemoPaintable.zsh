@@ -25,7 +25,7 @@ functions -M NullDemoPaintable__sget_NULL_DEMO_PAINTABLE 0 0
 NullDemoPaintable__sset_NULL_DEMO_PAINTABLE() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NullDemoPaintable__clinit() ))
-    (( NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = v ))
+    (( NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = jr_p0(v) ))
     (( v )); return
 }
 functions -M NullDemoPaintable__sset_NULL_DEMO_PAINTABLE 1 1
@@ -35,7 +35,7 @@ NullDemoPaintable__clinit() {
     fi
     (( NullDemoPaintable__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = NullDemoPaintable__new_0() ))
+    (( NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = jr_p0(NullDemoPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M NullDemoPaintable__clinit 0 0

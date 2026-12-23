@@ -88,7 +88,7 @@ MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__x
 functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent 2 2
 MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_aList=${2/#$jMIN/$jMINX}
-    local -i l_aList=0 l_size=0 l_i=0 jfirst_N67158=0
+    local -i l_aList=0 l_size=0 l_i=0 jfirst_N67158=0 jrl_N67158=0
     (( l_aList = p_aList ))
     (( l_size = jm_size_0(l_aList) ))
     if (( (jexc != 0) )); then
@@ -101,7 +101,9 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
     fi
     (( l_i = ji((l_size - 1)) ))
     (( jfirst_N67158 = 1 ))
+    (( jrl_N67158 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N67158) ))
         if (( (!jfirst_N67158) )); then
             (( l_i = ji((l_i - 1)) ))
         fi
@@ -110,11 +112,12 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
             break
         fi
         if (( (jt(jb((jr_aget(jgetf_objectArray(l_aList), l_i) != jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i)))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( jr_rret(0, jrl_N67158) )); return
         elif (( (jexc != 0) )); then
             break
         fi
     done
+    (( jr_rpopTo(jrl_N67158) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

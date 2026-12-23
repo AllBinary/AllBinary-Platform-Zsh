@@ -43,6 +43,12 @@ SaveImageComparisonWorker__initFields() {
     (( 0 )); return
 }
 functions -M SaveImageComparisonWorker__initFields 1 1
+SaveImageComparisonWorker__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SaveImageComparisonWorker__oset_imageComparisonInfoVector(this, 0) ))
+    (( 0 )); return
+}
+functions -M SaveImageComparisonWorker__odrop 1 1
 SaveImageComparisonWorker__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Object__init_0(this) ))
@@ -68,7 +74,7 @@ SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparis
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonResultsEvent=0
     (( l_imageComparisonResultsEvent = p_imageComparisonResultsEvent ))
-    (( jm_add_1__hO__xAny(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent) ))
+    (( jr_opop(jr_opush(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this)) + jm_add_1__hO__xAny(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +130,7 @@ SaveImageComparisonWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageComparisonResultsEvent = jm_get_1__hI__xint(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), 0) ))
+        (( l_imageComparisonResultsEvent = jr_opop(jr_opush(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this)) + jm_get_1__hI__xint(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -140,7 +146,7 @@ SaveImageComparisonWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO__xAny(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo) ))
+        (( jr_opop(jr_opush(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this)) + jm_remove_1__hO__xAny(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi

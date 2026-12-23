@@ -26,7 +26,7 @@ functions -M AllBinaryEventObject__sget_NULL_EVENT 0 0
 AllBinaryEventObject__sset_NULL_EVENT() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AllBinaryEventObject__clinit() ))
-    (( AllBinaryEventObject__sv_NULL_EVENT = v ))
+    (( AllBinaryEventObject__sv_NULL_EVENT = jr_p0(v) ))
     (( v )); return
 }
 functions -M AllBinaryEventObject__sset_NULL_EVENT 1 1
@@ -36,7 +36,7 @@ AllBinaryEventObject__clinit() {
     fi
     (( AllBinaryEventObject__sinit = 1 ))
     (( Object__clinit() ))
-    (( AllBinaryEventObject__sv_NULL_EVENT = AllBinaryEventObject__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( AllBinaryEventObject__sv_NULL_EVENT = jr_p0(AllBinaryEventObject__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) ))
     (( 0 )); return
 }
 functions -M AllBinaryEventObject__clinit 0 0

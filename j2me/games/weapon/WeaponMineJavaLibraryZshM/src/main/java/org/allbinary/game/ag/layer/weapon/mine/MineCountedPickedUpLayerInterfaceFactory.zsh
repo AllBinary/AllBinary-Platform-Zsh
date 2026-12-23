@@ -26,7 +26,7 @@ functions -M MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfa
 MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface() {
     local -i v=${1/#$jMIN/$jMINX}
     (( MineCountedPickedUpLayerInterfaceFactory__clinit() ))
-    (( MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v ))
+    (( MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(v) ))
     (( v )); return
 }
 functions -M MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface 1 1
@@ -36,7 +36,7 @@ MineCountedPickedUpLayerInterfaceFactory__clinit() {
     fi
     (( MineCountedPickedUpLayerInterfaceFactory__sinit = 1 ))
     (( CountedPickedUpLayerInterfaceFactory__clinit() ))
-    (( MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY() ))
+    (( MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_p0(CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()) ))
     (( 0 )); return
 }
 functions -M MineCountedPickedUpLayerInterfaceFactory__clinit 0 0

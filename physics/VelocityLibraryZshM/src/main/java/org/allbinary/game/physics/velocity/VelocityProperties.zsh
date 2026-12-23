@@ -26,7 +26,7 @@ functions -M VelocityProperties__sget_NULL_VELOCITY_PROPERTIES 0 0
 VelocityProperties__sset_NULL_VELOCITY_PROPERTIES() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VelocityProperties__clinit() ))
-    (( VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = v ))
+    (( VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = jr_p0(v) ))
     (( v )); return
 }
 functions -M VelocityProperties__sset_NULL_VELOCITY_PROPERTIES 1 1
@@ -36,7 +36,7 @@ VelocityProperties__clinit() {
     fi
     (( VelocityProperties__sinit = 1 ))
     (( BasicVelocityProperties__clinit() ))
-    (( VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = VelocityProperties__new_2(0, 0) ))
+    (( VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = jr_p0(VelocityProperties__new_2(0, 0)) ))
     (( 0 )); return
 }
 functions -M VelocityProperties__clinit 0 0

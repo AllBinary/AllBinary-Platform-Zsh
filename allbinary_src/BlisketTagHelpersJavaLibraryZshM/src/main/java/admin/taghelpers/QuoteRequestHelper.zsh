@@ -35,6 +35,12 @@ QuoteRequestHelper__initFields() {
     (( 0 )); return
 }
 functions -M QuoteRequestHelper__initFields 1 1
+QuoteRequestHelper__odrop() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( QuoteRequestHelper__oset_weblisketSession(this, 0) ))
+    (( 0 )); return
+}
+functions -M QuoteRequestHelper__odrop 1 1
 QuoteRequestHelper__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_request=0 l_storeName=0
@@ -49,11 +55,11 @@ QuoteRequestHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( QuoteRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
+    (( QuoteRequestHelper__oset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( QuoteRequestHelper__uset_quoteRequest(this, QuoteRequest__new_2(jm_getUserName_0(QuoteRequestHelper__uget_weblisketSession(this)), l_request)) ))
+    (( QuoteRequestHelper__uset_quoteRequest(this, QuoteRequest__new_2(jr_opop(jr_opush(QuoteRequestHelper__uget_weblisketSession(this)) + jm_getUserName_0(QuoteRequestHelper__uget_weblisketSession(this))), l_request)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

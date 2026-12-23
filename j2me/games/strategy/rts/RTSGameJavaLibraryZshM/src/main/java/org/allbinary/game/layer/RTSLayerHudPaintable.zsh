@@ -26,7 +26,7 @@ functions -M RTSLayerHudPaintable__sget_instance 0 0
 RTSLayerHudPaintable__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( RTSLayerHudPaintable__clinit() ))
-    (( RTSLayerHudPaintable__sv_instance = v ))
+    (( RTSLayerHudPaintable__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M RTSLayerHudPaintable__sset_instance 1 1
@@ -36,7 +36,7 @@ RTSLayerHudPaintable__clinit() {
     fi
     (( RTSLayerHudPaintable__sinit = 1 ))
     (( SelectionHudPaintable__clinit() ))
-    (( RTSLayerHudPaintable__sv_instance = RTSLayerHudPaintable__new_0() ))
+    (( RTSLayerHudPaintable__sv_instance = jr_p0(RTSLayerHudPaintable__new_0()) ))
     (( 0 )); return
 }
 functions -M RTSLayerHudPaintable__clinit 0 0
@@ -134,7 +134,7 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0() {
 functions -M RTSLayerHudPaintable__m_updateSelectionInfo_0 1 1
 RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N78057=0
+    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N78057=0 jrl_N78057=0
     (( l_graphics = p_graphics ))
     (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
@@ -146,7 +146,9 @@ RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     fi
     (( l_index = 0 ))
     (( jfirst_N78057 = 1 ))
+    (( jrl_N78057 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N78057) ))
         if (( (!jfirst_N78057) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,6 +161,7 @@ RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N78057) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

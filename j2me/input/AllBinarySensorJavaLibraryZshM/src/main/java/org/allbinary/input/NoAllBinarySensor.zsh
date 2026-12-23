@@ -25,7 +25,7 @@ functions -M NoAllBinarySensor__sget_instance 0 0
 NoAllBinarySensor__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( NoAllBinarySensor__clinit() ))
-    (( NoAllBinarySensor__sv_instance = v ))
+    (( NoAllBinarySensor__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M NoAllBinarySensor__sset_instance 1 1
@@ -35,7 +35,7 @@ NoAllBinarySensor__clinit() {
     fi
     (( NoAllBinarySensor__sinit = 1 ))
     (( AllBinarySensor__clinit() ))
-    (( NoAllBinarySensor__sv_instance = NoAllBinarySensor__new_0() ))
+    (( NoAllBinarySensor__sv_instance = jr_p0(NoAllBinarySensor__new_0()) ))
     (( 0 )); return
 }
 functions -M NoAllBinarySensor__clinit 0 0

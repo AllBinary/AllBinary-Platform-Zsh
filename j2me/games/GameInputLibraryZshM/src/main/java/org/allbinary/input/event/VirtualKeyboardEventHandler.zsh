@@ -26,7 +26,7 @@ functions -M VirtualKeyboardEventHandler__sget_gameKeyEventHandler 0 0
 VirtualKeyboardEventHandler__sset_gameKeyEventHandler() {
     local -i v=${1/#$jMIN/$jMINX}
     (( VirtualKeyboardEventHandler__clinit() ))
-    (( VirtualKeyboardEventHandler__sv_gameKeyEventHandler = v ))
+    (( VirtualKeyboardEventHandler__sv_gameKeyEventHandler = jr_p0(v) ))
     (( v )); return
 }
 functions -M VirtualKeyboardEventHandler__sset_gameKeyEventHandler 1 1
@@ -36,7 +36,7 @@ VirtualKeyboardEventHandler__clinit() {
     fi
     (( VirtualKeyboardEventHandler__sinit = 1 ))
     (( BasicEventHandler__clinit() ))
-    (( VirtualKeyboardEventHandler__sv_gameKeyEventHandler = VirtualKeyboardEventHandler__new_0() ))
+    (( VirtualKeyboardEventHandler__sv_gameKeyEventHandler = jr_p0(VirtualKeyboardEventHandler__new_0()) ))
     (( 0 )); return
 }
 functions -M VirtualKeyboardEventHandler__clinit 0 0

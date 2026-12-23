@@ -26,7 +26,7 @@ functions -M AppRendererShaderUpdaterFactory__sget_instanceC 0 0
 AppRendererShaderUpdaterFactory__sset_instanceC() {
     local -i v=${1/#$jMIN/$jMINX}
     (( AppRendererShaderUpdaterFactory__clinit() ))
-    (( AppRendererShaderUpdaterFactory__sv_instanceC = v ))
+    (( AppRendererShaderUpdaterFactory__sv_instanceC = jr_p0(v) ))
     (( v )); return
 }
 functions -M AppRendererShaderUpdaterFactory__sset_instanceC 1 1
@@ -36,7 +36,7 @@ AppRendererShaderUpdaterFactory__clinit() {
     fi
     (( AppRendererShaderUpdaterFactory__sinit = 1 ))
     (( ShaderUpdater__clinit() ))
-    (( AppRendererShaderUpdaterFactory__sv_instanceC = AppRendererShaderUpdaterFactory__new_0() ))
+    (( AppRendererShaderUpdaterFactory__sv_instanceC = jr_p0(AppRendererShaderUpdaterFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M AppRendererShaderUpdaterFactory__clinit 0 0

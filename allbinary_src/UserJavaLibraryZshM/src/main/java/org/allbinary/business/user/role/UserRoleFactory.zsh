@@ -26,7 +26,7 @@ functions -M UserRoleFactory__sget_instance 0 0
 UserRoleFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UserRoleFactory__clinit() ))
-    (( UserRoleFactory__sv_instance = v ))
+    (( UserRoleFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M UserRoleFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ UserRoleFactory__clinit() {
     fi
     (( UserRoleFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( UserRoleFactory__sv_instance = UserRoleFactory__new_0() ))
+    (( UserRoleFactory__sv_instance = jr_p0(UserRoleFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M UserRoleFactory__clinit 0 0

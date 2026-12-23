@@ -25,7 +25,7 @@ functions -M WorkFlowRequestHelperFactory__sget_CLASSNAME 0 0
 WorkFlowRequestHelperFactory__sset_CLASSNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkFlowRequestHelperFactory__clinit() ))
-    (( WorkFlowRequestHelperFactory__sv_CLASSNAME = v ))
+    (( WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkFlowRequestHelperFactory__sset_CLASSNAME 1 1
@@ -38,7 +38,7 @@ functions -M WorkFlowRequestHelperFactory__sget_FACTORYNAME 0 0
 WorkFlowRequestHelperFactory__sset_FACTORYNAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( WorkFlowRequestHelperFactory__clinit() ))
-    (( WorkFlowRequestHelperFactory__sv_FACTORYNAME = v ))
+    (( WorkFlowRequestHelperFactory__sv_FACTORYNAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M WorkFlowRequestHelperFactory__sset_FACTORYNAME 1 1
@@ -48,8 +48,8 @@ WorkFlowRequestHelperFactory__clinit() {
     fi
     (( WorkFlowRequestHelperFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_d40b719804c355a9)) ))
-    (( WorkFlowRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_11cd487d96cc635b)) ))
+    (( WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_p0(jr_str(jr_lit(jls_d40b719804c355a9))) ))
+    (( WorkFlowRequestHelperFactory__sv_FACTORYNAME = jr_p0(jr_str(jr_lit(jls_11cd487d96cc635b))) ))
     (( 0 )); return
 }
 functions -M WorkFlowRequestHelperFactory__clinit 0 0

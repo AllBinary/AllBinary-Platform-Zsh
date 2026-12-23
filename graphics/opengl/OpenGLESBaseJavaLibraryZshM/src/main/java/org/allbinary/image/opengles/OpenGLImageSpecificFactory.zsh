@@ -26,7 +26,7 @@ functions -M OpenGLImageSpecificFactory__sget_instance 0 0
 OpenGLImageSpecificFactory__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( OpenGLImageSpecificFactory__clinit() ))
-    (( OpenGLImageSpecificFactory__sv_instance = v ))
+    (( OpenGLImageSpecificFactory__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M OpenGLImageSpecificFactory__sset_instance 1 1
@@ -36,7 +36,7 @@ OpenGLImageSpecificFactory__clinit() {
     fi
     (( OpenGLImageSpecificFactory__sinit = 1 ))
     (( Object__clinit() ))
-    (( OpenGLImageSpecificFactory__sv_instance = OpenGLImageSpecificFactory__new_0() ))
+    (( OpenGLImageSpecificFactory__sv_instance = jr_p0(OpenGLImageSpecificFactory__new_0()) ))
     (( 0 )); return
 }
 functions -M OpenGLImageSpecificFactory__clinit 0 0

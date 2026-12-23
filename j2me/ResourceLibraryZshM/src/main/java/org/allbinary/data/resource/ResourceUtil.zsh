@@ -26,7 +26,7 @@ functions -M ResourceUtil__sget_classLoader 0 0
 ResourceUtil__sset_classLoader() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ResourceUtil__clinit() ))
-    (( ResourceUtil__sv_classLoader = v ))
+    (( ResourceUtil__sv_classLoader = jr_p0(v) ))
     (( v )); return
 }
 functions -M ResourceUtil__sset_classLoader 1 1
@@ -39,7 +39,7 @@ functions -M ResourceUtil__sget_instance 0 0
 ResourceUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( ResourceUtil__clinit() ))
-    (( ResourceUtil__sv_instance = v ))
+    (( ResourceUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M ResourceUtil__sset_instance 1 1
@@ -49,8 +49,8 @@ ResourceUtil__clinit() {
     fi
     (( ResourceUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( ResourceUtil__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
-    (( ResourceUtil__sv_instance = ResourceUtil__new_0() ))
+    (( ResourceUtil__sv_classLoader = jr_p0(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( ResourceUtil__sv_instance = jr_p0(ResourceUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M ResourceUtil__clinit 0 0

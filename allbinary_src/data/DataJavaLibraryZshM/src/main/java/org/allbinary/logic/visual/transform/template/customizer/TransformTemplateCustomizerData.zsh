@@ -25,7 +25,7 @@ functions -M TransformTemplateCustomizerData__sget_NAME 0 0
 TransformTemplateCustomizerData__sset_NAME() {
     local -i v=${1/#$jMIN/$jMINX}
     (( TransformTemplateCustomizerData__clinit() ))
-    (( TransformTemplateCustomizerData__sv_NAME = v ))
+    (( TransformTemplateCustomizerData__sv_NAME = jr_p0(v) ))
     (( v )); return
 }
 functions -M TransformTemplateCustomizerData__sset_NAME 1 1
@@ -35,7 +35,7 @@ TransformTemplateCustomizerData__clinit() {
     fi
     (( TransformTemplateCustomizerData__sinit = 1 ))
     (( Object__clinit() ))
-    (( TransformTemplateCustomizerData__sv_NAME = jr_str(jr_lit(jls_c2c684e8cfc9be68)) ))
+    (( TransformTemplateCustomizerData__sv_NAME = jr_p0(jr_str(jr_lit(jls_c2c684e8cfc9be68))) ))
     (( 0 )); return
 }
 functions -M TransformTemplateCustomizerData__clinit 0 0

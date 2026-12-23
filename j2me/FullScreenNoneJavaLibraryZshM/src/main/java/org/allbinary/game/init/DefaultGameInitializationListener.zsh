@@ -90,7 +90,7 @@ DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInitializedEvent=${2/#$jMIN/$jMINX}
-    local -i l_gameInitializedEvent=0 l_ON_GAME_INITIALIZED=0 l_commonStrings=0 l_e=0
+    local -i l_gameInitializedEvent=0 l_ON_GAME_INITIALIZED=0 l_commonStrings=0 jrl_N77583=0 l_e=0
     (( l_gameInitializedEvent = p_gameInitializedEvent ))
     (( l_ON_GAME_INITIALIZED = jr_str(jr_lit(jls_b86d241cc8034a80)) ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -102,7 +102,9 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
         if (( (jexc != 0) )); then
             break
         fi
+        (( jrl_N77583 = jr_rdepth() ))
         while (( (jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)))) && (jexc == 0)) )); do
+            (( jr_rnext(jrl_N77583) ))
             (( jm_putF_3__hSOS__xString_Any_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
             if (( (jexc != 0) )); then
                 break
@@ -112,6 +114,7 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
                 break
             fi
         done
+        (( jr_rpopTo(jrl_N77583) ))
         if (( (jexc != 0) )); then
             break
         fi

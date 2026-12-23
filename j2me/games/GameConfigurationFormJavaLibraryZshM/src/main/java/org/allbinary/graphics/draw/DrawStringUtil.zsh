@@ -26,7 +26,7 @@ functions -M DrawStringUtil__sget_instance 0 0
 DrawStringUtil__sset_instance() {
     local -i v=${1/#$jMIN/$jMINX}
     (( DrawStringUtil__clinit() ))
-    (( DrawStringUtil__sv_instance = v ))
+    (( DrawStringUtil__sv_instance = jr_p0(v) ))
     (( v )); return
 }
 functions -M DrawStringUtil__sset_instance 1 1
@@ -36,7 +36,7 @@ DrawStringUtil__clinit() {
     fi
     (( DrawStringUtil__sinit = 1 ))
     (( Object__clinit() ))
-    (( DrawStringUtil__sv_instance = DrawStringUtil__new_0() ))
+    (( DrawStringUtil__sv_instance = jr_p0(DrawStringUtil__new_0()) ))
     (( 0 )); return
 }
 functions -M DrawStringUtil__clinit 0 0
@@ -115,7 +115,7 @@ DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(
 functions -M DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int 7 7
 DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_stringArray=${3/#$jMIN/$jMINX} p_maxWidth=${4/#$jMIN/$jMINX} p_charHeight=${5/#$jMIN/$jMINX} p_x=${6/#$jMIN/$jMINX} p_y=${7/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_stringArray=0 l_maxWidth=0 l_charHeight=0 l_x=0 l_y=0 l_extraLines=0 l_index=0 jfirst_N69224=0 l_string=0 l_width=0 l_minTotalLines=0 l_linePortion=0 l_offset=0 l_currentLength=0 l_size=0
+    local -i l_graphics=0 l_stringArray=0 l_maxWidth=0 l_charHeight=0 l_x=0 l_y=0 l_extraLines=0 l_index=0 jfirst_N69224=0 jrl_N69224=0 l_string=0 l_width=0 l_minTotalLines=0 l_linePortion=0 l_offset=0 l_currentLength=0 l_size=0 jrl_N69709=0 jrl_N69876=0
     (( l_graphics = p_graphics ))
     (( l_stringArray = p_stringArray ))
     (( l_maxWidth = p_maxWidth ))
@@ -125,7 +125,9 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
     (( l_extraLines = 0 ))
     (( l_index = 0 ))
     (( jfirst_N69224 = 1 ))
+    (( jrl_N69224 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N69224) ))
         if (( (!jfirst_N69224) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,14 +161,19 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
             if (( (jexc != 0) )); then
                 break
             fi
+            (( jrl_N69709 = jr_rdepth() ))
             while (( jt(jb((l_offset < l_size))) )); do
+                (( jr_rnext(jrl_N69709) ))
                 if (( jt(jb((ji((l_offset + l_currentLength)) > l_size))) )); then
                     (( l_currentLength = ji((l_size - l_offset)) ))
                 fi
                 if (( jt(jb((ji((l_offset + l_currentLength)) != l_size))) )); then
+                    (( jrl_N69876 = jr_rdepth() ))
                     while (( (jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) && (jexc == 0)) )); do
+                        (( jr_rnext(jrl_N69876) ))
                         (( l_currentLength = ji((l_currentLength - 1)) ))
                     done
+                    (( jr_rpopTo(jrl_N69876) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -181,12 +188,14 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
                 (( l_offset = ji((l_offset + l_currentLength)) ))
                 (( l_currentLength = l_linePortion ))
             done
+            (( jr_rpopTo(jrl_N69709) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_extraLines = ji((l_extraLines - 1)) ))
         fi
     done
+    (( jr_rpopTo(jrl_N69224) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

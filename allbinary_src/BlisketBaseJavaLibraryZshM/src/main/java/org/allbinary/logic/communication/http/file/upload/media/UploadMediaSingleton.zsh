@@ -26,7 +26,7 @@ functions -M UploadMediaSingleton__sget_uploadMedia 0 0
 UploadMediaSingleton__sset_uploadMedia() {
     local -i v=${1/#$jMIN/$jMINX}
     (( UploadMediaSingleton__clinit() ))
-    (( UploadMediaSingleton__sv_uploadMedia = v ))
+    (( UploadMediaSingleton__sv_uploadMedia = jr_p0(v) ))
     (( v )); return
 }
 functions -M UploadMediaSingleton__sset_uploadMedia 1 1
@@ -54,7 +54,7 @@ UploadMediaSingleton__initFields() {
 functions -M UploadMediaSingleton__initFields 1 1
 UploadMediaSingleton__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_set=0 l_mediaDataNameArray=0 l_size=0 l_index=0 jfirst_N70085=0 l_mediaDataName=0 l_mediaData=0 l_mediaIOUtil=0 l_RESIZABLE_MEDIA=0 l_readerFileTypes=0 jfirst_N70555=0 l_writerFileTypes=0 jfirst_N70779=0 l_stringBuffer=0
+    local -i l_hashMap=0 l_set=0 l_mediaDataNameArray=0 l_size=0 l_index=0 jfirst_N70085=0 jrl_N70085=0 l_mediaDataName=0 l_mediaData=0 l_mediaIOUtil=0 l_RESIZABLE_MEDIA=0 l_readerFileTypes=0 jfirst_N70555=0 jrl_N70555=0 l_writerFileTypes=0 jfirst_N70779=0 jrl_N70779=0 l_stringBuffer=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -86,7 +86,9 @@ UploadMediaSingleton__init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70085 = 1 ))
+    (( jrl_N70085 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70085) ))
         if (( (!jfirst_N70085) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -107,6 +109,7 @@ UploadMediaSingleton__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70085) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +127,9 @@ UploadMediaSingleton__init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70555 = 1 ))
+    (( jrl_N70555 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70555) ))
         if (( (!jfirst_N70555) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -137,6 +142,7 @@ UploadMediaSingleton__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70555) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +152,9 @@ UploadMediaSingleton__init_0() {
     fi
     (( l_index = 0 ))
     (( jfirst_N70779 = 1 ))
+    (( jrl_N70779 = jr_rdepth() ))
     while true; do
+        (( jr_rnext(jrl_N70779) ))
         if (( (!jfirst_N70779) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
@@ -159,6 +167,7 @@ UploadMediaSingleton__init_0() {
             break
         fi
     done
+    (( jr_rpopTo(jrl_N70779) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
