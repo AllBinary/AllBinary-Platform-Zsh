@@ -1,0 +1,7 @@
+junit
+Log
+CommonJavaLibrary
+LogJ2MEJavaLibrary
+J2MEExceptionLibrary
+playn-core
+playn-glyph-font-core

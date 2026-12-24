@@ -1,0 +1,7 @@
+junit
+LoggingJ2MEAll
+Log
+CommonJavaLibrary
+TrigBaseLibrary
+BasicMathLibrary
+J2MEUtilJavaLibrary

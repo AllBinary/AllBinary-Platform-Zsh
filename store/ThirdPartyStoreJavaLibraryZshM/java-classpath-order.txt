@@ -1,0 +1,14 @@
+junit
+LoggingJ2MEAll
+Log
+LogJ2MEJavaLibrary
+CommonJavaLibrary
+J2MEExceptionLibrary
+ClientInfoLicensingJavaLibrary
+ClientInfoBaseJavaLibrary
+BaseHardwareJavaLibrary
+BaseSystemJavaLibrary
+J2MEUtilJavaLibrary
+BaseMathLibrary
+BaseOperatingSystemJavaLibrary
+BasePreloaderJ2MEJavaLibrary

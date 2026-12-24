@@ -52,12 +52,74 @@ cp -R "$runtime_dir/." "$tree/"
 if [ -d "$dependency_dir/src" ]; then
     cp -R "$dependency_dir/src/." "$tree/"
 fi
-# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
-# functions (a superset satisfies code written against the smaller one), as for Goose
+# A file more dependency modules have (Zsh integration s12, 2026-12-23, coordinator decision after Umka's J2MEUtil finding):
+# the copy of the module FIRST ON THE MAVEN CLASS PATH, as Java loads it. The pom writes the class path
+# (dependency:build-classpath, target/zsh-classpath.txt); each jar carries its files under META-INF/zsh/modules/<artifactId>,
+# so the class path entry's artifactId ranks the copies (a jar: its file name without -<version>.jar; a classes folder: the
+# modules/<artifactId> folder in it). Without the class path file (or for copies of modules not on it) the old rule: a module
+# that is not a No*/Null*/None* stub, else the one with more functions, else the first by name.
+# The check tool: LLMToolsJavaLibraryM org.allbinary.llmtools.zsh.ZshDuplicateClasspathOrderReport (0 value-differing
+# mismatches).
+classpath_file="$(dirname "$object_dir")/zsh-classpath.txt"
+# s12 (coordinator, Jule s9 precedent): the Zsh poms are not exact mirrors of the Java poms, so the JAVA module's real class
+# path (mvn dependency:build-classpath on the Java module, artifactIds one per line, written by the s12 tools next to the pom
+# as java-classpath-order.txt; a "# no Java module" file has no entries) ranks first; modules only the Zsh pom has rank after
+# it, in the Zsh class path order. A copy neither ranks, or no java-classpath-order.txt: "Zsh duplicate fallback" (fails).
+java_order_file=""
+search="$source_dir"
+while [ "$search" != "/" ] && [ -n "$search" ]; do
+    [ -f "$search/pom.xml" ] && { java_order_file="$search/java-classpath-order.txt"; break; }
+    search="$(dirname "$search")"
+done
+duplicates=""
 if [ -d "$dependency_dir/modules" ]; then
-    perl -e '
+    duplicates="$(perl -e '
         use strict;
-        my ($modules, $target) = @ARGV;
+        my ($modules, $target, $classpath, $javaorder) = @ARGV;
+        my %jrank;
+        my $javafile = 0;
+        if ($javaorder ne "" && open(my $jo, "<", $javaorder)) {
+            $javafile = 1;
+            my $position = 0;
+            while (my $line = <$jo>) {
+                $line =~ s/[\r\n]//g;
+                next if $line eq "" || $line =~ /^#/;
+                $jrank{$line} = $position++ unless exists $jrank{$line};
+            }
+            close($jo);
+            print "zsh java class path order: " . scalar(keys %jrank) . " artifacts\n";
+        }
+        sub javaname { my ($n) = @_; $n =~ s/-for-polyglotZsh$//; $n =~ s/Zsh$//; return $n; }
+        my %rank;
+        if (open(my $cp, "<", $classpath)) {
+            local $/;
+            my $text = <$cp>;
+            close($cp);
+            $text =~ s/[\r\n]//g;
+            my $position = 0;
+            for my $entry (split(/;/, $text)) {
+                next if $entry eq "";
+                $entry =~ s/\\/\//g;
+                my @names;
+                if ($entry =~ /\.jar$/i) {
+                    my $base = $entry;
+                    $base =~ s/^.*\///;
+                    push @names, $1 if $base =~ /^(.+?)-\d[^\/]*\.jar$/i;
+                } else {
+                    my $folder = $entry;
+                    if (!-d "$folder/META-INF/zsh/modules") { $folder =~ s/^([A-Za-z]):/\/cygdrive\/\l$1/; }
+                    if (opendir(my $md, "$folder/META-INF/zsh/modules")) {
+                        push @names, grep { !/^\./ } readdir($md);
+                        closedir($md);
+                    }
+                }
+                for my $name (@names) { $rank{$name} = $position unless exists $rank{$name}; }
+                $position++;
+            }
+            print "zsh class path order: " . scalar(keys %rank) . " artifacts\n";
+        } else {
+            print "zsh class path order: no class path file\n";
+        }
         my %candidates;
         opendir(my $dir, $modules) or exit 0;
         my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
@@ -85,22 +147,70 @@ if [ -d "$dependency_dir/modules" ]; then
             close($in);
             return $count;
         }
+        my @missing;
+        sub methods {
+            my ($file) = @_;
+            my %found;
+            open(my $in, "<", $file) or return %found;
+            while (my $line = <$in>) {
+                if ($line =~ /^([A-Za-z0-9]+)__([ms])_([A-Za-z0-9_]+?_\d+)(?:__[A-Za-z0-9_]*)?\(\) \{/) { $found{"$1 $2 $3"} = 1; }
+            }
+            close($in);
+            return %found;
+        }
         for my $relative (sort keys %candidates) {
             my @list = @{$candidates{$relative}};
             next if @list < 2;
+            # key: Java class path position, else 1000000 + Zsh class path position
+            my %key;
+            for my $module (@list) {
+                my $j = javaname($module);
+                if (exists $jrank{$j}) { $key{$module} = $jrank{$j}; }
+                elsif (exists $rank{$module}) { $key{$module} = 1000000 + $rank{$module}; }
+            }
+            my @ranked = sort { $key{$a} <=> $key{$b} } grep { exists $key{$_} } @list;
             my $best = $list[0];
-            for my $module (@list[1..$#list]) {
-                my ($a, $b) = (stub($best), stub($module));
-                if ($a != $b) {
-                    $best = $module if $a;
-                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
-                    $best = $module;
+            my @unranked = grep { !exists $key{$_} } @list;
+            # A copy not ranked by the class paths, or no java-classpath-order.txt, fails the module (coordinator 12-23: a
+            # silent fallback would hide the wrong-copy bug)
+            print "Zsh duplicate fallback: $relative: not on the class path: @unranked\n" if @unranked;
+            print "Zsh duplicate fallback: $relative: no java-classpath-order.txt\n" unless $javafile;
+            my @javaranked = grep { exists $jrank{javaname($_)} } @list;
+            print "zsh duplicate java first: $relative: " . (@javaranked ? "java" : "zsh-only") . "\n";
+            if (@ranked) {
+                $best = $ranked[0];
+            } else {
+                for my $module (@list[1..$#list]) {
+                    my ($a, $b) = (stub($best), stub($module));
+                    if ($a != $b) {
+                        $best = $module if $a;
+                    } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                        $best = $module;
+                    }
                 }
             }
             print "zsh duplicate file $relative: using $best (of @list)\n";
             system("cp", "$modules/$best/$relative", "$target/$relative");
+            # s12 decision (c): methods a rejected copy has and the taken one lacks become NoSuchMethodError stubs in the
+            # generator (jdupmissing.txt "<Class> m|s <name_N> <module>"), as Java links such a call and fails when it runs
+            my %have = methods("$modules/$best/$relative");
+            for my $module (@list) {
+                next if $module eq $best;
+                my %other = methods("$modules/$module/$relative");
+                for my $member (sort keys %other) {
+                    next if exists $have{$member};
+                    push @missing, "$member $module";
+                }
+            }
         }
-    ' "$dependency_dir/modules" "$tree"
+        if (@missing) {
+            open(my $out, ">", "$target/jdupmissing.txt") or die;
+            print $out "$_\n" for @missing;
+            close($out);
+            print "zsh duplicate missing members: " . scalar(@missing) . "\n";
+        }
+    ' "$dependency_dir/modules" "$tree" "$classpath_file" "$java_order_file")"
+    echo "$duplicates"
 fi
 cp -R "$source_dir/." "$tree/"
 echo "zsh files: $(find "$source_dir" -type f -name '*.zsh' | wc -l)"
@@ -143,6 +253,12 @@ fi
 # does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
 # A second definition of a function that is not the same function (GNU Awk precedent) fails the module too
 stubbed="$(echo "$generated" | grep -c -E '^Zsh (missing class|unresolved|duplicate function):')"
+# A dependency file copy chosen without the class path order (s12)
+fallbacks="$(echo "$duplicates" | grep -c -E '^Zsh duplicate fallback:')"
+if [ "$fallbacks" != "0" ]; then
+    errors=$((errors + fallbacks))
+    reasons="$reasons; $fallbacks dependency file copies chosen without the class path order"
+fi
 if [ "$stubbed" != "0" ]; then
     errors=$((errors + stubbed))
     reasons="$reasons; $stubbed missing classes, unresolved members or duplicate functions"
