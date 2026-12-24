@@ -138,7 +138,8 @@ if [ -d "$dependency_dir/modules" ]; then
                 }
             }
         }
-        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        # s13: a No/Null/None word anywhere in the module name (GameInputNoPersistance, GameLicensingNull, OpenGLNone...)
+        sub stub { return $_[0] =~ /(?:No|Null|None)[A-Z]/ ? 1 : 0; }
         sub members {
             my ($file) = @_;
             open(my $in, "<", $file) or return 0;
@@ -177,15 +178,20 @@ if [ -d "$dependency_dir/modules" ]; then
             print "Zsh duplicate fallback: $relative: no java-classpath-order.txt\n" unless $javafile;
             my @javaranked = grep { exists $jrank{javaname($_)} } @list;
             print "zsh duplicate java first: $relative: " . (@javaranked ? "java" : "zsh-only") . "\n";
-            if (@ranked) {
+            # s13 (coordinator 12-24, all VM languages): Java order only when the JAVA class path holds one of the copies;
+            # a ZSH-ONLY duplicate takes the superset copy (not a No*/Null*/None* stub, else more functions), not the Zsh
+            # class path order (the NoTouchButton copy of TouchButton was taken over the full one FullTouchButton needs)
+            if (@javaranked) {
                 $best = $ranked[0];
             } else {
                 for my $module (@list[1..$#list]) {
                     my ($a, $b) = (stub($best), stub($module));
                     if ($a != $b) {
                         $best = $module if $a;
-                    } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
-                        $best = $module;
+                    } else {
+                        # more functions, else (s13) the larger file
+                        my ($m, $n) = (members("$modules/$module/$relative"), members("$modules/$best/$relative"));
+                        $best = $module if $m > $n || ($m == $n && (-s "$modules/$module/$relative") > (-s "$modules/$best/$relative"));
                     }
                 }
             }
