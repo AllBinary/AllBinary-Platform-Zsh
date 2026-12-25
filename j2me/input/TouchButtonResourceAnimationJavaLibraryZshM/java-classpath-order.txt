@@ -61,3 +61,4 @@ RotationAnimationJavaLibrary
 TouchButtonBaseJavaLibrary
 GameInputLibrary
 microemu-midp
+microemu-cldc

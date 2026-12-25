@@ -71,3 +71,4 @@ jaxb-xjc
 InputAutomationActionScriptJavaLibrary
 abbot
 YourOSGIComponentLibrary
+javahelp

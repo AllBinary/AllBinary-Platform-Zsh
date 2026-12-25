@@ -27,3 +27,4 @@ GraphBaseJavaLibrary
 AllBinaryLayerJavaLibrary
 GroupLibrary
 microemu-midp
+microemu-cldc

@@ -62,3 +62,4 @@ BaseOperatingSystemJavaLibrary
 HardCodedLicenseInitInfoJavaLibrary
 DebugJavaLibrary
 microemu-midp
+microemu-cldc

@@ -12,3 +12,4 @@ BaseSystemJavaLibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 ClientInfoLicensingJavaLibrary
+BaseOperatingSystemJavaLibrary

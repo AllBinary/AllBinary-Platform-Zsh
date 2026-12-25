@@ -39,3 +39,4 @@ ClientInfoLicensingJavaLibrary
 ClientInfoBaseJavaLibrary
 YourSecurityJavaLibrary
 NoSystemJavaLibrary
+NoHardwareJavaLibrary

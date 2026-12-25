@@ -34,3 +34,4 @@ NoPlayerJavaLibrary
 BasicPlayerJavaLibrary
 ApplicationStatisticsJavaLibrary
 GraphBaseJavaLibrary
+ThreadLibrary

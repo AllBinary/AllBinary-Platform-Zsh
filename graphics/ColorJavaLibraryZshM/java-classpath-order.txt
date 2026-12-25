@@ -5,3 +5,4 @@ CommonJavaLibrary
 AllBinaryCacheLibrary
 BaseCacheJavaLibrary
 J2MEUtilJavaLibrary
+BaseMathLibrary

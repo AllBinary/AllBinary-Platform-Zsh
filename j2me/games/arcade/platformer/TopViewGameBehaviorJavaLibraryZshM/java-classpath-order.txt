@@ -75,3 +75,4 @@ AllBinaryImageAnimationJavaLibrary
 GameResourceJavaLibrary
 GameInputLibrary
 BasePreloaderJ2MEJavaLibrary
+FrictionJavaLibrary

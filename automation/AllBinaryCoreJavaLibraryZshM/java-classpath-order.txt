@@ -38,3 +38,4 @@ SimpleCryptLibrary
 FileJavaLibrary
 BasePreloaderFileJavaLibrary
 BasePreloaderJ2MEJavaLibrary
+YourOSGIComponentLibrary

@@ -41,3 +41,4 @@ BasicSecurityJavaLibrary
 TokenizerJavaLibrary
 YourSecurityJavaLibrary
 YourXmlRpcJavaLibrary
+SimpleCryptLibrary

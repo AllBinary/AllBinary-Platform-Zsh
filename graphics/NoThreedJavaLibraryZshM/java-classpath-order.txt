@@ -39,3 +39,4 @@ TrigJ2MELibrary
 GUILogging
 DocumentObjectModelJavaLibrary
 BaseDataJavaLibrary
+JavaUtilLibrary

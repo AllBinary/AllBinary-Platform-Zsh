@@ -35,3 +35,4 @@ ApplicationStatisticsJ2MELibrary
 PCResourceLibrary
 FileJavaLibrary
 microemu-midp
+microemu-cldc

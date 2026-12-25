@@ -53,3 +53,4 @@ LayerPlacementLibrary
 VectorThreeDimensionalLibrary
 GameResourceJavaLibrary
 GameAnimationJavaLibrary
+MediaData

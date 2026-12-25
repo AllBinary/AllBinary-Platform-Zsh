@@ -8,3 +8,4 @@ J2MEOnlyJavaLibrary
 PCResourceLibrary
 FileJavaLibrary
 microemu-midp
+microemu-cldc

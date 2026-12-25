@@ -5,3 +5,4 @@ CommonJavaLibrary
 TrigBaseLibrary
 BasicMathLibrary
 J2MEUtilJavaLibrary
+BaseMathLibrary

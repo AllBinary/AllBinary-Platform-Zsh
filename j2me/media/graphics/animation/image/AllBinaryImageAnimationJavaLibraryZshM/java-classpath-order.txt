@@ -37,3 +37,4 @@ RotationAnimationJavaLibrary
 TrigJ2MELibrary
 AnimationLibrary
 microemu-midp
+microemu-cldc

@@ -18,3 +18,4 @@ BaseDataJavaLibrary
 DocumentObjectModelJavaLibrary
 JavaUtilLibrary
 BasePreloaderFileJavaLibrary
+allbinary_src_designpatterns_src

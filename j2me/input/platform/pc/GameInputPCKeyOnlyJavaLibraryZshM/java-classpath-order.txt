@@ -33,3 +33,4 @@ BaseCacheJavaLibrary
 J2MEColorJavaLibrary
 GameInputPCJavaLibrary
 GameInputPCBaseJavaLibrary
+TouchButtonBaseJavaLibrary

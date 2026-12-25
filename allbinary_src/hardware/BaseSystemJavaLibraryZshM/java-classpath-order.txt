@@ -7,3 +7,4 @@ allbinary_src_designpatterns_src
 CommonJavaLibrary
 BaseOperatingSystemJavaLibrary
 NoSystemJavaLibrary
+NoHardwareJavaLibrary

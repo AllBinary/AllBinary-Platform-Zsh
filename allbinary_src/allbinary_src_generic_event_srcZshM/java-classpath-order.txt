@@ -5,3 +5,4 @@ CommonJavaLibrary
 EventJ2MELibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
+BaseCacheJavaLibrary

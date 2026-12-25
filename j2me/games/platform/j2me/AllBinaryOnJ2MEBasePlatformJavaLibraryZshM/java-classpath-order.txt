@@ -70,3 +70,4 @@ GameResourceJavaLibrary
 MediaData
 ResourceJ2MEJavaLibrary
 ScreenCaptureNoneJavaLibrary
+ThreadJ2MELibrary

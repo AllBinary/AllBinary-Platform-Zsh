@@ -45,3 +45,4 @@ SoundJ2MELibrary
 NoPlayerJavaLibrary
 BasicPlayerJavaLibrary
 microemu-midp
+microemu-cldc

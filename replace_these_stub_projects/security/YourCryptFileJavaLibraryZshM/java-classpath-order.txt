@@ -37,3 +37,4 @@ BasePreloaderJ2MEJavaLibrary
 commons-vfs2
 commons-logging
 commons-lang3
+commons-io

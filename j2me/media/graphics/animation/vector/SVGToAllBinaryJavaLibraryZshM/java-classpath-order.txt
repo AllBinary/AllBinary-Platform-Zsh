@@ -33,3 +33,4 @@ TrigJ2MELibrary
 AnimationLibrary
 GameConfigurationJavaLibrary
 VectorAnimationBaseJavaLibrary
+VectorJavaLibrary

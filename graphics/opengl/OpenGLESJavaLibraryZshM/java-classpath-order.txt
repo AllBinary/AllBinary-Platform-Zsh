@@ -45,3 +45,4 @@ OpenGLESFileConfigurationJavaLibrary
 MicroEmulatorCustomJavaLibrary
 OpenGLNoneJavaLibrary
 microemu-midp
+microemu-cldc

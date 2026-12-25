@@ -4,3 +4,4 @@ Log
 CommonJavaLibrary
 BasicLogConfigTypeJavaLibrary
 J2MEUtilJavaLibrary
+BaseMathLibrary

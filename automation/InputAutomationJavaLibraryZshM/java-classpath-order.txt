@@ -39,3 +39,4 @@ HelpJavaLibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 org.osgi
+javahelp

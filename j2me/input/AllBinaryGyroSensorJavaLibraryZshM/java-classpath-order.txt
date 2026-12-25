@@ -43,3 +43,4 @@ TrigJ2MELibrary
 AnimationResourceJavaLibrary
 LayerPlacementLibrary
 TouchButtonBaseJavaLibrary
+MotionGestureBaseJavaLibrary

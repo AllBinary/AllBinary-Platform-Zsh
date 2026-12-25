@@ -68,3 +68,4 @@ AIBasicGameLibrary
 VelocityLibrary
 TrackingEventJavaLibrary
 microemu-midp
+microemu-cldc

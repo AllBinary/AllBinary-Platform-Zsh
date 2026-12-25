@@ -66,3 +66,4 @@ CategoryBaseJavaLibrary
 VisualTransformBaseJavaLibrary
 UserJavaLibrary
 EntitiesOrderHistoryVOJavaLibrary
+javax.servlet-api

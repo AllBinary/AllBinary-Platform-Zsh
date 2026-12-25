@@ -32,3 +32,4 @@ BasicPlayerJavaLibrary
 TimeJavaLibrary
 GraphBaseJavaLibrary
 VectorThreeDimensionalLibrary
+TrigBaseLibrary

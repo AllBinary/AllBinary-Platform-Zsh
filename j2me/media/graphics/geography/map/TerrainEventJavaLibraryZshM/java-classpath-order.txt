@@ -10,3 +10,4 @@ BaseMathLibrary
 BaseCacheJavaLibrary
 TrigJ2MELibrary
 TrigBaseLibrary
+BasicMathLibrary

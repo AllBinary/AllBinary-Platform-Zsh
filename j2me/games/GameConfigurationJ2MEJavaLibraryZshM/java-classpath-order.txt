@@ -21,3 +21,4 @@ TimeJavaLibrary
 allbinary_src_designpatterns_src
 OpenGLNoneJavaLibrary
 microemu-midp
+microemu-cldc

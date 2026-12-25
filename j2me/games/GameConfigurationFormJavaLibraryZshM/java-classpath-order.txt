@@ -60,3 +60,4 @@ MotionGestureBaseJavaLibrary
 GameInputPCJavaLibrary
 GameInputPCBaseJavaLibrary
 microemu-midp
+microemu-cldc

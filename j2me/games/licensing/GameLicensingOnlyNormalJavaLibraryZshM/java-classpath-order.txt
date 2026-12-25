@@ -39,3 +39,4 @@ TokenizerJavaLibrary
 SimpleCryptLibrary
 microemu-jsr-135
 microemu-midp
+microemu-cldc

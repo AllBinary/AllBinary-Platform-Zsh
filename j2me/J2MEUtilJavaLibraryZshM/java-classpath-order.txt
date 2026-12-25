@@ -4,3 +4,4 @@ Log
 CommonJavaLibrary
 LogNoPlatformJavaLibrary
 J2MEExceptionLibrary
+BaseMathLibrary

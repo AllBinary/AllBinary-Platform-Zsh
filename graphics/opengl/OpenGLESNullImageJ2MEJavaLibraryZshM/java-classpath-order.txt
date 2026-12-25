@@ -8,3 +8,4 @@ BaseMathLibrary
 OpenGLESBaseJ2MEJavaLibrary
 NullJ2MELibrary
 microemu-midp
+microemu-cldc

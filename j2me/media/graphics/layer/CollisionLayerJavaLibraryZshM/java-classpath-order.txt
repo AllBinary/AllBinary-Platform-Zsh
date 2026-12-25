@@ -51,3 +51,4 @@ VectorThreeDimensionalLibrary
 PickupGameJavaLibrary
 EventJ2MELibrary
 BaseCacheJavaLibrary
+BasicMathLibrary

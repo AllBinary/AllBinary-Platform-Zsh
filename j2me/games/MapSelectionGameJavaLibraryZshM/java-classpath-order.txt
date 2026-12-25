@@ -76,3 +76,4 @@ AllBinaryImageAnimationJavaLibrary
 GeographicPathFindingLibrary
 PreGameSelectionJavaLibrary
 microemu-midp
+microemu-cldc

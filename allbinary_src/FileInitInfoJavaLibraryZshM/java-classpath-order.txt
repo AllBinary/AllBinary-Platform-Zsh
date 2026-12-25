@@ -21,3 +21,4 @@ JavaUtilLibrary
 FileJavaLibrary
 FileAdvancedJavaLibrary
 BasePreloaderFileJavaLibrary
+FileJ2SEJavaLibrary

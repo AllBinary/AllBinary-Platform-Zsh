@@ -23,3 +23,4 @@ FileAdvancedJavaLibrary
 BasePreloaderJavaLibrary
 allbinary_src_designpatterns_src
 BasePreloaderFileJavaLibrary
+FileJ2SEJavaLibrary

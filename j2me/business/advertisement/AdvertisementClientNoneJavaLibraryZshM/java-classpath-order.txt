@@ -32,3 +32,4 @@ PreGameJ2MEJavaLibrary
 ScreenCaptureJavaLibrary
 TimeJavaLibrary
 J2MEColorJavaLibrary
+ThreadLibrary

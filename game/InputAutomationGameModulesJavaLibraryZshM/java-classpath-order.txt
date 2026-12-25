@@ -72,3 +72,4 @@ javassist-3.25.0-GA
 jaxb-xjc
 InputAutomationActionScriptJavaLibrary
 javahelp
+abbot

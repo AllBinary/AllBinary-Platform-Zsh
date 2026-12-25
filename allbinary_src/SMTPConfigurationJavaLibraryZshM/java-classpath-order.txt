@@ -49,3 +49,4 @@ DocumentObjectModelJavaLibrary
 BaseDataJavaLibrary
 JavaUtilLibrary
 YourCryptFileJavaLibrary
+FileJ2SEJavaLibrary

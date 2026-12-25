@@ -33,3 +33,4 @@ GraphBaseJavaLibrary
 BasicMathLibrary
 GameInputMEJavaLibrary
 microemu-midp
+microemu-cldc

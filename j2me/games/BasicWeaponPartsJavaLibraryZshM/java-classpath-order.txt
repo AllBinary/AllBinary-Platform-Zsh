@@ -64,3 +64,4 @@ TickableJavaLibrary
 VelocityLibrary
 MovementJavaLibrary
 microemu-midp
+microemu-cldc

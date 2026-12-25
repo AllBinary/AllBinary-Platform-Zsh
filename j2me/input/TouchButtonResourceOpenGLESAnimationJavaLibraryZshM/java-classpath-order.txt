@@ -57,3 +57,4 @@ BasicPlayerJavaLibrary
 AllBinaryImageAnimationJavaLibrary
 RotationAnimationJavaLibrary
 TouchButtonBaseJavaLibrary
+GameInputLibrary

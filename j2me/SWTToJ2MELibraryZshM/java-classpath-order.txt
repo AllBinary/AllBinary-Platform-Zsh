@@ -47,3 +47,4 @@ microemu-avian-javase
 microemu-midp
 microemu-cldc
 microemu-jsr-135-no-javax
+microemu-javase

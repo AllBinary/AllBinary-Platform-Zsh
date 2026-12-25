@@ -19,3 +19,4 @@ BasicMathLibrary
 ApplicationStatisticsJavaLibrary
 TimeJavaLibrary
 allbinary_src_designpatterns_src
+FileJ2SEJavaLibrary

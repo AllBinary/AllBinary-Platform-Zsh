@@ -61,3 +61,4 @@ BasicSecurityJavaLibrary
 TokenizerJavaLibrary
 SimpleCryptLibrary
 PCResourceLibrary
+NoGameLicensingJavaLibrary

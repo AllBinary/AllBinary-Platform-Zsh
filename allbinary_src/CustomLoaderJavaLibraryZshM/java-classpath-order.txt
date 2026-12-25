@@ -56,3 +56,4 @@ apache-jsp
 ecj
 jetty-schemas
 apache-el
+slf4j-api

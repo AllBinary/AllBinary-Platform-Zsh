@@ -35,3 +35,4 @@ NoPlayerJavaLibrary
 MediaData
 microemu-midp
 microemu-cldc
+microemu-jsr-135

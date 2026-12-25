@@ -19,3 +19,4 @@ microemu-midp
 microemu-cldc
 microemu-javase-swing
 microemu-javase
+asm

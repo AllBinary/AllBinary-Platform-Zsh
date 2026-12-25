@@ -49,3 +49,4 @@ AllBinarySensorJavaLibrary
 GameSoundsJavaLibrary
 YourSecurityJavaLibrary
 microemu-midp
+microemu-cldc

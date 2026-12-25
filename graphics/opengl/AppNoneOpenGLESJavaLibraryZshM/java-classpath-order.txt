@@ -36,3 +36,4 @@ Min3dBaseJavaLibrary
 ProgressJ2MEJavaLibrary
 AllBinaryToMin3dBaseJavaLibrary
 microemu-midp
+microemu-cldc

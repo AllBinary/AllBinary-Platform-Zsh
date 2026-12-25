@@ -55,3 +55,4 @@ J2MEUtilJavaLibrary
 BaseMathLibrary
 BasicMathLibrary
 microemu-midp
+microemu-cldc

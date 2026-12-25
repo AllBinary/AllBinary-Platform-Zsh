@@ -7,3 +7,4 @@ J2MEExceptionLibrary
 OpenGLNoneJavaLibrary
 NullJ2MELibrary
 microemu-midp
+microemu-cldc

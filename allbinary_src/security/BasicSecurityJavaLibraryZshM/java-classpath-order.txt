@@ -33,3 +33,4 @@ GraphBaseJavaLibrary
 ThreadLibrary
 SimpleCryptLibrary
 YourSecurityJavaLibrary
+YourXmlRpcJavaLibrary

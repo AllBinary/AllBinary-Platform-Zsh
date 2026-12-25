@@ -34,3 +34,4 @@ J2MEUtilJavaLibrary
 BaseMathLibrary
 BasicMathLibrary
 AllBinaryLayerJavaLibrary
+GroupLibrary

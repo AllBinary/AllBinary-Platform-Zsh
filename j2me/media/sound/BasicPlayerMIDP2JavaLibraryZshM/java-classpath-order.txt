@@ -7,3 +7,4 @@ TimeJavaLibrary
 allbinary_src_designpatterns_src
 microemu-jsr-135
 microemu-midp
+microemu-cldc

@@ -70,3 +70,4 @@ GraphBaseJavaLibrary
 AllBinaryTiledLayerJavaLibrary
 FormJavaLibrary
 AllBinaryImageAnimationJavaLibrary
+RotationAnimationJavaLibrary

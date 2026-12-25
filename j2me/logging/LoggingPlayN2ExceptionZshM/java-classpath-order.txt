@@ -18,3 +18,4 @@ validation-api
 validation-api-1.0.0.GA-sources
 javax.servlet-api
 sac
+gwt-voices

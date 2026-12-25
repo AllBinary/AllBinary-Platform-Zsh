@@ -37,3 +37,4 @@ BaseDataJavaLibrary
 CommonJavaLibrary
 BasicSecurityJavaLibrary
 TokenizerJavaLibrary
+SimpleCryptLibrary

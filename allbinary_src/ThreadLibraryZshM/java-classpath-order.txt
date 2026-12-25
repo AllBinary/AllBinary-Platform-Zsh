@@ -5,3 +5,4 @@ CommonJavaLibrary
 ThreadJ2MELibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
+BasicMathLibrary

@@ -4,3 +4,4 @@ Log
 CommonJavaLibrary
 BaseCacheJavaLibrary
 J2MEUtilJavaLibrary
+BaseMathLibrary

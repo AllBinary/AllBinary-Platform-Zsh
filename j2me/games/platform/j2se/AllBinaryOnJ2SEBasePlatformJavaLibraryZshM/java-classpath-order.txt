@@ -70,3 +70,4 @@ MediaData
 PCResourceLibrary
 FileJavaLibrary
 ScreenCaptureNoneJavaLibrary
+ThreadJ2MELibrary

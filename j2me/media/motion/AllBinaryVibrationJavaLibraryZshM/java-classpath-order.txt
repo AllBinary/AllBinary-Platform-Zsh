@@ -25,3 +25,4 @@ BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 TimeJavaLibrary
 microemu-midp
+microemu-cldc

@@ -66,3 +66,4 @@ FileLicenseInitInfoJavaLibrary
 FileJavaLibrary
 BaseDataJavaLibrary
 FileJ2SEJavaLibrary
+ApplicationStatisticsJ2SELibrary

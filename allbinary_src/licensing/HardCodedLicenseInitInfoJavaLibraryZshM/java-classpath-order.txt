@@ -27,3 +27,4 @@ TrigBaseLibrary
 ApplicationStatisticsJavaLibrary
 GraphBaseJavaLibrary
 ThreadLibrary
+DebugJavaLibrary

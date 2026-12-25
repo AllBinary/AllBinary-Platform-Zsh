@@ -50,3 +50,4 @@ VectorThreeDimensionalLibrary
 GameResourceJavaLibrary
 GameAnimationJavaLibrary
 RotationAnimationJavaLibrary
+MediaData

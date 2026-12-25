@@ -33,3 +33,4 @@ EventJ2MELibrary
 BaseCacheJavaLibrary
 ApplicationStatisticsJavaLibrary
 microemu-midp
+microemu-cldc

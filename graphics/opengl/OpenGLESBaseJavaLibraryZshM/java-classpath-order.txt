@@ -30,3 +30,4 @@ BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 OpenGLNoneJavaLibrary
 microemu-midp
+microemu-cldc

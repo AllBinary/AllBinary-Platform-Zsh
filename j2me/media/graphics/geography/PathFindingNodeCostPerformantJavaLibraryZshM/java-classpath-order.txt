@@ -63,3 +63,4 @@ FormBaseJavaLibrary
 FormValidationJavaLibrary
 FrictionJavaLibrary
 VelocityLibrary
+PickupLayerJavaLibrary

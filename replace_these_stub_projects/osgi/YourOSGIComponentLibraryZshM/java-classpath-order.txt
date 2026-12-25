@@ -4,3 +4,4 @@ Log
 CommonJavaLibrary
 servlet-api
 microemu-midp
+microemu-cldc

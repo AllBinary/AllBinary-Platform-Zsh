@@ -26,3 +26,4 @@ EventJ2MELibrary
 BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 allbinary_src_designpatterns_src
+BasePreloaderJ2MEJavaLibrary

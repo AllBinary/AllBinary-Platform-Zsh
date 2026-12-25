@@ -60,3 +60,4 @@ BaseOperatingSystemJavaLibrary
 TrigBaseLibrary
 GraphBaseJavaLibrary
 microemu-midp
+microemu-cldc

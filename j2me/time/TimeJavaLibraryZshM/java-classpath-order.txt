@@ -8,3 +8,4 @@ ThreadJ2MELibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 BasicMathLibrary
+allbinary_src_designpatterns_src

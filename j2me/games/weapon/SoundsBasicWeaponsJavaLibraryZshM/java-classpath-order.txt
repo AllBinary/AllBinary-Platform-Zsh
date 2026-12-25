@@ -25,3 +25,4 @@ ApplicationStatisticsJavaLibrary
 J2MEColorJavaLibrary
 EventJ2MELibrary
 BaseCacheJavaLibrary
+GraphBaseJavaLibrary

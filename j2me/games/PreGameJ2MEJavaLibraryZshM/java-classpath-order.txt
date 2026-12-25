@@ -31,3 +31,4 @@ ApplicationStatisticsJavaLibrary
 GraphBaseJavaLibrary
 ThreadLibrary
 microemu-midp
+microemu-cldc

@@ -11,3 +11,4 @@ BasePreloaderFileJavaLibrary
 allbinary_src_designpatterns_src
 BasePreloaderJ2MEJavaLibrary
 DocumentObjectModelJavaLibrary
+JavaUtilLibrary

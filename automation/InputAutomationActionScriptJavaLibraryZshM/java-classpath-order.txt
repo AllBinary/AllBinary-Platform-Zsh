@@ -70,3 +70,4 @@ javassist-3.25.0-GA
 jaxb-xjc
 YourOSGIComponentLibrary
 javahelp
+abbot

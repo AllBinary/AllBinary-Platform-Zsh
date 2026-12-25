@@ -94,3 +94,4 @@ MediaData
 ClientInfoBaseJavaLibrary
 YourSecurityJavaLibrary
 microemu-midp
+microemu-cldc

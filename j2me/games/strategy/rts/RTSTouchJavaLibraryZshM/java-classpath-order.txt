@@ -45,3 +45,4 @@ TouchButtonMappingJavaLibrary
 AnimationLibrary
 MotionGestureBaseJavaLibrary
 microemu-midp
+microemu-cldc

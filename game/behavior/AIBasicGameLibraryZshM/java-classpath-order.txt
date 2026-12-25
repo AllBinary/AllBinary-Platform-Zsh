@@ -53,3 +53,4 @@ MediaData
 GameInputLibrary
 BasePreloaderJ2MEJavaLibrary
 microemu-midp
+microemu-cldc

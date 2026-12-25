@@ -69,3 +69,4 @@ AllBinaryImageAnimationJavaLibrary
 RotationAnimationJavaLibrary
 GeographicPathFindingLibrary
 microemu-midp
+microemu-cldc

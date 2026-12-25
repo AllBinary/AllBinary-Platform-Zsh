@@ -65,3 +65,4 @@ BasePreloaderJavaLibrary
 allbinary_src_designpatterns_src
 BasePreloaderJ2MEJavaLibrary
 microemu-midp
+microemu-cldc

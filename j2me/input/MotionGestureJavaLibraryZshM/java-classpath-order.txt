@@ -44,3 +44,4 @@ LayerPlacementLibrary
 VectorThreeDimensionalLibrary
 TouchButtonBaseJavaLibrary
 microemu-midp
+microemu-cldc

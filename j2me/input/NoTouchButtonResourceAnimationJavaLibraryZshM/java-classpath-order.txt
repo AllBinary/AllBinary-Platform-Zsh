@@ -37,3 +37,4 @@ VectorThreeDimensionalLibrary
 AllBinaryLayerJavaLibrary
 GroupLibrary
 microemu-midp
+microemu-cldc

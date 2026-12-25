@@ -43,3 +43,4 @@ ScreenCaptureJavaLibrary
 microemu-midp
 microemu-cldc
 microemu-javase-swt
+microemu-avian-javase

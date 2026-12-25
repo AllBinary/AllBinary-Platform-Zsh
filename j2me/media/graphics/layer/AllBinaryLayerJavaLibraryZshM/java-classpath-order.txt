@@ -33,3 +33,4 @@ J2MEUtilJavaLibrary
 BaseMathLibrary
 GroupLibrary
 microemu-midp
+microemu-cldc

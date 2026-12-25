@@ -38,3 +38,4 @@ batik-constants
 batik-i18n
 batik-awt-util
 xmlgraphics-commons
+commons-logging

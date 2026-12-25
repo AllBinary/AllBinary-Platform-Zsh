@@ -33,3 +33,4 @@ GraphBaseJavaLibrary
 PreGameJ2MEJavaLibrary
 ScreenCaptureJavaLibrary
 microemu-midp
+microemu-cldc

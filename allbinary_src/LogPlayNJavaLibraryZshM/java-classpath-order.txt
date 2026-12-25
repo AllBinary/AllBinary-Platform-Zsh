@@ -21,3 +21,4 @@ gwt-user
 validation-api
 validation-api-1.0.0.GA-sources
 json
+gwt-voices

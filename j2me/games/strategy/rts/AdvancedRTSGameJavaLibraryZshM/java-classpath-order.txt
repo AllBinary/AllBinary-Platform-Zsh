@@ -106,3 +106,4 @@ TouchButtonMappingJavaLibrary
 RTSGameSoundsJavaLibrary
 AdvancedRTSGameSoundsJavaLibrary
 microemu-midp
+microemu-cldc

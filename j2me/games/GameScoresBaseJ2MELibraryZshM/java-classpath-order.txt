@@ -43,3 +43,4 @@ EventJ2MELibrary
 BaseCacheJavaLibrary
 YourSecurityJavaLibrary
 microemu-midp
+microemu-cldc

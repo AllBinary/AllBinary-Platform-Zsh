@@ -71,3 +71,4 @@ batik-svggen
 batik-util
 batik-constants
 batik-i18n
+batik-awt-util

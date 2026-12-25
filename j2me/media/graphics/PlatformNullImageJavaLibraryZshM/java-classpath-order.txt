@@ -6,3 +6,4 @@ CommonJavaLibrary
 J2MEExceptionLibrary
 NullJ2MELibrary
 microemu-midp
+microemu-cldc

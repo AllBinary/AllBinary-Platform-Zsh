@@ -30,3 +30,4 @@ BaseHardwareJavaLibrary
 BaseSystemJavaLibrary
 BaseOperatingSystemJavaLibrary
 ApplicationStatisticsJavaLibrary
+AllBinarySensorJavaLibrary

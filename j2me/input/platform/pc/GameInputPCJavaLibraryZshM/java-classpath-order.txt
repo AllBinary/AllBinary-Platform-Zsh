@@ -30,3 +30,4 @@ BasicPlayerJavaLibrary
 TrigBaseLibrary
 TimeJavaLibrary
 GraphBaseJavaLibrary
+GameInputPCBaseJavaLibrary

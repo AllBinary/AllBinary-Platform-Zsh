@@ -42,3 +42,4 @@ BaseHardwareJavaLibrary
 BaseOperatingSystemJavaLibrary
 BaseSystemJavaLibrary
 ClientInfoBaseJavaLibrary
+allbinary_src_designpatterns_src

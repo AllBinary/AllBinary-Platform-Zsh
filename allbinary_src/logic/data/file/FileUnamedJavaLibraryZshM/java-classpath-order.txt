@@ -10,3 +10,4 @@ BasePreloaderJ2MEJavaLibrary
 FileJavaLibrary
 FileJ2SEJavaLibrary
 FileAdvancedJavaLibrary
+BasePreloaderFileJavaLibrary

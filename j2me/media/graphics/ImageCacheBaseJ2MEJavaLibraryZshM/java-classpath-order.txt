@@ -9,3 +9,4 @@ BaseMathLibrary
 J2MEOnlyJavaLibrary
 NullJ2MELibrary
 microemu-midp
+microemu-cldc

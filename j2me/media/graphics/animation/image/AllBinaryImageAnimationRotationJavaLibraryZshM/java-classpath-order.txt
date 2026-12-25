@@ -45,3 +45,4 @@ VectorAnimationBaseJavaLibrary
 AllBinaryCacheLibrary
 BaseCacheJavaLibrary
 microemu-midp
+microemu-cldc

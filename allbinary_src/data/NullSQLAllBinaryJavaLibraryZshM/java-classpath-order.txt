@@ -21,3 +21,4 @@ J2MEUtilJavaLibrary
 BaseMathLibrary
 DataTableInterfaces
 FileJ2SEJavaLibrary
+FileJavaLibrary

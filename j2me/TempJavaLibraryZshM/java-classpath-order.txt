@@ -10,3 +10,4 @@ J2MEUtilJavaLibrary
 Log
 BaseMathLibrary
 microemu-midp
+microemu-cldc

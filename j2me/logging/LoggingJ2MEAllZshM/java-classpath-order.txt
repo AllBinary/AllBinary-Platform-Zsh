@@ -3,3 +3,4 @@ TempBaseJavaLibrary
 LogJ2MEJavaLibrary
 CommonJavaLibrary
 J2MEExceptionLibrary
+Log

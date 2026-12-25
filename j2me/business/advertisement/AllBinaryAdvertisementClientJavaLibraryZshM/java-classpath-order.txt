@@ -28,3 +28,4 @@ GameIntermissionLibrary
 TrigJ2MELibrary
 TrigBaseLibrary
 BasicMathLibrary
+GameLicensingNullJavaLibrary

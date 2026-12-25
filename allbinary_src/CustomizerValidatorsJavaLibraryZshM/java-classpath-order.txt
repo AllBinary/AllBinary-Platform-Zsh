@@ -67,3 +67,4 @@ BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 VisualTransformBaseJavaLibrary
 commons-fileupload
+commons-io

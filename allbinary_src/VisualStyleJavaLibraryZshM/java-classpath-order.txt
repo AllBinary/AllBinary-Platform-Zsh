@@ -36,3 +36,4 @@ J2MEColorJavaLibrary
 EventJ2MELibrary
 BaseCacheJavaLibrary
 GraphBaseJavaLibrary
+VisualTransformBaseJavaLibrary

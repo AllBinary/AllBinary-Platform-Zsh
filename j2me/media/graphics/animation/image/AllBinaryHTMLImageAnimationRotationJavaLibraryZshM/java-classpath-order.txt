@@ -66,3 +66,4 @@ playn-core
 playn-glyph-font-core
 pythagoras
 microemu-midp
+microemu-cldc

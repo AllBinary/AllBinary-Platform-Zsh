@@ -61,3 +61,4 @@ BaseOperatingSystemJavaLibrary
 BaseSystemJavaLibrary
 ClientInfoBaseJavaLibrary
 TimeJavaLibrary
+UserJavaLibrary

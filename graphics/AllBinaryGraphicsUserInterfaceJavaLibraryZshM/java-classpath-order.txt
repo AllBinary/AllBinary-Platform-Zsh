@@ -5,3 +5,4 @@ CommonJavaLibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 GUILogging
+swing-layout

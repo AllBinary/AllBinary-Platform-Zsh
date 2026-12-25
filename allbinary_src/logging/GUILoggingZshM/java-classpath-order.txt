@@ -3,3 +3,4 @@ LoggingJ2MEAll
 Log
 LogJ2MEJavaLibrary
 CommonJavaLibrary
+J2MEExceptionLibrary

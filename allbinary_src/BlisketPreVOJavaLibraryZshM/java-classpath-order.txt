@@ -47,3 +47,4 @@ BaseHardwareJavaLibrary
 BaseOperatingSystemJavaLibrary
 BaseSystemJavaLibrary
 BasePreloaderFileJavaLibrary
+javax.servlet-api

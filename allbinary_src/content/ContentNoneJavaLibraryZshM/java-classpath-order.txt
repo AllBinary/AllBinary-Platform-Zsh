@@ -5,3 +5,4 @@ CommonJavaLibrary
 PCResourceLibrary
 FileJavaLibrary
 microemu-midp
+microemu-cldc

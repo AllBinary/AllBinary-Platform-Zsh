@@ -67,3 +67,4 @@ FormJavaLibrary
 AIBasicGameLibrary
 TrackingEventJavaLibrary
 microemu-midp
+microemu-cldc

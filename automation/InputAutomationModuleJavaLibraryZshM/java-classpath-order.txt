@@ -72,3 +72,4 @@ javax.activation-api
 jaxb-core
 jaxb-impl
 javassist-3.25.0-GA
+jaxb-xjc

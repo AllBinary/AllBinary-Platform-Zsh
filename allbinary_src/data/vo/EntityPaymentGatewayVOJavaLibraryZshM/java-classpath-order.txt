@@ -49,3 +49,4 @@ PreLoaderJavaLibrary
 BasicSecurityJavaLibrary
 SimpleCryptLibrary
 FileJavaLibrary
+BasicLogConfigTypeJavaLibrary

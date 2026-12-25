@@ -33,3 +33,4 @@ TimeJavaLibrary
 J2MEColorJavaLibrary
 ThreadLibrary
 microemu-midp
+microemu-cldc

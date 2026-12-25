@@ -56,3 +56,4 @@ VectorThreeDimensionalLibrary
 GameResourceJavaLibrary
 MediaData
 microemu-midp
+microemu-cldc

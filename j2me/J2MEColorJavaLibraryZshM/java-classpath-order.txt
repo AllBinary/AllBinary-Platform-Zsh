@@ -8,3 +8,4 @@ J2MEExceptionLibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 EventJ2MELibrary
+BaseCacheJavaLibrary

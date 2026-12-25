@@ -25,3 +25,4 @@ EventJ2MELibrary
 BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 GroupLibrary
+BasicMathLibrary

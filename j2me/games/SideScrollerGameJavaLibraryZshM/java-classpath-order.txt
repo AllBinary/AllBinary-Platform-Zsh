@@ -62,3 +62,4 @@ RotationAnimationJavaLibrary
 MediaData
 GameLicensingNullJavaLibrary
 microemu-midp
+microemu-cldc

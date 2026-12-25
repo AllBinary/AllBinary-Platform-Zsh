@@ -67,3 +67,4 @@ CollisionLayerJavaLibrary
 PickupGameJavaLibrary
 AIBasicGameLibrary
 VelocityLibrary
+TrackingEventJavaLibrary

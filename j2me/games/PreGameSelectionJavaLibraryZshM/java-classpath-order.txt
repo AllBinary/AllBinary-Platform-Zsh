@@ -64,3 +64,4 @@ GameResourceJavaLibrary
 MediaData
 GameLicensingNullJavaLibrary
 microemu-midp
+microemu-cldc

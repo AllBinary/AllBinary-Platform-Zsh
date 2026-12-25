@@ -39,3 +39,4 @@ AnimationResourceJavaLibrary
 LayerPlacementLibrary
 VectorThreeDimensionalLibrary
 microemu-midp
+microemu-cldc

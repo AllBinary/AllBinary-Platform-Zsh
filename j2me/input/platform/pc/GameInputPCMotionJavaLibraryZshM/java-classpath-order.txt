@@ -45,3 +45,4 @@ VectorThreeDimensionalLibrary
 TouchButtonBaseJavaLibrary
 MotionGestureBaseJavaLibrary
 microemu-midp
+microemu-cldc

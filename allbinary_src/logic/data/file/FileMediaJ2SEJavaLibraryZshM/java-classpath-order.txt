@@ -21,3 +21,4 @@ FileJ2SEJavaLibrary
 FileJavaLibrary
 ImageJ2SEJavaLibrary
 commons-fileupload
+commons-io

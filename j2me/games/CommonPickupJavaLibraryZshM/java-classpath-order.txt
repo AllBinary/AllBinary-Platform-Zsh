@@ -66,3 +66,4 @@ FormBaseJavaLibrary
 FormValidationJavaLibrary
 FormJavaLibrary
 microemu-midp
+microemu-cldc

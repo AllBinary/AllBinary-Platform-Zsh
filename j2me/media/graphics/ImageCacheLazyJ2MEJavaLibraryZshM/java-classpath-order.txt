@@ -67,3 +67,4 @@ NoPlayerJavaLibrary
 BasicPlayerJavaLibrary
 AllBinaryImageAnimationJavaLibrary
 microemu-midp
+microemu-cldc

@@ -100,3 +100,4 @@ TouchJ2MENoneJavaLibrary
 TouchScreenJ2MEJavaLibrary
 MotionGestureJavaLibrary
 TouchButtonMappingJavaLibrary
+ProgressJ2MEJavaLibrary

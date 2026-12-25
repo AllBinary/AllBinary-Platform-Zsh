@@ -33,3 +33,4 @@ TimeJavaLibrary
 GraphBaseJavaLibrary
 Min3dBaseJavaLibrary
 microemu-midp
+microemu-cldc

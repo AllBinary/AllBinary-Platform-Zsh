@@ -31,3 +31,4 @@ BaseCacheJavaLibrary
 BasicMathLibrary
 ApplicationStatisticsJavaLibrary
 microemu-midp
+microemu-cldc

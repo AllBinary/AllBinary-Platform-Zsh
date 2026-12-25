@@ -75,3 +75,4 @@ AdvertisementClientNoneJavaLibrary
 AllBinaryAdvertisementClientJavaLibrary
 BasePreloaderJavaLibrary
 microemu-midp
+microemu-cldc

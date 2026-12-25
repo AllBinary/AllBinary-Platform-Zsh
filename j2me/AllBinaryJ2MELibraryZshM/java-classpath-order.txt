@@ -34,3 +34,4 @@ EventJ2MELibrary
 BaseCacheJavaLibrary
 GraphBaseJavaLibrary
 microemu-midp
+microemu-cldc

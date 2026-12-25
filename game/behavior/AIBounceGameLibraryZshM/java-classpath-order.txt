@@ -54,3 +54,4 @@ MediaData
 VelocityLibrary
 BoundsJavaLibrary
 microemu-midp
+microemu-cldc

@@ -25,3 +25,4 @@ PreLoaderJavaLibrary
 BasicLogConfigTypeJavaLibrary
 DataJavaLibrary
 JavaUtilLibrary
+DataTableInterfaces

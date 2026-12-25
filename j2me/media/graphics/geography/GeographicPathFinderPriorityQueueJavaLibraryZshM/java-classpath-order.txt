@@ -67,3 +67,4 @@ VectorThreeDimensionalLibrary
 GameResourceJavaLibrary
 GameAnimationJavaLibrary
 MediaData
+PathFindingNodeCostJavaLibrary

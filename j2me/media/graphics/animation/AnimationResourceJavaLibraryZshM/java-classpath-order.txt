@@ -35,3 +35,4 @@ LayerPlacementLibrary
 TrigJ2MELibrary
 VectorThreeDimensionalLibrary
 AllBinaryLayerJavaLibrary
+GroupLibrary

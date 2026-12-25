@@ -29,3 +29,4 @@ TrigBaseLibrary
 TimeJavaLibrary
 GraphBaseJavaLibrary
 microemu-midp
+microemu-cldc

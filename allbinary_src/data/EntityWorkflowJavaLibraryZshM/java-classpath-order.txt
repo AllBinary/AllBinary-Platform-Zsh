@@ -67,3 +67,4 @@ EntitiesBlisketBaseInterfacesJavaLibrary
 EntityPaymentGatewayVOJavaLibrary
 PaymentGatewayBaseJavaLibrary
 CategoryJavaLibrary
+VisualStyleJavaLibrary

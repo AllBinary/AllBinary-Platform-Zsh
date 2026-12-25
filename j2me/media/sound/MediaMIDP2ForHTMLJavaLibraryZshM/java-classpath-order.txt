@@ -34,3 +34,4 @@ PreGameJ2MEJavaLibrary
 ScreenCaptureJavaLibrary
 microemu-midp
 microemu-cldc
+microemu-jsr-135

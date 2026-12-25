@@ -43,3 +43,4 @@ MotionGestureBaseJavaLibrary
 OpenGLNoneJavaLibrary
 CommonJavaLibrary
 microemu-midp
+microemu-cldc

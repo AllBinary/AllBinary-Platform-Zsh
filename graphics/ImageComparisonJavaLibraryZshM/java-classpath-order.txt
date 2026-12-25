@@ -60,3 +60,4 @@ ColorJavaLibrary
 DataJavaLibrary
 BasePreloaderFileJavaLibrary
 AllBinaryCacheLibrary
+BaseCacheJavaLibrary

@@ -53,3 +53,4 @@ GameResourceJavaLibrary
 GameAnimationJavaLibrary
 MediaData
 microemu-midp
+microemu-cldc

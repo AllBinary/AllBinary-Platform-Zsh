@@ -65,3 +65,4 @@ AllBinaryTiledLayerJavaLibrary
 FormJavaLibrary
 AllBinaryImageAnimationJavaLibrary
 RotationAnimationJavaLibrary
+GeographicPathFindingLibrary

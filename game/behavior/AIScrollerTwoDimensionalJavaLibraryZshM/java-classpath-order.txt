@@ -67,3 +67,4 @@ PickupGameJavaLibrary
 AIBasicGameLibrary
 VelocityLibrary
 microemu-midp
+microemu-cldc

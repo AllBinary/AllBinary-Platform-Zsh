@@ -24,3 +24,4 @@ BasicMathLibrary
 ApplicationStatisticsJavaLibrary
 OpenGLNoneJavaLibrary
 microemu-midp
+microemu-cldc

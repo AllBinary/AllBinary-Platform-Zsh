@@ -6,3 +6,4 @@ BasicMathLibrary
 TrigJ2MELibrary
 TrigBaseLibrary
 J2MEUtilJavaLibrary
+BaseMathLibrary

@@ -39,3 +39,4 @@ RotationAnimationJavaLibrary
 TrigJ2MELibrary
 GameConfigurationJavaLibrary
 microemu-midp
+microemu-cldc

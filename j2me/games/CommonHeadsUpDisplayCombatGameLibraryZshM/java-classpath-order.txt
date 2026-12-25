@@ -68,3 +68,4 @@ BaseMathLibrary
 EventJ2MELibrary
 BaseCacheJavaLibrary
 microemu-midp
+microemu-cldc

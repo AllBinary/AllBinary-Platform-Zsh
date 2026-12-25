@@ -56,3 +56,4 @@ RotationAnimationJavaLibrary
 MediaData
 TouchButtonJavaLibrary
 TouchButtonBaseJavaLibrary
+TouchScreenJavaLibrary

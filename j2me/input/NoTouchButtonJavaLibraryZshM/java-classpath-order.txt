@@ -38,3 +38,4 @@ TimeJavaLibrary
 ApplicationStatisticsJavaLibrary
 GraphBaseJavaLibrary
 microemu-midp
+microemu-cldc

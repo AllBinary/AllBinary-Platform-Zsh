@@ -68,3 +68,4 @@ PaymentGatewayBaseJavaLibrary
 VisualStyleJavaLibrary
 CategoryBaseJavaLibrary
 VisualTransformBaseJavaLibrary
+BlisketBaseJavaLibrary

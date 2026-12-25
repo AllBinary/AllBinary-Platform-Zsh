@@ -19,3 +19,4 @@ BasicSecurityJavaLibrary
 TokenizerJavaLibrary
 SimpleCryptLibrary
 NoSystemJavaLibrary
+NoHardwareJavaLibrary

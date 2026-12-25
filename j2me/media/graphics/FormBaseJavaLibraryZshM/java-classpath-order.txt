@@ -57,3 +57,4 @@ GameInputPCJavaLibrary
 GameInputPCBaseJavaLibrary
 FormJavaLibrary
 microemu-midp
+microemu-cldc

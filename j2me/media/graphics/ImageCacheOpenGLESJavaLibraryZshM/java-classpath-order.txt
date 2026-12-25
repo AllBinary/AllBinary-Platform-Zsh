@@ -40,3 +40,4 @@ ProgressJ2MEJavaLibrary
 OpenGLESBaseJavaLibrary
 OpenGLESFileConfigurationJavaLibrary
 microemu-midp
+microemu-cldc

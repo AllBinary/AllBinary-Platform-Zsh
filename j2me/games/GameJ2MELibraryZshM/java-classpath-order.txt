@@ -93,3 +93,4 @@ GameAnimationJavaLibrary
 RotationAnimationJavaLibrary
 MediaData
 microemu-midp
+microemu-cldc

@@ -40,3 +40,4 @@ BaseCacheJavaLibrary
 GameScoresBaseJavaLibrary
 GameConfigurationJavaLibrary
 microemu-midp
+microemu-cldc

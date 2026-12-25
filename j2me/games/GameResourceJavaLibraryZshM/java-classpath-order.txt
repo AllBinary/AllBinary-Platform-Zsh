@@ -30,3 +30,4 @@ BaseCacheJavaLibrary
 J2MEUtilJavaLibrary
 BaseMathLibrary
 BasicMathLibrary
+ApplicationStatisticsJavaLibrary

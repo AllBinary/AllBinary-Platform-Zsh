@@ -35,3 +35,4 @@ TrigBaseLibrary
 GraphBaseJavaLibrary
 ThreadLibrary
 microemu-midp
+microemu-cldc

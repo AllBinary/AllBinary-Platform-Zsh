@@ -39,3 +39,4 @@ TokenizerJavaLibrary
 BasePreloaderJ2MEJavaLibrary
 BasicSecurityJavaLibrary
 SimpleCryptLibrary
+FileJavaLibrary

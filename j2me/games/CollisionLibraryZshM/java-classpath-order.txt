@@ -54,3 +54,4 @@ GraphBaseJavaLibrary
 GroupLibrary
 BasicMathLibrary
 microemu-midp
+microemu-cldc

@@ -31,3 +31,4 @@ BaseMathLibrary
 BasicMathLibrary
 ApplicationStatisticsJavaLibrary
 microemu-midp
+microemu-cldc

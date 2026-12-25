@@ -5,3 +5,4 @@ J2SEExceptionLibrary
 BaseDataJavaLibrary
 BasePreloaderJ2MEJavaLibrary
 BasePreloaderFileJavaLibrary
+allbinary_src_designpatterns_src
