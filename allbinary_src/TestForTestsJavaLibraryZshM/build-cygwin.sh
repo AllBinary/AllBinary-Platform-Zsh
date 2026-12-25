@@ -67,10 +67,22 @@ classpath_file="$(dirname "$object_dir")/zsh-classpath.txt"
 # it, in the Zsh class path order. A copy neither ranks, or no java-classpath-order.txt: "Zsh duplicate fallback" (fails).
 java_order_file=""
 search="$source_dir"
+# s14: the module folder (object_dir = <module>/target/zsh-objects) first: modules whose sources live in another folder
+# (../<name>Zsh/src/main/java: microemu 3.0.0 cldc, midp, jsr-135-no-javax, javase-null...) walked up to the PARENT pom
+# (missing order file -> fallback, or the parent's order file -> wrong ranking)
+module_dir="$(dirname "$(dirname "$object_dir")")"
+[ -f "$module_dir/pom.xml" ] && { java_order_file="$module_dir/java-classpath-order.txt"; search="/"; }
 while [ "$search" != "/" ] && [ -n "$search" ]; do
     [ -f "$search/pom.xml" ] && { java_order_file="$search/java-classpath-order.txt"; break; }
     search="$(dirname "$search")"
 done
+# s14 coverage line (coordinator): which order file this module uses; walking past an own file fails the module
+order_kind=walked
+[ -n "$java_order_file" ] && [ "$java_order_file" = "$module_dir/java-classpath-order.txt" ] && order_kind=own
+order_bad=0
+[ "$order_kind" = walked ] && [ -f "$module_dir/java-classpath-order.txt" ] && order_bad=1
+echo "zsh java order file: $order_kind $java_order_file"
+[ "$order_bad" = 1 ] && echo "Zsh order file walked: the module has its own $module_dir/java-classpath-order.txt"
 duplicates=""
 if [ -d "$dependency_dir/modules" ]; then
     duplicates="$(perl -e '
@@ -260,6 +272,10 @@ fi
 # A second definition of a function that is not the same function (GNU Awk precedent) fails the module too
 stubbed="$(echo "$generated" | grep -c -E '^Zsh (missing class|unresolved|duplicate function):')"
 # A dependency file copy chosen without the class path order (s12)
+if [ "$order_bad" = 1 ]; then
+    errors=$((errors + 1))
+    reasons="$reasons; walked to another java-classpath-order.txt while the module has its own"
+fi
 fallbacks="$(echo "$duplicates" | grep -c -E '^Zsh duplicate fallback:')"
 if [ "$fallbacks" != "0" ]; then
     errors=$((errors + fallbacks))
